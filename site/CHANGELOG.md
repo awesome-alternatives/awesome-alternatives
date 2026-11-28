@@ -4,6 +4,13 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.143.26] - 2026-11-28
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+- chore(catalog): refresh kilobat-cli
+
 ## [0.143.25] - 2026-11-28
 
 ### Bug Fixes
