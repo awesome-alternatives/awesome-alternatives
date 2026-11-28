@@ -6,8 +6,8 @@ Generate and edit a web app or interface from a chat prompt, with a live preview
 |---|---|---|---|---:|---|
 | [screenshot-to-code](https://github.com/abi/screenshot-to-code) | Python | MIT | none | 81472 | v0 (partial) |
 | [OpenUI](https://github.com/wandb/openui) | TypeScript | Apache-2.0 | none | 22772 | v0 (partial), Bolt.new (partial), Lovable (partial) |
-| [Dyad](https://github.com/dyad-sh/dyad) | TypeScript | Other | [v1.24.0](https://github.com/dyad-sh/dyad/releases/tag/v1.24.0) signed | 22469 | Lovable (partial), Bolt.new (partial), v0 (full) |
-| [VibeSDK](https://github.com/cloudflare/vibesdk) | TypeScript | MIT | [v1.5.0](https://github.com/cloudflare/vibesdk/releases/tag/v1.5.0) signed | 5491 | Bolt.new (full) |
-| [Convex Chef](https://github.com/convex/chef) | TypeScript | Apache-2.0 | [prompts-v0.0.1](https://github.com/convex/chef/releases/tag/prompts-v0.0.1) | 4599 | Lovable (full) |
+| [Dyad](https://github.com/dyad-sh/dyad) | TypeScript | Other | [v1.24.0](https://github.com/dyad-sh/dyad/releases/tag/v1.24.0) signed | 22472 | Lovable (partial), Bolt.new (partial), v0 (full) |
+| [VibeSDK](https://github.com/cloudflare/vibesdk) | TypeScript | MIT | [v1.5.0](https://github.com/cloudflare/vibesdk/releases/tag/v1.5.0) signed | 5490 | Bolt.new (full) |
+| [Convex Chef](https://github.com/convex/chef) | TypeScript | Apache-2.0 | [prompts-v0.0.1](https://github.com/convex/chef/releases/tag/prompts-v0.0.1) | 4600 | Lovable (full) |
 
 [All categories](../README.md#catalog)
