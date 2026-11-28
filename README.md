@@ -196,7 +196,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [React state management](catalog/react-state.md) | 6 | Share and update application state across React components. |
 | [Python task queues](catalog/python-task-queue.md) | 6 | Run background jobs from Python through a broker. |
 | [DataFrame libraries](catalog/dataframe.md) | 8 | Load, transform and analyse tabular data in memory. |
-| [System monitors](catalog/system-monitor.md) | 8 | Watch processes and resource use from a terminal. |
+| [System monitors](catalog/system-monitor.md) | 9 | Watch processes and resource use from a terminal. |
 | [Directory jumpers](catalog/directory-jumper.md) | 4 | Jump to frequently used directories with a few keystrokes. |
 | [Fuzzy finders and history search](catalog/fuzzy-finder.md) | 8 | Filter lists interactively in a terminal, for files, anything piped in and the shell history, which some also sync between machines. |
 | [Shells](catalog/shell.md) | 8 | Interactive command-line shells. |

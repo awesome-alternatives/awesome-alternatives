@@ -12,5 +12,6 @@ Watch processes and resource use from a terminal.
 | [htop](https://github.com/htop-dev/htop) | C | GPL-2.0 | [3.5.3](https://github.com/htop-dev/htop/releases/tag/3.5.3) | 8483 | none |
 | [procs](https://github.com/dalance/procs) | Rust | MIT | [v0.14.12](https://github.com/dalance/procs/releases/tag/v0.14.12) | 6271 | htop (partial) |
 | [zenith](https://github.com/bvaisvil/zenith) | Rust | MIT | [0.15.1](https://github.com/bvaisvil/zenith/releases/tag/0.15.1) signed | 3077 | htop (full) |
+| [Kilobat CLI](https://github.com/seifip/kilobat-cli) | Swift | GPL-3.0 | [v0.45.1](https://github.com/seifip/kilobat-cli/releases/tag/v0.45.1) | 7 | bandwhich (partial) |
 
 [All categories](../README.md#catalog)

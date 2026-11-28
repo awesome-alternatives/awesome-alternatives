@@ -1,8 +1,8 @@
 {
   "stats": {
-    "tools": 2756,
+    "tools": 2757,
     "categories": 344,
-    "targets": 923,
+    "targets": 924,
     "verified": 6
   },
   "checkedAt": "2026-11-28T05:17:40.963Z",
@@ -19694,6 +19694,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "seifip": {
+      "login": "seifip",
+      "kind": "user",
+      "name": "Philip Seifi",
+      "bio": "I align design, tech and business to grow delightful products.",
+      "website": "https://www.seifi.co",
+      "url": "https://github.com/seifip"
     }
   },
   "tools": [
@@ -151397,6 +151405,113 @@
           ]
         }
       ],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
+    },
+    {
+      "slug": "kilobat-cli",
+      "name": "Kilobat CLI",
+      "repository": "https://github.com/seifip/kilobat-cli",
+      "category": "system-monitor",
+      "replaces": [
+        {
+          "tool": "bandwhich",
+          "fit": "partial",
+          "note": "macOS network traffic by app and connection, with additional diagnostics; requires macOS 14 or later."
+        }
+      ],
+      "affiliation": null,
+      "path": null,
+      "addedAt": "2026-11-28T20:04:27.000Z",
+      "editedAt": "2026-11-28T20:04:27.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "seifip/kilobat-cli",
+        "description": "macOS network diagnostics CLI and MCP server",
+        "homepage": "https://kilobat.app",
+        "language": "Swift",
+        "license": "GPL-3.0",
+        "stars": 7,
+        "forks": 0,
+        "topics": [
+          "ai-agents",
+          "cli",
+          "macos",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "network-diagnostics",
+          "network-monitor",
+          "project-spot",
+          "swift",
+          "wifi"
+        ],
+        "databaseId": 1436363985,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-10-27T22:53:53Z",
+        "pushedAt": "2026-11-28T19:37:22Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-11-28",
+        "stars": [7]
+      },
+      "release": {
+        "tag": "v0.45.1",
+        "publishedAt": "2026-11-02T15:33:54Z",
+        "url": "https://github.com/seifip/kilobat-cli/releases/tag/v0.45.1",
+        "source": "release",
+        "signed": false
+      },
+      "releases": [
+        {
+          "tag": "v0.45.1",
+          "name": "Kilobat CLI 0.45.1",
+          "publishedAt": "2026-11-02T15:33:54Z",
+          "url": "https://github.com/seifip/kilobat-cli/releases/tag/v0.45.1",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.45.0",
+          "name": "Kilobat CLI 0.45.0",
+          "publishedAt": "2026-11-02T13:55:07Z",
+          "url": "https://github.com/seifip/kilobat-cli/releases/tag/v0.45.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.30.0",
+          "name": "Kilobat CLI 0.30.0",
+          "publishedAt": "2026-11-02T12:02:17Z",
+          "url": "https://github.com/seifip/kilobat-cli/releases/tag/v0.30.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.20.0",
+          "name": "Kilobat CLI 0.20.0",
+          "publishedAt": "2026-11-01T10:14:03Z",
+          "url": "https://github.com/seifip/kilobat-cli/releases/tag/v0.20.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.19.0",
+          "name": "Kilobat CLI 0.19.0",
+          "publishedAt": "2026-10-31T18:00:23Z",
+          "url": "https://github.com/seifip/kilobat-cli/releases/tag/v0.19.0",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 2,
+        "capped": false
+      },
+      "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
       "flags": [],
