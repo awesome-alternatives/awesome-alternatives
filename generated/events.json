@@ -9238,7 +9238,6 @@
   {"type":"released","slug":"windmill","at":"2026-11-22T05:17:25.647Z","commit":"0c76e4247307a061fe07d86bec77db148e5315c2","from":"v1.881.0","to":"v1.881.1"},
   {"type":"released","slug":"yarn","at":"2026-11-22T05:17:25.647Z","commit":"0c76e4247307a061fe07d86bec77db148e5315c2","from":"@yarnpkg/cli/4.18.1","to":"@yarnpkg/cli/4.19.0"},
   {"type":"released","slug":"yeti","at":"2026-11-22T05:17:25.647Z","commit":"0c76e4247307a061fe07d86bec77db148e5315c2","from":"2.13.0","to":"2.13.1"},
-  {"type":"released","slug":"lfsx","at":"2026-11-23T04:17:01.899Z","commit":"d95d58685870410bbb171e1f49fdd820e2a704a3","from":"site@2026.11.15","to":"v1.26.56"},
   {"type":"released","slug":"agenta","at":"2026-11-23T05:17:25.142Z","commit":"fc1ba51b9805cd065d087a2971b344b095e3c275","from":"v0.129.0","to":"v0.131.0"},
   {"type":"released","slug":"antennapod","at":"2026-11-23T05:17:25.142Z","commit":"fc1ba51b9805cd065d087a2971b344b095e3c275","from":"3.12.3","to":"3.13.0"},
   {"type":"released","slug":"apprise-api","at":"2026-11-23T05:17:25.142Z","commit":"fc1ba51b9805cd065d087a2971b344b095e3c275","from":"v2.1.0","to":"v2.2.0"},
@@ -10253,5 +10252,6 @@
   {"type":"released","slug":"lfsx","at":"2026-11-29T16:09:27.200Z","commit":null,"from":"site@2026.11.19","to":"site@2026.11.20"},
   {"type":"released","slug":"stashden","at":"2026-11-29T16:22:18.563Z","commit":null,"from":"v0.62.5","to":"v0.62.6"},
   {"type":"released","slug":"lfsx","at":"2026-11-29T16:24:14.831Z","commit":null,"from":"site@2026.11.20","to":"site@2026.11.22"},
-  {"type":"released","slug":"lfsx","at":"2026-11-29T17:37:35.087Z","commit":null,"from":"site@2026.11.22","to":"v1.26.63"}
+  {"type":"released","slug":"lfsx","at":"2026-11-29T17:37:35.087Z","commit":null,"from":"site@2026.11.22","to":"v1.26.63"},
+  {"type":"released","slug":"lfsx","at":"2026-11-29T18:32:48.490Z","commit":null,"from":"v1.26.63","to":"v1.26.64"}
 ]
