@@ -4,6 +4,14 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.143.29] - 2026-11-29
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh stashden
+
 ## [0.143.28] - 2026-11-29
 
 ### Bug Fixes
