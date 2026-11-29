@@ -8988,7 +8988,6 @@
   {"type":"released","slug":"scalar","at":"2026-11-20T08:00:02.414Z","commit":"bdb270e9a66ff926033e6bc69d5ee51638ce5c1a","from":"release-2026-11-19-8abbb53","to":"release-2026-11-20-6cc3db1"},
   {"type":"released","slug":"undici","at":"2026-11-20T08:00:02.414Z","commit":"bdb270e9a66ff926033e6bc69d5ee51638ce5c1a","from":"v8.12.4","to":"v8.13.0"},
   {"type":"released","slug":"ydb","at":"2026-11-20T08:00:02.414Z","commit":"bdb270e9a66ff926033e6bc69d5ee51638ce5c1a","from":"26.2.1.14","to":"26.2.1.16"},
-  {"type":"released","slug":"lfsx","at":"2026-11-20T12:17:29.143Z","commit":"48f208cbac78587ff8f50746121edd22b7580ace","from":"site@2026.11.14","to":"site@2026.11.15"},
   {"type":"released","slug":"ferrflow","at":"2026-11-20T13:02:08.637Z","commit":"c37683e32b19cc20e12fe46052cbe4214b2770cc","from":"v7.36.8","to":"v7.36.9"},
   {"type":"released","slug":"ferrflow","at":"2026-11-20T16:34:38.950Z","commit":"e6127768befa6ea30642a9400e8e4eba237cb5e2","from":"v7.36.9","to":"v7.36.10"},
   {"type":"released","slug":"ferrflow","at":"2026-11-20T18:00:39.652Z","commit":"6ce3a0f326011dd01b2c86a0e28ab5245500455f","from":"v7.36.10","to":"v7.37.0"},
@@ -10253,5 +10252,6 @@
   {"type":"released","slug":"ty","at":"2026-11-29T05:17:41.847Z","commit":null,"from":"0.0.112","to":"0.0.113"},
   {"type":"released","slug":"lfsx","at":"2026-11-29T16:09:27.200Z","commit":null,"from":"site@2026.11.19","to":"site@2026.11.20"},
   {"type":"released","slug":"stashden","at":"2026-11-29T16:22:18.563Z","commit":null,"from":"v0.62.5","to":"v0.62.6"},
-  {"type":"released","slug":"lfsx","at":"2026-11-29T16:24:14.831Z","commit":null,"from":"site@2026.11.20","to":"site@2026.11.22"}
+  {"type":"released","slug":"lfsx","at":"2026-11-29T16:24:14.831Z","commit":null,"from":"site@2026.11.20","to":"site@2026.11.22"},
+  {"type":"released","slug":"lfsx","at":"2026-11-29T17:37:35.087Z","commit":null,"from":"site@2026.11.22","to":"v1.26.63"}
 ]
