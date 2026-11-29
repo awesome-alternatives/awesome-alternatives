@@ -9699,7 +9699,6 @@
   {"type":"archived","slug":"zincsearch","at":"2026-11-25T05:17:34.876Z","commit":"2296168c99e879e6d450eda76221048ea26c9cd0"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-11-25T05:17:34.876Z","commit":"2296168c99e879e6d450eda76221048ea26c9cd0","from":"v1.5.6","to":"v1.5.7"},
   {"type":"released","slug":"zookeeper","at":"2026-11-25T05:17:34.876Z","commit":"2296168c99e879e6d450eda76221048ea26c9cd0","from":"release-3.9.7","to":"release-3.10.0"},
-  {"type":"released","slug":"lfsx","at":"2026-11-25T12:21:47.811Z","commit":"ad36d8a84a2b34884c6c90c0e0b06291ec7ca94b","from":"v1.26.57","to":"v1.26.58"},
   {"type":"released","slug":"ferrflow","at":"2026-11-25T20:53:08.843Z","commit":"d576e454e1e79809abbaa185a874c41f12204d62","from":"v7.37.3","to":"v7.37.5"},
   {"type":"released","slug":"activepieces","at":"2026-11-26T05:17:34.288Z","commit":"441bcb26cb71ab3085278dfa6291225e14bfd8db","from":"0.93.0","to":"0.94.0"},
   {"type":"released","slug":"adguard-browser-extension","at":"2026-11-26T05:17:34.288Z","commit":"441bcb26cb71ab3085278dfa6291225e14bfd8db","from":"v5.5.4","to":"v5.6.1"},
@@ -10253,5 +10252,6 @@
   {"type":"released","slug":"lfsx","at":"2026-11-29T16:24:14.831Z","commit":null,"from":"site@2026.11.20","to":"site@2026.11.22"},
   {"type":"released","slug":"lfsx","at":"2026-11-29T17:37:35.087Z","commit":null,"from":"site@2026.11.22","to":"v1.26.63"},
   {"type":"released","slug":"lfsx","at":"2026-11-29T18:32:48.490Z","commit":null,"from":"v1.26.63","to":"v1.26.64"},
-  {"type":"released","slug":"lfsx","at":"2026-11-29T20:21:46.490Z","commit":null,"from":"v1.26.64","to":"v1.26.65"}
+  {"type":"released","slug":"lfsx","at":"2026-11-29T20:21:46.490Z","commit":null,"from":"v1.26.64","to":"v1.26.65"},
+  {"type":"released","slug":"lfsx","at":"2026-11-29T22:25:49.347Z","commit":null,"from":"v1.26.65","to":"v1.26.66"}
 ]
