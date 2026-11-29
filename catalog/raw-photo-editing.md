@@ -4,9 +4,9 @@ Develop camera raw files and manage a photo catalog non-destructively.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [darktable](https://github.com/darktable-org/darktable) | C | GPL-3.0 | [release-5.6.2](https://github.com/darktable-org/darktable/releases/tag/release-5.6.2) | 13523 | Lightroom (partial) |
-| [RapidRAW](https://github.com/CyberTimon/RapidRAW) | Rust | AGPL-3.0 | [v1.7.1](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.1) | 11294 | Lightroom (partial) |
-| [RawTherapee](https://github.com/RawTherapee/RawTherapee) | C++ | GPL-3.0 | [5.13](https://github.com/RawTherapee/RawTherapee/releases/tag/5.13) | 4314 | Lightroom (partial) |
+| [darktable](https://github.com/darktable-org/darktable) | C | GPL-3.0 | [release-5.6.2](https://github.com/darktable-org/darktable/releases/tag/release-5.6.2) | 13525 | Lightroom (partial) |
+| [RapidRAW](https://github.com/CyberTimon/RapidRAW) | Rust | AGPL-3.0 | [v1.7.1](https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.1) | 11299 | Lightroom (partial) |
+| [RawTherapee](https://github.com/RawTherapee/RawTherapee) | C++ | GPL-3.0 | [5.13](https://github.com/RawTherapee/RawTherapee/releases/tag/5.13) | 4315 | Lightroom (partial) |
 | [Filmulator](https://github.com/CarVac/filmulator-gui) | C++ | Other | [v0.12.0](https://github.com/CarVac/filmulator-gui/releases/tag/v0.12.0) | 780 | Lightroom (partial) |
 | [vkdt](https://github.com/hanatos/vkdt) | C | BSD-2-Clause | [1.0.0](https://github.com/hanatos/vkdt/releases/tag/1.0.0) | 646 | Lightroom (partial) |
 

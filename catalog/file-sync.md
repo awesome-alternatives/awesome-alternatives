@@ -4,18 +4,18 @@ Self-hosted storage for files you reach from more than one machine, over WebDAV,
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Syncthing](https://github.com/syncthing/syncthing) | Go | MPL-2.0 | [v2.1.7](https://github.com/syncthing/syncthing/releases/tag/v2.1.7) | 90970 | Dropbox (partial), Google Drive (partial), iCloud Drive (partial) |
-| [rclone](https://github.com/rclone/rclone) | Go | MIT | [v1.76.0](https://github.com/rclone/rclone/releases/tag/v1.76.0) signed | 61347 | none |
-| [copyparty](https://github.com/9001/copyparty) | Python | MIT | [v1.20.28](https://github.com/9001/copyparty/releases/tag/v1.20.28) | 47490 | WeTransfer (partial), Dropbox (partial) |
-| [Nextcloud](https://github.com/nextcloud/server) | PHP | AGPL-3.0 | [v35.0.3](https://github.com/nextcloud/server/releases/tag/v35.0.3) | 37668 | Dropbox (full), Google Drive (full), iCloud Drive (full), OneDrive (full), Box (full) |
-| [Cloudreve](https://github.com/cloudreve/cloudreve) | Go | GPL-3.0 | [4.19.1](https://github.com/cloudreve/cloudreve/releases/tag/4.19.1) | 29020 | Dropbox (partial), Google Drive (partial), Box (partial), OneDrive (partial) |
-| [Seafile](https://github.com/haiwen/seafile) | C | Other | [v9.0.5](https://github.com/haiwen/seafile/releases/tag/v9.0.5) | 15506 | Dropbox (full), Nextcloud (partial), iCloud Drive (full), OneDrive (full), Box (full) |
-| [Filestash](https://github.com/mickael-kerjean/filestash) | Go | AGPL-3.0 | [v0.4](https://github.com/mickael-kerjean/filestash/releases/tag/v0.4) | 14935 | Dropbox (partial) |
+| [Syncthing](https://github.com/syncthing/syncthing) | Go | MPL-2.0 | [v2.1.7](https://github.com/syncthing/syncthing/releases/tag/v2.1.7) | 90990 | Dropbox (partial), Google Drive (partial), iCloud Drive (partial) |
+| [rclone](https://github.com/rclone/rclone) | Go | MIT | [v1.76.0](https://github.com/rclone/rclone/releases/tag/v1.76.0) signed | 61358 | none |
+| [copyparty](https://github.com/9001/copyparty) | Python | MIT | [v1.20.28](https://github.com/9001/copyparty/releases/tag/v1.20.28) | 47495 | WeTransfer (partial), Dropbox (partial) |
+| [Nextcloud](https://github.com/nextcloud/server) | PHP | AGPL-3.0 | [v35.0.3](https://github.com/nextcloud/server/releases/tag/v35.0.3) | 37670 | Dropbox (full), Google Drive (full), iCloud Drive (full), OneDrive (full), Box (full) |
+| [Cloudreve](https://github.com/cloudreve/cloudreve) | Go | GPL-3.0 | [4.19.1](https://github.com/cloudreve/cloudreve/releases/tag/4.19.1) | 29021 | Dropbox (partial), Google Drive (partial), Box (partial), OneDrive (partial) |
+| [Seafile](https://github.com/haiwen/seafile) | C | Other | [v9.0.5](https://github.com/haiwen/seafile/releases/tag/v9.0.5) | 15504 | Dropbox (full), Nextcloud (partial), iCloud Drive (full), OneDrive (full), Box (full) |
+| [Filestash](https://github.com/mickael-kerjean/filestash) | Go | AGPL-3.0 | [v0.4](https://github.com/mickael-kerjean/filestash/releases/tag/v0.4) | 14937 | Dropbox (partial) |
 | [ownCloud Server](https://github.com/owncloud/core) | PHP | AGPL-3.0 | [v10.16.8](https://github.com/owncloud/core/releases/tag/v10.16.8) signed | 8851 | Dropbox (full), Google Drive (partial) |
 | [Unison](https://github.com/bcpierce00/unison) | OCaml | GPL-3.0 | [v2.54.0](https://github.com/bcpierce00/unison/releases/tag/v2.54.0) | 5606 | Dropbox (partial) |
 | [rsync](https://github.com/RsyncProject/rsync) | C | Other | [v3.5.2](https://github.com/RsyncProject/rsync/releases/tag/v3.5.2) signed | 5387 | none |
 | [Pydio Cells](https://github.com/pydio/cells) | Go | AGPL-3.0 | [v5.1.1](https://github.com/pydio/cells/releases/tag/v5.1.1) | 2257 | Box (partial), Dropbox (partial) |
-| [ownCloud Infinite Scale](https://github.com/owncloud/ocis) | Go | Apache-2.0 | [v8.2.4](https://github.com/owncloud/ocis/releases/tag/v8.2.4) signed | 2204 | Nextcloud (partial), Dropbox (full), Google Drive (partial), Box (full), OneDrive (partial), iCloud Drive (full) |
+| [ownCloud Infinite Scale](https://github.com/owncloud/ocis) | Go | Apache-2.0 | [v8.2.4](https://github.com/owncloud/ocis/releases/tag/v8.2.4) signed | 2205 | Nextcloud (partial), Dropbox (full), Google Drive (partial), Box (full), OneDrive (partial), iCloud Drive (full) |
 | [Cloud Commander](https://github.com/coderaiser/cloudcmd) | JavaScript | MIT | [v19.24.6](https://github.com/coderaiser/cloudcmd/releases/tag/v19.24.6) | 2046 | none |
 | [Stashden](https://github.com/FerrLabs/Stashden) verified | Rust | AGPL-3.0 | [v0.62.5](https://github.com/FerrLabs/Stashden/releases/tag/v0.62.5) | 2 | Nextcloud (partial) |
 

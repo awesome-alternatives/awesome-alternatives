@@ -4,17 +4,17 @@ Collect and search traces of requests as they cross services, and CPU and memory
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [SigNoz](https://github.com/SigNoz/signoz) | TypeScript | Other | [v0.152.0](https://github.com/SigNoz/signoz/releases/tag/v0.152.0) signed | 32751 | Datadog (full), New Relic (full), Honeycomb (full) |
+| [SigNoz](https://github.com/SigNoz/signoz) | TypeScript | Other | [v0.152.0](https://github.com/SigNoz/signoz/releases/tag/v0.152.0) signed | 32753 | Datadog (full), New Relic (full), Honeycomb (full) |
 | [Apache SkyWalking](https://github.com/apache/skywalking) | Java | Apache-2.0 | [v11.1.0](https://github.com/apache/skywalking/releases/tag/v11.1.0) | 25033 | New Relic (partial) |
-| [Jaeger](https://github.com/jaegertracing/jaeger) | Go | Apache-2.0 | [v2.23.0](https://github.com/jaegertracing/jaeger/releases/tag/v2.23.0) signed | 23455 | Zipkin (full), Honeycomb (partial) |
-| [Zipkin](https://github.com/openzipkin/zipkin) | Java | Apache-2.0 | [3.6.1](https://github.com/openzipkin/zipkin/releases/tag/3.6.1) | 17479 | Datadog (partial), Honeycomb (partial) |
-| [Pinpoint](https://github.com/pinpoint-apm/pinpoint) | Java | Apache-2.0 | [v4.0.1](https://github.com/pinpoint-apm/pinpoint/releases/tag/v4.0.1) | 13872 | New Relic (partial) |
+| [Jaeger](https://github.com/jaegertracing/jaeger) | Go | Apache-2.0 | [v2.23.0](https://github.com/jaegertracing/jaeger/releases/tag/v2.23.0) signed | 23456 | Zipkin (full), Honeycomb (partial) |
+| [Zipkin](https://github.com/openzipkin/zipkin) | Java | Apache-2.0 | [3.6.1](https://github.com/openzipkin/zipkin/releases/tag/3.6.1) | 17481 | Datadog (partial), Honeycomb (partial) |
+| [Pinpoint](https://github.com/pinpoint-apm/pinpoint) | Java | Apache-2.0 | [v4.0.1](https://github.com/pinpoint-apm/pinpoint/releases/tag/v4.0.1) | 13873 | New Relic (partial) |
 | [Grafana Pyroscope](https://github.com/grafana/pyroscope) | Go | AGPL-3.0 | [v2.4.4](https://github.com/grafana/pyroscope/releases/tag/v2.4.4) signed | 11741 | Datadog (partial) |
 | [Coroot](https://github.com/coroot/coroot) | Go | Apache-2.0 | [v1.29.4](https://github.com/coroot/coroot/releases/tag/v1.29.4) signed | 8037 | Datadog (partial) |
-| [Pixie](https://github.com/pixie-io/pixie) | C++ | Apache-2.0 | [release/cloud/v0.1.9](https://github.com/pixie-io/pixie/releases/tag/release/cloud/v0.1.9) | 6566 | Datadog (partial), New Relic (partial) |
-| [Grafana Tempo](https://github.com/grafana/tempo) | Go | AGPL-3.0 | [v3.1.1](https://github.com/grafana/tempo/releases/tag/v3.1.1) | 5596 | Zipkin (full) |
+| [Pixie](https://github.com/pixie-io/pixie) | C++ | Apache-2.0 | [release/cloud/v0.1.9](https://github.com/pixie-io/pixie/releases/tag/release/cloud/v0.1.9) | 6567 | Datadog (partial), New Relic (partial) |
+| [Grafana Tempo](https://github.com/grafana/tempo) | Go | AGPL-3.0 | [v3.1.1](https://github.com/grafana/tempo/releases/tag/v3.1.1) | 5597 | Zipkin (full) |
 | [Parca](https://github.com/parca-dev/parca) | TypeScript | Apache-2.0 | [v0.30.0](https://github.com/parca-dev/parca/releases/tag/v0.30.0) | 5026 | Datadog (partial) |
-| [DeepFlow](https://github.com/deepflowio/deepflow) | Go | Apache-2.0 | [v7.2.4](https://github.com/deepflowio/deepflow/releases/tag/v7.2.4) | 4330 | Datadog (partial), New Relic (partial) |
+| [DeepFlow](https://github.com/deepflowio/deepflow) | Go | Apache-2.0 | [v7.2.4](https://github.com/deepflowio/deepflow/releases/tag/v7.2.4) | 4331 | Datadog (partial), New Relic (partial) |
 | [Uptrace](https://github.com/uptrace/uptrace) | Go | AGPL-3.0 | [v2.1.0](https://github.com/uptrace/uptrace/releases/tag/v2.1.0) | 4322 | Honeycomb (partial), Datadog (partial) |
 | [Grafana Beyla](https://github.com/grafana/beyla) | Go | Apache-2.0 | [v3.43.0](https://github.com/grafana/beyla/releases/tag/v3.43.0) signed | 2156 | Datadog (partial), New Relic (partial) |
 
