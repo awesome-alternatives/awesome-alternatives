@@ -163965,27 +163965,48 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-11-29T16:08:23Z",
+        "pushedAt": "2026-11-29T16:23:12Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 4,
         "exact": true,
-        "since": "2026-10-30T16:09:09.569Z"
+        "since": "2026-10-30T16:23:48.235Z"
       },
       "starHistory": {
         "from": "2026-10-29",
         "stars": [4,4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8]
       },
       "release": {
-        "tag": "site@2026.11.20",
-        "publishedAt": "2026-11-29T16:08:28Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.11.20",
+        "tag": "site@2026.11.22",
+        "publishedAt": "2026-11-29T16:23:18Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.11.22",
         "source": "release",
         "signed": true,
-        "tagOid": "1c91b6420fb060f3f236cb94fb5f73daa3435217"
+        "tagOid": "d79f45db07ff0ca0ee19ebcf009299712e8d6e90"
       },
       "releases": [
+        {
+          "tag": "site@2026.11.22",
+          "name": "fix(deps): update ferrlabs npm packages (#812)",
+          "publishedAt": "2026-11-29T16:23:18Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.11.22",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.26.62",
+          "name": "fix(deps): update ferrlabs npm packages (#812)",
+          "publishedAt": "2026-11-29T16:23:18Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.62",
+          "prerelease": false
+        },
+        {
+          "tag": "site@2026.11.21",
+          "name": "fix(deps): update angular build and analog to v3 (#806)",
+          "publishedAt": "2026-11-29T16:14:29Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.11.21",
+          "prerelease": false
+        },
         {
           "tag": "site@2026.11.20",
           "name": "fix(deps): update ferrlabs npm packages (#811)",
@@ -163998,27 +164019,6 @@
           "name": "fix(deps): update ferrlabs npm packages (#811)",
           "publishedAt": "2026-11-29T16:08:28Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.61",
-          "prerelease": false
-        },
-        {
-          "tag": "site@2026.11.19",
-          "name": "fix(site): resolve Sonar a11y violations on code block and storage bars (#808)",
-          "publishedAt": "2026-11-28T15:07:41Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.11.19",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.26.60",
-          "name": "refactor(storage): split bucket open into reader selection and unframed fallback (#805)",
-          "publishedAt": "2026-11-27T15:38:27Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.60",
-          "prerelease": false
-        },
-        {
-          "tag": "site@2026.11.18",
-          "name": "refactor(site): use the shared segmented control (#804)",
-          "publishedAt": "2026-11-27T13:15:36Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.11.18",
           "prerelease": false
         }
       ],
