@@ -10208,7 +10208,6 @@
   {"type":"released","slug":"sveltia-cms","at":"2026-11-29T05:17:41.847Z","commit":"0ce8301d8a5fa68d35be0903b305806c2233e475","from":"v5.0.3","to":"v5.0.4"},
   {"type":"released","slug":"ty","at":"2026-11-29T05:17:41.847Z","commit":"0ce8301d8a5fa68d35be0903b305806c2233e475","from":"0.0.112","to":"0.0.113"},
   {"type":"released","slug":"stashden","at":"2026-11-29T16:22:18.563Z","commit":"756bb5cea0e80bb666430c9d239d286f1b5eb1d1","from":"v0.62.5","to":"v0.62.6"},
-  {"type":"released","slug":"lfsx","at":"2026-11-30T02:23:36.505Z","commit":"4a3686269dc6b58ea9ed88fabc393d82d8523dfd","from":"v1.26.67","to":"v1.26.68"},
   {"type":"released","slug":"lfsx","at":"2026-11-30T04:15:33.991Z","commit":"f3a9208de11c6c72969f65de4febe148e7e6cf96","from":"v1.26.68","to":"v1.26.69"},
   {"type":"released","slug":"2fauth","at":"2026-11-30T05:17:40.912Z","commit":null,"from":"v9.0.3","to":"v9.1.0"},
   {"type":"released","slug":"agenta","at":"2026-11-30T05:17:40.912Z","commit":null,"from":"v0.131.2","to":"v0.131.3"},
@@ -10313,5 +10312,6 @@
   {"type":"released","slug":"lfsx","at":"2026-11-30T14:17:06.097Z","commit":null,"from":"v1.26.73","to":"v1.26.74"},
   {"type":"released","slug":"lfsx","at":"2026-11-30T16:14:12.183Z","commit":null,"from":"v1.26.74","to":"v1.26.75"},
   {"type":"released","slug":"lfsx","at":"2026-11-30T18:14:34.762Z","commit":null,"from":"v1.26.75","to":"v1.26.76"},
-  {"type":"released","slug":"lfsx","at":"2026-11-30T20:14:40.232Z","commit":null,"from":"v1.26.76","to":"v1.26.77"}
+  {"type":"released","slug":"lfsx","at":"2026-11-30T20:14:40.232Z","commit":null,"from":"v1.26.76","to":"v1.26.77"},
+  {"type":"released","slug":"lfsx","at":"2026-11-30T22:25:52.346Z","commit":null,"from":"v1.26.77","to":"v1.26.78"}
 ]
