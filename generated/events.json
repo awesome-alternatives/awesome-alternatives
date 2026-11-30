@@ -10208,7 +10208,6 @@
   {"type":"released","slug":"sveltia-cms","at":"2026-11-29T05:17:41.847Z","commit":"0ce8301d8a5fa68d35be0903b305806c2233e475","from":"v5.0.3","to":"v5.0.4"},
   {"type":"released","slug":"ty","at":"2026-11-29T05:17:41.847Z","commit":"0ce8301d8a5fa68d35be0903b305806c2233e475","from":"0.0.112","to":"0.0.113"},
   {"type":"released","slug":"stashden","at":"2026-11-29T16:22:18.563Z","commit":"756bb5cea0e80bb666430c9d239d286f1b5eb1d1","from":"v0.62.5","to":"v0.62.6"},
-  {"type":"released","slug":"lfsx","at":"2026-11-29T17:37:35.087Z","commit":"f93a880063fca5fac863f43909304deaf21a3eb6","from":"site@2026.11.22","to":"v1.26.63"},
   {"type":"released","slug":"lfsx","at":"2026-11-29T18:32:48.490Z","commit":"7365657d4545de6621c9aec4759420869dba26e3","from":"v1.26.63","to":"v1.26.64"},
   {"type":"released","slug":"lfsx","at":"2026-11-29T20:21:46.490Z","commit":"e73688b66ba73d8cfc3a830b6cb2c25d59b59d91","from":"v1.26.64","to":"v1.26.65"},
   {"type":"released","slug":"lfsx","at":"2026-11-29T22:25:49.347Z","commit":"c2122359ae1e3e543bbcb8a70e007bf227a07b5b","from":"v1.26.65","to":"v1.26.66"},
@@ -10313,5 +10312,6 @@
   {"type":"released","slug":"zen-browser","at":"2026-11-30T05:17:40.912Z","commit":null,"from":"1.24.3b","to":"1.25b"},
   {"type":"released","slug":"lfsx","at":"2026-11-30T06:16:09.000Z","commit":null,"from":"v1.26.69","to":"v1.26.70"},
   {"type":"released","slug":"lfsx","at":"2026-11-30T08:14:51.957Z","commit":null,"from":"v1.26.70","to":"v1.26.71"},
-  {"type":"released","slug":"lfsx","at":"2026-11-30T10:14:51.940Z","commit":null,"from":"v1.26.71","to":"v1.26.72"}
+  {"type":"released","slug":"lfsx","at":"2026-11-30T10:14:51.940Z","commit":null,"from":"v1.26.71","to":"v1.26.72"},
+  {"type":"released","slug":"lfsx","at":"2026-11-30T12:15:03.513Z","commit":null,"from":"v1.26.72","to":"v1.26.73"}
 ]
