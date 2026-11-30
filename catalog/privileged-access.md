@@ -4,11 +4,11 @@ Give engineers audited access to servers, databases and Kubernetes through one g
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [JumpServer](https://github.com/jumpserver/jumpserver) | Python | GPL-3.0 | [v5.2.1](https://github.com/jumpserver/jumpserver/releases/tag/v5.2.1) signed | 32061 | StrongDM (full) |
+| [JumpServer](https://github.com/jumpserver/jumpserver) | Python | GPL-3.0 | [v5.2.1](https://github.com/jumpserver/jumpserver/releases/tag/v5.2.1) signed | 32064 | StrongDM (full) |
 | [Teleport](https://github.com/gravitational/teleport) | Go | AGPL-3.0 | [v18.11.10](https://github.com/gravitational/teleport/releases/tag/v18.11.10) | 21154 | StrongDM (full) |
-| [Warpgate](https://github.com/warp-tech/warpgate) | Rust | Apache-2.0 | [v0.30.6](https://github.com/warp-tech/warpgate/releases/tag/v0.30.6) | 8359 | StrongDM (partial) |
+| [Warpgate](https://github.com/warp-tech/warpgate) | Rust | Apache-2.0 | [v0.30.6](https://github.com/warp-tech/warpgate/releases/tag/v0.30.6) | 8366 | StrongDM (partial) |
 | [Boundary](https://github.com/hashicorp/boundary) archived | Go | Other | [v0.21.3](https://github.com/hashicorp/boundary/releases/tag/v0.21.3) signed | 4060 | StrongDM (partial) |
 | [Bastillion](https://github.com/Loophole-LLC/Bastillion) | Java | Other | [v6.0.5](https://github.com/Loophole-LLC/Bastillion/releases/tag/v6.0.5) | 3559 | StrongDM (partial), Teleport (partial) |
-| [ShellHub](https://github.com/shellhub-io/shellhub) | Go | Apache-2.0 | [v0.32.0](https://github.com/shellhub-io/shellhub/releases/tag/v0.32.0) | 2251 | StrongDM (partial) |
+| [ShellHub](https://github.com/shellhub-io/shellhub) | Go | Apache-2.0 | [v0.32.0](https://github.com/shellhub-io/shellhub/releases/tag/v0.32.0) | 2252 | StrongDM (partial) |
 
 [All categories](../README.md#catalog)

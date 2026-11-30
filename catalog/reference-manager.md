@@ -4,9 +4,9 @@ Collect papers and sources, organise them and cite them in documents.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Zotero](https://github.com/zotero/zotero) | JavaScript | Other | [10.0.9](https://github.com/zotero/zotero/releases/tag/10.0.9) | 16071 | Mendeley (full), EndNote (full) |
-| [JabRef](https://github.com/JabRef/jabref) | Java | MIT | [v5.15](https://github.com/JabRef/jabref/releases/tag/v5.15) | 4923 | Mendeley (partial), EndNote (partial) |
-| [Paperlib](https://github.com/Future-Scholars/paperlib) | TypeScript | GPL-3.0 | [release-electron-3.1.12](https://github.com/Future-Scholars/paperlib/releases/tag/release-electron-3.1.12) | 2330 | EndNote (partial) |
-| [Papis](https://github.com/papis/papis) | HTML | GPL-3.0 | [v0.16.1](https://github.com/papis/papis/releases/tag/v0.16.1) signed | 1811 | Mendeley (partial) |
+| [Zotero](https://github.com/zotero/zotero) | JavaScript | Other | [10.0.9](https://github.com/zotero/zotero/releases/tag/10.0.9) | 16084 | Mendeley (full), EndNote (full) |
+| [JabRef](https://github.com/JabRef/jabref) | Java | MIT | [v5.15](https://github.com/JabRef/jabref/releases/tag/v5.15) | 4924 | Mendeley (partial), EndNote (partial) |
+| [Paperlib](https://github.com/Future-Scholars/paperlib) | TypeScript | GPL-3.0 | [release-electron-3.1.12](https://github.com/Future-Scholars/paperlib/releases/tag/release-electron-3.1.12) | 2331 | EndNote (partial) |
+| [Papis](https://github.com/papis/papis) | HTML | GPL-3.0 | [v0.16.1](https://github.com/papis/papis/releases/tag/v0.16.1) signed | 1812 | Mendeley (partial) |
 
 [All categories](../README.md#catalog)

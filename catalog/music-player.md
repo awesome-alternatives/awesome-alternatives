@@ -4,20 +4,20 @@ Play and organise a local music library or stream it from your own server, and f
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [beets](https://github.com/beetbox/beets) | Python | MIT | [v2.14.1](https://github.com/beetbox/beets/releases/tag/v2.14.1) | 15997 | Mp3tag (partial) |
-| [Feishin](https://github.com/jeffvli/feishin) | TypeScript | GPL-3.0 | [v1.17.0](https://github.com/jeffvli/feishin/releases/tag/v1.17.0) | 10521 | Spotify (partial) |
-| [MusicBrainz Picard](https://github.com/metabrainz/picard) | Python | GPL-2.0 | [release-3.0.5](https://github.com/metabrainz/picard/releases/tag/release-3.0.5) signed | 5413 | Mp3tag (partial) |
-| [Harmonoid](https://github.com/harmonoid/harmonoid) | Dart | Other | [v0.3.40](https://github.com/harmonoid/harmonoid/releases/tag/v0.3.40) | 4838 | MusicBee (partial) |
-| [Finamp](https://github.com/finamp-app/finamp) | Dart | MPL-2.0 | [1.0.2](https://github.com/finamp-app/finamp/releases/tag/1.0.2) signed | 4631 | Spotify (partial) |
-| [Clementine](https://github.com/clementine-player/Clementine) | C++ | GPL-3.0 | [1.4.7](https://github.com/clementine-player/Clementine/releases/tag/1.4.7) | 4287 | MusicBee (partial) |
+| [beets](https://github.com/beetbox/beets) | Python | MIT | [v2.14.1](https://github.com/beetbox/beets/releases/tag/v2.14.1) | 16001 | Mp3tag (partial) |
+| [Feishin](https://github.com/jeffvli/feishin) | TypeScript | GPL-3.0 | [v1.17.0](https://github.com/jeffvli/feishin/releases/tag/v1.17.0) | 10530 | Spotify (partial) |
+| [MusicBrainz Picard](https://github.com/metabrainz/picard) | Python | GPL-2.0 | [release-3.0.5](https://github.com/metabrainz/picard/releases/tag/release-3.0.5) signed | 5418 | Mp3tag (partial) |
+| [Harmonoid](https://github.com/harmonoid/harmonoid) | Dart | Other | [v0.3.40](https://github.com/harmonoid/harmonoid/releases/tag/v0.3.40) | 4840 | MusicBee (partial) |
+| [Finamp](https://github.com/finamp-app/finamp) | Dart | MPL-2.0 | [1.0.2](https://github.com/finamp-app/finamp/releases/tag/1.0.2) signed | 4636 | Spotify (partial) |
+| [Clementine](https://github.com/clementine-player/Clementine) | C++ | GPL-3.0 | [1.4.7](https://github.com/clementine-player/Clementine/releases/tag/1.4.7) | 4288 | MusicBee (partial) |
 | [Strawberry](https://github.com/strawberrymusicplayer/strawberry) | C++ | GPL-3.0 | [1.2.31](https://github.com/strawberrymusicplayer/strawberry/releases/tag/1.2.31) | 4106 | MusicBee (full), foobar2000 (full) |
-| [Tauon](https://github.com/Taiko2k/Tauon) | Python | GPL-3.0 | [v14.0.0](https://github.com/Taiko2k/Tauon/releases/tag/v14.0.0) signed | 3002 | MusicBee (partial) |
+| [Tauon](https://github.com/Taiko2k/Tauon) | Python | GPL-3.0 | [v14.0.0](https://github.com/Taiko2k/Tauon/releases/tag/v14.0.0) signed | 3006 | MusicBee (partial) |
 | [Music Player Daemon](https://github.com/MusicPlayerDaemon/MPD) | C++ | GPL-2.0 | [v0.25](https://github.com/MusicPlayerDaemon/MPD/releases/tag/v0.25) signed | 2831 | none |
-| [ncmpcpp](https://github.com/ncmpcpp/ncmpcpp) | C++ | GPL-2.0 | [0.10.1](https://github.com/ncmpcpp/ncmpcpp/releases/tag/0.10.1) signed | 2512 | none |
+| [ncmpcpp](https://github.com/ncmpcpp/ncmpcpp) | C++ | GPL-2.0 | [0.10.1](https://github.com/ncmpcpp/ncmpcpp/releases/tag/0.10.1) signed | 2511 | none |
 | [Supersonic](https://github.com/supersonic-app/supersonic) | Go | GPL-3.0 | [v0.22.1](https://github.com/supersonic-app/supersonic/releases/tag/v0.22.1) | 2440 | Spotify (partial) |
-| [Museeks](https://github.com/martpie/museeks) | TypeScript | MIT | [0.23.4](https://github.com/martpie/museeks/releases/tag/0.23.4) | 2143 | MusicBee (partial) |
-| [DeaDBeeF](https://github.com/DeaDBeeF-Player/deadbeef) | C | Other | [1.10.3](https://github.com/DeaDBeeF-Player/deadbeef/releases/tag/1.10.3) | 1998 | foobar2000 (full), MusicBee (partial) |
-| [Quod Libet](https://github.com/quodlibet/quodlibet) | Python | GPL-2.0 | [release-4.7.1](https://github.com/quodlibet/quodlibet/releases/tag/release-4.7.1) | 1769 | MusicBee (partial) |
+| [Museeks](https://github.com/martpie/museeks) | TypeScript | MIT | [0.23.4](https://github.com/martpie/museeks/releases/tag/0.23.4) | 2144 | MusicBee (partial) |
+| [DeaDBeeF](https://github.com/DeaDBeeF-Player/deadbeef) | C | Other | [1.10.3](https://github.com/DeaDBeeF-Player/deadbeef/releases/tag/1.10.3) | 2000 | foobar2000 (full), MusicBee (partial) |
+| [Quod Libet](https://github.com/quodlibet/quodlibet) | Python | GPL-2.0 | [release-4.7.1](https://github.com/quodlibet/quodlibet/releases/tag/release-4.7.1) | 1768 | MusicBee (partial) |
 | [Audacious](https://github.com/audacious-media-player/audacious) | C++ | Other | [audacious-4.6.2](https://github.com/audacious-media-player/audacious/releases/tag/audacious-4.6.2) | 1317 | foobar2000 (partial) |
 | [puddletag](https://github.com/puddletag/puddletag) | Python | Other | [2.5.0](https://github.com/puddletag/puddletag/releases/tag/2.5.0) | 663 | Mp3tag (full) |
 

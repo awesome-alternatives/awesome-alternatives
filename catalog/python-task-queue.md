@@ -4,10 +4,10 @@ Run background jobs from Python through a broker.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Celery](https://github.com/celery/celery) | Python | Other | [v5.7.0](https://github.com/celery/celery/releases/tag/v5.7.0) signed | 29284 | none |
+| [Celery](https://github.com/celery/celery) | Python | Other | [v5.7.0](https://github.com/celery/celery/releases/tag/v5.7.0) signed | 29291 | none |
 | [RQ](https://github.com/rq/rq) | Python | Other | [v3.0.1](https://github.com/rq/rq/releases/tag/v3.0.1) | 10712 | Celery (partial) |
-| [Hatchet](https://github.com/hatchet-dev/hatchet) | Go | MIT | [v0.120.24](https://github.com/hatchet-dev/hatchet/releases/tag/v0.120.24) | 8367 | Celery (partial) |
-| [huey](https://github.com/coleifer/huey) | Python | MIT | [3.5.4](https://github.com/coleifer/huey/releases/tag/3.5.4) | 6068 | Celery (partial) |
+| [Hatchet](https://github.com/hatchet-dev/hatchet) | Go | MIT | [v0.120.24](https://github.com/hatchet-dev/hatchet/releases/tag/v0.120.24) | 8370 | Celery (partial) |
+| [huey](https://github.com/coleifer/huey) | Python | MIT | [3.5.4](https://github.com/coleifer/huey/releases/tag/3.5.4) | 6069 | Celery (partial) |
 | [Dramatiq](https://github.com/Bogdanp/dramatiq) | Python | LGPL-3.0 | [v2.2.1](https://github.com/Bogdanp/dramatiq/releases/tag/v2.2.1) signed | 5340 | Celery (full) |
 | [arq](https://github.com/python-arq/arq) | Python | MIT | [v0.28.0](https://github.com/python-arq/arq/releases/tag/v0.28.0) | 3024 | Celery (partial) |
 

@@ -4,10 +4,10 @@ Employee records, leave, recruitment and payroll.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Frappe HR](https://github.com/frappe/hrms) | Python | GPL-3.0 | [v16.60.1](https://github.com/frappe/hrms/releases/tag/v16.60.1) | 9127 | BambooHR (full) |
-| [Horilla](https://github.com/horilla/horilla-hr) | HTML | LGPL-2.1 | [2.4.0](https://github.com/horilla/horilla-hr/releases/tag/2.4.0) | 1531 | BambooHR (full) |
-| [OrangeHRM](https://github.com/orangehrm/orangehrm) | PHP | GPL-3.0 | [v5.9.1](https://github.com/orangehrm/orangehrm/releases/tag/v5.9.1) signed | 1164 | BambooHR (partial) |
-| [OpenCATS](https://github.com/opencats/OpenCATS) | PHP | Other | [v0.12.0](https://github.com/opencats/OpenCATS/releases/tag/v0.12.0) | 789 | Greenhouse (partial) |
+| [Frappe HR](https://github.com/frappe/hrms) | Python | GPL-3.0 | [v16.60.1](https://github.com/frappe/hrms/releases/tag/v16.60.1) | 9135 | BambooHR (full) |
+| [Horilla](https://github.com/horilla/horilla-hr) | HTML | LGPL-2.1 | [2.4.0](https://github.com/horilla/horilla-hr/releases/tag/2.4.0) | 1532 | BambooHR (full) |
+| [OrangeHRM](https://github.com/orangehrm/orangehrm) | PHP | GPL-3.0 | [v5.9.1](https://github.com/orangehrm/orangehrm/releases/tag/v5.9.1) signed | 1165 | BambooHR (partial) |
+| [OpenCATS](https://github.com/opencats/OpenCATS) | PHP | Other | [v0.12.0](https://github.com/opencats/OpenCATS/releases/tag/v0.12.0) | 790 | Greenhouse (partial) |
 | [IceHrm](https://github.com/gamonoid/icehrm) | JavaScript | Other | [v36.1.1](https://github.com/gamonoid/icehrm/releases/tag/v36.1.1) | 741 | BambooHR (partial) |
 
 [All categories](../README.md#catalog)
