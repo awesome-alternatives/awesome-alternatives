@@ -10119,7 +10119,6 @@
   {"type":"released","slug":"wekan","at":"2026-11-28T05:17:40.963Z","commit":"4e3bcedefa9ab5b73d7c44ea1940e16438b45864","from":"v13.35","to":"v13.36"},
   {"type":"released","slug":"windmill","at":"2026-11-28T05:17:40.963Z","commit":"4e3bcedefa9ab5b73d7c44ea1940e16438b45864","from":"v1.886.0","to":"v1.887.0"},
   {"type":"released","slug":"zensical","at":"2026-11-28T05:17:40.963Z","commit":"4e3bcedefa9ab5b73d7c44ea1940e16438b45864","from":"v0.1.3","to":"v0.1.4"},
-  {"type":"released","slug":"lfsx","at":"2026-11-28T15:08:42.088Z","commit":"b6033a160766f9412d42b49707216af86c321398","from":"v1.26.60","to":"site@2026.11.19"},
   {"type":"released","slug":"stashden","at":"2026-11-28T15:22:44.303Z","commit":"9f96448b9e8334649d78faf5d9eab0855d829a15","from":"v0.62.3","to":"v0.62.4"},
   {"type":"released","slug":"agenta","at":"2026-11-28T20:04:52.349Z","commit":"5b3ca38f4cf85aa8a3ffdcaeabc69604e041148c","from":"v0.131.1","to":"v0.131.2"},
   {"type":"released","slug":"anytype","at":"2026-11-28T20:04:52.349Z","commit":"5b3ca38f4cf85aa8a3ffdcaeabc69604e041148c","from":"v0.57.9-alpha","to":"v0.57.10-alpha"},
@@ -10313,5 +10312,6 @@
   {"type":"released","slug":"wikijs","at":"2026-11-30T05:17:40.912Z","commit":null,"from":"3.6.1","to":"3.7.0"},
   {"type":"released","slug":"windmill","at":"2026-11-30T05:17:40.912Z","commit":null,"from":"v1.889.1","to":"v1.891.0"},
   {"type":"released","slug":"wrenai","at":"2026-11-30T05:17:40.912Z","commit":null,"from":"wren-semantic-core-v0.5.2","to":"wren-core-py-v0.8.3"},
-  {"type":"released","slug":"zen-browser","at":"2026-11-30T05:17:40.912Z","commit":null,"from":"1.24.3b","to":"1.25b"}
+  {"type":"released","slug":"zen-browser","at":"2026-11-30T05:17:40.912Z","commit":null,"from":"1.24.3b","to":"1.25b"},
+  {"type":"released","slug":"lfsx","at":"2026-11-30T06:16:09.000Z","commit":null,"from":"v1.26.69","to":"v1.26.70"}
 ]
