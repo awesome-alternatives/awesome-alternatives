@@ -163965,27 +163965,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-11-30T02:22:23Z",
+        "pushedAt": "2026-11-30T04:14:24Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 4,
         "exact": true,
-        "since": "2026-10-31T02:23:07.797Z"
+        "since": "2026-10-31T04:15:12.134Z"
       },
       "starHistory": {
         "from": "2026-10-30",
         "stars": [4,4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8]
       },
       "release": {
-        "tag": "v1.26.68",
-        "publishedAt": "2026-11-30T02:22:29Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.68",
+        "tag": "v1.26.69",
+        "publishedAt": "2026-11-30T04:14:30Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.69",
         "source": "release",
         "signed": true,
-        "tagOid": "ded0dfe82050675f56b76d7cec5942576a872d99"
+        "tagOid": "9dd150d042a6c2031fcfc48af735b5a95ee1f024"
       },
       "releases": [
+        {
+          "tag": "v1.26.69",
+          "name": "fix(deps): update ferrlabs npm packages to v1.26.68 (#825)",
+          "publishedAt": "2026-11-30T04:14:30Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.69",
+          "prerelease": false
+        },
         {
           "tag": "v1.26.68",
           "name": "fix(deps): update ferrlabs npm packages to v1.26.67 (#824)",
@@ -164012,13 +164019,6 @@
           "name": "fix(deps): update ferrlabs npm packages (#821)",
           "publishedAt": "2026-11-29T22:24:50Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.11.24",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.26.65",
-          "name": "fix(deps): update ferrlabs npm packages (#817)",
-          "publishedAt": "2026-11-29T20:20:32Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.65",
           "prerelease": false
         }
       ],

@@ -10031,7 +10031,6 @@
   {"type":"released","slug":"stashden","at":"2026-11-27T12:08:51.942Z","commit":"98082573e03834393f0ebf7b81e0f1661474015f","from":"v0.61.1","to":"v0.61.2"},
   {"type":"released","slug":"stashden","at":"2026-11-27T13:40:53.881Z","commit":"4f197c83d5b871a41d704b965947b2aeb03e0019","from":"v0.61.2","to":"v0.62.0"},
   {"type":"released","slug":"stashden","at":"2026-11-27T14:21:40.759Z","commit":"f703ec153341289b2d504a456bbd21422cfa360f","from":"v0.62.0","to":"v0.62.1"},
-  {"type":"released","slug":"lfsx","at":"2026-11-27T15:39:42.387Z","commit":"84f9bbec8a26e7c09cfc006846a9f01f3672c12c","from":"site@2026.11.18","to":"v1.26.60"},
   {"type":"released","slug":"stashden","at":"2026-11-27T18:46:26.106Z","commit":"983675b66edbb221998ea0aa21c9f168d228d616","from":"v0.62.1","to":"v0.62.2"},
   {"type":"released","slug":"stashden","at":"2026-11-28T02:22:46.687Z","commit":"35f27622a5a71b78b14c869039f31fe26c00d573","from":"v0.62.2","to":"v0.62.3"},
   {"type":"released","slug":"act","at":"2026-11-28T05:17:40.963Z","commit":"4e3bcedefa9ab5b73d7c44ea1940e16438b45864","from":"v0.2.98","to":"v0.2.99"},
@@ -10253,5 +10252,6 @@
   {"type":"released","slug":"lfsx","at":"2026-11-29T20:21:46.490Z","commit":null,"from":"v1.26.64","to":"v1.26.65"},
   {"type":"released","slug":"lfsx","at":"2026-11-29T22:25:49.347Z","commit":null,"from":"v1.26.65","to":"v1.26.66"},
   {"type":"released","slug":"lfsx","at":"2026-11-30T00:21:46.323Z","commit":null,"from":"v1.26.66","to":"v1.26.67"},
-  {"type":"released","slug":"lfsx","at":"2026-11-30T02:23:36.505Z","commit":null,"from":"v1.26.67","to":"v1.26.68"}
+  {"type":"released","slug":"lfsx","at":"2026-11-30T02:23:36.505Z","commit":null,"from":"v1.26.67","to":"v1.26.68"},
+  {"type":"released","slug":"lfsx","at":"2026-11-30T04:15:33.991Z","commit":null,"from":"v1.26.68","to":"v1.26.69"}
 ]
