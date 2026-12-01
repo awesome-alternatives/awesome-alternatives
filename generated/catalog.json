@@ -164023,27 +164023,41 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-12-01T16:07:43Z",
+        "pushedAt": "2026-12-01T18:26:54Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 4,
         "exact": true,
-        "since": "2026-11-01T16:09:00.719Z"
+        "since": "2026-11-01T18:27:50.582Z"
       },
       "starHistory": {
         "from": "2026-10-31",
         "stars": [4,4,4,4,4,5,5,5,5,5,5,5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8]
       },
       "release": {
-        "tag": "site@2026.12.3",
-        "publishedAt": "2026-12-01T16:07:52Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.3",
+        "tag": "site@2026.12.4",
+        "publishedAt": "2026-12-01T18:27:02Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.4",
         "source": "release",
         "signed": true,
-        "tagOid": "fa9e9a4c378d7664e516022ec6a7c8f2bd984a45"
+        "tagOid": "40424f98c4e76fd6f2fc153faccec3fac72ee026"
       },
       "releases": [
+        {
+          "tag": "site@2026.12.4",
+          "name": "fix(deps): update ferrlabs npm packages (#849)",
+          "publishedAt": "2026-12-01T18:27:02Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.4",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.26.87",
+          "name": "fix(deps): update ferrlabs npm packages (#849)",
+          "publishedAt": "2026-12-01T18:27:02Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.87",
+          "prerelease": false
+        },
         {
           "tag": "site@2026.12.3",
           "name": "fix(deps): update ferrlabs npm packages (#847)",
@@ -164063,20 +164077,6 @@
           "name": "fix(deps): update ferrlabs npm packages (#846)",
           "publishedAt": "2026-12-01T12:08:54Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.2",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.26.85",
-          "name": "fix(deps): update ferrlabs npm packages (#846)",
-          "publishedAt": "2026-12-01T12:08:54Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.85",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.26.84",
-          "name": "fix(deps): update ferrlabs npm packages to v1.26.83 (#845)",
-          "publishedAt": "2026-12-01T10:08:43Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.84",
           "prerelease": false
         }
       ],
