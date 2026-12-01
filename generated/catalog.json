@@ -283147,27 +283147,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-01T04:29:47Z",
+        "pushedAt": "2026-12-01T18:28:07Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 1,
         "exact": true,
-        "since": "2026-11-01T08:04:38.082Z"
+        "since": "2026-11-01T18:28:41.309Z"
       },
       "starHistory": {
         "from": "2026-10-31",
         "stars": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2]
       },
       "release": {
-        "tag": "v0.62.7",
-        "publishedAt": "2026-12-01T04:29:49Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.7",
+        "tag": "v0.62.8",
+        "publishedAt": "2026-12-01T18:27:56Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.8",
         "source": "release",
         "signed": false,
-        "tagOid": "a6a0dad714eb3bd27515fd21cbc5a5993af6066e"
+        "tagOid": "b3ced7a8e33ad1a23a17f5acdfd13e7026dc282a"
       },
       "releases": [
+        {
+          "tag": "v0.62.8",
+          "name": "fix(deps): update rust crate gpui-kit to 0.12.0 (#592)",
+          "publishedAt": "2026-12-01T18:27:56Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.8",
+          "prerelease": false
+        },
         {
           "tag": "v0.62.7",
           "name": "fix(deps): update rust crate tray-icon to 0.27 (#505)",
@@ -283195,33 +283202,13 @@
           "publishedAt": "2026-11-28T15:21:30Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.4",
           "prerelease": false
-        },
-        {
-          "tag": "v0.62.3",
-          "name": "fix(deps): update dependency @ferrlabs/telemetry to ^0.6.2 (#576)",
-          "publishedAt": "2026-11-28T02:21:36Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.3",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": true
       },
-      "platforms": [
-        {
-          "os": "linux",
-          "architectures": [
-            "x86_64"
-          ]
-        },
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],
