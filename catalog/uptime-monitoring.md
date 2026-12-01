@@ -17,5 +17,6 @@ Check that services answer, alert when they do not, and publish a status page.
 | [Vigil](https://github.com/valeriansaliou/vigil) | Rust | MPL-2.0 | [v1.29.0](https://github.com/valeriansaliou/vigil/releases/tag/v1.29.0) signed | 1951 | Statuspage (partial) |
 | [Peekaping](https://github.com/0xfurai/peekaping) | Go | MIT | [0.1.0](https://github.com/0xfurai/peekaping/releases/tag/0.1.0) | 1239 | UptimeRobot (full), Uptime Kuma (full) |
 | [Kuvasz](https://github.com/kuvasz-uptime/kuvasz) | Kotlin | AGPL-3.0 | [4.9.0](https://github.com/kuvasz-uptime/kuvasz/releases/tag/4.9.0) signed | 755 | UptimeRobot (partial) |
+| [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | Python | MIT | none | 3 | UptimeRobot (partial) |
 
 [All categories](../README.md#catalog)

@@ -1,6 +1,6 @@
 {
   "stats": {
-    "tools": 2757,
+    "tools": 2758,
     "categories": 344,
     "targets": 924,
     "verified": 6
@@ -19702,6 +19702,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "NikKurkov": {
+      "login": "NikKurkov",
+      "kind": "user",
+      "name": "NikKurkov",
+      "bio": null,
+      "website": null,
+      "url": "https://github.com/NikKurkov"
     }
   },
   "tools": [
@@ -272555,6 +272563,71 @@
         "container",
         "compose",
         "binary"
+      ]
+    },
+    {
+      "slug": "sitewatcher",
+      "name": "SiteWatcher",
+      "repository": "https://github.com/NikKurkov/sitewatcher",
+      "category": "uptime-monitoring",
+      "replaces": [
+        {
+          "tool": "uptimerobot",
+          "fit": "partial",
+          "note": "HTTP checks, certificate and domain expiry alerts and public status pages, from a single self-hosted probe rather than a multi-region fleet."
+        }
+      ],
+      "affiliation": null,
+      "path": null,
+      "addedAt": "2026-12-01T08:01:13.000Z",
+      "editedAt": "2026-12-01T08:01:13.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "NikKurkov/sitewatcher",
+        "description": "Makes sure that everything is fine with your site.",
+        "homepage": "https://monitoring.kurkov.dev/demo",
+        "language": "Python",
+        "license": "MIT",
+        "stars": 3,
+        "forks": 2,
+        "topics": [
+          "rdap",
+          "self-hosted",
+          "ssl-monitoring",
+          "status-page",
+          "uptime-monitoring",
+          "website-monitoring"
+        ],
+        "databaseId": 1044751675,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2025-08-26T06:47:08Z",
+        "pushedAt": "2026-11-27T11:56:54Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-01",
+        "stars": [3]
+      },
+      "release": null,
+      "releases": [],
+      "contributors": {
+        "count": 2,
+        "capped": false
+      },
+      "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [
+        "no-release"
+      ],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": [
+        "container",
+        "compose"
       ]
     },
     {
