@@ -4,6 +4,12 @@ All notable changes to `refresh` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.21.2] - 2026-12-01
+
+### Bug Fixes
+
+- fix(ci): label maintainer pull requests ready despite warnings (#509)
+
 ## [0.21.1] - 2026-11-28
 
 ### Bug Fixes
