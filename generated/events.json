@@ -10236,7 +10236,6 @@
   {"type":"released","slug":"windmill","at":"2026-11-30T05:17:40.912Z","commit":"c30605ef5e2af9d85c3ceb98ea832c537803344a","from":"v1.889.1","to":"v1.891.0"},
   {"type":"released","slug":"wrenai","at":"2026-11-30T05:17:40.912Z","commit":"c30605ef5e2af9d85c3ceb98ea832c537803344a","from":"wren-semantic-core-v0.5.2","to":"wren-core-py-v0.8.3"},
   {"type":"released","slug":"zen-browser","at":"2026-11-30T05:17:40.912Z","commit":"c30605ef5e2af9d85c3ceb98ea832c537803344a","from":"1.24.3b","to":"1.25b"},
-  {"type":"released","slug":"lfsx","at":"2026-11-30T14:17:06.097Z","commit":"ed09296bb51ae7f1d37fca961e9bf57805cc6c8d","from":"v1.26.73","to":"v1.26.74"},
   {"type":"released","slug":"lfsx","at":"2026-11-30T16:14:12.183Z","commit":"737a584ed8cf3688a14be7d05144fbc6e00c7d3a","from":"v1.26.74","to":"v1.26.75"},
   {"type":"released","slug":"lfsx","at":"2026-11-30T18:14:34.762Z","commit":"0a0914dd0e12ad8fdf59ea6e7fb29469cb53fd53","from":"v1.26.75","to":"v1.26.76"},
   {"type":"released","slug":"lfsx","at":"2026-11-30T20:14:40.232Z","commit":"c24c6a5be3b64074d94a1fc281d9129eac431656","from":"v1.26.76","to":"v1.26.77"},
@@ -10418,5 +10417,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-01T06:08:29.787Z","commit":null,"from":"v1.26.81","to":"site@2026.12.1"},
   {"type":"released","slug":"lfsx","at":"2026-12-01T06:09:13.695Z","commit":null,"from":"site@2026.12.1","to":"v1.26.82"},
   {"type":"added","slug":"sitewatcher","at":"2026-12-01T08:02:26.431Z","commit":null},
-  {"type":"added","slug":"orkas","at":"2026-12-01T08:05:02.653Z","commit":null}
+  {"type":"added","slug":"orkas","at":"2026-12-01T08:05:02.653Z","commit":null},
+  {"type":"released","slug":"lfsx","at":"2026-12-01T08:12:41.109Z","commit":null,"from":"v1.26.82","to":"v1.26.83"}
 ]
