@@ -10,5 +10,6 @@ Agents that plan and carry out multi-step tasks on their own, browsing, running 
 | [Letta](https://github.com/letta-ai/letta) | unknown | Apache-2.0 | [0.16.8](https://github.com/letta-ai/letta/releases/tag/0.16.8) signed | 25605 | Microsoft Copilot Studio (partial) |
 | [Suna](https://github.com/kortix-ai/CompanyOS) | TypeScript | Other | [v0.16.7](https://github.com/kortix-ai/CompanyOS/releases/tag/v0.16.7) signed | 20835 | Manus (partial) |
 | [Agent Zero](https://github.com/agent0ai/agent-zero) | Python | Other | [v2.16](https://github.com/agent0ai/agent-zero/releases/tag/v2.16) | 20031 | Manus (partial) |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | JavaScript | MIT | [v2026.11.26](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.11.26) | 8064 | Manus (partial) |
 
 [All categories](../README.md#catalog)

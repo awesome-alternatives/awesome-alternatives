@@ -10417,5 +10417,6 @@
   {"type":"released","slug":"zwave-js-ui","at":"2026-12-01T05:17:40.666Z","commit":null,"from":"v11.27.0","to":"v11.27.1"},
   {"type":"released","slug":"lfsx","at":"2026-12-01T06:08:29.787Z","commit":null,"from":"v1.26.81","to":"site@2026.12.1"},
   {"type":"released","slug":"lfsx","at":"2026-12-01T06:09:13.695Z","commit":null,"from":"site@2026.12.1","to":"v1.26.82"},
-  {"type":"added","slug":"sitewatcher","at":"2026-12-01T08:02:26.431Z","commit":null}
+  {"type":"added","slug":"sitewatcher","at":"2026-12-01T08:02:26.431Z","commit":null},
+  {"type":"added","slug":"orkas","at":"2026-12-01T08:05:02.653Z","commit":null}
 ]
