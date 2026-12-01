@@ -4,8 +4,8 @@ Measure where a program spends its time and memory, draw it as flame graphs or t
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [hyperfine](https://github.com/sharkdp/hyperfine) | Rust | Apache-2.0 | [v2.0.0](https://github.com/sharkdp/hyperfine/releases/tag/v2.0.0) | 29421 | none |
-| [Tracy](https://github.com/wolfpld/tracy) | C++ | Other | [v0.15.0](https://github.com/wolfpld/tracy/releases/tag/v0.15.0) signed | 17207 | none |
+| [hyperfine](https://github.com/sharkdp/hyperfine) | Rust | Apache-2.0 | [v2.0.0](https://github.com/sharkdp/hyperfine/releases/tag/v2.0.0) | 29423 | none |
+| [Tracy](https://github.com/wolfpld/tracy) | C++ | Other | [v0.15.0](https://github.com/wolfpld/tracy/releases/tag/v0.15.0) signed | 17210 | none |
 | [py-spy](https://github.com/benfred/py-spy) | Rust | MIT | [v0.4.4](https://github.com/benfred/py-spy/releases/tag/v0.4.4) signed | 15675 | none |
 | [Memray](https://github.com/bloomberg/memray) | Python | Apache-2.0 | [v1.21.0](https://github.com/bloomberg/memray/releases/tag/v1.21.0) signed | 15432 | none |
 | [Scalene](https://github.com/plasma-umass/scalene) | Python | Apache-2.0 | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) | 13566 | none |

@@ -4,7 +4,7 @@ Install and run the checks a repository wants before a commit or a push, and che
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [husky](https://github.com/typicode/husky) | JavaScript | MIT | [v9.1.7](https://github.com/typicode/husky/releases/tag/v9.1.7) | 35405 | pre-commit (partial) |
+| [husky](https://github.com/typicode/husky) | JavaScript | MIT | [v9.1.7](https://github.com/typicode/husky/releases/tag/v9.1.7) | 35406 | pre-commit (partial) |
 | [commitlint](https://github.com/conventional-changelog/commitlint) | TypeScript | MIT | [v21.3.0](https://github.com/conventional-changelog/commitlint/releases/tag/v21.3.0) | 18856 | none |
 | [pre-commit](https://github.com/pre-commit/pre-commit) | Python | MIT | [v4.7.0](https://github.com/pre-commit/pre-commit/releases/tag/v4.7.0) | 15724 | husky (partial) |
 | [lefthook](https://github.com/evilmartians/lefthook) | Go | MIT | [v2.2.4](https://github.com/evilmartians/lefthook/releases/tag/v2.2.4) signed | 9073 | husky (full), pre-commit (full) |

@@ -5,7 +5,7 @@ Share and update application state across React components.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Redux](https://github.com/reduxjs/redux) | TypeScript | MIT | [v5.0.1](https://github.com/reduxjs/redux/releases/tag/v5.0.1) | 61428 | none |
-| [Zustand](https://github.com/pmndrs/zustand) | TypeScript | MIT | [v5.1.0](https://github.com/pmndrs/zustand/releases/tag/v5.1.0) | 59090 | Redux (full) |
+| [Zustand](https://github.com/pmndrs/zustand) | TypeScript | MIT | [v5.1.0](https://github.com/pmndrs/zustand/releases/tag/v5.1.0) | 59094 | Redux (full) |
 | [XState](https://github.com/statelyai/xstate) | TypeScript | MIT | [xstate@5.33.4](https://github.com/statelyai/xstate/releases/tag/xstate%405.33.4) signed | 30592 | none |
 | [MobX](https://github.com/mobxjs/mobx) | TypeScript | MIT | [mobx@7.1.8](https://github.com/mobxjs/mobx/releases/tag/mobx%407.1.8) | 28212 | Redux (full) |
 | [Jotai](https://github.com/pmndrs/jotai) | TypeScript | MIT | [v3.0.2](https://github.com/pmndrs/jotai/releases/tag/v3.0.2) | 21381 | Redux (partial) |

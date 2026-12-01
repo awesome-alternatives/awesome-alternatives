@@ -4,8 +4,8 @@ Collect, transform and ship logs and events.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Vector](https://github.com/vectordotdev/vector) | Rust | MPL-2.0 | [v0.63.0](https://github.com/vectordotdev/vector/releases/tag/v0.63.0) signed | 23021 | Logstash (full), Fluentd (full) |
-| [Logstash](https://github.com/elastic/logstash) | Java | Other | [v9.5.7](https://github.com/elastic/logstash/releases/tag/v9.5.7) signed | 14985 | none |
+| [Vector](https://github.com/vectordotdev/vector) | Rust | MPL-2.0 | [v0.63.0](https://github.com/vectordotdev/vector/releases/tag/v0.63.0) signed | 23022 | Logstash (full), Fluentd (full) |
+| [Logstash](https://github.com/elastic/logstash) | Java | Other | [v9.5.7](https://github.com/elastic/logstash/releases/tag/v9.5.7) signed | 14987 | none |
 | [Fluentd](https://github.com/fluent/fluentd) | Ruby | Apache-2.0 | [v1.20.1](https://github.com/fluent/fluentd/releases/tag/v1.20.1) | 13631 | Logstash (full) |
 | [Beats](https://github.com/elastic/beats) | Go | Other | [v9.5.7](https://github.com/elastic/beats/releases/tag/v9.5.7) signed | 12658 | Logstash (partial) |
 | [Fluent Bit](https://github.com/fluent/fluent-bit) | C | Apache-2.0 | [v5.2.1](https://github.com/fluent/fluent-bit/releases/tag/v5.2.1) | 8222 | Logstash (full), Fluentd (full) |

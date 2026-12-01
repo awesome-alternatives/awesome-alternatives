@@ -4,9 +4,9 @@ Usage-based billing, subscription management and invoicing.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Lago](https://github.com/getlago/lago) | Go | AGPL-3.0 | [v1.57.0](https://github.com/getlago/lago/releases/tag/v1.57.0) signed | 10942 | Stripe Billing (full), Chargebee (full) |
+| [Lago](https://github.com/getlago/lago) | Go | AGPL-3.0 | [v1.57.0](https://github.com/getlago/lago/releases/tag/v1.57.0) signed | 10945 | Stripe Billing (full), Chargebee (full) |
 | [Polar](https://github.com/polarsource/polar) | Python | Apache-2.0 | [@polar-sh/config@0.0.3](https://github.com/polarsource/polar/releases/tag/%40polar-sh/config%400.0.3) | 10525 | Paddle (partial), Lemon Squeezy (partial), Stripe Billing (partial) |
-| [Flexprice](https://github.com/flexprice/flexprice) | Go | AGPL-3.0 | [v2.1.52](https://github.com/flexprice/flexprice/releases/tag/v2.1.52) signed | 6875 | Stripe Billing (full), Chargebee (partial) |
+| [Flexprice](https://github.com/flexprice/flexprice) | Go | AGPL-3.0 | [v2.1.52](https://github.com/flexprice/flexprice/releases/tag/v2.1.52) signed | 6876 | Stripe Billing (full), Chargebee (partial) |
 | [Kill Bill](https://github.com/killbill/killbill) | Java | Apache-2.0 | [killbill-0.25.7](https://github.com/killbill/killbill/releases/tag/killbill-0.25.7) | 5878 | Stripe Billing (full), Chargebee (full), Stripe Payments (partial) |
 | [OpenMeter](https://github.com/openmeterio/openmeter) | Go | Apache-2.0 | [v1.0.0-beta.241](https://github.com/openmeterio/openmeter/releases/tag/v1.0.0-beta.241) | 2481 | Stripe Billing (partial) |
 

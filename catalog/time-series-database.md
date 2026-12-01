@@ -5,7 +5,7 @@ Store and query timestamped measurements at high write rates.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [InfluxDB](https://github.com/influxdata/influxdb) | Rust | Apache-2.0 | [v3.12.3](https://github.com/influxdata/influxdb/releases/tag/v3.12.3) | 31840 | Amazon Timestream (full) |
-| [TDengine](https://github.com/taosdata/TDengine) | C | AGPL-3.0 | [ver-3.4.4.2](https://github.com/taosdata/TDengine/releases/tag/ver-3.4.4.2) | 25216 | InfluxDB (full) |
+| [TDengine](https://github.com/taosdata/TDengine) | C | AGPL-3.0 | [ver-3.4.4.2](https://github.com/taosdata/TDengine/releases/tag/ver-3.4.4.2) | 25217 | InfluxDB (full) |
 | [TimescaleDB](https://github.com/timescale/timescaledb) | C | Other | [2.32.1](https://github.com/timescale/timescaledb/releases/tag/2.32.1) signed | 23915 | InfluxDB (full), Amazon Timestream (full) |
 | [QuestDB](https://github.com/questdb/questdb) | Java | Apache-2.0 | [10.2.0](https://github.com/questdb/questdb/releases/tag/10.2.0) | 17564 | InfluxDB (full), Amazon Timestream (full) |
 | [GreptimeDB](https://github.com/GreptimeTeam/greptimedb) | Rust | Apache-2.0 | [v1.3.2](https://github.com/GreptimeTeam/greptimedb/releases/tag/v1.3.2) signed | 6851 | InfluxDB (full) |

@@ -4,11 +4,11 @@ Play local video files and streams, or the library of your own media server.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [IINA](https://github.com/iina/iina) | Swift | GPL-3.0 | [v1.5.2](https://github.com/iina/iina/releases/tag/v1.5.2) | 47385 | QuickTime Player (full) |
-| [mpv](https://github.com/mpv-player/mpv) | C | Other | [v0.42.0](https://github.com/mpv-player/mpv/releases/tag/v0.42.0) signed | 38379 | PotPlayer (partial) |
+| [IINA](https://github.com/iina/iina) | Swift | GPL-3.0 | [v1.5.2](https://github.com/iina/iina/releases/tag/v1.5.2) | 47387 | QuickTime Player (full) |
+| [mpv](https://github.com/mpv-player/mpv) | C | Other | [v0.42.0](https://github.com/mpv-player/mpv/releases/tag/v0.42.0) signed | 38381 | PotPlayer (partial) |
 | [Kodi](https://github.com/xbmc/xbmc) | C++ | Other | [21.3-Omega](https://github.com/xbmc/xbmc/releases/tag/21.3-Omega) signed | 21582 | Infuse (partial) |
-| [VLC](https://github.com/videolan/vlc) | C | GPL-2.0 | [3.0.24](https://github.com/videolan/vlc/releases/tag/3.0.24) | 20663 | QuickTime Player (partial) |
-| [Jellyfin Desktop](https://github.com/jellyfin/jellyfin-desktop) | C++ | GPL-2.0 | [v1.12.0](https://github.com/jellyfin/jellyfin-desktop/releases/tag/v1.12.0) | 6107 | Plex (partial) |
+| [VLC](https://github.com/videolan/vlc) | C | GPL-2.0 | [3.0.24](https://github.com/videolan/vlc/releases/tag/3.0.24) | 20664 | QuickTime Player (partial) |
+| [Jellyfin Desktop](https://github.com/jellyfin/jellyfin-desktop) | C++ | GPL-2.0 | [v1.12.0](https://github.com/jellyfin/jellyfin-desktop/releases/tag/v1.12.0) | 6108 | Plex (partial) |
 | [Streamyfin](https://github.com/streamyfin/streamyfin) | TypeScript | MPL-2.0 | [v0.55.2](https://github.com/streamyfin/streamyfin/releases/tag/v0.55.2) signed | 5398 | Plex (partial), Infuse (partial) |
 | [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) | C | GPL-3.0 | [1.9.3](https://github.com/Aleksoid1978/MPC-BE/releases/tag/1.9.3) | 4778 | PotPlayer (full) |
 | [Swiftfin](https://github.com/jellyfin/Swiftfin) | Swift | MPL-2.0 | [1.7.1](https://github.com/jellyfin/Swiftfin/releases/tag/1.7.1) | 4314 | Infuse (partial) |

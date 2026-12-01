@@ -14,7 +14,7 @@ Linters, static checkers and formatters for Go, the JVM, PHP, Ruby, Swift, Lua, 
 | [SQLFluff](https://github.com/sqlfluff/sqlfluff) | Python | MIT | [4.5.0](https://github.com/sqlfluff/sqlfluff/releases/tag/4.5.0) signed | 10039 | SQL Formatter (partial), sqlfmt (partial) |
 | [Checkstyle](https://github.com/checkstyle/checkstyle) | Java | LGPL-2.1 | [checkstyle-14.5.0](https://github.com/checkstyle/checkstyle/releases/tag/checkstyle-14.5.0) | 9676 | SonarQube Community Build (partial) |
 | [shfmt](https://github.com/mvdan/sh) | Go | BSD-3-Clause | [v3.14.1](https://github.com/mvdan/sh/releases/tag/v3.14.1) signed | 9232 | none |
-| [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) | Swift | MIT | [0.64.7](https://github.com/nicklockwood/SwiftFormat/releases/tag/0.64.7) | 8964 | none |
+| [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) | Swift | MIT | [0.64.7](https://github.com/nicklockwood/SwiftFormat/releases/tag/0.64.7) | 8965 | none |
 | [detekt](https://github.com/detekt/detekt) | Kotlin | Apache-2.0 | [v1.23.8](https://github.com/detekt/detekt/releases/tag/v1.23.8) signed | 7126 | SonarQube Community Build (partial) |
 | [Staticcheck](https://github.com/dominikh/go-tools) | Go | MIT | [2026.2.2](https://github.com/dominikh/go-tools/releases/tag/2026.2.2) signed | 6944 | golangci-lint (partial) |
 | [ktlint](https://github.com/ktlint/ktlint) | Kotlin | MIT | [1.8.0](https://github.com/ktlint/ktlint/releases/tag/1.8.0) signed | 6791 | none |
@@ -23,7 +23,7 @@ Linters, static checkers and formatters for Go, the JVM, PHP, Ruby, Swift, Lua, 
 | [Psalm](https://github.com/vimeo/psalm) | PHP | MIT | [7.24.1](https://github.com/vimeo/psalm/releases/tag/7.24.1) signed | 5936 | PHPStan (full) |
 | [revive](https://github.com/revive-lint/revive) | Go | MIT | [v1.17.1](https://github.com/revive-lint/revive/releases/tag/v1.17.1) signed | 5575 | golangci-lint (partial) |
 | [PMD](https://github.com/pmd/pmd) | Java | Other | [pmd_releases/7.30.0](https://github.com/pmd/pmd/releases/tag/pmd_releases/7.30.0) signed | 5548 | SonarQube Community Build (partial) |
-| [actionlint](https://github.com/rhysd/actionlint) | Go | MIT | [v1.7.12](https://github.com/rhysd/actionlint/releases/tag/v1.7.12) | 4452 | none |
+| [actionlint](https://github.com/rhysd/actionlint) | Go | MIT | [v1.7.12](https://github.com/rhysd/actionlint/releases/tag/v1.7.12) | 4453 | none |
 | [typos](https://github.com/crate-ci/typos) | Rust | Apache-2.0 | [v1.53.0](https://github.com/crate-ci/typos/releases/tag/v1.53.0) | 4236 | codespell (full) |
 | [SpotBugs](https://github.com/spotbugs/spotbugs) | Java | LGPL-2.1 | [4.10.5](https://github.com/spotbugs/spotbugs/releases/tag/4.10.5) signed | 3972 | SonarQube Community Build (partial) |
 | [yamllint](https://github.com/adrienverge/yamllint) | Python | GPL-3.0 | [v1.38.0](https://github.com/adrienverge/yamllint/releases/tag/v1.38.0) | 3499 | none |

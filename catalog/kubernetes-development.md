@@ -5,7 +5,7 @@ Build, deploy and debug code against a Kubernetes cluster from a developer machi
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Skaffold](https://github.com/GoogleContainerTools/skaffold) | Go | Apache-2.0 | [v2.25.0](https://github.com/GoogleContainerTools/skaffold/releases/tag/v2.25.0) | 15923 | Tilt (partial) |
-| [Tilt](https://github.com/tilt-dev/tilt) | Go | Apache-2.0 | [v0.37.9](https://github.com/tilt-dev/tilt/releases/tag/v0.37.9) signed | 10152 | Skaffold (full) |
+| [Tilt](https://github.com/tilt-dev/tilt) | Go | Apache-2.0 | [v0.37.9](https://github.com/tilt-dev/tilt/releases/tag/v0.37.9) signed | 10153 | Skaffold (full) |
 | [Telepresence](https://github.com/telepresenceio/telepresence) | Go | Apache-2.0 | [v2.34.0](https://github.com/telepresenceio/telepresence/releases/tag/v2.34.0) | 7335 | mirrord (partial) |
 | [mirrord](https://github.com/metalbear-co/mirrord) | Rust | MIT | [3.292.0](https://github.com/metalbear-co/mirrord/releases/tag/3.292.0) | 5435 | Telepresence (full) |
 | [DevSpace](https://github.com/devspace-sh/devspace) | Go | Apache-2.0 | [v6.3.21](https://github.com/devspace-sh/devspace/releases/tag/v6.3.21) signed | 5253 | Skaffold (full) |

@@ -11,9 +11,9 @@ Compile, test and package projects from a declared build, for C, C++, the JVM an
 | [sccache](https://github.com/mozilla/sccache) | Rust | Apache-2.0 | [v0.20.1](https://github.com/mozilla/sccache/releases/tag/v0.20.1) | 8028 | ccache (full) |
 | [Meson](https://github.com/mesonbuild/meson) | Python | Apache-2.0 | [1.12.1](https://github.com/mesonbuild/meson/releases/tag/1.12.1) | 6685 | CMake (full) |
 | [Apache Maven](https://github.com/apache/maven) | Java | Apache-2.0 | [maven-3.10.2](https://github.com/apache/maven/releases/tag/maven-3.10.2) | 5389 | Gradle (full) |
-| [sbt](https://github.com/sbt/sbt) | Scala | Apache-2.0 | [v2.1.2](https://github.com/sbt/sbt/releases/tag/v2.1.2) signed | 4960 | Apache Maven (partial) |
+| [sbt](https://github.com/sbt/sbt) | Scala | Apache-2.0 | [v2.1.2](https://github.com/sbt/sbt/releases/tag/v2.1.2) signed | 4961 | Apache Maven (partial) |
 | [Premake](https://github.com/premake/premake-core) | C | BSD-3-Clause | [v5.0.0](https://github.com/premake/premake-core/releases/tag/v5.0.0) signed | 3658 | Meson (partial) |
-| [ccache](https://github.com/ccache/ccache) | C++ | Other | [v4.14.4](https://github.com/ccache/ccache/releases/tag/v4.14.4) signed | 3022 | none |
+| [ccache](https://github.com/ccache/ccache) | C++ | Other | [v4.14.4](https://github.com/ccache/ccache/releases/tag/v4.14.4) signed | 3023 | none |
 | [Mill](https://github.com/com-lihaoyi/mill) | Scala | MIT | [1.4.0](https://github.com/com-lihaoyi/mill/releases/tag/1.4.0) signed | 2807 | sbt (full), Apache Maven (partial) |
 | [SCons](https://github.com/SCons/scons) | Python | MIT | [4.11.1](https://github.com/SCons/scons/releases/tag/4.11.1) | 2445 | CMake (partial) |
 

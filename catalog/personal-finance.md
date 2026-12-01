@@ -4,11 +4,11 @@ Track accounts, spending and budgets for a person or a household.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Maybe](https://github.com/maybe-finance/maybe) archived | Ruby | AGPL-3.0 | [v0.6.0](https://github.com/maybe-finance/maybe/releases/tag/v0.6.0) | 54176 | none |
-| [Actual Budget](https://github.com/actualbudget/actual) | TypeScript | MIT | [v26.11.0](https://github.com/actualbudget/actual/releases/tag/v26.11.0) signed | 30573 | YNAB (full), Mint (partial), Rocket Money (partial) |
-| [Firefly III](https://github.com/firefly-iii/firefly-iii) | PHP | AGPL-3.0 | [v6.7.14](https://github.com/firefly-iii/firefly-iii/releases/tag/v6.7.14) | 25380 | YNAB (partial), Mint (full), Monarch Money (partial), Rocket Money (partial) |
-| [Sure](https://github.com/we-promise/sure) | Ruby | AGPL-3.0 | [v2026.11.30](https://github.com/we-promise/sure/releases/tag/v2026.11.30) | 18620 | Maybe (full), Monarch Money (full), YNAB (partial), Mint (full) |
-| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | Rust | AGPL-3.0 | [v3.13.1](https://github.com/wealthfolio/wealthfolio/releases/tag/v3.13.1) | 9843 | Empower Personal Dashboard (partial) |
+| [Maybe](https://github.com/maybe-finance/maybe) archived | Ruby | AGPL-3.0 | [v0.6.0](https://github.com/maybe-finance/maybe/releases/tag/v0.6.0) | 54177 | none |
+| [Actual Budget](https://github.com/actualbudget/actual) | TypeScript | MIT | [v26.11.0](https://github.com/actualbudget/actual/releases/tag/v26.11.0) signed | 30577 | YNAB (full), Mint (partial), Rocket Money (partial) |
+| [Firefly III](https://github.com/firefly-iii/firefly-iii) | PHP | AGPL-3.0 | [v6.7.14](https://github.com/firefly-iii/firefly-iii/releases/tag/v6.7.14) | 25382 | YNAB (partial), Mint (full), Monarch Money (partial), Rocket Money (partial) |
+| [Sure](https://github.com/we-promise/sure) | Ruby | AGPL-3.0 | [v2026.11.30](https://github.com/we-promise/sure/releases/tag/v2026.11.30) | 18639 | Maybe (full), Monarch Money (full), YNAB (partial), Mint (full) |
+| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | Rust | AGPL-3.0 | [v3.13.1](https://github.com/wealthfolio/wealthfolio/releases/tag/v3.13.1) | 9845 | Empower Personal Dashboard (partial) |
 | [Ghostfolio](https://github.com/ghostfolio/ghostfolio) | TypeScript | AGPL-3.0 | [3.101.0](https://github.com/ghostfolio/ghostfolio/releases/tag/3.101.0) signed | 9809 | Monarch Money (partial), Empower Personal Dashboard (partial) |
 | [Wallos](https://github.com/ellite/Wallos) | PHP | GPL-3.0 | [v5.13.0](https://github.com/ellite/Wallos/releases/tag/v5.13.0) signed | 8929 | Rocket Money (partial) |
 | [Beancount](https://github.com/beancount/beancount) | Python | GPL-2.0 | [3.2.3](https://github.com/beancount/beancount/releases/tag/3.2.3) | 6219 | Quicken (partial) |
@@ -16,7 +16,7 @@ Track accounts, spending and budgets for a person or a household.
 | [Ledger](https://github.com/ledger/ledger) | C++ | Other | [v3.4.1](https://github.com/ledger/ledger/releases/tag/v3.4.1) signed | 6079 | Quicken (partial) |
 | [hledger](https://github.com/hledgerorg/hledger) | Haskell | GPL-3.0 | [1.52.4](https://github.com/hledgerorg/hledger/releases/tag/1.52.4) signed | 4841 | Quicken (partial) |
 | [GnuCash](https://github.com/Gnucash/gnucash) | C | Other | [5.17](https://github.com/Gnucash/gnucash/releases/tag/5.17) | 4432 | Quicken (partial) |
-| [Portfolio Performance](https://github.com/portfolio-performance/portfolio) | Java | EPL-1.0 | [0.90.0](https://github.com/portfolio-performance/portfolio/releases/tag/0.90.0) signed | 4193 | Empower Personal Dashboard (partial) |
+| [Portfolio Performance](https://github.com/portfolio-performance/portfolio) | Java | EPL-1.0 | [0.90.0](https://github.com/portfolio-performance/portfolio/releases/tag/0.90.0) signed | 4192 | Empower Personal Dashboard (partial) |
 | [Paisa](https://github.com/ananthakumaran/paisa) | Go | AGPL-3.0 | [v0.8.1](https://github.com/ananthakumaran/paisa/releases/tag/v0.8.1) | 3237 | Quicken (partial) |
 | [Fava](https://github.com/beancount/fava) | Python | MIT | [v1.31](https://github.com/beancount/fava/releases/tag/v1.31) signed | 2622 | Quicken (partial) |
 | [Money Manager Ex](https://github.com/moneymanagerex/moneymanagerex) | C++ | GPL-2.0 | [v1.9.4](https://github.com/moneymanagerex/moneymanagerex/releases/tag/v1.9.4) signed | 2299 | Quicken (partial) |

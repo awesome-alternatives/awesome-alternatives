@@ -18,7 +18,7 @@ Run a website from a web back office, with pages, menus, themes and plugins.
 | [Piranha CMS](https://github.com/PiranhaCMS/piranha.core) | C# | MIT | [v12.2](https://github.com/PiranhaCMS/piranha.core/releases/tag/v12.2) | 2197 | Umbraco (partial), Orchard Core (partial) |
 | [Kirby](https://github.com/getkirby/kirby) | PHP | Other | [6.0.0](https://github.com/getkirby/kirby/releases/tag/6.0.0) signed | 1542 | Contentful (partial) |
 | [Winter CMS](https://github.com/wintercms/winter) | PHP | MIT | [v1.2.15](https://github.com/wintercms/winter/releases/tag/v1.2.15) | 1521 | October CMS (full) |
-| [TYPO3](https://github.com/TYPO3/typo3) | PHP | GPL-2.0 | [v14.3.12](https://github.com/TYPO3/typo3/releases/tag/v14.3.12) signed | 1224 | WordPress (partial) |
+| [TYPO3](https://github.com/TYPO3/typo3) | PHP | GPL-2.0 | [v14.3.12](https://github.com/TYPO3/typo3/releases/tag/v14.3.12) signed | 1225 | WordPress (partial) |
 | [ProcessWire](https://github.com/processwire/processwire) | PHP | Other | [3.0.260](https://github.com/processwire/processwire/releases/tag/3.0.260) | 1162 | Craft CMS (partial), Kirby (partial) |
 | [Backdrop CMS](https://github.com/backdrop/backdrop) | PHP | GPL-2.0 | [1.35.2](https://github.com/backdrop/backdrop/releases/tag/1.35.2) | 1054 | Drupal (full) |
 | [ClassicPress](https://github.com/ClassicPress/ClassicPress) | PHP | GPL-2.0 | [2.7.4+dev](https://github.com/ClassicPress/ClassicPress/releases/tag/2.7.4%2Bdev) | 865 | WordPress (full) |

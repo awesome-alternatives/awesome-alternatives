@@ -4,9 +4,9 @@ Run an online store, from catalogue to checkout, or ring up in-store sales and p
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Medusa](https://github.com/medusajs/medusa) | TypeScript | Other | [v2.23.1](https://github.com/medusajs/medusa/releases/tag/v2.23.1) signed | 37531 | Shopify (partial) |
+| [Medusa](https://github.com/medusajs/medusa) | TypeScript | Other | [v2.23.1](https://github.com/medusajs/medusa/releases/tag/v2.23.1) signed | 37532 | Shopify (partial) |
 | [Bagisto](https://github.com/bagisto/bagisto) | PHP | MIT | [v2.5.2](https://github.com/bagisto/bagisto/releases/tag/v2.5.2) signed | 28438 | Shopify (full) |
-| [Saleor](https://github.com/saleor/saleor) | Python | BSD-3-Clause | [3.23.50](https://github.com/saleor/saleor/releases/tag/3.23.50) signed | 23622 | Shopify (partial) |
+| [Saleor](https://github.com/saleor/saleor) | Python | BSD-3-Clause | [3.23.50](https://github.com/saleor/saleor/releases/tag/3.23.50) signed | 23621 | Shopify (partial) |
 | [Spree Commerce](https://github.com/spree/spree) | Ruby | BSD-3-Clause | [v6.0.7](https://github.com/spree/spree/releases/tag/v6.0.7) signed | 15861 | Shopify (full) |
 | [Magento Open Source](https://github.com/magento/magento2) | PHP | OSL-3.0 | [2.4.10-alpha1](https://github.com/magento/magento2/releases/tag/2.4.10-alpha1) | 12251 | Shopify (full) |
 | [WooCommerce](https://github.com/woocommerce/woocommerce) | PHP | GPL-2.0 | [11.3.1](https://github.com/woocommerce/woocommerce/releases/tag/11.3.1) signed | 10617 | Shopify (full) |

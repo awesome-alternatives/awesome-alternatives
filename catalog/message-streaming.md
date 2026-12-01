@@ -7,9 +7,9 @@ Durable, partitioned logs for events and messages.
 | [Apache Kafka](https://github.com/apache/kafka) | Java | Apache-2.0 | [4.4.0](https://github.com/apache/kafka/releases/tag/4.4.0) | 34394 | Confluent Cloud (full), Amazon SQS (partial) |
 | [NSQ](https://github.com/nsqio/nsq) | Go | MIT | [v1.3.0](https://github.com/nsqio/nsq/releases/tag/v1.3.0) | 25782 | Amazon SQS (partial) |
 | [Apache RocketMQ](https://github.com/apache/rocketmq) | Java | Apache-2.0 | [rocketmq-all-5.5.1](https://github.com/apache/rocketmq/releases/tag/rocketmq-all-5.5.1) signed | 22671 | Apache Kafka (full) |
-| [NATS](https://github.com/nats-io/nats-server) | Go | Apache-2.0 | [v2.15.3](https://github.com/nats-io/nats-server/releases/tag/v2.15.3) signed | 21253 | Apache Kafka (partial), Amazon SQS (partial) |
-| [Apache Pulsar](https://github.com/apache/pulsar) | Java | Apache-2.0 | [v5.0.1](https://github.com/apache/pulsar/releases/tag/v5.0.1) signed | 15375 | Apache Kafka (full) |
-| [RabbitMQ](https://github.com/rabbitmq/rabbitmq-server) | JavaScript | Other | [v4.4.1](https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.4.1) signed | 13994 | Amazon SQS (full), Apache Kafka (partial), Amazon MQ (drop-in) |
+| [NATS](https://github.com/nats-io/nats-server) | Go | Apache-2.0 | [v2.15.3](https://github.com/nats-io/nats-server/releases/tag/v2.15.3) signed | 21258 | Apache Kafka (partial), Amazon SQS (partial) |
+| [Apache Pulsar](https://github.com/apache/pulsar) | Java | Apache-2.0 | [v5.0.1](https://github.com/apache/pulsar/releases/tag/v5.0.1) signed | 15376 | Apache Kafka (full) |
+| [RabbitMQ](https://github.com/rabbitmq/rabbitmq-server) | JavaScript | Other | [v4.4.1](https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.4.1) signed | 13995 | Amazon SQS (full), Apache Kafka (partial), Amazon MQ (drop-in) |
 | [Redpanda](https://github.com/redpanda-data/redpanda) archived | C++ | none | [v26.2.2](https://github.com/redpanda-data/redpanda/releases/tag/v26.2.2) signed | 12673 | Apache Kafka (drop-in), Confluent Cloud (full) |
 | [AutoMQ](https://github.com/AutoMQ/automq) | Java | Apache-2.0 | [1.7.6-rc0](https://github.com/AutoMQ/automq/releases/tag/1.7.6-rc0) signed | 10941 | Apache Kafka (drop-in), Confluent Cloud (full) |
 | [Strimzi](https://github.com/strimzi/strimzi-kafka-operator) | Java | Apache-2.0 | [1.3.1](https://github.com/strimzi/strimzi-kafka-operator/releases/tag/1.3.1) signed | 5990 | Confluent Cloud (partial) |

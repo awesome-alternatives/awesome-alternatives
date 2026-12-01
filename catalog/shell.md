@@ -4,8 +4,8 @@ Interactive command-line shells.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [PowerShell](https://github.com/PowerShell/PowerShell) | C# | MIT | [v7.7.0](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0) | 56376 | Zsh (partial) |
-| [Nushell](https://github.com/nushell/nushell) | Rust | MIT | [0.117.0](https://github.com/nushell/nushell/releases/tag/0.117.0) signed | 41204 | Zsh (partial) |
+| [PowerShell](https://github.com/PowerShell/PowerShell) | C# | MIT | [v7.7.0](https://github.com/PowerShell/PowerShell/releases/tag/v7.7.0) | 56375 | Zsh (partial) |
+| [Nushell](https://github.com/nushell/nushell) | Rust | MIT | [0.117.0](https://github.com/nushell/nushell/releases/tag/0.117.0) signed | 41209 | Zsh (partial) |
 | [fish](https://github.com/fish-shell/fish-shell) | Rust | Other | [4.9.3](https://github.com/fish-shell/fish-shell/releases/tag/4.9.3) signed | 34581 | Zsh (full) |
 | [xonsh](https://github.com/xonsh/xonsh) | Python | Other | [0.25.0](https://github.com/xonsh/xonsh/releases/tag/0.25.0) signed | 9708 | Zsh (partial) |
 | [Elvish](https://github.com/elves/elvish) | Go | BSD-2-Clause | [v0.21.0](https://github.com/elves/elvish/releases/tag/v0.21.0) | 6400 | Zsh (partial) |

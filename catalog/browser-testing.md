@@ -4,9 +4,9 @@ Drive real browsers for end-to-end tests.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Playwright](https://github.com/microsoft/playwright) | TypeScript | Apache-2.0 | [v1.65.1](https://github.com/microsoft/playwright/releases/tag/v1.65.1) | 101449 | Selenium (full), Puppeteer (full), Cypress (full) |
+| [Playwright](https://github.com/microsoft/playwright) | TypeScript | Apache-2.0 | [v1.65.1](https://github.com/microsoft/playwright/releases/tag/v1.65.1) | 101461 | Selenium (full), Puppeteer (full), Cypress (full) |
 | [Puppeteer](https://github.com/puppeteer/puppeteer) | TypeScript | Apache-2.0 | [browsers-v3.3.0](https://github.com/puppeteer/puppeteer/releases/tag/browsers-v3.3.0) signed | 95924 | Selenium (partial) |
-| [Cypress](https://github.com/cypress-io/cypress) | TypeScript | MIT | [v16.4.0](https://github.com/cypress-io/cypress/releases/tag/v16.4.0) | 51057 | Selenium (partial) |
+| [Cypress](https://github.com/cypress-io/cypress) | TypeScript | MIT | [v16.4.0](https://github.com/cypress-io/cypress/releases/tag/v16.4.0) | 51059 | Selenium (partial) |
 | [Selenium](https://github.com/SeleniumHQ/selenium) | Java | Apache-2.0 | [selenium-4.54.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.54.0) signed | 34619 | none |
 | [chromedp](https://github.com/chromedp/chromedp) | Go | MIT | [v0.24.1](https://github.com/chromedp/chromedp/releases/tag/v0.24.1) | 13391 | Puppeteer (partial) |
 | [Nightwatch](https://github.com/nightwatchjs/nightwatch) | JavaScript | MIT | [v3.16.0](https://github.com/nightwatchjs/nightwatch/releases/tag/v3.16.0) | 11953 | Cypress (full) |

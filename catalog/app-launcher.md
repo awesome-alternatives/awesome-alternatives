@@ -4,10 +4,10 @@ Open apps and files and run commands from the keyboard.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [PowerToys](https://github.com/microsoft/PowerToys) | C | MIT | [v0.102.3290](https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290) | 141597 | Raycast (partial), Alfred (partial) |
+| [PowerToys](https://github.com/microsoft/PowerToys) | C | MIT | [v0.102.3290](https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290) | 141605 | Raycast (partial), Alfred (partial) |
 | [Wox](https://github.com/Wox-launcher/Wox) | Go | GPL-3.0 | [v2.5.0](https://github.com/Wox-launcher/Wox/releases/tag/v2.5.0) | 27719 | Raycast (full), Alfred (full) |
-| [rofi](https://github.com/davatorium/rofi) | C | Other | [2.1.2](https://github.com/davatorium/rofi/releases/tag/2.1.2) | 16575 | Alfred (partial) |
-| [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | C# | MIT | [v2.1.4](https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.4) signed | 16140 | Raycast (full), Alfred (full) |
+| [rofi](https://github.com/davatorium/rofi) | C | Other | [2.1.2](https://github.com/davatorium/rofi/releases/tag/2.1.2) | 16576 | Alfred (partial) |
+| [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | C# | MIT | [v2.1.4](https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.4) signed | 16142 | Raycast (full), Alfred (full) |
 | [Vicinae](https://github.com/vicinaehq/vicinae) | C++ | GPL-3.0 | [v0.31.0](https://github.com/vicinaehq/vicinae/releases/tag/v0.31.0) | 10782 | Raycast (partial) |
 | [Cerebro](https://github.com/cerebroapp/cerebro) | JavaScript | MIT | [v0.11.0](https://github.com/cerebroapp/cerebro/releases/tag/v0.11.0) | 8572 | Alfred (partial) |
 | [Albert](https://github.com/albertlauncher/albert) | C++ | Other | [v35.2.0](https://github.com/albertlauncher/albert/releases/tag/v35.2.0) | 8018 | Raycast (full), Alfred (full) |
