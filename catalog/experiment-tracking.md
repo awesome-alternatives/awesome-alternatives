@@ -4,12 +4,12 @@ Log the metrics, parameters and artefacts of training runs and compare them in a
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [MLflow](https://github.com/mlflow/mlflow) | Python | Apache-2.0 | [v3.18.0](https://github.com/mlflow/mlflow/releases/tag/v3.18.0) | 29022 | Weights & Biases (full), Comet (full), Databricks (partial) |
-| [DVC](https://github.com/treeverse/dvc) | Python | Apache-2.0 | [3.67.1](https://github.com/treeverse/dvc/releases/tag/3.67.1) signed | 16009 | Weights & Biases (partial) |
+| [MLflow](https://github.com/mlflow/mlflow) | Python | Apache-2.0 | [v3.18.0](https://github.com/mlflow/mlflow/releases/tag/v3.18.0) | 29039 | Weights & Biases (full), Comet (full), Databricks (partial) |
+| [DVC](https://github.com/treeverse/dvc) | Python | Apache-2.0 | [3.67.1](https://github.com/treeverse/dvc/releases/tag/3.67.1) signed | 16013 | Weights & Biases (partial) |
 | [TensorBoard](https://github.com/tensorflow/tensorboard) | TypeScript | Apache-2.0 | [2.21.0](https://github.com/tensorflow/tensorboard/releases/tag/2.21.0) | 7251 | Weights & Biases (partial) |
-| [ClearML](https://github.com/clearml/clearml) | Python | Apache-2.0 | [v2.3.0](https://github.com/clearml/clearml/releases/tag/v2.3.0) signed | 6950 | Weights & Biases (full), Comet (full) |
-| [Aim](https://github.com/aimhubio/aim) | Python | Apache-2.0 | [v3.29.1](https://github.com/aimhubio/aim/releases/tag/v3.29.1) | 6302 | Weights & Biases (partial), Comet (full) |
-| [Polyaxon](https://github.com/polyaxon/polyaxon) | MDX | Apache-2.0 | [v2.21.0](https://github.com/polyaxon/polyaxon/releases/tag/v2.21.0) | 3753 | Weights & Biases (partial) |
-| [Trackio](https://github.com/gradio-app/trackio) | Python | MIT | [trackio@0.45.1](https://github.com/gradio-app/trackio/releases/tag/trackio%400.45.1) | 1810 | Weights & Biases (drop-in) |
+| [ClearML](https://github.com/clearml/clearml) | Python | Apache-2.0 | [v2.3.0](https://github.com/clearml/clearml/releases/tag/v2.3.0) signed | 6956 | Weights & Biases (full), Comet (full) |
+| [Aim](https://github.com/aimhubio/aim) | Python | Apache-2.0 | [v3.29.1](https://github.com/aimhubio/aim/releases/tag/v3.29.1) | 6303 | Weights & Biases (partial), Comet (full) |
+| [Polyaxon](https://github.com/polyaxon/polyaxon) | MDX | Apache-2.0 | [v2.21.0](https://github.com/polyaxon/polyaxon/releases/tag/v2.21.0) | 3755 | Weights & Biases (partial) |
+| [Trackio](https://github.com/gradio-app/trackio) | Python | MIT | [trackio@0.45.1](https://github.com/gradio-app/trackio/releases/tag/trackio%400.45.1) | 1812 | Weights & Biases (drop-in) |
 
 [All categories](../README.md#catalog)

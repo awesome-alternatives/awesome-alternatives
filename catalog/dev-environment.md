@@ -4,10 +4,10 @@ Declare a project's tools and services in a file and get the same shell on every
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [direnv](https://github.com/direnv/direnv) | Go | MIT | [v2.38.2](https://github.com/direnv/direnv/releases/tag/v2.38.2) signed | 15565 | none |
-| [Devbox](https://github.com/jetify-com/devbox) | Go | Apache-2.0 | [0.23.0](https://github.com/jetify-com/devbox/releases/tag/0.23.0) | 12492 | Vagrant (partial), GitHub Codespaces (partial) |
-| [devenv](https://github.com/cachix/devenv) | Rust | Apache-2.0 | [v2.4.0](https://github.com/cachix/devenv/releases/tag/v2.4.0) | 7864 | Vagrant (partial) |
+| [direnv](https://github.com/direnv/direnv) | Go | MIT | [v2.38.2](https://github.com/direnv/direnv/releases/tag/v2.38.2) signed | 15568 | none |
+| [Devbox](https://github.com/jetify-com/devbox) | Go | Apache-2.0 | [0.23.0](https://github.com/jetify-com/devbox/releases/tag/0.23.0) | 12493 | Vagrant (partial), GitHub Codespaces (partial) |
+| [devenv](https://github.com/cachix/devenv) | Rust | Apache-2.0 | [v2.4.0](https://github.com/cachix/devenv/releases/tag/v2.4.0) | 7868 | Vagrant (partial) |
 | [Flox](https://github.com/flox/flox) | Rust | GPL-2.0 | [v1.20.0](https://github.com/flox/flox/releases/tag/v1.20.0) | 4224 | Homebrew (partial), asdf (partial) |
-| [Dev Container CLI](https://github.com/devcontainers/cli) | TypeScript | MIT | [v0.91.0](https://github.com/devcontainers/cli/releases/tag/v0.91.0) signed | 3046 | GitHub Codespaces (partial) |
+| [Dev Container CLI](https://github.com/devcontainers/cli) | TypeScript | MIT | [v0.91.0](https://github.com/devcontainers/cli/releases/tag/v0.91.0) signed | 3049 | GitHub Codespaces (partial) |
 
 [All categories](../README.md#catalog)
