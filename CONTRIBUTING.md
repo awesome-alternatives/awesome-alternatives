@@ -259,7 +259,8 @@ Reviewed by a maintainer before merge, without blocking:
 
 Once the checks finish, the pull request gets a label from the verdict: `ready` when nothing was
 found, `needs-review` when only warnings remain, nothing when a check blocks it, and `too-new` on
-top of either when an entry's repository is under 30 days old. Each new push relabels it, and a pull
+top of either when an entry's repository is under 30 days old. A pull request opened by someone
+with write access gets `ready` instead of `needs-review`. Each new push relabels it, and a pull
 request that touches no entry gets none of these. The labels are set by the
 [Label pull request](.github/workflows/pr-labels.yml) workflow, which reads the verdict the
 validation left behind and only labels the commit that was validated. Alongside `too-new`, it
