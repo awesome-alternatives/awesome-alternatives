@@ -98368,66 +98368,66 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-03-24T12:17:15Z",
-        "pushedAt": "2026-12-01T02:18:35Z",
+        "pushedAt": "2026-12-01T22:42:37Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-11-01T08:04:38.082Z"
+        "since": "2026-11-01T22:54:29.784Z"
       },
       "starHistory": {
         "from": "2026-10-31",
         "stars": [7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,6,6,6,6,6,6]
       },
       "release": {
-        "tag": "v7.37.5",
-        "publishedAt": "2026-11-25T20:52:05Z",
-        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.5",
+        "tag": "v7.37.6",
+        "publishedAt": "2026-12-01T22:53:46Z",
+        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.6",
         "source": "release",
         "signed": true,
-        "tagOid": "41f59f40a42169f9c7cc732bd046097192724883"
+        "tagOid": "c127d56e75f38499e35a947b0c0b75c24df581dc"
       },
       "releases": [
         {
-          "tag": "site@v2026.11.46",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.68.4 (#1530)",
-          "publishedAt": "2026-11-30T00:07:48Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.11.46",
+          "tag": "v7.37.6",
+          "name": "fix(deps): update rust crate windows-sys to 0.101 (#1550)",
+          "publishedAt": "2026-12-01T22:53:46Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.6",
           "prerelease": false
         },
         {
-          "tag": "site@v2026.11.45",
-          "name": "fix(deps): update ferrlabs npm packages (#1529)",
-          "publishedAt": "2026-11-29T22:10:52Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.11.45",
+          "tag": "site@v2026.12.8",
+          "name": "Dependency update: ferrflow",
+          "publishedAt": "2026-12-01T22:45:01Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.8",
           "prerelease": false
         },
         {
-          "tag": "site@v2026.11.44",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.68.2 (#1528)",
-          "publishedAt": "2026-11-29T20:09:25Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.11.44",
+          "tag": "site@v2026.12.7",
+          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.73.2 (#1549)",
+          "publishedAt": "2026-12-01T22:23:14Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.7",
           "prerelease": false
         },
         {
-          "tag": "site@v2026.11.43",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.68.1 (#1526)",
-          "publishedAt": "2026-11-29T17:19:29Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.11.43",
+          "tag": "site@v2026.12.6",
+          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.73.1 (#1537)",
+          "publishedAt": "2026-12-01T20:24:02Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.6",
           "prerelease": false
         },
         {
-          "tag": "site@v2026.11.42",
-          "name": null,
-          "publishedAt": "2026-11-29T14:10:30Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.11.42",
+          "tag": "site@v2026.12.5",
+          "name": "fix(deps): update ferrlabs npm packages (#1536)",
+          "publishedAt": "2026-12-01T18:44:51Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.5",
           "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
-        "capped": true
+        "capped": false
       },
       "platforms": [
         {
