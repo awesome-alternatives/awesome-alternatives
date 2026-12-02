@@ -10397,7 +10397,6 @@
   {"type":"released","slug":"zap","at":"2026-12-01T05:17:40.666Z","commit":"e4927fe62ff3692585d06b06c293a8dbd43a0b61","from":"v2.17.0","to":"v2.17.1"},
   {"type":"released","slug":"zitadel","at":"2026-12-01T05:17:40.666Z","commit":"e4927fe62ff3692585d06b06c293a8dbd43a0b61","from":"v4.20.6","to":"v4.20.7"},
   {"type":"released","slug":"zwave-js-ui","at":"2026-12-01T05:17:40.666Z","commit":"e4927fe62ff3692585d06b06c293a8dbd43a0b61","from":"v11.27.0","to":"v11.27.1"},
-  {"type":"released","slug":"lfsx","at":"2026-12-01T06:08:29.787Z","commit":"ce3dd724676a10b6b67db11e2c6b582d5d8bf389","from":"v1.26.81","to":"site@2026.12.1"},
   {"type":"released","slug":"lfsx","at":"2026-12-01T06:09:13.695Z","commit":"42ce54caf80537fdeafd4970dd1fd6bee540209f","from":"site@2026.12.1","to":"v1.26.82"},
   {"type":"added","slug":"sitewatcher","at":"2026-12-01T08:02:26.431Z","commit":"64edb1461b9ca21a0fe7abc24ffd115f874ebb57"},
   {"type":"released","slug":"bruin","at":"2026-12-01T08:04:38.082Z","commit":null,"from":"v0.11.840","to":"v0.11.841"},
@@ -10427,5 +10426,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-01T20:14:22.454Z","commit":null,"from":"site@2026.12.4","to":"site@2026.12.5"},
   {"type":"released","slug":"lfsx","at":"2026-12-01T22:12:18.969Z","commit":null,"from":"site@2026.12.5","to":"site@2026.12.6"},
   {"type":"released","slug":"ferrflow","at":"2026-12-01T22:54:52.611Z","commit":null,"from":"v7.37.5","to":"v7.37.6"},
-  {"type":"released","slug":"lfsx","at":"2026-12-02T00:11:55.149Z","commit":null,"from":"site@2026.12.6","to":"v1.26.90"}
+  {"type":"released","slug":"lfsx","at":"2026-12-02T00:11:55.149Z","commit":null,"from":"site@2026.12.6","to":"v1.26.90"},
+  {"type":"released","slug":"lfsx","at":"2026-12-02T02:07:35.860Z","commit":null,"from":"v1.26.90","to":"v1.26.91"}
 ]
