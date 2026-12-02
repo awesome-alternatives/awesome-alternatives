@@ -1369,13 +1369,13 @@ h1 .mark-archived {
   margin: 0;
   padding: 0;
   list-style: none;
-  background: var(--raised);
+  overflow: hidden;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
 
 .targets li {
-  background: var(--bg);
+  outline: 1px solid var(--raised);
 }
 
 .targets a {
@@ -1426,13 +1426,13 @@ h1 .mark-archived {
   margin: 0;
   padding: 0;
   list-style: none;
-  background: var(--raised);
+  overflow: hidden;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
 
 .section-cards li {
-  background: var(--bg);
+  outline: 1px solid var(--raised);
 }
 
 .section-card {
