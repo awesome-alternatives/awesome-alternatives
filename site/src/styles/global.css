@@ -192,6 +192,7 @@ main {
 }
 
 .site-header nav a {
+  padding-block: 4px;
   color: var(--dim);
 }
 
@@ -297,6 +298,9 @@ main {
 .github-link {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
   color: var(--dim);
 }
 
@@ -328,10 +332,34 @@ main {
 .site-footer nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 24px;
+  gap: 0 24px;
+}
+
+@media (pointer: coarse) {
+  .site-header {
+    row-gap: 4px;
+  }
+
+  .site-header nav a,
+  .site-footer nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 1ch;
+    min-height: 44px;
+  }
+
+  .github-link {
+    width: 44px;
+    height: 44px;
+  }
+
+  .locales select {
+    min-height: 44px;
+  }
 }
 
 .site-footer a {
+  padding-block: 4px;
   color: var(--dim);
 }
 
