@@ -10347,7 +10347,6 @@
   {"type":"released","slug":"dataform","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"3.1.9","to":"3.1.10"},
   {"type":"released","slug":"donetick","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"v0.1.89","to":"v0.1.90"},
   {"type":"released","slug":"fairemail","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"1.2342","to":"1.2343"},
-  {"type":"released","slug":"lfsx","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"v1.26.82","to":"v1.26.83"},
   {"type":"released","slug":"lightdash","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"3.476.0","to":"3.477.0"},
   {"type":"released","slug":"mattermost","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"v12.1.0","to":"v12.0.3"},
   {"type":"released","slug":"mise","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"v2026.11.16","to":"v2026.12.0"},
@@ -10512,5 +10511,6 @@
   {"type":"released","slug":"yugabytedb","at":"2026-12-02T05:17:45.376Z","commit":null,"from":"v2026.1.3.1","to":"v2026.1.3.2"},
   {"type":"released","slug":"zigbee2mqtt","at":"2026-12-02T05:17:45.376Z","commit":null,"from":"2.14.3","to":"2.14.4"},
   {"type":"released","slug":"zitadel","at":"2026-12-02T05:17:45.376Z","commit":null,"from":"v4.20.7","to":"v4.21.0"},
-  {"type":"released","slug":"zoo-modeling-app","at":"2026-12-02T05:17:45.376Z","commit":null,"from":"v1.5.7","to":"kcl-0.2.199"}
+  {"type":"released","slug":"zoo-modeling-app","at":"2026-12-02T05:17:45.376Z","commit":null,"from":"v1.5.7","to":"kcl-0.2.199"},
+  {"type":"released","slug":"lfsx","at":"2026-12-02T06:18:53.705Z","commit":null,"from":"v1.26.92","to":"v1.26.93"}
 ]
