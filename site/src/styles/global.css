@@ -350,7 +350,7 @@ main {
   font-size: 0.75rem;
   font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 0.3em;
+  letter-spacing: 0.12em;
 }
 
 .section-label {
@@ -451,10 +451,8 @@ main {
 
 .comparison thead th {
   color: var(--dim);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
 }
 
 .comparison tbody td {
@@ -912,9 +910,7 @@ button.link {
 
 .facts dt {
   color: var(--dim);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
+  font-size: 0.75rem;
 }
 
 .facts dd {
@@ -1189,9 +1185,7 @@ h1 .mark-archived {
   float: left;
   width: 90px;
   color: var(--dim);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
+  font-size: 0.75rem;
 }
 
 .facet button {
@@ -1217,9 +1211,7 @@ h1 .mark-archived {
   flex: none;
   width: 90px;
   color: var(--dim);
-  font-size: 0.72rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
+  font-size: 0.75rem;
 }
 
 .facet-anchor {
@@ -1436,9 +1428,7 @@ h1 .mark-archived {
 .stats dt {
   color: var(--dim);
   font-family: var(--mono);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
+  font-size: 0.75rem;
 }
 
 .stats dd {
@@ -1660,9 +1650,7 @@ h1 .mark-archived {
 .legal-facts dt {
   color: var(--dim);
   font-family: var(--mono);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
+  font-size: 0.75rem;
   line-height: 2.2;
 }
 
@@ -1693,15 +1681,11 @@ h1 .mark-archived {
 .contact-field > span {
   color: var(--dim);
   font-family: var(--mono);
-  font-size: 0.68rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
+  font-size: 0.75rem;
 }
 
 .contact-field small {
   font-size: inherit;
-  text-transform: none;
-  letter-spacing: 0;
 }
 
 .contact-field input,
@@ -1930,9 +1914,7 @@ h1 .mark-archived {
 .about-facts dt {
   color: var(--dim);
   font-family: var(--mono);
-  font-size: 0.66rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
+  font-size: 0.75rem;
 }
 
 .about-facts dd {
@@ -2373,10 +2355,8 @@ a.tag:hover {
   width: 180px;
   color: var(--dim);
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
 }
 
 .compare td {
