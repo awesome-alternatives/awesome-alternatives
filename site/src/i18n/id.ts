@@ -85,7 +85,6 @@ export const id: Messages = {
 
   listing: {
     back: "kembali",
-    browse: "jelajahi",
     toolCount: { one: "1 alat", other: "{n} alat" },
   },
 
@@ -143,7 +142,6 @@ export const id: Messages = {
   },
 
   category: {
-    context: "kategori",
     title: { one: "{name}: 1 alat", other: "{name}: {n} alat" },
     titleOpen: { one: "{name}: 1 alat open source", other: "{name}: {n} alat open source" },
     titleSelfHost: { one: "{lower} self-hosted: 1 alat", other: "{lower} self-hosted: {n} alat" },
@@ -154,21 +152,18 @@ export const id: Messages = {
   },
 
   language: {
-    context: "bahasa",
     title: "Tool developer yang ditulis dengan {name}",
     description: "{count} alat di katalog yang ditulis dengan {name}, lengkap dengan lisensi, bintang, dan rilis terbaru.",
     lede: "Alat yang repositorinya dilaporkan GitHub sebagian besar ditulis dengan {name}.",
   },
 
   license: {
-    context: "lisensi",
     title: "Tool developer berlisensi {name}",
     description: "{count} alat di katalog berlisensi {name}, lengkap dengan bahasa, bintang, dan rilis terbaru.",
     lede: "Alat yang repositorinya dilaporkan GitHub berada di bawah lisensi {name}.",
   },
 
   owner: {
-    context: "pemilik",
     title: "Alat yang diterbitkan oleh {name}",
     description: "{count} alat di katalog milik {name} di GitHub, lengkap dengan bahasa, lisensi, bintang, dan rilis terbaru.",
     lede: "Repositori milik {name} di GitHub.",
@@ -188,7 +183,6 @@ export const id: Messages = {
   migrate: {
     title: "Migrasi dari {from} ke {to}",
     description: "Pindah dari {from} ke {to}: lisensi, kompatibilitas, langkah, dan jebakan, berdasarkan panduan resmi.",
-    context: "migrasi",
     terms: "Lisensi dan ketentuan",
     fit: "Kecocokan",
     englishOnly: "Halaman ini ditulis dalam bahasa Inggris.",
@@ -281,7 +275,6 @@ export const id: Messages = {
     pageTitle: "{a} vs {b}: perbandingan",
     description:
       "{a} dan {b} berdampingan: bahasa, lisensi, bintang, rilis, serta kecocokan dan catatan yang sudah ditinjau yang menghubungkan keduanya.",
-    context: "bandingkan",
     lede: "Fakta yang sama untuk keduanya, dibaca dari GitHub setiap malam, dan hubungan keduanya yang ditinjau oleh manusia.",
     factColumn: "Fakta",
     factCadence: "Frekuensi rilis",

@@ -30,7 +30,6 @@ const m = messages(locale).language;
   locale={locale}
   title={format(m.title, { name: language })}
   description={format(m.description, { name: language, count: tools.length })}
-  context={m.context}
   parent={pathFor(locale, "/languages/")}
   heading={language}
   lede={format(m.lede, { name: language })}

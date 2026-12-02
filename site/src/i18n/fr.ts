@@ -85,7 +85,6 @@ export const fr: Messages = {
 
   listing: {
     back: "retour",
-    browse: "parcourir",
     toolCount: { one: "{n} outil", other: "{n} outils" },
   },
 
@@ -143,7 +142,6 @@ export const fr: Messages = {
   },
 
   category: {
-    context: "catégorie",
     title: { one: "{name} : {n} outil", other: "{name} : {n} outils" },
     titleOpen: { one: "{name} : {n} outil open source", other: "{name} : {n} outils open source" },
     titleSelfHost: { one: "{n} outil auto-hébergeable : {lower}", other: "{n} outils auto-hébergeables : {lower}" },
@@ -154,21 +152,18 @@ export const fr: Messages = {
   },
 
   language: {
-    context: "langage",
     title: "Outils de développement écrits en {name}",
     description: "{count} outils du catalogue écrits en {name}, avec licence, étoiles et dernière release.",
     lede: "Outils dont GitHub indique le dépôt comme majoritairement en {name}.",
   },
 
   license: {
-    context: "licence",
     title: "Outils de développement sous licence {name}",
     description: "{count} outils du catalogue sous licence {name}, avec langage, étoiles et dernière release.",
     lede: "Outils dont GitHub indique le dépôt sous licence {name}.",
   },
 
   owner: {
-    context: "propriétaire",
     title: "Outils publiés par {name}",
     description: "{count} outils du catalogue appartenant à {name} sur GitHub, avec langage, licence, étoiles et dernière release.",
     lede: "Dépôts appartenant à {name} sur GitHub.",
@@ -188,7 +183,6 @@ export const fr: Messages = {
   migrate: {
     title: "Migrer de {from} vers {to}",
     description: "Passer de {from} à {to} : licence, compatibilité, étapes et pièges, d'après le guide officiel.",
-    context: "migration",
     terms: "Licence et conditions",
     fit: "Type de remplacement",
     englishOnly: "Cette page est rédigée en anglais.",
@@ -281,7 +275,6 @@ export const fr: Messages = {
     pageTitle: "{a} vs {b} : comparatif",
     description:
       "{a} ou {b} ? Les deux côte à côte : langage, licence, étoiles, releases, ainsi que la compatibilité et la note qui les relient.",
-    context: "comparer",
     lede: "Les mêmes faits pour les deux, lus sur GitHub chaque nuit, et la relation qu'une personne a relue.",
     factColumn: "Fait",
     factCadence: "Rythme des releases",

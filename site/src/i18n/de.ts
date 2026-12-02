@@ -85,7 +85,6 @@ export const de: Messages = {
 
   listing: {
     back: "zurück",
-    browse: "stöbern",
     toolCount: { one: "1 Tool", other: "{n} Tools" },
   },
 
@@ -144,7 +143,6 @@ export const de: Messages = {
   },
 
   category: {
-    context: "Kategorie",
     title: { one: "{name}: 1 Tool", other: "{name}: {n} Tools" },
     titleOpen: { one: "{name}: 1 Open-Source-Tool", other: "{name}: {n} Open-Source-Tools" },
     titleSelfHost: { one: "1 Tool zum Selbsthosten: {lower}", other: "{n} Tools zum Selbsthosten: {lower}" },
@@ -155,21 +153,18 @@ export const de: Messages = {
   },
 
   language: {
-    context: "Sprache",
     title: "Entwickler-Tools, die in {name} geschrieben sind",
     description: "{count} Tools im Katalog, die in {name} geschrieben sind, mit Lizenz, Sternen und neuestem Release.",
     lede: "Tools, deren Repository GitHub überwiegend als {name} meldet.",
   },
 
   license: {
-    context: "Lizenz",
     title: "Entwickler-Tools unter {name}",
     description: "{count} Tools im Katalog unter der Lizenz {name}, mit Sprache, Sternen und neuestem Release.",
     lede: "Tools, deren Repository GitHub unter der Lizenz {name} führt.",
   },
 
   owner: {
-    context: "Inhaber",
     title: "Tools von {name}",
     description: "{count} Tools im Katalog gehören {name} auf GitHub, mit Sprache, Lizenz, Sternen und letztem Release.",
     lede: "Repositories, die {name} auf GitHub gehören.",
@@ -189,7 +184,6 @@ export const de: Messages = {
   migrate: {
     title: "Von {from} zu {to} migrieren",
     description: "Der Wechsel von {from} zu {to}: Lizenz, Kompatibilität, Schritte und Stolperfallen, nach der offiziellen Anleitung.",
-    context: "Migration",
     terms: "Lizenz und Bedingungen",
     fit: "Ersatzgrad",
     englishOnly: "Diese Seite ist auf Englisch verfasst.",
@@ -282,7 +276,6 @@ export const de: Messages = {
     pageTitle: "{a} vs {b}: Vergleich",
     description:
       "{a} oder {b}? Beide nebeneinander: Sprache, Lizenz, Sterne, Releases sowie die geprüfte Passung und die Notiz, die beide verbindet.",
-    context: "vergleichen",
     lede: "Dieselben Fakten für beide, jede Nacht von GitHub gelesen, dazu die von Hand geprüfte Beziehung.",
     factColumn: "Fakt",
     factCadence: "Release-Rhythmus",

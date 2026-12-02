@@ -85,7 +85,6 @@ export const pt: Messages = {
 
   listing: {
     back: "voltar",
-    browse: "explorar",
     toolCount: { one: "{n} ferramenta", other: "{n} ferramentas" },
   },
 
@@ -143,7 +142,6 @@ export const pt: Messages = {
   },
 
   category: {
-    context: "categoria",
     title: { one: "{name}: {n} ferramenta", other: "{name}: {n} ferramentas" },
     titleOpen: { one: "{name}: {n} ferramenta de código aberto", other: "{name}: {n} ferramentas de código aberto" },
     titleSelfHost: { one: "{n} ferramenta auto-hospedada: {lower}", other: "{n} ferramentas auto-hospedadas: {lower}" },
@@ -154,21 +152,18 @@ export const pt: Messages = {
   },
 
   language: {
-    context: "linguagem",
     title: "Ferramentas de desenvolvimento escritas em {name}",
     description: "{count} ferramentas do catálogo escritas em {name}, com licença, estrelas e última release.",
     lede: "Ferramentas cujo repositório o GitHub informa como majoritariamente em {name}.",
   },
 
   license: {
-    context: "licença",
     title: "Ferramentas de desenvolvimento sob {name}",
     description: "{count} ferramentas do catálogo sob a licença {name}, com linguagem, estrelas e última release.",
     lede: "Ferramentas cujo repositório o GitHub informa sob a licença {name}.",
   },
 
   owner: {
-    context: "proprietário",
     title: "Ferramentas publicadas por {name}",
     description: "{count} ferramentas do catálogo que pertencem a {name} no GitHub, com linguagem, licença, estrelas e última release.",
     lede: "Repositórios que pertencem a {name} no GitHub.",
@@ -188,7 +183,6 @@ export const pt: Messages = {
   migrate: {
     title: "Migrar de {from} para {to}",
     description: "Como migrar de {from} para {to}: licença, compatibilidade, os passos e as armadilhas, segundo o guia oficial.",
-    context: "migração",
     terms: "Licença e termos",
     fit: "Tipo de substituição",
     englishOnly: "Esta página está escrita em inglês.",
@@ -281,7 +275,6 @@ export const pt: Messages = {
     pageTitle: "{a} vs {b}: comparação",
     description:
       "{a} e {b} lado a lado: linguagem, licença, estrelas, releases, e o tipo de substituição e a nota revisados que os ligam.",
-    context: "comparar",
     lede: "Os mesmos fatos para os dois, lidos do GitHub toda noite, e a relação que uma pessoa revisou.",
     factColumn: "Fato",
     factCadence: "Ritmo de releases",
