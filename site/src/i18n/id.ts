@@ -22,6 +22,7 @@ export const id: Messages = {
     feedTitle: "awesome-alternatives: alat baru",
     socialAlt: "awesome-alternatives: sebutkan apa yang Anda pakai dan apa yang Anda butuhkan.",
     nav: {
+      label: "Utama",
       browse: "Jelajahi",
       about: "Tentang",
       contribute: "Tambah alat",

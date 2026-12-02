@@ -119,7 +119,7 @@ export const islands: Islands = {
     timeout: "Pencarian terlalu lama merespons. Semua halaman alat tetap berfungsi tanpanya.",
     rateLimited: "Terlalu banyak pencarian dari koneksi Anda. Tunggu satu menit lalu coba lagi.",
     rateLimitedWait: "Terlalu banyak pencarian dari koneksi Anda. Coba lagi dalam {wait}.",
-    refused: "Pencarian ditolak ({status}).",
+    refused: "Pencarian tidak dapat dijalankan (galat {status}). Coba lagi sebentar lagi.",
     seconds: { one: "1 detik", other: "{n} detik" },
   },
   facets: {
@@ -160,6 +160,7 @@ export const islands: Islands = {
       errorBefore: "README tidak dapat dimuat saat ini. ",
       errorLink: "Baca di GitHub",
       errorAfter: ".",
+      retry: "Coba lagi",
       empty: "Repositori ini tidak memiliki README.",
     },
     releases: {

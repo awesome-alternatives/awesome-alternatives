@@ -22,6 +22,7 @@ export const ja: Messages = {
     feedTitle: "awesome-alternatives：新着ツール",
     socialAlt: "awesome-alternatives：使っているツールと、求めるものを入力してください。",
     nav: {
+      label: "メイン",
       browse: "一覧",
       about: "概要",
       contribute: "ツールを追加",

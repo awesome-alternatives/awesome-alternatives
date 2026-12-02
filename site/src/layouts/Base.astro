@@ -149,7 +149,7 @@ const link = (path: string) => pathFor(locale, path);
           </form>
         )
       }
-      <nav>
+      <nav aria-label={m.chrome.nav.label}>
         <a href={`${link("/")}#browse`}>{m.chrome.nav.browse}</a>
         <a href={link("/about/")}>{m.chrome.nav.about}</a>
         <a href={link("/contribute/")}>{m.chrome.nav.contribute}</a>
@@ -350,7 +350,7 @@ const link = (path: string) => pathFor(locale, path);
             );
             list.append(...rows);
           }
-          field.append(list);
+          if (!list.isConnected) field.append(list);
           input.setAttribute("aria-expanded", "true");
         };
 

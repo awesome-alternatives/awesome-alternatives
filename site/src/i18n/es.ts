@@ -22,6 +22,7 @@ export const es: Messages = {
     feedTitle: "awesome-alternatives: herramientas nuevas",
     socialAlt: "awesome-alternatives: di qué usas y qué necesitas.",
     nav: {
+      label: "Principal",
       browse: "Explorar",
       about: "Acerca de",
       contribute: "Añadir una herramienta",

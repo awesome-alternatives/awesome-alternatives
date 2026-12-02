@@ -119,7 +119,7 @@ export const islands: Islands = {
     timeout: "A pesquisa demorou demais para responder. Todas as páginas de ferramentas continuam funcionando sem ela.",
     rateLimited: "Muitas pesquisas a partir da sua conexão. Espere um minuto e tente de novo.",
     rateLimitedWait: "Muitas pesquisas a partir da sua conexão. Tente de novo em {wait}.",
-    refused: "A pesquisa foi recusada ({status}).",
+    refused: "Não foi possível fazer a pesquisa (erro {status}). Tente de novo em instantes.",
     seconds: { one: "{n} segundo", other: "{n} segundos" },
   },
   facets: {
@@ -160,6 +160,7 @@ export const islands: Islands = {
       errorBefore: "Não foi possível carregar o README agora. ",
       errorLink: "Leia no GitHub",
       errorAfter: ".",
+      retry: "Tentar de novo",
       empty: "Este repositório não tem README.",
     },
     releases: {

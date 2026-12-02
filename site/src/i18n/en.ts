@@ -21,6 +21,7 @@ export const en = {
     feedTitle: "awesome-alternatives: new tools",
     socialAlt: "awesome-alternatives: say what you use and what you need.",
     nav: {
+      label: "Main",
       browse: "Browse",
       about: "About",
       contribute: "Add a tool",
