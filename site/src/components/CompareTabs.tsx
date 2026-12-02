@@ -38,7 +38,7 @@ export default function CompareTabs({ strings, sides, measured, overview, perfor
     <div className="compare-columns">
       {sides.map((side) => (
         <div key={side.slug} className="compare-column">
-          <h3>{side.name}</h3>
+          <h2>{side.name}</h2>
           {render(side)}
         </div>
       ))}
@@ -60,6 +60,7 @@ export default function CompareTabs({ strings, sides, measured, overview, perfor
             columns((side) => (
               <SecurityPanel
                 strings={copy}
+                heading="h3"
                 active={active}
                 slug={side.slug}
                 repository={side.repository}

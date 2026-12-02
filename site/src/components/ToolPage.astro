@@ -149,7 +149,7 @@ const canonical = canonicalForTool(tool.slug, replacedBy.length);
       />
 
       <aside class="about">
-        <p class="section-label">{m.tool.aboutLabel}</p>
+        <h2 class="visually-hidden">{m.tool.aboutLabel}</h2>
         {repo.description && <p class="about-description">{repo.description}</p>}
         {repo.archived && <p class="archived-note">{m.tool.archivedNote}</p>}
         {tool.affiliation && <p class="affiliation">{tool.affiliation}</p>}
@@ -213,7 +213,7 @@ const canonical = canonicalForTool(tool.slug, replacedBy.length);
         {
           capabilityList.length > 0 && (
             <div class="capabilities">
-              <p class="section-label">{m.tool.capabilities}</p>
+              <h3 class="section-label">{m.tool.capabilities}</h3>
               <ul>
                 {capabilityList.map((capability) => (
                   <li>

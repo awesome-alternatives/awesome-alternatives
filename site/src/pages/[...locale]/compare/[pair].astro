@@ -216,7 +216,7 @@ const ranBy = (slug: string, date: string) =>
         </table>
 
         <section class="compare-relation">
-          <p class="section-label">{m.compare.relationLabel}</p>
+          <h2 class="section-label">{m.compare.relationLabel}</h2>
           <ul class="relations">
             {
               pair.edges.map((edge) => (
@@ -282,7 +282,7 @@ const ranBy = (slug: string, date: string) =>
         {
           guides.length > 0 && (
             <section class="compare-guides">
-              <p class="section-label">{m.compare.guidesLabel}</p>
+              <h2 class="section-label">{m.compare.guidesLabel}</h2>
               <ul class="links">
                 {guides.map((guide) => (
                   <li>
@@ -299,7 +299,7 @@ const ranBy = (slug: string, date: string) =>
           {
             [a, b].map((tool) => (
               <div class="compare-column">
-                <h3>{tool.name}</h3>
+                <h2>{tool.name}</h2>
                 <ul class="links">
                   <li>
                     <a href={pathFor(locale, `/tools/${tool.slug}/`)}>{format(m.compare.toolLink, { name: tool.name })} <Icon name="arrow-right" /></a>
