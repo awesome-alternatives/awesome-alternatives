@@ -773,6 +773,7 @@ button.link {
 
 .tools {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 
@@ -850,6 +851,7 @@ button.link {
   margin: 8px 0 0;
   color: var(--soft);
   font-size: 0.95rem;
+  overflow-wrap: anywhere;
 }
 
 .tool-note {
