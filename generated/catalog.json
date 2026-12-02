@@ -283222,27 +283222,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-01T18:28:07Z",
+        "pushedAt": "2026-12-02T21:23:40Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 1,
         "exact": true,
-        "since": "2026-11-02T05:17:45.376Z"
+        "since": "2026-11-02T21:35:00.805Z"
       },
       "starHistory": {
         "from": "2026-11-01",
         "stars": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2]
       },
       "release": {
-        "tag": "v0.62.8",
-        "publishedAt": "2026-12-01T18:27:56Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.8",
+        "tag": "v0.62.9",
+        "publishedAt": "2026-12-02T21:23:43Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.9",
         "source": "release",
         "signed": false,
-        "tagOid": "b3ced7a8e33ad1a23a17f5acdfd13e7026dc282a"
+        "tagOid": "ebc02e8e0ba09efef4d5ef1da2ed7890a0748b01"
       },
       "releases": [
+        {
+          "tag": "v0.62.9",
+          "name": "fix(site): bring light-theme accent text to AA and fix nav semantics (#603)",
+          "publishedAt": "2026-12-02T21:23:43Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.9",
+          "prerelease": false
+        },
         {
           "tag": "v0.62.8",
           "name": "fix(deps): update rust crate gpui-kit to 0.12.0 (#592)",
@@ -283270,27 +283277,13 @@
           "publishedAt": "2026-11-28T15:30:32Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.5",
           "prerelease": false
-        },
-        {
-          "tag": "v0.62.4",
-          "name": "fix(web): resolve new Sonar violations with native table, fieldset and output elements (#577)",
-          "publishedAt": "2026-11-28T15:21:30Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.4",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": true
       },
-      "platforms": [
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],

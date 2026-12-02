@@ -9855,7 +9855,6 @@
   {"type":"released","slug":"sveltia-cms","at":"2026-11-27T08:12:41.807Z","commit":"c950219a3c6f438bcc21fd6ae567fe070d6c04ad","from":"v5.0.0","to":"v5.0.2"},
   {"type":"released","slug":"teable","at":"2026-11-27T08:12:41.807Z","commit":"c950219a3c6f438bcc21fd6ae567fe070d6c04ad","from":"release.2026-11-24T05-06-24Z.4043","to":"release.2026-11-26T23-38-15Z.4093"},
   {"type":"released","slug":"tolgee","at":"2026-11-27T08:12:41.807Z","commit":"c950219a3c6f438bcc21fd6ae567fe070d6c04ad","from":"v3.246.5","to":"v3.247.0"},
-  {"type":"released","slug":"stashden","at":"2026-11-27T12:08:51.942Z","commit":"98082573e03834393f0ebf7b81e0f1661474015f","from":"v0.61.1","to":"v0.61.2"},
   {"type":"released","slug":"stashden","at":"2026-11-27T13:40:53.881Z","commit":"4f197c83d5b871a41d704b965947b2aeb03e0019","from":"v0.61.2","to":"v0.62.0"},
   {"type":"released","slug":"stashden","at":"2026-11-27T14:21:40.759Z","commit":"f703ec153341289b2d504a456bbd21422cfa360f","from":"v0.62.0","to":"v0.62.1"},
   {"type":"released","slug":"stashden","at":"2026-11-27T18:46:26.106Z","commit":"983675b66edbb221998ea0aa21c9f168d228d616","from":"v0.62.1","to":"v0.62.2"},
@@ -10512,5 +10511,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-02T09:22:49.483Z","commit":null,"from":"v1.26.94","to":"site@2026.12.7"},
   {"type":"released","slug":"lfsx","at":"2026-12-02T10:36:30.078Z","commit":null,"from":"site@2026.12.7","to":"v1.26.95"},
   {"type":"released","slug":"lfsx","at":"2026-12-02T12:19:43.316Z","commit":null,"from":"v1.26.95","to":"v1.26.96"},
-  {"type":"released","slug":"lfsx","at":"2026-12-02T14:18:27.562Z","commit":null,"from":"v1.26.96","to":"v1.26.97"}
+  {"type":"released","slug":"lfsx","at":"2026-12-02T14:18:27.562Z","commit":null,"from":"v1.26.96","to":"v1.26.97"},
+  {"type":"released","slug":"stashden","at":"2026-12-02T21:35:27.674Z","commit":null,"from":"v0.62.8","to":"v0.62.9"}
 ]
