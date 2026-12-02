@@ -4,7 +4,7 @@ Template, package and version Kubernetes manifests so one application can be ins
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Helm](https://github.com/helm/helm) | Go | Apache-2.0 | [v4.3.2](https://github.com/helm/helm/releases/tag/v4.3.2) signed | 30538 | none |
+| [Helm](https://github.com/helm/helm) | Go | Apache-2.0 | [v4.3.2](https://github.com/helm/helm/releases/tag/v4.3.2) signed | 30547 | none |
 | [Kustomize](https://github.com/kubernetes-sigs/kustomize) | Go | Apache-2.0 | [kustomize/v5.8.3](https://github.com/kubernetes-sigs/kustomize/releases/tag/kustomize/v5.8.3) | 12223 | Helm (partial) |
 | [Helmfile](https://github.com/helmfile/helmfile) | Go | MIT | [v1.8.6](https://github.com/helmfile/helmfile/releases/tag/v1.8.6) signed | 5238 | none |
 | [cdk8s](https://github.com/cdk8s-team/cdk8s) | JavaScript | Apache-2.0 | [redirect](https://github.com/cdk8s-team/cdk8s/releases/tag/redirect) signed | 4859 | Helm (partial) |

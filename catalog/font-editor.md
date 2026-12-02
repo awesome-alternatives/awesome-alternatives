@@ -4,8 +4,8 @@ Draw glyphs, set spacing and kerning, and export fonts.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [FontForge](https://github.com/fontforge/fontforge) | C | Other | [20251009](https://github.com/fontforge/fontforge/releases/tag/20251009) signed | 8112 | FontLab (partial), Glyphs (partial) |
-| [Fontra](https://github.com/fontra/fontra) | JavaScript | GPL-3.0 | [2026.10.2](https://github.com/fontra/fontra/releases/tag/2026.10.2) | 867 | Glyphs (partial), FontLab (partial) |
+| [FontForge](https://github.com/fontforge/fontforge) | C | Other | [20251009](https://github.com/fontforge/fontforge/releases/tag/20251009) signed | 8114 | FontLab (partial), Glyphs (partial) |
+| [Fontra](https://github.com/fontra/fontra) | JavaScript | GPL-3.0 | [2026.10.2](https://github.com/fontra/fontra/releases/tag/2026.10.2) | 868 | Glyphs (partial), FontLab (partial) |
 | [Glyphr Studio](https://github.com/glyphr-studio/Glyphr-Studio-2) | JavaScript | none | [v2.10.9](https://github.com/glyphr-studio/Glyphr-Studio-2/releases/tag/v2.10.9) | 336 | Glyphs (partial), FontLab (partial) |
 
 [All categories](../README.md#catalog)
