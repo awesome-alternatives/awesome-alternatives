@@ -38,7 +38,7 @@ export const en = {
       contact: "Contact",
       legalNotice: "Legal notice",
       privacy: "Privacy",
-      github: "GitHub ↗",
+      github: "GitHub",
     },
   },
 
@@ -62,8 +62,8 @@ export const en = {
     migrations: "Migration guides",
     owners: "Owners",
     sponsorNote: "The catalog is free and carries no ads.",
-    sponsorOpenCollective: "Open Collective ↗",
-    sponsorGitHub: "GitHub Sponsors ↗",
+    sponsorOpenCollective: "Open Collective",
+    sponsorGitHub: "GitHub Sponsors",
     examples: [
       "semantic-release, but written in Rust",
       "a drop-in for webpack, faster",
@@ -83,7 +83,7 @@ export const en = {
   },
 
   listing: {
-    back: "← back",
+    back: "back",
     browse: "browse",
     toolCount: { one: "1 tool", other: "{n} tools" },
   },
@@ -175,8 +175,8 @@ export const en = {
       organization: "Repositories owned by {name}, an organisation on GitHub.",
       user: "Repositories owned by {name}, a person on GitHub.",
     },
-    profile: "GitHub profile ↗",
-    website: "Website ↗",
+    profile: "GitHub profile",
+    website: "Website",
   },
 
   breadcrumb: {
@@ -192,13 +192,13 @@ export const en = {
     fit: "Fit",
     englishOnly: "This page is written in English.",
     guide: "Official guide",
-    guideLink: "{name}'s migration guide ↗",
+    guideLink: "{name}'s migration guide",
     sources: "Sources",
     reviewed: "Reviewed on {date}.",
     due: "Due for review: {reasons}.",
     dueAge: "last reviewed more than a year ago",
     dueMajor: "{name} has shipped a new major version since",
-    alternativesLink: "Other alternatives to {name} →",
+    alternativesLink: "Other alternatives to {name}",
   },
 
   target: {
@@ -220,9 +220,9 @@ export const en = {
     context: "alternatives",
     contextTo: "to",
     archived: "archived",
-    aboutLink: "About {name} →",
+    aboutLink: "About {name}",
     closed: "A closed product from {vendor}.",
-    productSite: "{name} website ↗",
+    productSite: "{name} website",
   },
 
   tool: {
@@ -257,10 +257,10 @@ export const en = {
     related: "Other tools in {category}",
     selfHostYes: "Yes",
     deploy: "Deploy with",
-    website: "Website ↗",
+    website: "Website",
     edit: "Edit this entry",
     capabilities: "Capabilities",
-    capabilityDocs: "docs ↗",
+    capabilityDocs: "docs",
     checked: "Read from GitHub on {date}.",
     edited: "Entry last edited on {date}.",
     editedSinceVerification: "edited since verification",
@@ -291,18 +291,18 @@ export const en = {
     relationLabel: "How they relate",
     replacesLine: "{from} replaces {to}.",
     sharedLine: "Both replace {target}.",
-    targetLink: "Alternatives to {name} →",
-    entry: "Compare {a} and {b} →",
-    sourceLink: "Source on GitHub ↗",
-    homepageLink: "Website ↗",
-    toolLink: "Everything about {name} →",
+    targetLink: "Alternatives to {name}",
+    entry: "Compare {a} and {b}",
+    sourceLink: "Source on GitHub",
+    homepageLink: "Website",
+    toolLink: "Everything about {name}",
     guidesLabel: "Migration guides",
     contributorsUnknown: "not counted",
     benchmarksLede:
       "Published benchmarks, each linked to its source. The numbers depend on the hardware and the workload they were measured on.",
     ranByProject: "Run by the {name} project, {date}",
     ranByThirdParty: "Third-party benchmark, {date}",
-    benchmarkSource: "Read the benchmark ↗",
+    benchmarkSource: "Read the benchmark",
   },
 
   contribute: {
@@ -311,8 +311,8 @@ export const en = {
       "How to list a developer tool in the catalog: the YAML entry, what CI checks, how maintainers verify their tool.",
     heading: "Add a tool",
     lede: "Every entry is a short YAML file in the repository. Write it yourself in a pull request, or describe the tool in an issue and a maintainer writes it for you.",
-    openPullRequest: "Open a pull request ↗",
-    suggest: "Suggest a tool instead ↗",
+    openPullRequest: "Open a pull request",
+    suggest: "Suggest a tool instead",
     guideInEnglish: "The guide below is in English, like the repository it describes.",
   },
 

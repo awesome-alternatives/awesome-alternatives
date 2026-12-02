@@ -2,8 +2,8 @@ import type { Islands } from "./messages.ts";
 
 export const islands: Islands = {
   card: {
-    migrationNotes: "Migrationshinweise →",
-    migration: "Offizielle Migrationsanleitung ↗",
+    migrationNotes: "Migrationshinweise",
+    migration: "Offizielle Migrationsanleitung",
     compare: "Mit {name} vergleichen",
     archived: "archiviert",
     factReplaces: "Ersetzt",
@@ -93,9 +93,8 @@ export const islands: Islands = {
     nearHeading: "Fast: etwas fehlt",
     missing: "Fehlt: {list}",
     unchecked: "{label}, noch nicht geprüft",
-    openTarget: "Die Seite zu {name} mit diesen Filtern öffnen →",
+    openTarget: "Die Seite zu {name} mit diesen Filtern öffnen",
     removeChip: "{label} entfernen",
-    removeGlyph: "×",
     closest: "Nächste Treffer zu deiner Beschreibung",
     fallbackTargeted: {
       before: "Die ",
@@ -170,7 +169,7 @@ export const islands: Islands = {
     },
     security: {
       noRelease: "Weder Release noch Tag, an dem sich eine Signatur prüfen ließe.",
-      signedMark: "✓ signiert",
+      signedMark: "signiert",
       signedText: "Das neueste Release, {tag}, trägt eine Signatur, die GitHub geprüft hat.",
       unsignedMark: "unsigniert",
       unsignedText: "Das neueste Release, {tag}, trägt keine Signatur, die GitHub prüfen könnte.",

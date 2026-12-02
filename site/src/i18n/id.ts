@@ -39,7 +39,7 @@ export const id: Messages = {
       contact: "Kontak",
       legalNotice: "Informasi hukum",
       privacy: "Privasi",
-      github: "GitHub ↗",
+      github: "GitHub",
     },
   },
 
@@ -63,8 +63,8 @@ export const id: Messages = {
     migrations: "Panduan migrasi",
     owners: "Pemilik",
     sponsorNote: "Katalog ini gratis dan tanpa iklan.",
-    sponsorOpenCollective: "Open Collective ↗",
-    sponsorGitHub: "GitHub Sponsors ↗",
+    sponsorOpenCollective: "Open Collective",
+    sponsorGitHub: "GitHub Sponsors",
     examples: [
       "semantic-release, tapi ditulis dengan Rust",
       "pengganti drop-in untuk webpack, lebih cepat",
@@ -84,7 +84,7 @@ export const id: Messages = {
   },
 
   listing: {
-    back: "← kembali",
+    back: "kembali",
     browse: "jelajahi",
     toolCount: { one: "1 alat", other: "{n} alat" },
   },
@@ -176,8 +176,8 @@ export const id: Messages = {
       organization: "Repositori milik {name}, sebuah organisasi di GitHub.",
       user: "Repositori milik {name}, seorang pengguna di GitHub.",
     },
-    profile: "Profil GitHub ↗",
-    website: "Situs web ↗",
+    profile: "Profil GitHub",
+    website: "Situs web",
   },
 
   breadcrumb: {
@@ -193,13 +193,13 @@ export const id: Messages = {
     fit: "Kecocokan",
     englishOnly: "Halaman ini ditulis dalam bahasa Inggris.",
     guide: "Panduan resmi",
-    guideLink: "Panduan migrasi {name} ↗",
+    guideLink: "Panduan migrasi {name}",
     sources: "Sumber",
     reviewed: "Ditinjau pada {date}.",
     due: "Perlu ditinjau ulang: {reasons}.",
     dueAge: "terakhir ditinjau lebih dari setahun lalu",
     dueMajor: "{name} sudah merilis versi mayor baru sejak saat itu",
-    alternativesLink: "Alternatif lain untuk {name} →",
+    alternativesLink: "Alternatif lain untuk {name}",
   },
 
   target: {
@@ -221,9 +221,9 @@ export const id: Messages = {
     context: "alternatif",
     contextTo: "untuk",
     archived: "diarsipkan",
-    aboutLink: "Tentang {name} →",
+    aboutLink: "Tentang {name}",
     closed: "Produk tertutup dari {vendor}.",
-    productSite: "Situs web {name} ↗",
+    productSite: "Situs web {name}",
   },
 
   tool: {
@@ -258,10 +258,10 @@ export const id: Messages = {
     related: "Alat lain di {category}",
     selfHostYes: "Ya",
     deploy: "Deploy dengan",
-    website: "Situs web ↗",
+    website: "Situs web",
     edit: "Edit entri ini",
     capabilities: "Kemampuan",
-    capabilityDocs: "dokumentasi ↗",
+    capabilityDocs: "dokumentasi",
     checked: "Dibaca dari GitHub pada {date}.",
     edited: "Entri terakhir diedit pada {date}.",
     editedSinceVerification: "diedit sejak verifikasi",
@@ -292,18 +292,18 @@ export const id: Messages = {
     relationLabel: "Hubungan keduanya",
     replacesLine: "{from} menggantikan {to}.",
     sharedLine: "Keduanya menggantikan {target}.",
-    targetLink: "Alternatif {name} →",
-    entry: "Bandingkan {a} dan {b} →",
-    sourceLink: "Kode sumber di GitHub ↗",
-    homepageLink: "Situs web ↗",
-    toolLink: "Semua tentang {name} →",
+    targetLink: "Alternatif {name}",
+    entry: "Bandingkan {a} dan {b}",
+    sourceLink: "Kode sumber di GitHub",
+    homepageLink: "Situs web",
+    toolLink: "Semua tentang {name}",
     guidesLabel: "Panduan migrasi",
     contributorsUnknown: "tidak dihitung",
     benchmarksLede:
       "Benchmark yang sudah dipublikasikan, masing-masing ditautkan ke sumbernya. Angkanya bergantung pada perangkat keras dan beban kerja saat diukur.",
     ranByProject: "Dijalankan oleh proyek {name}, {date}",
     ranByThirdParty: "Benchmark pihak ketiga, {date}",
-    benchmarkSource: "Baca benchmark-nya ↗",
+    benchmarkSource: "Baca benchmark-nya",
   },
 
   contribute: {
@@ -312,8 +312,8 @@ export const id: Messages = {
       "Cara mencantumkan tool developer di katalog: entri YAML, apa yang diperiksa CI, dan cara maintainer memverifikasi alatnya.",
     heading: "Tambah alat",
     lede: "Setiap entri adalah file YAML singkat di repositori. Tulis sendiri lewat pull request, atau jelaskan alatnya di sebuah issue dan maintainer akan menuliskannya untuk Anda.",
-    openPullRequest: "Buka pull request ↗",
-    suggest: "Atau usulkan alat ↗",
+    openPullRequest: "Buka pull request",
+    suggest: "Atau usulkan alat",
     guideInEnglish: "Panduan di bawah ini dalam bahasa Inggris, sama seperti repositori yang dijelaskannya.",
   },
 

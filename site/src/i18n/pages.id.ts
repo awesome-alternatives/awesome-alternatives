@@ -47,7 +47,7 @@ export const pages: Pages = {
     marks: {
       heading: "Tanda",
       signed: {
-        term: "✓ bertanda tangan",
+        term: "bertanda tangan",
         body: "Di samping versi terbaru. Tag tersebut memiliki tanda tangan yang diverifikasi GitHub, atau, untuk lightweight tag, commit yang ditunjuknya memiliki tanda tangan itu. Hanya rilis terbaru yang diperiksa.",
       },
       verified: {

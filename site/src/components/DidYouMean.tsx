@@ -1,3 +1,4 @@
+import { Icon } from "./Icon.tsx";
 import { useEffect, useState } from "preact/hooks";
 
 import { format, type Locale, pathFor } from "../i18n/index.ts";
@@ -39,7 +40,9 @@ export default function DidYouMean({ locale, heading, alternativesTo }: Props) {
                     <span className="target-name">{item.name}</span>
                     <span className="target-category">{item.detail}</span>
                   </span>
-                  <span className="target-count">→</span>
+                  <span className="target-count">
+                    <Icon name="arrow-right" />
+                  </span>
                 </a>
               </li>
             ))}

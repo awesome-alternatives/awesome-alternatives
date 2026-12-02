@@ -39,7 +39,7 @@ export const pt: Messages = {
       contact: "Contato",
       legalNotice: "Aviso legal",
       privacy: "Privacidade",
-      github: "GitHub ↗",
+      github: "GitHub",
     },
   },
 
@@ -63,8 +63,8 @@ export const pt: Messages = {
     migrations: "Guias de migração",
     owners: "Proprietários",
     sponsorNote: "O catálogo é gratuito e não tem anúncios.",
-    sponsorOpenCollective: "Open Collective ↗",
-    sponsorGitHub: "GitHub Sponsors ↗",
+    sponsorOpenCollective: "Open Collective",
+    sponsorGitHub: "GitHub Sponsors",
     examples: [
       "semantic-release, mas escrito em Rust",
       "um drop-in para o webpack, mais rápido",
@@ -84,7 +84,7 @@ export const pt: Messages = {
   },
 
   listing: {
-    back: "← voltar",
+    back: "voltar",
     browse: "explorar",
     toolCount: { one: "{n} ferramenta", other: "{n} ferramentas" },
   },
@@ -176,8 +176,8 @@ export const pt: Messages = {
       organization: "Repositórios que pertencem a {name}, uma organização no GitHub.",
       user: "Repositórios que pertencem a {name}, uma pessoa no GitHub.",
     },
-    profile: "Perfil no GitHub ↗",
-    website: "Site ↗",
+    profile: "Perfil no GitHub",
+    website: "Site",
   },
 
   breadcrumb: {
@@ -193,13 +193,13 @@ export const pt: Messages = {
     fit: "Tipo de substituição",
     englishOnly: "Esta página está escrita em inglês.",
     guide: "Guia oficial",
-    guideLink: "Guia de migração de {name} ↗",
+    guideLink: "Guia de migração de {name}",
     sources: "Fontes",
     reviewed: "Revisado em {date}.",
     due: "Precisa de revisão: {reasons}.",
     dueAge: "última revisão há mais de um ano",
     dueMajor: "{name} lançou uma nova versão major desde então",
-    alternativesLink: "Outras alternativas a {name} →",
+    alternativesLink: "Outras alternativas a {name}",
   },
 
   target: {
@@ -221,9 +221,9 @@ export const pt: Messages = {
     context: "alternativas",
     contextTo: "a",
     archived: "arquivado",
-    aboutLink: "Sobre {name} →",
+    aboutLink: "Sobre {name}",
     closed: "Um produto fechado de {vendor}.",
-    productSite: "Site de {name} ↗",
+    productSite: "Site de {name}",
   },
 
   tool: {
@@ -258,10 +258,10 @@ export const pt: Messages = {
     related: "Outras ferramentas em {category}",
     selfHostYes: "Sim",
     deploy: "Deploy com",
-    website: "Site ↗",
+    website: "Site",
     edit: "Editar esta entrada",
     capabilities: "Recursos",
-    capabilityDocs: "docs ↗",
+    capabilityDocs: "docs",
     checked: "Lido do GitHub em {date}.",
     edited: "Entrada editada pela última vez em {date}.",
     editedSinceVerification: "editada desde a verificação",
@@ -292,18 +292,18 @@ export const pt: Messages = {
     relationLabel: "Como se relacionam",
     replacesLine: "{from} substitui {to}.",
     sharedLine: "Os dois substituem {target}.",
-    targetLink: "Alternativas a {name} →",
-    entry: "Comparar {a} e {b} →",
-    sourceLink: "Código-fonte no GitHub ↗",
-    homepageLink: "Site ↗",
-    toolLink: "Tudo sobre {name} →",
+    targetLink: "Alternativas a {name}",
+    entry: "Comparar {a} e {b}",
+    sourceLink: "Código-fonte no GitHub",
+    homepageLink: "Site",
+    toolLink: "Tudo sobre {name}",
     guidesLabel: "Guias de migração",
     contributorsUnknown: "não contado",
     benchmarksLede:
       "Benchmarks publicados, cada um com link para a fonte. Os números dependem do hardware e da carga de trabalho em que foram medidos.",
     ranByProject: "Feito pelo projeto {name}, {date}",
     ranByThirdParty: "Benchmark de terceiros, {date}",
-    benchmarkSource: "Ler o benchmark ↗",
+    benchmarkSource: "Ler o benchmark",
   },
 
   contribute: {
@@ -312,8 +312,8 @@ export const pt: Messages = {
       "Como listar uma ferramenta de desenvolvimento no catálogo: a entrada em YAML, o que a CI verifica, como os mantenedores verificam a ferramenta.",
     heading: "Adicionar uma ferramenta",
     lede: "Cada entrada é um arquivo YAML curto no repositório. Escreva você mesmo em um pull request, ou descreva a ferramenta em uma issue e um mantenedor escreve para você.",
-    openPullRequest: "Abrir um pull request ↗",
-    suggest: "Sugerir uma ferramenta ↗",
+    openPullRequest: "Abrir um pull request",
+    suggest: "Sugerir uma ferramenta",
     guideInEnglish: "O guia abaixo está em inglês, assim como o repositório que ele descreve.",
   },
 

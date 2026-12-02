@@ -1,4 +1,5 @@
 ---
+import { Icon } from "../components/Icon.tsx";
 import "@fontsource/courier-prime/latin-700.css";
 import monoFont from "@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2?url";
 import "../styles/fonts.css";
@@ -142,7 +143,7 @@ const link = (path: string) => pathFor(locale, path);
               />
             </div>
             <button type="submit" aria-label={m.chrome.searchSubmit}>
-              →
+              <Icon name="arrow-right" />
             </button>
           </form>
         )
@@ -204,7 +205,7 @@ const link = (path: string) => pathFor(locale, path);
         <a href={link("/contact/")}>{m.chrome.footer.contact}</a>
         <a href={link("/legal-notice/")}>{m.chrome.footer.legalNotice}</a>
         <a href={link("/privacy/")}>{m.chrome.footer.privacy}</a>
-        <a href={REPO}>{m.chrome.footer.github}</a>
+        <a href={REPO}>{m.chrome.footer.github} <Icon name="external" /></a>
       </nav>
     </footer>
     <script>

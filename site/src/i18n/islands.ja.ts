@@ -2,8 +2,8 @@ import type { Islands } from "./messages.ts";
 
 export const islands: Islands = {
   card: {
-    migrationNotes: "移行メモ →",
-    migration: "公式移行ガイド ↗",
+    migrationNotes: "移行メモ",
+    migration: "公式移行ガイド",
     compare: "{name} と比較",
     archived: "アーカイブ済み",
     factReplaces: "置き換え対象",
@@ -93,9 +93,8 @@ export const islands: Islands = {
     nearHeading: "惜しいが条件が足りないもの",
     missing: "不足：{list}",
     unchecked: "{label}（未確認）",
-    openTarget: "このフィルターで{name}のページを開く →",
+    openTarget: "このフィルターで{name}のページを開く",
     removeChip: "{label}を解除",
-    removeGlyph: "×",
     closest: "入力内容に最も近いツール",
     fallbackTargeted: {
       before: "",
@@ -170,7 +169,7 @@ export const islands: Islands = {
     },
     security: {
       noRelease: "署名を確認できるリリースやタグがありません。",
-      signedMark: "✓ 署名済み",
+      signedMark: "署名済み",
       signedText: "最新リリース {tag} には、GitHub が検証した署名があります。",
       unsignedMark: "署名なし",
       unsignedText: "最新リリース {tag} には、GitHub が検証できる署名がありません。",

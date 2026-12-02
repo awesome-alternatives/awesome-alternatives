@@ -1,3 +1,4 @@
+import { Icon } from "../Icon.tsx";
 import { format } from "../../i18n/index.ts";
 import type { Islands } from "../../i18n/islands.en.ts";
 import { security } from "../../lib/api.ts";
@@ -30,7 +31,9 @@ export function SecurityPanel({
         {!latest && copy.noRelease}
         {latest?.signed && (
           <>
-            <span className="mark mark-good">{copy.signedMark}</span>{" "}
+            <span className="mark mark-good">
+              <Icon name="check" /> {copy.signedMark}
+            </span>{" "}
             {format(copy.signedText, { tag: latest.tag })}
           </>
         )}

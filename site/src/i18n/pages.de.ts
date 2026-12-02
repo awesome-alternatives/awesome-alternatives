@@ -48,7 +48,7 @@ export const pages: Pages = {
     marks: {
       heading: "Kennzeichen",
       signed: {
-        term: "✓ signiert",
+        term: "signiert",
         body: "Steht neben der neuesten Version. Der Tag trägt eine Signatur, die GitHub geprüft hat, oder bei einem Lightweight-Tag der Commit, auf den er zeigt. Geprüft wird nur das neueste Release.",
       },
       verified: {

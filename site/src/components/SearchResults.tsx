@@ -1,3 +1,4 @@
+import { Icon } from "./Icon.tsx";
 import { format, type Locale, pathFor, plural } from "../i18n/index.ts";
 import type { Islands } from "../i18n/islands.en.ts";
 import { type ChipKey, chips, gapLabels, requirementLabels } from "../lib/chips.ts";
@@ -58,7 +59,7 @@ export function SearchResults({
               aria-label={format(copy.removeChip, { label: chip.label })}
               onClick={() => onDrop(result, chip.key, chip.value)}
             >
-              {copy.removeGlyph}
+              <Icon name="close" />
             </button>
           </span>
         ))}
@@ -72,7 +73,7 @@ export function SearchResults({
       {landing && result.filters.replaces && (
         <p className="landing">
           <a href={pathFor(locale, landing)}>
-            {format(copy.openTarget, { name: names[result.filters.replaces] ?? result.filters.replaces })}
+            {format(copy.openTarget, { name: names[result.filters.replaces] ?? result.filters.replaces })} <Icon name="arrow-right" />
           </a>
         </p>
       )}

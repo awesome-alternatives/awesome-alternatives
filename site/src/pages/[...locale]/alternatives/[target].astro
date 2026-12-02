@@ -1,4 +1,5 @@
 ---
+import { Icon } from "../../../components/Icon.tsx";
 import type { GetStaticPaths } from "astro";
 
 import AlternativesList from "../../../components/AlternativesList.tsx";
@@ -149,7 +150,7 @@ const structuredData = [
             </div>
           </dl>
           <p class="about-more">
-            <a href={pathFor(locale, `/tools/${target.slug}/`)}>{format(m.target.aboutLink, { name: target.name })}</a>
+            <a href={pathFor(locale, `/tools/${target.slug}/`)}>{format(m.target.aboutLink, { name: target.name })} <Icon name="arrow-right" /></a>
           </p>
         </>
       )
@@ -164,7 +165,7 @@ const structuredData = [
             </div>
           </dl>
           <p class="about-more">
-            <a href={target.product.homepage}>{format(m.target.productSite, { name: target.name })}</a>
+            <a href={target.product.homepage}>{format(m.target.productSite, { name: target.name })} <Icon name="external" /></a>
           </p>
         </>
       )

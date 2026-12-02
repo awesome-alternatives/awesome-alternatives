@@ -1,4 +1,5 @@
 ---
+import { Icon } from "./Icon.tsx";
 import type { GroupDisplay } from "../../../scripts/lib/types.ts";
 import type { Locale } from "../i18n/index.ts";
 import { messages, pathFor, plural } from "../i18n/index.ts";
@@ -70,7 +71,7 @@ const items: GridItem[] = rows.map((row) => ({
             <span class="target-name">{row.name}</span>
             <span class="target-category">{row.description}</span>
             <span class="section-card-top">{row.top.map((tool) => tool.name).join(", ")}</span>
-            <span class="target-count">{plural(locale, m.listing.toolCount, row.count)} →</span>
+            <span class="target-count">{plural(locale, m.listing.toolCount, row.count)} <Icon name="arrow-right" /></span>
           </a>
         </li>
       ))}

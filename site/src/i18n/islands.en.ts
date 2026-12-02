@@ -21,8 +21,8 @@ const deploy: Record<DeployMethod, string> = {
 
 export const islands = {
   card: {
-    migrationNotes: "Migration notes →",
-    migration: "Official migration guide ↗",
+    migrationNotes: "Migration notes",
+    migration: "Official migration guide",
     compare: "Compare with {name}",
     archived: "archived",
     factReplaces: "Replaces",
@@ -99,9 +99,8 @@ export const islands = {
     nearHeading: "Close, but missing something",
     missing: "Missing {list}",
     unchecked: "{label}, not checked yet",
-    openTarget: "Open the {name} page with these filters →",
+    openTarget: "Open the {name} page with these filters",
     removeChip: "Remove {label}",
-    removeGlyph: "×",
     closest: "Closest matches to your description",
     fallbackTargeted: {
       before: "Open the ",
@@ -176,7 +175,7 @@ export const islands = {
     },
     security: {
       noRelease: "No release or tag to check a signature on.",
-      signedMark: "✓ signed",
+      signedMark: "signed",
       signedText: "The latest release, {tag}, carries a signature GitHub verified.",
       unsignedMark: "unsigned",
       unsignedText: "The latest release, {tag}, carries no signature GitHub could verify.",

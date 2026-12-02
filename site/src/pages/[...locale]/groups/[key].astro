@@ -1,4 +1,5 @@
 ---
+import { Icon } from "../../../components/Icon.tsx";
 import type { GetStaticPaths } from "astro";
 
 import SectionCategories from "../../../components/SectionCategories.astro";
@@ -41,7 +42,7 @@ const trail = breadcrumbList(crumbs.map((crumb) => ({ name: crumb.name, url: new
   description={format(m.group.description, { name, categories: page.categories.length, tools: page.tools })}
   structuredData={[trail]}
 >
-  <a class="back" href={pathFor(locale, "/groups/")}>{m.listing.back}</a>
+  <a class="back" href={pathFor(locale, "/groups/")}><Icon name="arrow-left" /> {m.listing.back}</a>
   <p class="context"><a href={pathFor(locale, "/groups/")}>{m.index.groups.heading}</a></p>
   <h1>{name}</h1>
   <p class="lede">{description}</p>

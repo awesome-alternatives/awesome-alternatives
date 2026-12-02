@@ -1,4 +1,5 @@
 ---
+import { Icon } from "./Icon.tsx";
 import type { Locale } from "../i18n/index.ts";
 import { messages, pathFor, plural } from "../i18n/index.ts";
 import Base from "../layouts/Base.astro";
@@ -33,7 +34,7 @@ const trail = crumbs && breadcrumbList(crumbs.map((crumb) => ({ name: crumb.name
 ---
 
 <Base title={title} description={description} structuredData={trail ? [listed, trail] : [listed]} feeds={feeds}>
-  <a class="back" href={parent}>{m.listing.back}</a>
+  <a class="back" href={parent}><Icon name="arrow-left" /> {m.listing.back}</a>
   <p class="context"><a href={parent}>{context}</a></p>
   <h1>{heading}</h1>
   <p class="lede">{lede}</p>

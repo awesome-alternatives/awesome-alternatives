@@ -1,4 +1,5 @@
 ---
+import { Icon } from "../../../components/Icon.tsx";
 import type { EnrichedTool, OwnerFacts } from "../../../../../scripts/lib/types.ts";
 import type { GetStaticPaths } from "astro";
 
@@ -43,7 +44,7 @@ const website = webHref(facts?.website);
 >
   {facts?.bio && <p class="owner-bio">{facts.bio}</p>}
   <p class="links">
-    <a href={profile}>{m.profile}</a>
-    {website && <a href={website}>{m.website}</a>}
+    <a href={profile}>{m.profile} <Icon name="external" /></a>
+    {website && <a href={website}>{m.website} <Icon name="external" /></a>}
   </p>
 </ToolListing>
