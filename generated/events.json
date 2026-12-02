@@ -10357,7 +10357,6 @@
   {"type":"released","slug":"tandoor-recipes","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"2.7.8","to":"2.7.9"},
   {"type":"released","slug":"uptime-kuma","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"2.5.12","to":"2.5.13"},
   {"type":"released","slug":"xen-orchestra","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"xo-lite-v0.27.0","to":"xo-lite-v0.28.0"},
-  {"type":"released","slug":"lfsx","at":"2026-12-01T16:09:19.750Z","commit":"ed65c16082cb2606bec6586b3d3c87a31a515ecb","from":"site@2026.12.2","to":"site@2026.12.3"},
   {"type":"released","slug":"lfsx","at":"2026-12-01T18:28:14.475Z","commit":"29059df1f5b4f63c57115a039373ae747008b7f9","from":"site@2026.12.3","to":"site@2026.12.4"},
   {"type":"released","slug":"stashden","at":"2026-12-01T18:29:33.838Z","commit":"86db589e205553f37c07ef996dbd582500375700","from":"v0.62.7","to":"v0.62.8"},
   {"type":"released","slug":"lfsx","at":"2026-12-01T20:14:22.454Z","commit":"0cbd7b36251d90f39dad1aa6f216cb8c55f86ad2","from":"site@2026.12.4","to":"site@2026.12.5"},
@@ -10512,5 +10511,6 @@
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-02T05:17:45.376Z","commit":null,"from":"v1.5.7","to":"kcl-0.2.199"},
   {"type":"released","slug":"lfsx","at":"2026-12-02T06:18:53.705Z","commit":null,"from":"v1.26.92","to":"v1.26.93"},
   {"type":"released","slug":"lfsx","at":"2026-12-02T08:21:19.294Z","commit":null,"from":"v1.26.93","to":"v1.26.94"},
-  {"type":"released","slug":"lfsx","at":"2026-12-02T09:22:49.483Z","commit":null,"from":"v1.26.94","to":"site@2026.12.7"}
+  {"type":"released","slug":"lfsx","at":"2026-12-02T09:22:49.483Z","commit":null,"from":"v1.26.94","to":"site@2026.12.7"},
+  {"type":"released","slug":"lfsx","at":"2026-12-02T10:36:30.078Z","commit":null,"from":"site@2026.12.7","to":"v1.26.95"}
 ]
