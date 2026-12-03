@@ -349,6 +349,7 @@ main {
   font-family: var(--mono);
   font-size: 0.75rem;
   font-weight: 500;
+  line-height: 1.6;
   text-transform: uppercase;
   letter-spacing: 0.12em;
 }
@@ -2434,11 +2435,13 @@ a.tag:hover {
   gap: 32px;
 }
 
-.compare-column h3 {
+.compare-column h2 {
   margin: 0 0 12px;
   color: var(--text);
   font-family: var(--mono);
   font-size: 0.9rem;
+  line-height: 1.6;
+  letter-spacing: 0;
 }
 
 .compare-column .links,

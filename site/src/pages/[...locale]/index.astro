@@ -48,7 +48,7 @@ const items = targetItems().map((item) => ({ ...item, href: pathFor(locale, item
   <hr class="divider" />
 
   <section id="browse">
-    <p class="section-label">{m.home.browseLabel}</p>
+    <h2 class="section-label">{m.home.browseLabel}</h2>
     <LinkGrid locale={locale} items={items} />
     <p class="links browse-more">
       <a href={pathFor(locale, "/tools/")}>{m.home.allTools}</a>

@@ -44,6 +44,7 @@ export default function ToolTabs(props: Props) {
           {tab === "security" && (
             <SecurityPanel
               strings={copy}
+              heading="h2"
               active={active}
               slug={props.slug}
               repository={props.repository}
