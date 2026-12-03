@@ -47,7 +47,7 @@ export const pages: Pages = {
     marks: {
       heading: "マーク",
       signed: {
-        term: "✓ 署名済み",
+        term: "署名済み",
         body: "最新バージョンの横に表示されます。タグに GitHub が検証した署名がある場合、または軽量タグの場合はタグが指すコミットに署名がある場合に付きます。確認するのは最新リリースだけです。",
       },
       verified: {

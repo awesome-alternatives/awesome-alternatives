@@ -47,7 +47,7 @@ export const pages: Pages = {
     marks: {
       heading: "Marcas",
       signed: {
-        term: "✓ firmada",
+        term: "firmada",
         body: "Junto a la última versión. El tag lleva una firma que GitHub ha verificado o, en el caso de un tag ligero, la lleva el commit al que apunta. Solo se comprueba la última versión.",
       },
       verified: {

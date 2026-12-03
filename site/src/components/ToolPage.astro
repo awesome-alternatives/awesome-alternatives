@@ -1,4 +1,5 @@
 ---
+import { Icon } from "./Icon.tsx";
 import type { EnrichedTool } from "../../../scripts/lib/types.ts";
 
 import { Mark } from "./Mark.tsx";
@@ -216,7 +217,7 @@ const canonical = canonicalForTool(tool.slug, replacedBy.length);
               <ul>
                 {capabilityList.map((capability) => (
                   <li>
-                    {capability.label} <a href={capability.docs}>{m.tool.capabilityDocs}</a>
+                    {capability.label} <a href={capability.docs}>{m.tool.capabilityDocs} <Icon name="external" /></a>
                     {capability.note && <span class="capability-note"> {capability.note}</span>}
                   </li>
                 ))}
@@ -242,7 +243,7 @@ const canonical = canonicalForTool(tool.slug, replacedBy.length);
               {comparisons.map((counterpart) => (
                 <li>
                   <a href={pathFor(locale, comparePath(tool.slug, counterpart.slug))}>
-                    {format(m.compare.entry, { a: tool.name, b: counterpart.name })}
+                    {format(m.compare.entry, { a: tool.name, b: counterpart.name })} <Icon name="arrow-right" />
                   </a>
                 </li>
               ))}
@@ -261,8 +262,8 @@ const canonical = canonicalForTool(tool.slug, replacedBy.length);
         }
 
         <p class="about-links">
-          <a class="repo-link" href={source}>github.com/{repo.fullName}{tool.path && `/${tool.path}`} ↗</a>
-          {homepage && <a href={homepage}>{m.tool.website}</a>}
+          <a class="repo-link" href={source}>github.com/{repo.fullName}{tool.path && `/${tool.path}`} <Icon name="external" /></a>
+          {homepage && <a href={homepage}>{m.tool.website} <Icon name="external" /></a>}
           <a href={edit}>{m.tool.edit}</a>
           <a href={feed}>{format(m.changes.followTool, { name: tool.name })}</a>
         </p>
@@ -281,7 +282,7 @@ const canonical = canonicalForTool(tool.slug, replacedBy.length);
                     <span class="target-name">{other.name}</span>
                     <span class="target-category">{other.repo.language ?? m.islands.card.unknownLanguage}</span>
                   </span>
-                  <span class="target-count">→</span>
+                  <span class="target-count"><Icon name="arrow-right" /></span>
                 </a>
               </li>
             ))}

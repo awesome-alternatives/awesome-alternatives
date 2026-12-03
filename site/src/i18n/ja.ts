@@ -39,7 +39,7 @@ export const ja: Messages = {
       contact: "お問い合わせ",
       legalNotice: "運営者情報",
       privacy: "プライバシー",
-      github: "GitHub ↗",
+      github: "GitHub",
     },
   },
 
@@ -63,8 +63,8 @@ export const ja: Messages = {
     migrations: "移行ガイド",
     owners: "公開者",
     sponsorNote: "カタログは無料で、広告もありません。",
-    sponsorOpenCollective: "Open Collective ↗",
-    sponsorGitHub: "GitHub Sponsors ↗",
+    sponsorOpenCollective: "Open Collective",
+    sponsorGitHub: "GitHub Sponsors",
     examples: [
       "semantic-release の Rust 版",
       "webpack のドロップイン置換で、もっと速いもの",
@@ -84,7 +84,7 @@ export const ja: Messages = {
   },
 
   listing: {
-    back: "← 戻る",
+    back: "戻る",
     browse: "一覧",
     toolCount: { one: "{n}件のツール", other: "{n}件のツール" },
   },
@@ -176,8 +176,8 @@ export const ja: Messages = {
       organization: "GitHub の Organization である{name}が所有するリポジトリです。",
       user: "GitHub の個人ユーザーである{name}が所有するリポジトリです。",
     },
-    profile: "GitHub プロフィール ↗",
-    website: "Web サイト ↗",
+    profile: "GitHub プロフィール",
+    website: "Web サイト",
   },
 
   breadcrumb: {
@@ -193,13 +193,13 @@ export const ja: Messages = {
     fit: "置き換えの度合い",
     englishOnly: "このページは英語で書かれています。",
     guide: "公式ガイド",
-    guideLink: "{name}の移行ガイド ↗",
+    guideLink: "{name}の移行ガイド",
     sources: "出典",
     reviewed: "{date}にレビュー済み。",
     due: "要レビュー：{reasons}。",
     dueAge: "最終レビューから1年以上経過",
     dueMajor: "その後{name}が新しいメジャーバージョンをリリース",
-    alternativesLink: "{name}のその他の代替 →",
+    alternativesLink: "{name}のその他の代替",
   },
 
   target: {
@@ -221,9 +221,9 @@ export const ja: Messages = {
     context: "代替ツール",
     contextTo: "",
     archived: "アーカイブ済み",
-    aboutLink: "{name}について →",
+    aboutLink: "{name}について",
     closed: "{vendor}のクローズドな製品です。",
-    productSite: "{name}の Web サイト ↗",
+    productSite: "{name}の Web サイト",
   },
 
   tool: {
@@ -258,10 +258,10 @@ export const ja: Messages = {
     related: "{category}のその他のツール",
     selfHostYes: "可",
     deploy: "デプロイ方法",
-    website: "Web サイト ↗",
+    website: "Web サイト",
     edit: "このエントリを編集",
     capabilities: "機能",
-    capabilityDocs: "ドキュメント ↗",
+    capabilityDocs: "ドキュメント",
     checked: "{date}に GitHub から取得。",
     edited: "エントリの最終編集日：{date}。",
     editedSinceVerification: "確認後に編集あり",
@@ -292,18 +292,18 @@ export const ja: Messages = {
     relationLabel: "両者の関係",
     replacesLine: "{from} は {to} を置き換えます。",
     sharedLine: "どちらも {target} を置き換えます。",
-    targetLink: "{name}の代替 →",
-    entry: "{a} と {b} を比較 →",
-    sourceLink: "GitHub のソース ↗",
-    homepageLink: "Web サイト ↗",
-    toolLink: "{name}の詳細 →",
+    targetLink: "{name}の代替",
+    entry: "{a} と {b} を比較",
+    sourceLink: "GitHub のソース",
+    homepageLink: "Web サイト",
+    toolLink: "{name}の詳細",
     guidesLabel: "移行ガイド",
     contributorsUnknown: "未集計",
     benchmarksLede:
       "公開されているベンチマークで、それぞれ出典にリンクしています。数値は測定に使われたハードウェアとワークロードに依存します。",
     ranByProject: "{name}プロジェクトによる測定、{date}",
     ranByThirdParty: "第三者によるベンチマーク、{date}",
-    benchmarkSource: "ベンチマークを読む ↗",
+    benchmarkSource: "ベンチマークを読む",
   },
 
   contribute: {
@@ -312,8 +312,8 @@ export const ja: Messages = {
       "開発ツールをカタログに掲載する方法：YAML エントリの書き方、CI のチェック内容、メンテナーによるツールの確認方法。",
     heading: "ツールを追加",
     lede: "各エントリはリポジトリ内の短い YAML ファイルです。プルリクエストで自分で書くか、Issue でツールを説明すればメンテナーが代わりに書きます。",
-    openPullRequest: "プルリクエストを作成 ↗",
-    suggest: "Issue でツールを提案 ↗",
+    openPullRequest: "プルリクエストを作成",
+    suggest: "Issue でツールを提案",
     guideInEnglish: "以下のガイドは、対象のリポジトリと同じく英語で書かれています。",
   },
 

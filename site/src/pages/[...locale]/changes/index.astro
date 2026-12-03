@@ -1,4 +1,5 @@
 ---
+import { Icon } from "../../../components/Icon.tsx";
 import type { GetStaticPaths } from "astro";
 
 import ToolNames from "../../../components/ToolNames.astro";
@@ -98,7 +99,7 @@ const days = changeDays(events).map(({ day, entries }) => ({ day, rows: entries.
                 </div>
               )}
               <a class="changes-source" href={row.source}>
-                {row.label} ↗
+                {row.label} <Icon name="external" />
               </a>
             </li>
           ))}

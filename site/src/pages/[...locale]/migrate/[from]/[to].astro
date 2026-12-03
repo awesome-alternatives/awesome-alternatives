@@ -1,4 +1,5 @@
 ---
+import { Icon } from "../../../../components/Icon.tsx";
 import type { GetStaticPaths } from "astro";
 import { type CollectionEntry, getCollection, render } from "astro:content";
 
@@ -103,7 +104,7 @@ const termsOf = (tool: typeof replacing) => `${tool.repo.license ?? card.noLicen
   <section class="page-section">
     <h2>{m.migrate.guide}</h2>
     <p class="about-more">
-      <a href={replacement.migration}>{format(m.migrate.guideLink, { name: names.to })}</a>
+      <a href={replacement.migration}>{format(m.migrate.guideLink, { name: names.to })} <Icon name="external" /></a>
     </p>
     <p class="summary">{format(m.migrate.reviewed, { date: entry.data.reviewed })}</p>
     <h3>{m.migrate.sources}</h3>
@@ -117,7 +118,7 @@ const termsOf = (tool: typeof replacing) => `${tool.repo.license ?? card.noLicen
       }
     </ul>
     <p class="about-more">
-      <a href={pathFor(locale, `/alternatives/${from}/`)}>{format(m.migrate.alternativesLink, { name: names.from })}</a>
+      <a href={pathFor(locale, `/alternatives/${from}/`)}>{format(m.migrate.alternativesLink, { name: names.from })} <Icon name="arrow-right" /></a>
     </p>
   </section>
 </Base>

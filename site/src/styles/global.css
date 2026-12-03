@@ -664,6 +664,8 @@ button.link {
 }
 
 .chip button {
+  display: grid;
+  place-items: center;
   width: 24px;
   height: 24px;
   padding: 0;
@@ -2655,4 +2657,9 @@ a.tag:hover {
 .star-count svg {
   flex: none;
   color: var(--dim);
+}
+
+.icon {
+  flex: none;
+  vertical-align: -3px;
 }
