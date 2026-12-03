@@ -4,6 +4,20 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.143.85] - 2026-12-03
+
+### Bug Fixes
+
+- fix(site): stop painting the empty cell of an odd link grid (#539)
+- fix(site): give search and README errors a way forward, ease panels in, label the header nav (#538)
+- fix(site): wrap long words in tool descriptions so cards fit at 320 px (#537)
+- fix(site): give header and footer links a 24 px target, 44 px on touch (#536)
+- fix(site): keep the query when Escape closes the suggestions (#534)
+- fix(site): add the missing spaces between sentences on the about page (#533)
+- fix(site): make section labels real headings so levels do not skip (#532)
+- fix(site): draw arrows, close, check and star as one SVG icon (#529)
+- fix(site): keep the header on one row and stop pinning it on phones (#528)
+
 ## [0.143.84] - 2026-12-03
 
 ### Bug Fixes
