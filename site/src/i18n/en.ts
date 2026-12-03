@@ -84,7 +84,6 @@ export const en = {
 
   listing: {
     back: "back",
-    browse: "browse",
     toolCount: { one: "1 tool", other: "{n} tools" },
   },
 
@@ -142,7 +141,6 @@ export const en = {
   },
 
   category: {
-    context: "category",
     title: { one: "{name}: 1 tool", other: "{name}: {n} tools" },
     titleOpen: { one: "{name}: 1 open source tool", other: "{name}: {n} open source tools" },
     titleSelfHost: { one: "Self-hosted {lower}: 1 tool", other: "Self-hosted {lower}: {n} tools" },
@@ -153,21 +151,18 @@ export const en = {
   },
 
   language: {
-    context: "language",
     title: "Developer tools written in {name}",
     description: "{count} tools in the catalog written in {name}, with licence, stars and latest release.",
     lede: "Tools whose repository GitHub reports as mostly {name}.",
   },
 
   license: {
-    context: "licence",
     title: "Developer tools under {name}",
     description: "{count} tools in the catalog licensed {name}, with language, stars and latest release.",
     lede: "Tools whose repository GitHub reports under the {name} licence.",
   },
 
   owner: {
-    context: "owner",
     title: "Tools published by {name}",
     description: "{count} tools in the catalog owned by {name} on GitHub, with language, licence, stars and latest release.",
     lede: "Repositories owned by {name} on GitHub.",
@@ -187,7 +182,6 @@ export const en = {
   migrate: {
     title: "Migrating from {from} to {to}",
     description: "Moving from {from} to {to}: licence, compatibility, the steps and the pitfalls, from the official guide.",
-    context: "migration",
     terms: "Licence and terms",
     fit: "Fit",
     englishOnly: "This page is written in English.",
@@ -280,7 +274,6 @@ export const en = {
     pageTitle: "{a} vs {b}",
     description:
       "{a} and {b} side by side: language, licence, stars, releases, and the reviewed fit and note that join them.",
-    context: "compare",
     lede: "The same facts for both, read from GitHub every night, and the relation a person reviewed.",
     factColumn: "Fact",
     factCadence: "Release cadence",

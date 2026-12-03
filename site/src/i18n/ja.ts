@@ -85,7 +85,6 @@ export const ja: Messages = {
 
   listing: {
     back: "戻る",
-    browse: "一覧",
     toolCount: { one: "{n}件のツール", other: "{n}件のツール" },
   },
 
@@ -143,7 +142,6 @@ export const ja: Messages = {
   },
 
   category: {
-    context: "カテゴリ",
     title: { one: "{name}：{n}件のツール", other: "{name}：{n}件のツール" },
     titleOpen: { one: "{name}：オープンソースツール{n}件", other: "{name}：オープンソースツール{n}件" },
     titleSelfHost: { one: "セルフホストできる{lower}：{n}件", other: "セルフホストできる{lower}：{n}件" },
@@ -154,21 +152,18 @@ export const ja: Messages = {
   },
 
   language: {
-    context: "言語",
     title: "{name}で書かれた開発ツール",
     description: "カタログ内の{name}製ツール{count}件。ライセンス、スター数、最新リリースを掲載しています。",
     lede: "GitHub がリポジトリの主要言語を{name}と報告しているツールです。",
   },
 
   license: {
-    context: "ライセンス",
     title: "{name}ライセンスの開発ツール",
     description: "カタログ内の{name}ライセンスのツール{count}件。言語、スター数、最新リリースを掲載しています。",
     lede: "GitHub がリポジトリのライセンスを{name}と報告しているツールです。",
   },
 
   owner: {
-    context: "公開者",
     title: "{name}が公開しているツール",
     description: "GitHub で{name}が所有する、カタログ内のツール{count}件。言語、ライセンス、スター数、最新リリースを掲載しています。",
     lede: "GitHub で{name}が所有するリポジトリです。",
@@ -188,7 +183,6 @@ export const ja: Messages = {
   migrate: {
     title: "{from} から {to} への移行",
     description: "{from} から {to} への移行：ライセンス、互換性、手順、注意点を公式ガイドに基づいて解説します。",
-    context: "移行",
     terms: "ライセンスと利用条件",
     fit: "置き換えの度合い",
     englishOnly: "このページは英語で書かれています。",
@@ -281,7 +275,6 @@ export const ja: Messages = {
     pageTitle: "{a} vs {b}：比較",
     description:
       "{a} と {b} を比較：言語、ライセンス、スター数、リリース、そしてレビュー済みの置き換えの度合いと両者をつなぐメモ。",
-    context: "比較",
     lede: "両方について毎晩 GitHub から取得した同じ項目と、人がレビューした両者の関係です。",
     factColumn: "項目",
     factCadence: "リリース間隔",

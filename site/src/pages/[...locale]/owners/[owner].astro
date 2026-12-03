@@ -36,7 +36,6 @@ const website = webHref(facts?.website);
   locale={locale}
   title={format(m.title, { name })}
   description={format(m.description, { name, count: tools.length })}
-  context={m.context}
   parent={pathFor(locale, "/owners/")}
   heading={name}
   lede={format(facts ? m.kindLede[facts.kind] : m.lede, { name })}

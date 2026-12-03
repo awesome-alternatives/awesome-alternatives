@@ -43,7 +43,6 @@ const trail = breadcrumbList(crumbs.map((crumb) => ({ name: crumb.name, url: new
   structuredData={[trail]}
 >
   <a class="back" href={pathFor(locale, "/groups/")}><Icon name="arrow-left" /> {m.listing.back}</a>
-  <p class="context"><a href={pathFor(locale, "/groups/")}>{m.index.groups.heading}</a></p>
   <h1>{name}</h1>
   <p class="lede">{description}</p>
   <div class={`listing section-${display}`}>

@@ -85,7 +85,6 @@ export const es: Messages = {
 
   listing: {
     back: "volver",
-    browse: "explorar",
     toolCount: { one: "1 herramienta", other: "{n} herramientas" },
   },
 
@@ -143,7 +142,6 @@ export const es: Messages = {
   },
 
   category: {
-    context: "categoría",
     title: { one: "{name}: 1 herramienta", other: "{name}: {n} herramientas" },
     titleOpen: { one: "{name}: 1 herramienta de código abierto", other: "{name}: {n} herramientas de código abierto" },
     titleSelfHost: { one: "1 herramienta autoalojable: {lower}", other: "{n} herramientas autoalojables: {lower}" },
@@ -154,21 +152,18 @@ export const es: Messages = {
   },
 
   language: {
-    context: "lenguaje",
     title: "Herramientas de desarrollo escritas en {name}",
     description: "{count} herramientas del catálogo escritas en {name}, con licencia, estrellas y última versión.",
     lede: "Herramientas cuyo repositorio GitHub identifica mayoritariamente como {name}.",
   },
 
   license: {
-    context: "licencia",
     title: "Herramientas de desarrollo bajo {name}",
     description: "{count} herramientas del catálogo con licencia {name}, con lenguaje, estrellas y última versión.",
     lede: "Herramientas cuyo repositorio GitHub indica bajo la licencia {name}.",
   },
 
   owner: {
-    context: "propietario",
     title: "Herramientas publicadas por {name}",
     description: "{count} herramientas del catálogo que pertenecen a {name} en GitHub, con lenguaje, licencia, estrellas y última versión.",
     lede: "Repositorios que pertenecen a {name} en GitHub.",
@@ -188,7 +183,6 @@ export const es: Messages = {
   migrate: {
     title: "Migrar de {from} a {to}",
     description: "Pasar de {from} a {to}: licencia, compatibilidad, pasos y trampas, según la guía oficial.",
-    context: "migración",
     terms: "Licencia y condiciones",
     fit: "Nivel de sustitución",
     englishOnly: "Esta página está escrita en inglés.",
@@ -281,7 +275,6 @@ export const es: Messages = {
     pageTitle: "{a} vs {b}: comparativa",
     description:
       "¿{a} o {b}? Las dos lado a lado: lenguaje, licencia, estrellas, versiones y la compatibilidad y la nota que las relacionan.",
-    context: "comparar",
     lede: "Los mismos datos para ambos, leídos de GitHub cada noche, y la relación que revisó una persona.",
     factColumn: "Dato",
     factCadence: "Ritmo de versiones",

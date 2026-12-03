@@ -71,7 +71,6 @@ const termsOf = (tool: typeof replacing) => `${tool.repo.license ?? card.noLicen
   structuredData={[article, trail]}
 >
   <Breadcrumbs locale={locale} crumbs={crumbs} />
-  <p class="context">{m.migrate.context}</p>
   <h1>{title}</h1>
   {reasons.length > 0 && <p class="review-due" role="note">{format(m.migrate.due, { reasons: reasons.join("; ") })}</p>}
 

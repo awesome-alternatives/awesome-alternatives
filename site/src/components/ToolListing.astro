@@ -13,7 +13,6 @@ interface Props {
   locale: Locale;
   title: string;
   description: string;
-  context: string;
   parent: string;
   heading: string;
   lede: string;
@@ -23,7 +22,7 @@ interface Props {
   crumbs?: Crumb[];
 }
 
-const { locale, title, description, context, parent, heading, lede, tools, feeds = [], compact = false, crumbs } =
+const { locale, title, description, parent, heading, lede, tools, feeds = [], compact = false, crumbs } =
   Astro.props;
 const m = messages(locale);
 const listed = itemList(
@@ -35,7 +34,6 @@ const trail = crumbs && breadcrumbList(crumbs.map((crumb) => ({ name: crumb.name
 
 <Base title={title} description={description} structuredData={trail ? [listed, trail] : [listed]} feeds={feeds}>
   <a class="back" href={parent}><Icon name="arrow-left" /> {m.listing.back}</a>
-  <p class="context"><a href={parent}>{context}</a></p>
   <h1>{heading}</h1>
   <p class="lede">{lede}</p>
   <slot />

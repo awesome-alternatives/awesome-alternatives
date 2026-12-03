@@ -485,7 +485,13 @@ main {
   font-size: 0.85rem;
 }
 
-.context {
+.back + h1,
+.breadcrumbs + h1 {
+  margin-top: 28px;
+}
+
+.context,
+.page-note {
   margin: 28px 0 0;
   color: var(--dim);
   font-family: var(--mono);
