@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 
+import { PALETTE } from "../src/lib/palette.ts";
+
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8");
 
 interface Manifest {
@@ -21,7 +23,13 @@ function token(name: string): string {
 test("manifest colours follow the background token", () => {
   assert.equal(manifest.background_color, token("bg"));
   assert.equal(manifest.theme_color, token("bg"));
-  assert.match(read("../src/layouts/Base.astro"), new RegExp(`name="theme-color" content="${token("bg")}"`));
+  assert.match(read("../src/layouts/Base.astro"), /name="theme-color" content=\{PALETTE\.bg\}/);
+});
+
+test("the shared palette follows the stylesheet tokens", () => {
+  for (const [name, value] of Object.entries(PALETTE)) {
+    assert.equal(value, token(name), name);
+  }
 });
 
 test("every manifest icon exists in public", () => {
