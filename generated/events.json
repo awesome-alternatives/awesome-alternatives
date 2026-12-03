@@ -10427,7 +10427,6 @@
   {"type":"released","slug":"zitadel","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"v4.20.7","to":"v4.21.0"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"v1.5.7","to":"kcl-0.2.199"},
   {"type":"released","slug":"stashden","at":"2026-12-02T21:35:27.674Z","commit":"8ac03acc7869a780990dcefe1c474b96e668285d","from":"v0.62.8","to":"v0.62.9"},
-  {"type":"released","slug":"lfsx","at":"2026-12-03T04:14:53.294Z","commit":"bfeeca331674283aacd2ec6b0cc29091a37217a4","from":"v1.26.97","to":"v1.26.98"},
   {"type":"released","slug":"ackee","at":"2026-12-03T05:17:46.534Z","commit":null,"from":"v3.7.1","to":"v3.7.2"},
   {"type":"released","slug":"adguard-home","at":"2026-12-03T05:17:46.534Z","commit":null,"from":"v1.0.0","to":"v1.0.1"},
   {"type":"released","slug":"agent-qa","at":"2026-12-03T05:17:46.534Z","commit":null,"from":"v0.3.12","to":"v0.3.13"},
@@ -10619,5 +10618,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-03T16:20:27.608Z","commit":null,"from":"v1.26.103","to":"v1.26.104"},
   {"type":"released","slug":"lfsx","at":"2026-12-03T18:19:35.754Z","commit":null,"from":"v1.26.104","to":"v1.26.105"},
   {"type":"released","slug":"lfsx","at":"2026-12-03T20:23:16.722Z","commit":null,"from":"v1.26.105","to":"v1.26.106"},
-  {"type":"released","slug":"lfsx","at":"2026-12-03T22:37:53.171Z","commit":null,"from":"v1.26.106","to":"v1.26.107"}
+  {"type":"released","slug":"lfsx","at":"2026-12-03T22:37:53.171Z","commit":null,"from":"v1.26.106","to":"v1.26.107"},
+  {"type":"released","slug":"lfsx","at":"2026-12-03T22:50:43.582Z","commit":null,"from":"v1.26.107","to":"v1.26.108"}
 ]
