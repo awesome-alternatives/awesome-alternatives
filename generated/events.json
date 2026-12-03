@@ -10282,7 +10282,6 @@
   {"type":"released","slug":"xen-orchestra","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"xo-lite-v0.27.0","to":"xo-lite-v0.28.0"},
   {"type":"released","slug":"stashden","at":"2026-12-01T18:29:33.838Z","commit":"86db589e205553f37c07ef996dbd582500375700","from":"v0.62.7","to":"v0.62.8"},
   {"type":"released","slug":"ferrflow","at":"2026-12-01T22:54:52.611Z","commit":"d3b1ca2f149e3b1438d52f218b10f4e8b4276dec","from":"v7.37.5","to":"v7.37.6"},
-  {"type":"released","slug":"lfsx","at":"2026-12-02T02:07:35.860Z","commit":"3c322531b63c3edecdd1e4ab62890eaf5f71196a","from":"v1.26.90","to":"v1.26.91"},
   {"type":"released","slug":"lfsx","at":"2026-12-02T04:19:39.189Z","commit":"a6ba2987e12fca31d7eba6707d8a39bc322a4fd8","from":"v1.26.91","to":"v1.26.92"},
   {"type":"released","slug":"389-directory-server","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"389-ds-base-3.3.1","to":"389-ds-base-3.4.1"},
   {"type":"released","slug":"activepieces","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"0.94.0","to":"0.94.0-hotfix.1"},
@@ -10619,5 +10618,6 @@
   {"type":"released","slug":"zeek","at":"2026-12-03T05:17:46.534Z","commit":null,"from":"v9.0.1","to":"v9.0.2"},
   {"type":"released","slug":"zensical","at":"2026-12-03T05:17:46.534Z","commit":null,"from":"v0.1.4","to":"v0.1.5"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-03T05:17:46.534Z","commit":null,"from":"kcl-0.2.199","to":"v1.5.8"},
-  {"type":"released","slug":"lfsx","at":"2026-12-03T06:18:36.332Z","commit":null,"from":"v1.26.98","to":"v1.26.99"}
+  {"type":"released","slug":"lfsx","at":"2026-12-03T06:18:36.332Z","commit":null,"from":"v1.26.98","to":"v1.26.99"},
+  {"type":"released","slug":"lfsx","at":"2026-12-03T08:16:56.460Z","commit":null,"from":"v1.26.99","to":"v1.26.100"}
 ]
