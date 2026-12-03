@@ -10426,7 +10426,6 @@
   {"type":"released","slug":"zigbee2mqtt","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"2.14.3","to":"2.14.4"},
   {"type":"released","slug":"zitadel","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"v4.20.7","to":"v4.21.0"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"v1.5.7","to":"kcl-0.2.199"},
-  {"type":"released","slug":"lfsx","at":"2026-12-02T06:18:53.705Z","commit":"6ff1be372a8f88d964daf9a188bafc4c51bf161b","from":"v1.26.92","to":"v1.26.93"},
   {"type":"released","slug":"lfsx","at":"2026-12-02T08:21:19.294Z","commit":"b284beef8d13ff32ece5ceee90fbac14bd4c7992","from":"v1.26.93","to":"v1.26.94"},
   {"type":"released","slug":"lfsx","at":"2026-12-02T09:22:49.483Z","commit":"218b0ad0ef1c55c4d8211152d4fa9b39a07ebf64","from":"v1.26.94","to":"site@2026.12.7"},
   {"type":"released","slug":"lfsx","at":"2026-12-02T10:36:30.078Z","commit":"37880720e1956a2c63b85d2cb24368c087eb8798","from":"site@2026.12.7","to":"v1.26.95"},
@@ -10619,5 +10618,6 @@
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-03T05:17:46.534Z","commit":null,"from":"kcl-0.2.199","to":"v1.5.8"},
   {"type":"released","slug":"lfsx","at":"2026-12-03T06:18:36.332Z","commit":null,"from":"v1.26.98","to":"v1.26.99"},
   {"type":"released","slug":"lfsx","at":"2026-12-03T08:16:56.460Z","commit":null,"from":"v1.26.99","to":"v1.26.100"},
-  {"type":"released","slug":"lfsx","at":"2026-12-03T10:16:57.181Z","commit":null,"from":"v1.26.100","to":"v1.26.101"}
+  {"type":"released","slug":"lfsx","at":"2026-12-03T10:16:57.181Z","commit":null,"from":"v1.26.100","to":"v1.26.101"},
+  {"type":"released","slug":"lfsx","at":"2026-12-03T12:16:33.862Z","commit":null,"from":"v1.26.101","to":"v1.26.102"}
 ]
