@@ -4,11 +4,11 @@ Request and renew TLS certificates over ACME from Let's Encrypt or another ACME 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [acme.sh](https://github.com/acmesh-official/acme.sh) | Shell | GPL-3.0 | [3.1.7](https://github.com/acmesh-official/acme.sh/releases/tag/3.1.7) signed | 48009 | Certbot (full) |
-| [Certbot](https://github.com/certbot/certbot) | Python | Other | [v5.10.0](https://github.com/certbot/certbot/releases/tag/v5.10.0) | 33353 | none |
-| [cert-manager](https://github.com/cert-manager/cert-manager) | Go | Apache-2.0 | [v1.21.3](https://github.com/cert-manager/cert-manager/releases/tag/v1.21.3) signed | 14186 | Certbot (partial) |
-| [lego](https://github.com/go-acme/lego) | Go | MIT | [v5.8.2](https://github.com/go-acme/lego/releases/tag/v5.8.2) signed | 10069 | Certbot (full), acme.sh (full) |
-| [Certimate](https://github.com/certimate-go/certimate) | Go | MIT | [v0.4.38](https://github.com/certimate-go/certimate/releases/tag/v0.4.38) signed | 9479 | Certbot (partial) |
+| [acme.sh](https://github.com/acmesh-official/acme.sh) | Shell | GPL-3.0 | [3.1.7](https://github.com/acmesh-official/acme.sh/releases/tag/3.1.7) signed | 48014 | Certbot (full) |
+| [Certbot](https://github.com/certbot/certbot) | Python | Other | [v5.10.0](https://github.com/certbot/certbot/releases/tag/v5.10.0) | 33354 | none |
+| [cert-manager](https://github.com/cert-manager/cert-manager) | Go | Apache-2.0 | [v1.21.3](https://github.com/cert-manager/cert-manager/releases/tag/v1.21.3) signed | 14187 | Certbot (partial) |
+| [lego](https://github.com/go-acme/lego) | Go | MIT | [v5.8.2](https://github.com/go-acme/lego/releases/tag/v5.8.2) signed | 10068 | Certbot (full), acme.sh (full) |
+| [Certimate](https://github.com/certimate-go/certimate) | Go | MIT | [v0.4.38](https://github.com/certimate-go/certimate/releases/tag/v0.4.38) signed | 9480 | Certbot (partial) |
 | [win-acme](https://github.com/win-acme/win-acme) | C# | Apache-2.0 | [v2.4.1](https://github.com/win-acme/win-acme/releases/tag/v2.4.1) signed | 5850 | Certbot (partial) |
 
 [All categories](../README.md#catalog)
