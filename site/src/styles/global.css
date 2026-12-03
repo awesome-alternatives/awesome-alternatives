@@ -135,7 +135,8 @@ main {
 
 .header-search {
   display: flex;
-  flex: 0 1 420px;
+  flex: 1 1 220px;
+  max-width: 420px;
   min-width: 0;
   border: 1px solid var(--edge);
 }
@@ -2542,9 +2543,23 @@ a.tag:hover {
     font-size: 0.72rem;
   }
 
+  html {
+    scroll-padding-top: 16px;
+  }
+
+  .site-header {
+    position: static;
+    padding-block: 12px;
+  }
+
   .header-search {
     order: 3;
     flex-basis: 100%;
+    max-width: none;
+  }
+
+  .header-search.is-revealable {
+    display: none;
   }
 
   .site-header,
