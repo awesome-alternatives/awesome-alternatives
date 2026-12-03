@@ -119,7 +119,7 @@ export const islands: Islands = {
     timeout: "Die Suche hat zu lange gebraucht. Jede Tool-Seite funktioniert auch ohne sie.",
     rateLimited: "Zu viele Suchanfragen von deinem Anschluss. Warte eine Minute und versuch es erneut.",
     rateLimitedWait: "Zu viele Suchanfragen von deinem Anschluss. Versuch es in {wait} erneut.",
-    refused: "Die Suche wurde abgelehnt ({status}).",
+    refused: "Die Suche konnte nicht ausgeführt werden (Fehler {status}). Versuch es gleich noch einmal.",
     seconds: { one: "1 Sekunde", other: "{n} Sekunden" },
   },
   facets: {
@@ -160,6 +160,7 @@ export const islands: Islands = {
       errorBefore: "Die README lässt sich gerade nicht laden. ",
       errorLink: "Auf GitHub lesen",
       errorAfter: ".",
+      retry: "Erneut versuchen",
       empty: "Dieses Repository hat keine README.",
     },
     releases: {

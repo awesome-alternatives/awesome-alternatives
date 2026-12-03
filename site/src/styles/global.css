@@ -1293,6 +1293,20 @@ h1 .mark-archived {
   border: 1px solid var(--edge);
 }
 
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .facet-panel,
+  .suggestions {
+    animation: pop-in 140ms ease-out;
+  }
+}
+
 .facet-search {
   width: 100%;
   padding: 6px 8px;

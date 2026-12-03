@@ -119,7 +119,7 @@ export const islands: Islands = {
     timeout: "La recherche a mis trop de temps à répondre. Toutes les pages d'outils fonctionnent sans elle.",
     rateLimited: "Trop de recherches depuis votre connexion. Attendez une minute et réessayez.",
     rateLimitedWait: "Trop de recherches depuis votre connexion. Réessayez dans {wait}.",
-    refused: "La recherche a été refusée ({status}).",
+    refused: "La recherche n'a pas pu s'exécuter (erreur {status}). Réessayez dans un instant.",
     seconds: { one: "{n} seconde", other: "{n} secondes" },
   },
   facets: {
@@ -160,6 +160,7 @@ export const islands: Islands = {
       errorBefore: "Le README n'a pas pu être chargé pour le moment. ",
       errorLink: "Le lire sur GitHub",
       errorAfter: ".",
+      retry: "Réessayer",
       empty: "Ce dépôt n'a pas de README.",
     },
     releases: {

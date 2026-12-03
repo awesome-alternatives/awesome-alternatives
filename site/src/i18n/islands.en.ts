@@ -125,7 +125,7 @@ export const islands = {
     timeout: "Search took too long to answer. Every tool page still works without it.",
     rateLimited: "Too many searches from your connection. Wait a minute and try again.",
     rateLimitedWait: "Too many searches from your connection. Try again in {wait}.",
-    refused: "The search was refused ({status}).",
+    refused: "Search could not run (error {status}). Try again in a moment.",
     seconds: { one: "1 second", other: "{n} seconds" },
   },
   facets: {
@@ -166,6 +166,7 @@ export const islands = {
       errorBefore: "The README could not be loaded right now. ",
       errorLink: "Read it on GitHub",
       errorAfter: ".",
+      retry: "Try again",
       empty: "This repository has no README.",
     },
     releases: {
