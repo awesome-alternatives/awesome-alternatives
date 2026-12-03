@@ -68,6 +68,7 @@ export function useSuggestions(query: string, detail: (name: string) => string):
 
   function onKeyDown(event: KeyboardEvent, go: (suggestion: Suggestion) => void) {
     if (event.key === "Escape") {
+      if (open) event.preventDefault();
       setFocused(false);
       return;
     }
