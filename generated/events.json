@@ -7894,7 +7894,6 @@
   {"type":"released","slug":"valhalla","at":"2026-11-15T05:17:29.878Z","commit":"2e2ede0173db7004e3b64f48d77011908b00dc13","from":"3.9.1","to":"3.9.2"},
   {"type":"released","slug":"whitebophir","at":"2026-11-15T05:17:29.878Z","commit":"2e2ede0173db7004e3b64f48d77011908b00dc13","from":"v2.18.35","to":"v2.18.36"},
   {"type":"released","slug":"xpipe","at":"2026-11-15T05:17:29.878Z","commit":"2e2ede0173db7004e3b64f48d77011908b00dc13","from":"24.10","to":"24.11"},
-  {"type":"released","slug":"ferrflow","at":"2026-11-15T19:28:09.402Z","commit":"ec710878cc67dfae6dfc47158a6a12299ddb05bc","from":"v7.36.6","to":"v7.36.7"},
   {"type":"released","slug":"act","at":"2026-11-16T05:17:27.319Z","commit":"b3ea68056268045da30c054472c82f9e913c249c","from":"v0.2.97","to":"v0.2.98"},
   {"type":"released","slug":"activitywatch","at":"2026-11-16T05:17:27.319Z","commit":"b3ea68056268045da30c054472c82f9e913c249c","from":"v0.14.2","to":"v0.14.3"},
   {"type":"released","slug":"appflowy","at":"2026-11-16T05:17:27.319Z","commit":"b3ea68056268045da30c054472c82f9e913c249c","from":"0.15.0","to":"0.15.1"},
@@ -10708,5 +10707,6 @@
   {"type":"released","slug":"xz","at":"2026-12-04T05:17:43.538Z","commit":null,"from":"v5.8.4","to":"v5.8.5"},
   {"type":"released","slug":"zoxide","at":"2026-12-04T05:17:43.538Z","commit":null,"from":"v0.10.0","to":"v0.11.0"},
   {"type":"released","slug":"lfsx","at":"2026-12-04T06:12:49.568Z","commit":null,"from":"v1.26.111","to":"v1.26.112"},
-  {"type":"released","slug":"lfsx","at":"2026-12-04T08:22:11.886Z","commit":null,"from":"v1.26.112","to":"v1.26.113"}
+  {"type":"released","slug":"lfsx","at":"2026-12-04T08:22:11.886Z","commit":null,"from":"v1.26.112","to":"v1.26.113"},
+  {"type":"released","slug":"ferrflow","at":"2026-12-04T09:32:21.104Z","commit":null,"from":"v7.37.6","to":"v7.37.7"}
 ]

@@ -98405,27 +98405,41 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-03-24T12:17:15Z",
-        "pushedAt": "2026-12-03T22:46:31Z",
+        "pushedAt": "2026-12-04T09:18:48Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-11-04T05:17:43.538Z"
+        "since": "2026-11-04T09:31:56.997Z"
       },
       "starHistory": {
         "from": "2026-11-03",
         "stars": [7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,6,6,6,6,6,6,6,6,6]
       },
       "release": {
-        "tag": "v7.37.6",
-        "publishedAt": "2026-12-01T22:53:46Z",
-        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.6",
+        "tag": "v7.37.7",
+        "publishedAt": "2026-12-04T09:31:18Z",
+        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.7",
         "source": "release",
         "signed": true,
-        "tagOid": "c127d56e75f38499e35a947b0c0b75c24df581dc"
+        "tagOid": "f386abc3d6421eeed8cc4d485bdd85df780dde70"
       },
       "releases": [
+        {
+          "tag": "v7.37.7",
+          "name": "fix(deps): bump pin-project-lite to a non-yanked release (#1564)",
+          "publishedAt": "2026-12-04T09:31:18Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.7",
+          "prerelease": false
+        },
+        {
+          "tag": "site@v2026.12.10",
+          "name": "Dependency update: ferrflow",
+          "publishedAt": "2026-12-04T09:21:13Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.10",
+          "prerelease": false
+        },
         {
           "tag": "site@v2026.12.9",
           "name": "fix(site): stop horizontal overflow at 390 px on performance and docs pages (#1557)",
@@ -98445,20 +98459,6 @@
           "name": "Dependency update: ferrflow",
           "publishedAt": "2026-12-01T22:45:01Z",
           "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.8",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.7",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.73.2 (#1549)",
-          "publishedAt": "2026-12-01T22:23:14Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.7",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.6",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.73.1 (#1537)",
-          "publishedAt": "2026-12-01T20:24:02Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.6",
           "prerelease": false
         }
       ],
