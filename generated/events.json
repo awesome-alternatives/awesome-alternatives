@@ -10550,7 +10550,6 @@
   {"type":"released","slug":"zeek","at":"2026-12-03T05:17:46.534Z","commit":"0ea8c5d562dec6d9bdef1b180b5acdf9f1444233","from":"v9.0.1","to":"v9.0.2"},
   {"type":"released","slug":"zensical","at":"2026-12-03T05:17:46.534Z","commit":"0ea8c5d562dec6d9bdef1b180b5acdf9f1444233","from":"v0.1.4","to":"v0.1.5"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-03T05:17:46.534Z","commit":"0ea8c5d562dec6d9bdef1b180b5acdf9f1444233","from":"kcl-0.2.199","to":"v1.5.8"},
-  {"type":"released","slug":"lfsx","at":"2026-12-03T20:23:16.722Z","commit":"c7de7387e3967da64b0d80ee84a44f0810753d14","from":"v1.26.105","to":"v1.26.106"},
   {"type":"released","slug":"lfsx","at":"2026-12-03T22:37:53.171Z","commit":"b3e8360f70fdc0661f2693a340c6f2feed96e976","from":"v1.26.106","to":"v1.26.107"},
   {"type":"released","slug":"lfsx","at":"2026-12-03T22:50:43.582Z","commit":"bf3bdf4dd6be3dc11376600f01e1ab2472eda87f","from":"v1.26.107","to":"v1.26.108"},
   {"type":"released","slug":"lfsx","at":"2026-12-04T00:20:04.896Z","commit":"1b78a9e2974e6f8743e308fad988a25ab549990e","from":"v1.26.108","to":"v1.26.109"},
@@ -10708,5 +10707,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-04T08:22:11.886Z","commit":null,"from":"v1.26.112","to":"v1.26.113"},
   {"type":"released","slug":"ferrflow","at":"2026-12-04T09:32:21.104Z","commit":null,"from":"v7.37.6","to":"v7.37.7"},
   {"type":"released","slug":"lfsx","at":"2026-12-04T10:12:38.565Z","commit":null,"from":"v1.26.113","to":"v1.26.114"},
-  {"type":"released","slug":"lfsx","at":"2026-12-04T12:11:58.878Z","commit":null,"from":"v1.26.114","to":"v1.26.115"}
+  {"type":"released","slug":"lfsx","at":"2026-12-04T12:11:58.878Z","commit":null,"from":"v1.26.114","to":"v1.26.115"},
+  {"type":"released","slug":"lfsx","at":"2026-12-04T14:11:25.973Z","commit":null,"from":"v1.26.115","to":"v1.26.116"}
 ]
