@@ -4,8 +4,8 @@ Run a web radio station with playlists, live DJs, scheduling and streaming.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [AzuraCast](https://github.com/AzuraCast/AzuraCast) | PHP | AGPL-3.0 | [0.24.1](https://github.com/AzuraCast/AzuraCast/releases/tag/0.24.1) signed | 4127 | Radio.co (full) |
-| [Liquidsoap](https://github.com/savonet/liquidsoap) | OCaml | GPL-2.0 | [v2.4.6](https://github.com/savonet/liquidsoap/releases/tag/v2.4.6) | 1765 | Radio.co (partial) |
-| [LibreTime](https://github.com/libretime/libretime) | PHP | AGPL-3.0 | [4.5.0](https://github.com/libretime/libretime/releases/tag/4.5.0) signed | 944 | Radio.co (full) |
+| [AzuraCast](https://github.com/AzuraCast/AzuraCast) | PHP | AGPL-3.0 | [0.24.1](https://github.com/AzuraCast/AzuraCast/releases/tag/0.24.1) signed | 4130 | Radio.co (full) |
+| [Liquidsoap](https://github.com/savonet/liquidsoap) | OCaml | GPL-2.0 | [v2.4.6](https://github.com/savonet/liquidsoap/releases/tag/v2.4.6) | 1767 | Radio.co (partial) |
+| [LibreTime](https://github.com/libretime/libretime) | PHP | AGPL-3.0 | [4.5.0](https://github.com/libretime/libretime/releases/tag/4.5.0) signed | 943 | Radio.co (full) |
 
 [All categories](../README.md#catalog)

@@ -4,9 +4,9 @@ Index many repositories and search them from a web UI.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Hound](https://github.com/hound-search/hound) | JavaScript | MIT | [v0.7.1](https://github.com/hound-search/hound/releases/tag/v0.7.1) signed | 5900 | Sourcegraph (partial) |
-| [OpenGrok](https://github.com/oracle/opengrok) | Java | Other | [1.15.0](https://github.com/oracle/opengrok/releases/tag/1.15.0) | 5039 | Sourcegraph (partial) |
-| [Sourcebot](https://github.com/sourcebot-dev/sourcebot) | Python | MIT | [v6.1.3](https://github.com/sourcebot-dev/sourcebot/releases/tag/v6.1.3) | 4049 | Sourcegraph (partial) |
-| [Zoekt](https://github.com/sourcegraph/zoekt) | Go | Apache-2.0 | none | 2107 | Sourcegraph (partial) |
+| [Hound](https://github.com/hound-search/hound) | JavaScript | MIT | [v0.7.1](https://github.com/hound-search/hound/releases/tag/v0.7.1) signed | 5902 | Sourcegraph (partial) |
+| [OpenGrok](https://github.com/oracle/opengrok) | Java | Other | [1.15.1](https://github.com/oracle/opengrok/releases/tag/1.15.1) | 5042 | Sourcegraph (partial) |
+| [Sourcebot](https://github.com/sourcebot-dev/sourcebot) | Python | MIT | [v6.1.3](https://github.com/sourcebot-dev/sourcebot/releases/tag/v6.1.3) | 4051 | Sourcegraph (partial) |
+| [Zoekt](https://github.com/sourcegraph/zoekt) | Go | Apache-2.0 | none | 2112 | Sourcegraph (partial) |
 
 [All categories](../README.md#catalog)

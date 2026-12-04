@@ -4,15 +4,15 @@ Bundle, transform and serve front-end code.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Create React App](https://github.com/react/create-react-app) | JavaScript | MIT | [v5.0.1](https://github.com/react/create-react-app/releases/tag/v5.0.1) signed | 103207 | none |
-| [Vite](https://github.com/vitejs/vite) | TypeScript | MIT | [v8.4.1](https://github.com/vitejs/vite/releases/tag/v8.4.1) signed | 84324 | webpack (full), Create React App (full) |
-| [webpack](https://github.com/webpack/webpack) | JavaScript | MIT | [v5.113.0](https://github.com/webpack/webpack/releases/tag/v5.113.0) signed | 66029 | Parcel (full) |
-| [Babel](https://github.com/babel/babel) | TypeScript | MIT | [v8.1.5](https://github.com/babel/babel/releases/tag/v8.1.5) | 44078 | none |
-| [Parcel](https://github.com/parcel-bundler/parcel) | Rust | MIT | [v2.16.4](https://github.com/parcel-bundler/parcel/releases/tag/v2.16.4) | 44038 | webpack (full), Create React App (partial) |
-| [esbuild](https://github.com/evanw/esbuild) | Go | MIT | [v0.28.2](https://github.com/evanw/esbuild/releases/tag/v0.28.2) | 40240 | webpack (partial) |
+| [Create React App](https://github.com/react/create-react-app) | JavaScript | MIT | [v5.0.1](https://github.com/react/create-react-app/releases/tag/v5.0.1) signed | 103204 | none |
+| [Vite](https://github.com/vitejs/vite) | TypeScript | MIT | [v8.4.1](https://github.com/vitejs/vite/releases/tag/v8.4.1) signed | 84363 | webpack (full), Create React App (full) |
+| [webpack](https://github.com/webpack/webpack) | JavaScript | MIT | [v5.113.0](https://github.com/webpack/webpack/releases/tag/v5.113.0) signed | 66031 | Parcel (full) |
+| [Babel](https://github.com/babel/babel) | TypeScript | MIT | [v8.1.5](https://github.com/babel/babel/releases/tag/v8.1.5) | 44081 | none |
+| [Parcel](https://github.com/parcel-bundler/parcel) | Rust | MIT | [v2.16.4](https://github.com/parcel-bundler/parcel/releases/tag/v2.16.4) | 44039 | webpack (full), Create React App (partial) |
+| [esbuild](https://github.com/evanw/esbuild) | Go | MIT | [v0.28.2](https://github.com/evanw/esbuild/releases/tag/v0.28.2) | 40255 | webpack (partial) |
 | [SWC](https://github.com/swc-project/swc) | Rust | Apache-2.0 | [v1.16.22](https://github.com/swc-project/swc/releases/tag/v1.16.22) | 34225 | Babel (full) |
-| [Rollup](https://github.com/rollup/rollup) | JavaScript | Other | [v4.69.3](https://github.com/rollup/rollup/releases/tag/v4.69.3) | 26319 | webpack (partial), Parcel (partial) |
-| [Rolldown](https://github.com/rolldown/rolldown) | Rust | MIT | [v1.4.0](https://github.com/rolldown/rolldown/releases/tag/v1.4.0) signed | 14135 | Rollup (full) |
-| [Rspack](https://github.com/web-infra-dev/rspack) | Rust | MIT | [v2.3.5](https://github.com/web-infra-dev/rspack/releases/tag/v2.3.5) | 13013 | webpack (drop-in) |
+| [Rollup](https://github.com/rollup/rollup) | JavaScript | Other | [v4.69.3](https://github.com/rollup/rollup/releases/tag/v4.69.3) | 26322 | webpack (partial), Parcel (partial) |
+| [Rolldown](https://github.com/rolldown/rolldown) | Rust | MIT | [v1.4.0](https://github.com/rolldown/rolldown/releases/tag/v1.4.0) signed | 14151 | Rollup (full) |
+| [Rspack](https://github.com/web-infra-dev/rspack) | Rust | MIT | [v2.3.6](https://github.com/web-infra-dev/rspack/releases/tag/v2.3.6) | 13014 | webpack (drop-in) |
 
 [All categories](../README.md#catalog)

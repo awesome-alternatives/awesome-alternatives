@@ -4,8 +4,8 @@ Hand out forwarding addresses that hide your real inbox and can be turned off on
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [SimpleLogin](https://github.com/simple-login/app) | Python | AGPL-3.0 | [v4.83.8](https://github.com/simple-login/app/releases/tag/v4.83.8) | 7178 | addy.io (full), Firefox Relay (full) |
-| [addy.io](https://github.com/anonaddy/anonaddy) | PHP | AGPL-3.0 | [v1.7.4](https://github.com/anonaddy/anonaddy/releases/tag/v1.7.4) | 4968 | SimpleLogin (full), Firefox Relay (full) |
+| [SimpleLogin](https://github.com/simple-login/app) | Python | AGPL-3.0 | [v4.83.9](https://github.com/simple-login/app/releases/tag/v4.83.9) | 7182 | addy.io (full), Firefox Relay (full) |
+| [addy.io](https://github.com/anonaddy/anonaddy) | PHP | AGPL-3.0 | [v1.7.4](https://github.com/anonaddy/anonaddy/releases/tag/v1.7.4) | 4969 | SimpleLogin (full), Firefox Relay (full) |
 | [Firefox Relay](https://github.com/mozilla/fx-private-relay) | Python | Other | [2026.10.15.2](https://github.com/mozilla/fx-private-relay/releases/tag/2026.10.15.2) | 1822 | SimpleLogin (full), addy.io (full) |
 
 [All categories](../README.md#catalog)
