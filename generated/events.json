@@ -10797,5 +10797,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-05T08:08:03.515Z","commit":null,"from":"v1.26.123","to":"v1.26.124"},
   {"type":"released","slug":"lfsx","at":"2026-12-05T10:07:04.570Z","commit":null,"from":"v1.26.124","to":"v1.26.125"},
   {"type":"added","slug":"audiosmith","at":"2026-12-05T10:22:00.158Z","commit":null},
-  {"type":"added","slug":"voxtmini","at":"2026-12-05T10:22:00.158Z","commit":null}
+  {"type":"added","slug":"voxtmini","at":"2026-12-05T10:22:00.158Z","commit":null},
+  {"type":"added","slug":"open-sunsama","at":"2026-12-05T10:22:09.720Z","commit":null}
 ]

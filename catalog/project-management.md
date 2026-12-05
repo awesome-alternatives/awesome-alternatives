@@ -29,5 +29,6 @@ Issues, tasks and boards for planning team work.
 | [Taiga](https://github.com/taigaio/taiga-back) | Python | MPL-2.0 | [6.10.2](https://github.com/taigaio/taiga-back/releases/tag/6.10.2) | 859 | Jira (full), Trello (partial) |
 | [4ga Boards](https://github.com/RARgames/4gaBoards) | JavaScript | MIT | [v3.3.17](https://github.com/RARgames/4gaBoards/releases/tag/v3.3.17) | 743 | Trello (full) |
 | [Errands](https://github.com/mrvladus/Errands) | C | Zlib | [51.2.8](https://github.com/mrvladus/Errands/releases/tag/51.2.8) | 532 | Todoist (partial) |
+| [Open Sunsama](https://github.com/kaijiabo/open-sunsama) | TypeScript | Other | [v1.2.9](https://github.com/kaijiabo/open-sunsama/releases/tag/v1.2.9) | 207 | Sunsama (full), Todoist (partial) |
 
 [All categories](../README.md#catalog)

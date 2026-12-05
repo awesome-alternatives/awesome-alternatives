@@ -1,8 +1,8 @@
 {
   "stats": {
-    "tools": 2761,
+    "tools": 2762,
     "categories": 344,
-    "targets": 924,
+    "targets": 925,
     "verified": 6
   },
   "checkedAt": "2026-12-05T05:17:46.200Z",
@@ -19726,6 +19726,14 @@
       "bio": "✦ Web Designer & Full-Stack Engineer \r\n✦ Web Sass practitioner",
       "website": "https://hehehai.cn",
       "url": "https://github.com/hehehai"
+    },
+    "kaijiabo": {
+      "login": "kaijiabo",
+      "kind": "user",
+      "name": "Kai (Jiabo) Feng",
+      "bio": "Stanford '17 | YC W22\r\n📍 San Carlos, CA",
+      "website": null,
+      "url": "https://github.com/kaijiabo"
     }
   },
   "tools": [
@@ -209769,6 +209777,102 @@
       "terms": "open",
       "capabilities": {},
       "deploy": []
+    },
+    {
+      "slug": "open-sunsama",
+      "name": "Open Sunsama",
+      "repository": "https://github.com/kaijiabo/open-sunsama",
+      "category": "project-management",
+      "replaces": [
+        {
+          "tool": "sunsama",
+          "fit": "full",
+          "note": "Daily planning on a kanban board of days, with calendar time blocking, a focus timer and two-way Google, Outlook and iCloud sync."
+        },
+        {
+          "tool": "todoist",
+          "fit": "partial",
+          "note": "Personal tasks with subtasks and priorities, planned onto days and calendar time blocks; no shared team projects."
+        }
+      ],
+      "affiliation": null,
+      "path": null,
+      "addedAt": "2026-12-05T10:21:12.000Z",
+      "editedAt": "2026-12-05T10:21:12.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "kaijiabo/open-sunsama",
+        "description": "Open-source Sunsama alternative: a daily planner with kanban, time blocking, and focus mode that Claude and ChatGPT can use. One-click MCP connector (OAuth), REST API, web/desktop/mobile apps, self-hostable.",
+        "homepage": "https://opensunsama.com",
+        "language": "TypeScript",
+        "license": "Other",
+        "stars": 207,
+        "forks": 49,
+        "topics": [
+          "ai",
+          "calendar",
+          "chatgpt",
+          "claude",
+          "cursor",
+          "daily-planner",
+          "kanban",
+          "mcp",
+          "mcp-server",
+          "model-context-protocol",
+          "open-source",
+          "productivity",
+          "react",
+          "self-hosted",
+          "sunsama-alternative",
+          "task-management",
+          "task-manager",
+          "time-blocking",
+          "todo-app",
+          "typescript"
+        ],
+        "databaseId": 1145554949,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-01-29T23:27:33Z",
+        "pushedAt": "2026-12-04T21:12:06Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-05",
+        "stars": [207]
+      },
+      "release": {
+        "tag": "v1.2.9",
+        "publishedAt": "2026-11-23T10:15:49Z",
+        "url": "https://github.com/kaijiabo/open-sunsama/releases/tag/v1.2.9",
+        "source": "release",
+        "signed": false,
+        "tagOid": "c4d3393804934077ea97550081500fe3a9cd4a3a"
+      },
+      "releases": [
+        {
+          "tag": "v1.2.9",
+          "name": "Open Sunsama v1.2.9",
+          "publishedAt": "2026-11-23T10:15:49Z",
+          "url": "https://github.com/kaijiabo/open-sunsama/releases/tag/v1.2.9",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 5,
+        "capped": false
+      },
+      "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "source-available",
+      "capabilities": {},
+      "deploy": [
+        "compose"
+      ]
     },
     {
       "slug": "open-webui",

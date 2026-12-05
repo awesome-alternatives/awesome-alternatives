@@ -167,7 +167,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Wikis and knowledge bases](catalog/knowledge-base.md) | 18 | Shared pages and documentation for teams, edited in the browser. |
 | [Note-taking apps](catalog/note-taking.md) | 22 | Personal notes on desktop and mobile, with sync. |
 | [Recipe managers](catalog/recipe-manager.md) | 8 | Keep recipes, plan meals and build shopping lists from them. |
-| [Project management](catalog/project-management.md) | 25 | Issues, tasks and boards for planning team work. |
+| [Project management](catalog/project-management.md) | 26 | Issues, tasks and boards for planning team work. |
 | [Video conferencing](catalog/video-conferencing.md) | 11 | Video meetings in the browser or an app. |
 | [Newsletters and email marketing](catalog/newsletter.md) | 11 | Mailing lists, campaigns and subscriber management. |
 | [Forms and surveys](catalog/forms-surveys.md) | 9 | Build forms and surveys and collect the answers. |
