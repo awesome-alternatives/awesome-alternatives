@@ -1,15 +1,20 @@
-use std::collections::{HashMap, HashSet};
+use std::collections::{BTreeSet, HashMap, HashSet};
 
 use crate::catalog::{Product, Tool};
 #[cfg(test)]
 use crate::embedding::Embedder;
 use crate::embedding::{EmbedError, Model, Thresholds, Vector, similarity};
+use crate::lexical;
 use crate::vocabulary::Vocabulary;
+
+const CONSENSUS: usize = 5;
+const MIN_WORD: usize = 3;
 
 pub struct Index {
     thresholds: Thresholds,
     targets: Vec<Entry>,
     tools: Vec<Entry>,
+    words: Vec<String>,
 }
 
 struct Entry {
@@ -73,12 +78,28 @@ impl Texts {
                 .map(String::as_str)
                 .zip(embedded.iter().map(Vec::as_slice)),
         );
+        let words = words_of(&self.tools);
         Ok(Index {
             thresholds,
             targets: entries(self.targets, &vectors)?,
             tools: entries(self.tools, &vectors)?,
+            words,
         })
     }
+}
+
+fn words_of(tools: &[(String, String)]) -> Vec<String> {
+    tools
+        .iter()
+        .flat_map(|(_, text)| {
+            lexical::normalize(text)
+                .split(' ')
+                .map(str::to_owned)
+                .collect::<Vec<_>>()
+        })
+        .collect::<BTreeSet<_>>()
+        .into_iter()
+        .collect()
 }
 
 fn entries(described: Vec<(String, String)>, vectors: &Vectors) -> Result<Vec<Entry>, EmbedError> {
@@ -149,11 +170,36 @@ impl Index {
             .then(|| best.clone())
     }
 
-    pub fn relevance(&self, query: &[f32]) -> HashMap<String, f32> {
-        self.tools
+    fn knows(&self, query: &str) -> bool {
+        lexical::normalize(query)
+            .split(' ')
+            .filter(|word| word.chars().count() >= MIN_WORD)
+            .any(|word| {
+                let at = self.words.partition_point(|known| known.as_str() < word);
+                self.words
+                    .get(at)
+                    .is_some_and(|known| known.starts_with(word))
+            })
+    }
+
+    pub fn relevance(&self, query: &str, vector: &[f32]) -> HashMap<String, f32> {
+        let close: Vec<(&Entry, f32)> = self
+            .tools
             .iter()
-            .map(|e| (e.slug.clone(), similarity(query, &e.vector)))
+            .map(|e| (e, similarity(vector, &e.vector)))
             .filter(|(_, score)| *score >= self.thresholds.relevance)
+            .collect();
+        let agreed = close
+            .iter()
+            .filter(|(_, score)| *score >= self.thresholds.consensus)
+            .count()
+            >= CONSENSUS;
+        if !agreed && !self.knows(query) {
+            return HashMap::new();
+        }
+        close
+            .into_iter()
+            .map(|(e, score)| (e.slug.clone(), score))
             .collect()
     }
 }
@@ -243,7 +289,7 @@ mod tests {
 
     #[test]
     fn relevance_keeps_only_tools_close_enough_to_the_query() {
-        let relevance = index().relevance(&query("changelog generator"));
+        let relevance = index().relevance("changelog generator", &query("changelog generator"));
         assert!(relevance.contains_key("git-cliff"));
         assert!(!relevance.contains_key("knope"));
     }
@@ -260,6 +306,83 @@ mod tests {
             )
             .is_err()
         );
+    }
+
+    struct Scripted;
+
+    impl Scripted {
+        fn query(similarity: f32) -> Vector {
+            vec![similarity, (1.0 - similarity * similarity).sqrt()]
+        }
+    }
+
+    impl Embedder for Scripted {
+        fn embed(&self, texts: &[String]) -> Result<Vec<Vector>, EmbedError> {
+            Ok(texts
+                .iter()
+                .map(|text| match text.strip_prefix("query ") {
+                    Some(similarity) => Scripted::query(similarity.parse().unwrap()),
+                    None => vec![1.0, 0.0],
+                })
+                .collect())
+        }
+
+        fn thresholds(&self) -> Thresholds {
+            Thresholds {
+                target: 0.45,
+                margin: 0.05,
+                relevance: 0.4,
+                consensus: 0.5,
+            }
+        }
+    }
+
+    fn crowded(size: usize) -> Index {
+        let tools: Vec<Tool> = (0..size)
+            .map(|n| tool(&format!("tool-{n}"), "Rust", "MIT", &[], 1))
+            .collect();
+        Index::build_blocking(
+            &Scripted,
+            &tools,
+            &[],
+            &Vocabulary::of(&tools, &[], &Default::default()),
+        )
+        .unwrap()
+    }
+
+    #[test]
+    fn a_query_close_to_a_few_tools_and_to_no_word_of_theirs_finds_nothing() {
+        let index = crowded(6);
+        assert!(
+            index
+                .relevance("zxcvbnm", &Scripted::query(0.45))
+                .is_empty()
+        );
+    }
+
+    #[test]
+    fn a_query_far_from_every_tool_finds_nothing_even_when_it_shares_a_word() {
+        let index = crowded(6);
+        assert!(index.relevance("tool", &Scripted::query(0.3)).is_empty());
+    }
+
+    #[test]
+    fn a_neighbourhood_of_agreeing_tools_is_kept_without_a_shared_word() {
+        let index = crowded(6);
+        assert_eq!(index.relevance("zxcvbnm", &Scripted::query(0.6)).len(), 6);
+    }
+
+    #[test]
+    fn too_few_agreeing_tools_are_not_a_neighbourhood() {
+        let index = crowded(4);
+        assert!(index.relevance("zxcvbnm", &Scripted::query(0.6)).is_empty());
+    }
+
+    #[test]
+    fn a_word_of_the_catalog_keeps_a_short_query_the_model_barely_places() {
+        let index = crowded(6);
+        assert_eq!(index.relevance("tool", &Scripted::query(0.45)).len(), 6);
+        assert_eq!(index.relevance("tools", &Scripted::query(0.45)).len(), 0);
     }
 
     struct Mute;
