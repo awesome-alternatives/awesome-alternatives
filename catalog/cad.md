@@ -4,18 +4,18 @@ Draft 2D drawings, model parametric 3D parts and lay out printed circuit boards 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [FreeCAD](https://github.com/FreeCAD/FreeCAD) | C++ | LGPL-2.1 | [26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) | 36041 | SolidWorks (partial), Fusion (partial), AutoCAD (partial), Onshape (partial) |
-| [OpenSCAD](https://github.com/openscad/openscad) | C++ | Other | [openscad-2021.01](https://github.com/openscad/openscad/releases/tag/openscad-2021.01) signed | 10803 | Fusion (partial), SolidWorks (partial) |
-| [LibreCAD](https://github.com/LibreCAD/LibreCAD) | C++ | Other | [v2.2.1.6](https://github.com/LibreCAD/LibreCAD/releases/tag/v2.2.1.6) | 6658 | AutoCAD (partial) |
-| [CadQuery](https://github.com/CadQuery/cadquery) | Python | Other | [v2.8.0](https://github.com/CadQuery/cadquery/releases/tag/v2.8.0) signed | 6208 | Fusion (partial) |
-| [Chili3D](https://github.com/xiangechen/chili3d) | TypeScript | AGPL-3.0 | [0.8.0](https://github.com/xiangechen/chili3d/releases/tag/0.8.0) | 5052 | Onshape (partial), Fusion (partial), SolidWorks (partial) |
-| [SolveSpace](https://github.com/solvespace/solvespace) | C++ | GPL-3.0 | [v3.3](https://github.com/solvespace/solvespace/releases/tag/v3.3) signed | 4277 | SolidWorks (partial), Fusion (partial) |
-| [build123d](https://github.com/gumyr/build123d) | Python | Apache-2.0 | [v0.13.0](https://github.com/gumyr/build123d/releases/tag/v0.13.0) signed | 3953 | Fusion (partial), CadQuery (partial) |
+| [FreeCAD](https://github.com/FreeCAD/FreeCAD) | C++ | LGPL-2.1 | [26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) | 36091 | SolidWorks (partial), Fusion (partial), AutoCAD (partial), Onshape (partial) |
+| [OpenSCAD](https://github.com/openscad/openscad) | C++ | Other | [openscad-2021.01](https://github.com/openscad/openscad/releases/tag/openscad-2021.01) signed | 10805 | Fusion (partial), SolidWorks (partial) |
+| [LibreCAD](https://github.com/LibreCAD/LibreCAD) | C++ | Other | [v2.2.1.6](https://github.com/LibreCAD/LibreCAD/releases/tag/v2.2.1.6) | 6664 | AutoCAD (partial) |
+| [CadQuery](https://github.com/CadQuery/cadquery) | Python | Other | [v2.8.0](https://github.com/CadQuery/cadquery/releases/tag/v2.8.0) signed | 6214 | Fusion (partial) |
+| [Chili3D](https://github.com/xiangechen/chili3d) | TypeScript | AGPL-3.0 | [0.8.0](https://github.com/xiangechen/chili3d/releases/tag/0.8.0) | 5055 | Onshape (partial), Fusion (partial), SolidWorks (partial) |
+| [SolveSpace](https://github.com/solvespace/solvespace) | C++ | GPL-3.0 | [v3.3](https://github.com/solvespace/solvespace/releases/tag/v3.3) signed | 4279 | SolidWorks (partial), Fusion (partial) |
+| [build123d](https://github.com/gumyr/build123d) | Python | Apache-2.0 | [v0.14.0](https://github.com/gumyr/build123d/releases/tag/v0.14.0) signed | 3965 | Fusion (partial), CadQuery (partial) |
 | [JSCAD](https://github.com/jscad/OpenJSCAD.org) | JavaScript | MIT | [@jscad/io@3.0.8-alpha.0](https://github.com/jscad/OpenJSCAD.org/releases/tag/%40jscad/io%403.0.8-alpha.0) | 3287 | Fusion (partial) |
-| [KiCad](https://github.com/KiCad/kicad-source-mirror) | C++ | GPL-3.0 | [10.0.8](https://github.com/KiCad/kicad-source-mirror/releases/tag/10.0.8) | 3214 | Altium Designer (partial) |
-| [LibrePCB](https://github.com/LibrePCB/LibrePCB) | C++ | GPL-3.0 | [2.1.1](https://github.com/LibrePCB/LibrePCB/releases/tag/2.1.1) | 3071 | KiCad (partial) |
+| [KiCad](https://github.com/KiCad/kicad-source-mirror) | C++ | GPL-3.0 | [10.0.8](https://github.com/KiCad/kicad-source-mirror/releases/tag/10.0.8) | 3224 | Altium Designer (partial) |
+| [LibrePCB](https://github.com/LibrePCB/LibrePCB) | C++ | GPL-3.0 | [2.1.1](https://github.com/LibrePCB/LibrePCB/releases/tag/2.1.1) | 3072 | KiCad (partial) |
 | [Dune 3D](https://github.com/dune3d/dune3d) | C | GPL-3.0 | [v1.4.0](https://github.com/dune3d/dune3d/releases/tag/v1.4.0) | 2147 | SolidWorks (partial) |
-| [QCAD](https://github.com/qcad/qcad) | C++ | Other | [v27.0.6.0](https://github.com/qcad/qcad/releases/tag/v27.0.6.0) | 1947 | AutoCAD (partial) |
-| [Zoo Modeling App](https://github.com/KittyCAD/modeling-app) | TypeScript | MIT | [v1.5.8](https://github.com/KittyCAD/modeling-app/releases/tag/v1.5.8) signed | 1353 | Onshape (partial), SolidWorks (partial) |
+| [QCAD](https://github.com/qcad/qcad) | C++ | Other | [v27.0.6.0](https://github.com/qcad/qcad/releases/tag/v27.0.6.0) | 1948 | AutoCAD (partial) |
+| [Zoo Modeling App](https://github.com/KittyCAD/modeling-app) | TypeScript | MIT | [v1.5.8](https://github.com/KittyCAD/modeling-app/releases/tag/v1.5.8) signed | 1355 | Onshape (partial), SolidWorks (partial) |
 
 [All categories](../README.md#catalog)

@@ -4,11 +4,11 @@ Generate software bills of materials, sign and verify artifacts, and assess the 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Syft](https://github.com/anchore/syft) | Go | Apache-2.0 | [v1.57.2](https://github.com/anchore/syft/releases/tag/v1.57.2) | 10020 | Black Duck (partial) |
-| [Cosign](https://github.com/sigstore/cosign) | Go | Apache-2.0 | [v3.1.6](https://github.com/sigstore/cosign/releases/tag/v3.1.6) signed | 6503 | Notation (full) |
-| [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Go | Apache-2.0 | [v5.7.0](https://github.com/ossf/scorecard/releases/tag/v5.7.0) signed | 5894 | none |
+| [Syft](https://github.com/anchore/syft) | Go | Apache-2.0 | [v1.57.2](https://github.com/anchore/syft/releases/tag/v1.57.2) | 10026 | Black Duck (partial) |
+| [Cosign](https://github.com/sigstore/cosign) | Go | Apache-2.0 | [v3.1.6](https://github.com/sigstore/cosign/releases/tag/v3.1.6) signed | 6504 | Notation (full) |
+| [OpenSSF Scorecard](https://github.com/ossf/scorecard) | Go | Apache-2.0 | [v5.7.0](https://github.com/ossf/scorecard/releases/tag/v5.7.0) signed | 5896 | none |
 | [SBOM Tool](https://github.com/microsoft/sbom-tool) | C# | MIT | [v4.1.5](https://github.com/microsoft/sbom-tool/releases/tag/v4.1.5) signed | 2099 | Black Duck (partial) |
-| [cdxgen](https://github.com/cdxgen/cdxgen) | JavaScript | Apache-2.0 | [v13.9.0](https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0) signed | 1143 | Black Duck (partial) |
+| [cdxgen](https://github.com/cdxgen/cdxgen) | JavaScript | Apache-2.0 | [v13.9.0](https://github.com/cdxgen/cdxgen/releases/tag/v13.9.0) signed | 1145 | Black Duck (partial) |
 | [Notation](https://github.com/notaryproject/notation) | Go | Apache-2.0 | [v1.3.2](https://github.com/notaryproject/notation/releases/tag/v1.3.2) signed | 506 | Cosign (full) |
 
 [All categories](../README.md#catalog)

@@ -4,11 +4,11 @@ Notebooks that mix code, queries, charts and prose for data analysis.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [marimo](https://github.com/marimo-team/marimo) | Python | Apache-2.0 | [0.26.1](https://github.com/marimo-team/marimo/releases/tag/0.26.1) | 23876 | Hex (partial), Google Colab (partial) |
-| [JupyterLab](https://github.com/jupyterlab/jupyterlab) | TypeScript | BSD-3-Clause | [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7) | 15436 | Google Colab (partial), Hex (partial) |
-| [JupyterHub](https://github.com/jupyterhub/jupyterhub) | Python | BSD-3-Clause | [6.2.0](https://github.com/jupyterhub/jupyterhub/releases/tag/6.2.0) | 8371 | Google Colab (partial) |
-| [Apache Zeppelin](https://github.com/apache/zeppelin) | Java | Apache-2.0 | [v0.12.1](https://github.com/apache/zeppelin/releases/tag/v0.12.1) | 6672 | Databricks (partial), JupyterLab (partial) |
-| [Livebook](https://github.com/livebook-dev/livebook) | Elixir | Apache-2.0 | [v0.19.11](https://github.com/livebook-dev/livebook/releases/tag/v0.19.11) | 5985 | JupyterLab (partial), Google Colab (partial) |
+| [marimo](https://github.com/marimo-team/marimo) | Python | Apache-2.0 | [0.26.1](https://github.com/marimo-team/marimo/releases/tag/0.26.1) | 23898 | Hex (partial), Google Colab (partial) |
+| [JupyterLab](https://github.com/jupyterlab/jupyterlab) | TypeScript | BSD-3-Clause | [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7) | 15437 | Google Colab (partial), Hex (partial) |
+| [JupyterHub](https://github.com/jupyterhub/jupyterhub) | Python | BSD-3-Clause | [6.2.0](https://github.com/jupyterhub/jupyterhub/releases/tag/6.2.0) | 8369 | Google Colab (partial) |
+| [Apache Zeppelin](https://github.com/apache/zeppelin) | Java | Apache-2.0 | [v0.12.1](https://github.com/apache/zeppelin/releases/tag/v0.12.1) | 6673 | Databricks (partial), JupyterLab (partial) |
+| [Livebook](https://github.com/livebook-dev/livebook) | Elixir | Apache-2.0 | [v0.19.11](https://github.com/livebook-dev/livebook/releases/tag/v0.19.11) | 5986 | JupyterLab (partial), Google Colab (partial) |
 | [Querybook](https://github.com/pinterest/querybook) | TypeScript | Apache-2.0 | [v3.41.4](https://github.com/pinterest/querybook/releases/tag/v3.41.4) signed | 2305 | Hex (partial) |
 
 [All categories](../README.md#catalog)
