@@ -317,7 +317,7 @@ export const pages: Pages = {
       sentTitle: "Pesan terkirim",
       sentBody: "Seseorang akan membalas ke alamat yang Anda berikan. Salinannya sedang dikirim ke kotak masuk Anda.",
       reference: "Referensi",
-      incomplete: "Isi email, subjek, dan pesan Anda.",
+      incomplete: "Isi email dan pesan Anda.",
       invalid: "Periksa alamat email Anda, dan pastikan subjek serta pesannya tidak terlalu panjang.",
       tooMany: "Terlalu banyak pesan dari sini dalam waktu singkat. Silakan coba lagi dalam beberapa menit.",
       failed: "Pesan tidak dapat dikirim. Silakan coba lagi, atau kirim surat ke contact@awesome-alternatives.com.",
