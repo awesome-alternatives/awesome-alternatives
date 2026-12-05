@@ -164050,27 +164050,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-12-05T04:07:30Z",
+        "pushedAt": "2026-12-05T06:06:38Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 4,
         "exact": true,
-        "since": "2026-11-05T05:17:46.200Z"
+        "since": "2026-11-05T06:07:28.884Z"
       },
       "starHistory": {
         "from": "2026-11-04",
         "stars": [4,5,5,5,5,5,5,5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8]
       },
       "release": {
-        "tag": "v1.26.122",
-        "publishedAt": "2026-12-05T04:07:29Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.122",
+        "tag": "v1.26.123",
+        "publishedAt": "2026-12-05T06:06:47Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.123",
         "source": "release",
         "signed": true,
-        "tagOid": "d08d545caf8feb21959547cb1479281f3aa77aa1"
+        "tagOid": "74f2bb9d8aad71b26852f48656f3695fec9228e7"
       },
       "releases": [
+        {
+          "tag": "v1.26.123",
+          "name": "fix(deps): update ferrlabs npm packages to v1.26.122 (#932)",
+          "publishedAt": "2026-12-05T06:06:47Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.123",
+          "prerelease": false
+        },
         {
           "tag": "v1.26.122",
           "name": "fix(deps): update ferrlabs npm packages to v1.26.121 (#929)",
@@ -164098,41 +164105,13 @@
           "publishedAt": "2026-12-05T00:08:24Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.120",
           "prerelease": false
-        },
-        {
-          "tag": "v1.26.119",
-          "name": "fix(deps): update ferrlabs npm packages to v1.26.118 (#923)",
-          "publishedAt": "2026-12-04T20:10:13Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.119",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": true
       },
-      "platforms": [
-        {
-          "os": "linux",
-          "architectures": [
-            "x86_64",
-            "arm64"
-          ]
-        },
-        {
-          "os": "macos",
-          "architectures": [
-            "x86_64",
-            "arm64"
-          ]
-        },
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:10:21.000Z",
       "flags": [],
