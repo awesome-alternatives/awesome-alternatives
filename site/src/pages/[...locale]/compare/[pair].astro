@@ -1,4 +1,5 @@
 ---
+import { Icon } from "../../../components/Icon.tsx";
 import type { EnrichedTool } from "../../../../../scripts/lib/types.ts";
 import type { GetStaticPaths } from "astro";
 import { getEntry } from "astro:content";
@@ -87,7 +88,6 @@ const ranBy = (slug: string, date: string) =>
 >
   <div class="wide">
     <Breadcrumbs locale={locale} crumbs={crumbs} />
-    <p class="context">{m.compare.context}</p>
     <h1>{heading}</h1>
     <p class="lede">{m.compare.lede}</p>
 
@@ -216,14 +216,14 @@ const ranBy = (slug: string, date: string) =>
         </table>
 
         <section class="compare-relation">
-          <p class="section-label">{m.compare.relationLabel}</p>
+          <h2 class="section-label">{m.compare.relationLabel}</h2>
           <ul class="relations">
             {
               pair.edges.map((edge) => (
                 <li>
                   <p class="relation-lead">
                     {format(m.compare.replacesLine, { from: nameOf(edge.from), to: nameOf(edge.to) })}{" "}
-                    <a href={targetHref(edge.to)}>{targetLabel(edge.to)}</a>
+                    <a href={targetHref(edge.to)}>{targetLabel(edge.to)} <Icon name="arrow-right" /></a>
                   </p>
                   <p class="relation-side">
                     <a class={`fit fit-${edge.fit}`} href={fitHref(edge.fit)}>
@@ -239,7 +239,7 @@ const ranBy = (slug: string, date: string) =>
                 <li>
                   <p class="relation-lead">
                     {format(m.compare.sharedLine, { target: nameOf(shared.target) })}{" "}
-                    <a href={targetHref(shared.target)}>{targetLabel(shared.target)}</a>
+                    <a href={targetHref(shared.target)}>{targetLabel(shared.target)} <Icon name="arrow-right" /></a>
                   </p>
                   {[
                     { tool: a, relation: shared.a },
@@ -270,7 +270,7 @@ const ranBy = (slug: string, date: string) =>
                   <p class="benchmark-result">{benchmark.result}</p>
                   <p class="benchmark-meta">
                     <span>{ranBy(benchmark.ranBy, benchmark.date)}</span>
-                    <a href={benchmark.url}>{m.compare.benchmarkSource}</a>
+                    <a href={benchmark.url}>{m.compare.benchmarkSource} <Icon name="external" /></a>
                   </p>
                 </li>
               ))}
@@ -282,12 +282,12 @@ const ranBy = (slug: string, date: string) =>
         {
           guides.length > 0 && (
             <section class="compare-guides">
-              <p class="section-label">{m.compare.guidesLabel}</p>
+              <h2 class="section-label">{m.compare.guidesLabel}</h2>
               <ul class="links">
                 {guides.map((guide) => (
                   <li>
                     <a href={pathFor(locale, migrationPath(guide.from, guide.to))}>
-                      {format(m.migrate.title, { from: nameOf(guide.from), to: nameOf(guide.to) })} →
+                      {format(m.migrate.title, { from: nameOf(guide.from), to: nameOf(guide.to) })} <Icon name="arrow-right" />
                     </a>
                   </li>
                 ))}
@@ -299,17 +299,17 @@ const ranBy = (slug: string, date: string) =>
           {
             [a, b].map((tool) => (
               <div class="compare-column">
-                <h3>{tool.name}</h3>
+                <h2>{tool.name}</h2>
                 <ul class="links">
                   <li>
-                    <a href={pathFor(locale, `/tools/${tool.slug}/`)}>{format(m.compare.toolLink, { name: tool.name })}</a>
+                    <a href={pathFor(locale, `/tools/${tool.slug}/`)}>{format(m.compare.toolLink, { name: tool.name })} <Icon name="arrow-right" /></a>
                   </li>
                   <li>
-                    <a href={tool.repository}>{m.compare.sourceLink}</a>
+                    <a href={tool.repository}>{m.compare.sourceLink} <Icon name="external" /></a>
                   </li>
                   {webHref(tool.repo.homepage) && (
                     <li>
-                      <a href={webHref(tool.repo.homepage)}>{m.compare.homepageLink}</a>
+                      <a href={webHref(tool.repo.homepage)}>{m.compare.homepageLink} <Icon name="external" /></a>
                     </li>
                   )}
                 </ul>

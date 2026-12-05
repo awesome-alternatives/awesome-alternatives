@@ -4,9 +4,9 @@ Sell tickets, manage attendees and check people in at events.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Hi.Events](https://github.com/HiEventsDev/Hi.Events) | PHP | Other | [v2.2.0](https://github.com/HiEventsDev/Hi.Events/releases/tag/v2.2.0) signed | 4211 | Eventbrite (full) |
-| [pretix](https://github.com/pretix/pretix) | Python | Other | [v2026.10.0](https://github.com/pretix/pretix/releases/tag/v2026.10.0) | 2586 | Eventbrite (full) |
+| [Hi.Events](https://github.com/HiEventsDev/Hi.Events) | PHP | Other | [v2.2.0](https://github.com/HiEventsDev/Hi.Events/releases/tag/v2.2.0) signed | 4219 | Eventbrite (full) |
+| [pretix](https://github.com/pretix/pretix) | Python | Other | [v2026.10.0](https://github.com/pretix/pretix/releases/tag/v2026.10.0) | 2590 | Eventbrite (full) |
 | [Indico](https://github.com/indico/indico) | Python | MIT | [v3.3.14](https://github.com/indico/indico/releases/tag/v3.3.14) signed | 2136 | Eventbrite (partial) |
-| [alf.io](https://github.com/alfio-event/alf.io) | Java | GPL-3.0 | [2.0-M5-2609-2](https://github.com/alfio-event/alf.io/releases/tag/2.0-M5-2609-2) signed | 1632 | Eventbrite (full) |
+| [alf.io](https://github.com/alfio-event/alf.io) | Java | GPL-3.0 | [2.0-M5-2609-2](https://github.com/alfio-event/alf.io/releases/tag/2.0-M5-2609-2) signed | 1634 | Eventbrite (full) |
 
 [All categories](../README.md#catalog)

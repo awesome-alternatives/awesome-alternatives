@@ -2,8 +2,8 @@ import type { Islands } from "./messages.ts";
 
 export const islands: Islands = {
   card: {
-    migrationNotes: "移行メモ →",
-    migration: "公式移行ガイド ↗",
+    migrationNotes: "移行メモ",
+    migration: "公式移行ガイド",
     compare: "{name} と比較",
     archived: "アーカイブ済み",
     factReplaces: "置き換え対象",
@@ -93,9 +93,8 @@ export const islands: Islands = {
     nearHeading: "惜しいが条件が足りないもの",
     missing: "不足：{list}",
     unchecked: "{label}（未確認）",
-    openTarget: "このフィルターで{name}のページを開く →",
+    openTarget: "このフィルターで{name}のページを開く",
     removeChip: "{label}を解除",
-    removeGlyph: "×",
     closest: "入力内容に最も近いツール",
     fallbackTargeted: {
       before: "",
@@ -120,7 +119,7 @@ export const islands: Islands = {
     timeout: "検索の応答に時間がかかりすぎました。各ツールのページは検索なしでも利用できます。",
     rateLimited: "お使いの接続からの検索が多すぎます。1分ほど待ってから再度お試しください。",
     rateLimitedWait: "お使いの接続からの検索が多すぎます。{wait}後に再度お試しください。",
-    refused: "検索が拒否されました（{status}）。",
+    refused: "検索を実行できませんでした（エラー {status}）。しばらくしてから再度お試しください。",
     seconds: { one: "{n}秒", other: "{n}秒" },
   },
   facets: {
@@ -161,6 +160,7 @@ export const islands: Islands = {
       errorBefore: "現在、README を読み込めません。",
       errorLink: "GitHub で読む",
       errorAfter: "。",
+      retry: "再試行",
       empty: "このリポジトリには README がありません。",
     },
     releases: {
@@ -170,7 +170,7 @@ export const islands: Islands = {
     },
     security: {
       noRelease: "署名を確認できるリリースやタグがありません。",
-      signedMark: "✓ 署名済み",
+      signedMark: "署名済み",
       signedText: "最新リリース {tag} には、GitHub が検証した署名があります。",
       unsignedMark: "署名なし",
       unsignedText: "最新リリース {tag} には、GitHub が検証できる署名がありません。",

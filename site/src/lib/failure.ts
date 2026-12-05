@@ -45,6 +45,7 @@ export function failureFromThrown(error: unknown): SearchFailure {
 }
 
 export function offersFallback(failure: SearchFailure): boolean {
+  if (failure.kind === "rejected") return failure.message === null;
   return failure.kind === "unavailable" || failure.kind === "timeout";
 }
 

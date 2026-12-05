@@ -1,3 +1,4 @@
+import { Icon } from "./Icon.tsx";
 import { Fragment, type ComponentChildren } from "preact";
 import type { StarHistory } from "../../../scripts/lib/types.ts";
 import { format, type Locale, pathFor } from "../i18n/index.ts";
@@ -87,10 +88,10 @@ export function ToolCard({
         <p className="migration-link">
           {notes && target && (
             <>
-              <a href={pathFor(locale, migrationPath(target, tool.slug))}>{card.migrationNotes}</a>{" "}
+              <a href={pathFor(locale, migrationPath(target, tool.slug))}>{card.migrationNotes} <Icon name="arrow-right" /></a>{" "}
             </>
           )}
-          <a href={replacement.migration}>{card.migration}</a>
+          <a href={replacement.migration}>{card.migration} <Icon name="external" /></a>
         </p>
       )}
       <dl className="facts">
@@ -212,7 +213,8 @@ function BoostMark({
     <span className="boost" data-tip={detail} tabIndex={0}>
       {series && <Sparkline series={series} />}
       <span aria-hidden="true">
-        +{stars(boost.stars)} ★{percent !== null && <span className="boost-growth">{percent}</span>}
+        +{stars(boost.stars)} <Icon name="star" />
+        {percent !== null && <span className="boost-growth">{percent}</span>}
       </span>
       <span className="visually-hidden">{detail}</span>
     </span>

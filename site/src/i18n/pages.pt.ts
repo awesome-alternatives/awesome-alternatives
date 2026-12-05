@@ -47,7 +47,7 @@ export const pages: Pages = {
     marks: {
       heading: "Selos",
       signed: {
-        term: "✓ assinada",
+        term: "assinada",
         body: "Ao lado da última versão. A tag tem uma assinatura que o GitHub verificou ou, no caso de uma tag leve, o commit para o qual ela aponta tem. Só a última release é verificada.",
       },
       verified: {

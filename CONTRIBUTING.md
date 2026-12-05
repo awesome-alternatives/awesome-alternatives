@@ -37,6 +37,8 @@ replaces:
 - `migration` is optional, on a `replaces` item: a link to the replacing project's own guide for moving
   off that tool. Only an official page counts, not a blog post or a third-party tutorial. CI fails the
   entry if the link does not answer.
+- `website` is optional: the tool's own site, when it has one apart from the repository. It must
+  start with `https://`.
 - `capabilities` is optional, for a category that lists a vocabulary under `capabilities` in
   [`data/categories.yaml`](data/categories.yaml). Declare only keys from that list, each with a link to
   the tool's own documentation for it, and a short `note` for a known limit:

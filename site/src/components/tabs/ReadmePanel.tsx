@@ -22,7 +22,10 @@ export function ReadmePanel({
       <p className="empty">
         {copy.errorBefore}
         <a href={`${repository}#readme`}>{copy.errorLink}</a>
-        {copy.errorAfter}
+        {copy.errorAfter}{" "}
+        <button type="button" className="link" onClick={state.retry}>
+          {copy.retry}
+        </button>
       </p>
     );
   }

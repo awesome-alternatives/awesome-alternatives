@@ -4,19 +4,19 @@ Generate traffic to measure how a service holds up.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [k6](https://github.com/grafana/k6) | Go | AGPL-3.0 | [v2.4.0](https://github.com/grafana/k6/releases/tag/v2.4.0) | 32461 | Apache JMeter (full), Gatling (full) |
-| [Locust](https://github.com/locustio/locust) | Python | MIT | [2.48.0](https://github.com/locustio/locust/releases/tag/2.48.0) signed | 28326 | Apache JMeter (full), Gatling (full) |
-| [Vegeta](https://github.com/tsenart/vegeta) | Go | MIT | [v12.13.0](https://github.com/tsenart/vegeta/releases/tag/v12.13.0) | 25263 | Apache JMeter (partial) |
-| [oha](https://github.com/hatoo/oha) | Rust | MIT | [v1.17.0](https://github.com/hatoo/oha/releases/tag/v1.17.0) signed | 10794 | Vegeta (partial) |
-| [Apache JMeter](https://github.com/apache/jmeter) | Java | Apache-2.0 | [rel/v5.6.3](https://github.com/apache/jmeter/releases/tag/rel/v5.6.3) | 9623 | none |
-| [Artillery](https://github.com/artilleryio/artillery) | TypeScript | MPL-2.0 | [artillery-2.0.34](https://github.com/artilleryio/artillery/releases/tag/artillery-2.0.34) signed | 9127 | Apache JMeter (full), Gatling (full) |
-| [autocannon](https://github.com/mcollina/autocannon) | JavaScript | MIT | [v8.0.0](https://github.com/mcollina/autocannon/releases/tag/v8.0.0) | 8547 | Vegeta (partial) |
-| [Gatling](https://github.com/gatling/gatling) | Scala | Apache-2.0 | [v3.16.1](https://github.com/gatling/gatling/releases/tag/v3.16.1) | 6972 | Apache JMeter (full) |
-| [bombardier](https://github.com/codesenberg/bombardier) | Go | MIT | [v2.0.2](https://github.com/codesenberg/bombardier/releases/tag/v2.0.2) | 6860 | Vegeta (partial) |
-| [Siege](https://github.com/JoeDog/siege) | C | GPL-3.0 | [4.2.2](https://github.com/JoeDog/siege/releases/tag/4.2.2) | 6215 | Apache JMeter (partial) |
-| [Fortio](https://github.com/fortio/fortio) | Go | Apache-2.0 | [v1.77.0](https://github.com/fortio/fortio/releases/tag/v1.77.0) signed | 3739 | Vegeta (partial) |
+| [k6](https://github.com/grafana/k6) | Go | AGPL-3.0 | [v2.4.0](https://github.com/grafana/k6/releases/tag/v2.4.0) | 32474 | Apache JMeter (full), Gatling (full) |
+| [Locust](https://github.com/locustio/locust) | Python | MIT | [2.48.0](https://github.com/locustio/locust/releases/tag/2.48.0) signed | 28323 | Apache JMeter (full), Gatling (full) |
+| [Vegeta](https://github.com/tsenart/vegeta) | Go | MIT | [v12.13.0](https://github.com/tsenart/vegeta/releases/tag/v12.13.0) | 25260 | Apache JMeter (partial) |
+| [oha](https://github.com/hatoo/oha) | Rust | MIT | [v1.17.0](https://github.com/hatoo/oha/releases/tag/v1.17.0) signed | 10825 | Vegeta (partial) |
+| [Apache JMeter](https://github.com/apache/jmeter) | Java | Apache-2.0 | [rel/v5.6.3](https://github.com/apache/jmeter/releases/tag/rel/v5.6.3) | 9622 | none |
+| [Artillery](https://github.com/artilleryio/artillery) | TypeScript | MPL-2.0 | [artillery-2.0.34](https://github.com/artilleryio/artillery/releases/tag/artillery-2.0.34) signed | 9129 | Apache JMeter (full), Gatling (full) |
+| [autocannon](https://github.com/mcollina/autocannon) | JavaScript | MIT | [v8.0.0](https://github.com/mcollina/autocannon/releases/tag/v8.0.0) | 8550 | Vegeta (partial) |
+| [Gatling](https://github.com/gatling/gatling) | Scala | Apache-2.0 | [v3.16.1](https://github.com/gatling/gatling/releases/tag/v3.16.1) | 6970 | Apache JMeter (full) |
+| [bombardier](https://github.com/codesenberg/bombardier) | Go | MIT | [v2.0.2](https://github.com/codesenberg/bombardier/releases/tag/v2.0.2) | 6859 | Vegeta (partial) |
+| [Siege](https://github.com/JoeDog/siege) | C | GPL-3.0 | [4.2.2](https://github.com/JoeDog/siege/releases/tag/4.2.2) | 6214 | Apache JMeter (partial) |
+| [Fortio](https://github.com/fortio/fortio) | Go | Apache-2.0 | [v1.77.0](https://github.com/fortio/fortio/releases/tag/v1.77.0) signed | 3741 | Vegeta (partial) |
 | [ghz](https://github.com/bojand/ghz) | Go | Apache-2.0 | [v0.121.0](https://github.com/bojand/ghz/releases/tag/v0.121.0) | 3361 | k6 (partial) |
 | [Yandex Tank](https://github.com/yandex/yandex-tank) | Python | Other | [Python2](https://github.com/yandex/yandex-tank/releases/tag/Python2) signed | 2597 | none |
-| [Taurus](https://github.com/Blazemeter/taurus) | Python | Apache-2.0 | [1.17.3](https://github.com/Blazemeter/taurus/releases/tag/1.17.3) | 2118 | Apache JMeter (partial) |
+| [Taurus](https://github.com/Blazemeter/taurus) | Python | Apache-2.0 | [1.17.3](https://github.com/Blazemeter/taurus/releases/tag/1.17.3) | 2117 | Apache JMeter (partial) |
 
 [All categories](../README.md#catalog)
