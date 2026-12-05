@@ -73,7 +73,7 @@ async fn a_token_signed_with_a_shared_secret_is_rejected() {
     let token = encode(
         &header,
         &OidcClaims::valid("owner/tool"),
-        &EncodingKey::from_secret(b"guess"),
+        &EncodingKey::from_secret(b"guess").unwrap(),
     )
     .unwrap();
     assert!(oidc.repository(&token).await.is_err());
