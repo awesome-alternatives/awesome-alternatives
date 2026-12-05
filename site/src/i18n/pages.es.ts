@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "Acerca de: marcas, niveles de sustitución y la actualización nocturna",
     description:
       "Qué declara una entrada del catálogo, qué se lee de GitHub cada noche y la regla detrás de cada marca que se muestra en una herramienta.",
-    heading: "Lo que dice el catálogo, y cómo lo sabe.",
+    heading: "Lo que dice el catálogo, y cómo lo sabe",
     lede: "{toolCount} herramientas de desarrollo, cada una con lo que sustituye. El resto de lo que ves en una herramienta viene de GitHub, no de quien la añadió.",
     entries: {
       heading: "Qué declara una entrada",

@@ -3,7 +3,7 @@ export const pages = {
     title: "About: marks, fit levels and the nightly refresh",
     description:
       "What an entry in the catalog states, what is read from GitHub every night, and the rule behind every mark shown on a tool.",
-    heading: "What the catalog says, and how it knows.",
+    heading: "What the catalog says, and how it knows",
     lede: "{toolCount} developer tools, each listed with what it replaces. The rest of what you see on a tool comes from GitHub, not from whoever added it.",
     entries: {
       heading: "What an entry states",

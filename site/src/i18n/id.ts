@@ -20,7 +20,7 @@ export const id: Messages = {
     searchSubmit: "Cari",
     languageLabel: "Bahasa",
     feedTitle: "awesome-alternatives: alat baru",
-    socialAlt: "awesome-alternatives: sebutkan apa yang Anda pakai dan apa yang Anda butuhkan.",
+    socialAlt: "awesome-alternatives: sebutkan apa yang Anda pakai dan apa yang Anda butuhkan",
     nav: {
       label: "Utama",
       browse: "Jelajahi",
@@ -48,7 +48,7 @@ export const id: Messages = {
     title: "awesome-alternatives: temukan pengganti alat yang Anda pakai",
     description:
       "Cari alternatif tool developer berdasarkan bahasa, lisensi, dan tingkat kecocokan. Bintang, rilis, dan tanda tangan diambil langsung dari GitHub.",
-    heading: "Sebutkan apa yang Anda pakai dan apa yang Anda butuhkan.",
+    heading: "Sebutkan apa yang Anda pakai dan apa yang Anda butuhkan",
     lede: "{count} alat, data rilis diambil dari GitHub setiap malam, tidak pernah diketik manual",
     noscriptBefore: "Pencarian membutuhkan JavaScript. Semua alat tercantum di bawah: ",
     noscriptLink: "jelajahi berdasarkan alat yang ingin Anda ganti",

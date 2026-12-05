@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "Tentang: tanda, tingkat kecocokan, dan pembaruan setiap malam",
     description:
       "Apa yang dinyatakan sebuah entri di katalog, apa yang dibaca dari GitHub setiap malam, dan aturan di balik setiap tanda yang ditampilkan pada sebuah alat.",
-    heading: "Apa yang dikatakan katalog, dan dari mana ia tahu.",
+    heading: "Apa yang dikatakan katalog, dan dari mana ia tahu",
     lede: "{toolCount} tool developer, masing-masing dicantumkan bersama apa yang digantikannya. Selebihnya yang Anda lihat pada sebuah alat berasal dari GitHub, bukan dari orang yang menambahkannya.",
     entries: {
       heading: "Apa yang dinyatakan sebuah entri",
