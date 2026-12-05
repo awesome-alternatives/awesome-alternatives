@@ -283290,27 +283290,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-03T22:49:53Z",
+        "pushedAt": "2026-12-05T04:20:17Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-11-04T05:17:43.538Z"
+        "since": "2026-11-05T04:21:02.163Z"
       },
       "starHistory": {
-        "from": "2026-11-03",
-        "stars": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,3]
+        "from": "2026-11-04",
+        "stars": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,3,3]
       },
       "release": {
-        "tag": "v0.62.9",
-        "publishedAt": "2026-12-02T21:23:43Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.9",
+        "tag": "v0.62.10",
+        "publishedAt": "2026-12-05T04:20:20Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.10",
         "source": "release",
         "signed": false,
-        "tagOid": "ebc02e8e0ba09efef4d5ef1da2ed7890a0748b01"
+        "tagOid": "e7a178bbf8b3a19d25c00b3f26f8ab124fab56a2"
       },
       "releases": [
+        {
+          "tag": "v0.62.10",
+          "name": "fix(deps): update dependency @ferrlabs/telemetry to ^0.6.4 (#620)",
+          "publishedAt": "2026-12-05T04:20:20Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.10",
+          "prerelease": false
+        },
         {
           "tag": "v0.62.9",
           "name": "fix(site): bring light-theme accent text to AA and fix nav semantics (#603)",
@@ -283338,27 +283345,13 @@
           "publishedAt": "2026-11-29T16:21:22Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.6",
           "prerelease": false
-        },
-        {
-          "tag": "v0.62.5",
-          "name": "refactor(web): move French and site catalogs to JSON and share the account dialog base (#578)",
-          "publishedAt": "2026-11-28T15:30:32Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.5",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": false
       },
-      "platforms": [
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],
