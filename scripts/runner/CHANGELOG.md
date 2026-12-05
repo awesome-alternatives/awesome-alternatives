@@ -4,6 +4,12 @@ All notable changes to `refresh` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.22.0] - 2026-12-05
+
+### Features
+
+- feat(schema): accept an optional website on tool entries (#544)
+
 ## [0.21.2] - 2026-12-01
 
 ### Bug Fixes
