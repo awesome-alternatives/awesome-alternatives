@@ -9650,7 +9650,6 @@
   {"type":"released","slug":"sveltia-cms","at":"2026-11-27T08:12:41.807Z","commit":"c950219a3c6f438bcc21fd6ae567fe070d6c04ad","from":"v5.0.0","to":"v5.0.2"},
   {"type":"released","slug":"teable","at":"2026-11-27T08:12:41.807Z","commit":"c950219a3c6f438bcc21fd6ae567fe070d6c04ad","from":"release.2026-11-24T05-06-24Z.4043","to":"release.2026-11-26T23-38-15Z.4093"},
   {"type":"released","slug":"tolgee","at":"2026-11-27T08:12:41.807Z","commit":"c950219a3c6f438bcc21fd6ae567fe070d6c04ad","from":"v3.246.5","to":"v3.247.0"},
-  {"type":"released","slug":"stashden","at":"2026-11-27T14:21:40.759Z","commit":"f703ec153341289b2d504a456bbd21422cfa360f","from":"v0.62.0","to":"v0.62.1"},
   {"type":"released","slug":"stashden","at":"2026-11-27T18:46:26.106Z","commit":"983675b66edbb221998ea0aa21c9f168d228d616","from":"v0.62.1","to":"v0.62.2"},
   {"type":"released","slug":"stashden","at":"2026-11-28T02:22:46.687Z","commit":"35f27622a5a71b78b14c869039f31fe26c00d573","from":"v0.62.2","to":"v0.62.3"},
   {"type":"released","slug":"act","at":"2026-11-28T05:17:40.963Z","commit":"4e3bcedefa9ab5b73d7c44ea1940e16438b45864","from":"v0.2.98","to":"v0.2.99"},
@@ -10795,5 +10794,6 @@
   {"type":"released","slug":"windmill","at":"2026-12-05T05:17:46.200Z","commit":null,"from":"v1.896.0","to":"v1.899.0"},
   {"type":"released","slug":"xen-orchestra","at":"2026-12-05T05:17:46.200Z","commit":null,"from":"xo-lite-v0.28.0","to":"xo-lite-v0.28.1"},
   {"type":"released","slug":"zotero","at":"2026-12-05T05:17:46.200Z","commit":null,"from":"10.0.9","to":"10.0.10"},
-  {"type":"released","slug":"lfsx","at":"2026-12-05T06:08:09.050Z","commit":null,"from":"v1.26.122","to":"v1.26.123"}
+  {"type":"released","slug":"lfsx","at":"2026-12-05T06:08:09.050Z","commit":null,"from":"v1.26.122","to":"v1.26.123"},
+  {"type":"released","slug":"stashden","at":"2026-12-05T06:20:16.327Z","commit":null,"from":"v0.62.10","to":"v0.62.11"}
 ]

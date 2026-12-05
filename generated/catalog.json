@@ -283255,27 +283255,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-05T04:20:17Z",
+        "pushedAt": "2026-12-05T06:19:03Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-11-05T05:17:46.200Z"
+        "since": "2026-11-05T06:19:49.618Z"
       },
       "starHistory": {
         "from": "2026-11-04",
         "stars": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,3,3]
       },
       "release": {
-        "tag": "v0.62.10",
-        "publishedAt": "2026-12-05T04:20:20Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.10",
+        "tag": "v0.62.11",
+        "publishedAt": "2026-12-05T06:19:05Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.11",
         "source": "release",
         "signed": false,
-        "tagOid": "e7a178bbf8b3a19d25c00b3f26f8ab124fab56a2"
+        "tagOid": "2e2dd9ea8636b4a40f34d1f0fa00f1074cfa46c3"
       },
       "releases": [
+        {
+          "tag": "v0.62.11",
+          "name": "fix(deps): update rust crate tray-icon to 0.28 (#619)",
+          "publishedAt": "2026-12-05T06:19:05Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.11",
+          "prerelease": false
+        },
         {
           "tag": "v0.62.10",
           "name": "fix(deps): update dependency @ferrlabs/telemetry to ^0.6.4 (#620)",
@@ -283303,27 +283310,13 @@
           "publishedAt": "2026-12-01T04:29:49Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.7",
           "prerelease": false
-        },
-        {
-          "tag": "v0.62.6",
-          "name": "fix(deps): update dependency @ferrlabs/telemetry to ^0.6.3 (#583)",
-          "publishedAt": "2026-11-29T16:21:22Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.6",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": false
       },
-      "platforms": [
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],
