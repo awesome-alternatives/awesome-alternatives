@@ -10698,7 +10698,6 @@
   {"type":"released","slug":"xwiki","at":"2026-12-04T05:17:43.538Z","commit":null,"from":"xwiki-platform-18.10.0","to":"xwiki-platform-18.4.9"},
   {"type":"released","slug":"xz","at":"2026-12-04T05:17:43.538Z","commit":null,"from":"v5.8.4","to":"v5.8.5"},
   {"type":"released","slug":"zoxide","at":"2026-12-04T05:17:43.538Z","commit":null,"from":"v0.10.0","to":"v0.11.0"},
-  {"type":"released","slug":"lfsx","at":"2026-12-04T06:12:49.568Z","commit":null,"from":"v1.26.111","to":"v1.26.112"},
   {"type":"released","slug":"lfsx","at":"2026-12-04T08:22:11.886Z","commit":null,"from":"v1.26.112","to":"v1.26.113"},
   {"type":"released","slug":"ferrflow","at":"2026-12-04T09:32:21.104Z","commit":null,"from":"v7.37.6","to":"v7.37.7"},
   {"type":"released","slug":"lfsx","at":"2026-12-04T10:12:38.565Z","commit":null,"from":"v1.26.113","to":"v1.26.114"},
@@ -10708,5 +10707,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-04T18:13:40.614Z","commit":null,"from":"v1.26.117","to":"v1.26.118"},
   {"type":"released","slug":"lfsx","at":"2026-12-04T20:11:35.390Z","commit":null,"from":"v1.26.118","to":"v1.26.119"},
   {"type":"released","slug":"lfsx","at":"2026-12-05T00:09:55.134Z","commit":null,"from":"v1.26.119","to":"v1.26.120"},
-  {"type":"released","slug":"lfsx","at":"2026-12-05T02:08:48.193Z","commit":null,"from":"v1.26.120","to":"v1.26.121"}
+  {"type":"released","slug":"lfsx","at":"2026-12-05T02:08:48.193Z","commit":null,"from":"v1.26.120","to":"v1.26.121"},
+  {"type":"released","slug":"lfsx","at":"2026-12-05T04:08:29.795Z","commit":null,"from":"v1.26.121","to":"v1.26.122"}
 ]
