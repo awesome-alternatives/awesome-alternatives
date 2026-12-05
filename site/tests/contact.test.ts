@@ -9,6 +9,12 @@ function form(fields: Record<string, string>): FormData {
   return data;
 }
 
+const FALLBACK_SUBJECT = "Report a bug";
+
+function payload(fields: Record<string, string>, fallbackSubject = FALLBACK_SUBJECT) {
+  return contactPayload(form(fields), fallbackSubject);
+}
+
 const FILLED = {
   kind: "bug",
   email: " ada@example.com ",
@@ -21,7 +27,7 @@ const FILLED = {
 
 describe("contactPayload", () => {
   test("trims the fields and presets the product", () => {
-    assert.deepEqual(contactPayload(form(FILLED)), {
+    assert.deepEqual(payload(FILLED), {
       product: "awesome_alternatives",
       kind: "bug",
       subject: "Broken link",
@@ -33,28 +39,41 @@ describe("contactPayload", () => {
   });
 
   test("sends a name only when one was given", () => {
-    assert.equal(contactPayload(form({ ...FILLED, name: " Ada " }))?.name, "Ada");
-    assert.ok(!("name" in (contactPayload(form({ ...FILLED, name: "   " })) ?? {})));
+    assert.equal(payload({ ...FILLED, name: " Ada " })?.name, "Ada");
+    assert.ok(!("name" in (payload({ ...FILLED, name: "   " }) ?? {})));
   });
 
-  test("refuses an email, subject or message made of blanks", () => {
-    for (const key of ["email", "subject", "message"]) {
-      assert.equal(contactPayload(form({ ...FILLED, [key]: "  \n " })), undefined, key);
+  test("refuses an email or message made of blanks", () => {
+    for (const key of ["email", "message"]) {
+      assert.equal(payload({ ...FILLED, [key]: "  \n " }), undefined, key);
     }
   });
 
+  test("uses the fallback subject when the subject is blank", () => {
+    assert.equal(payload({ ...FILLED, subject: "  \n " }, " Report a bug ")?.subject, "Report a bug");
+    assert.equal(payload({ ...FILLED, subject: "" })?.subject, FALLBACK_SUBJECT);
+  });
+
+  test("keeps the typed subject over the fallback", () => {
+    assert.equal(payload(FILLED)?.subject, "Broken link");
+  });
+
+  test("refuses a blank subject without a usable fallback", () => {
+    assert.equal(payload({ ...FILLED, subject: "" }, "  "), undefined);
+  });
+
   test("refuses a kind the API does not know", () => {
-    assert.equal(contactPayload(form({ ...FILLED, kind: "billing" })), undefined);
-    assert.equal(contactPayload(form({ ...FILLED, kind: "" })), undefined);
+    assert.equal(payload({ ...FILLED, kind: "billing" }), undefined);
+    assert.equal(payload({ ...FILLED, kind: "" }), undefined);
   });
 
   test("passes the honeypot through untouched so the API can drop bots", () => {
-    assert.equal(contactPayload(form({ ...FILLED, website: " spam.example " }))?.website, " spam.example ");
+    assert.equal(payload({ ...FILLED, website: " spam.example " })?.website, " spam.example ");
   });
 
   test("falls back to English for a locale the API does not answer in", () => {
-    assert.equal(contactPayload(form({ ...FILLED, locale: "de" }))?.locale, "en");
-    assert.equal(contactPayload(form({ ...FILLED, locale: "" }))?.locale, "en");
+    assert.equal(payload({ ...FILLED, locale: "de" })?.locale, "en");
+    assert.equal(payload({ ...FILLED, locale: "" })?.locale, "en");
   });
 });
 

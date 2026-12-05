@@ -317,7 +317,7 @@ export const pages: Pages = {
       sentTitle: "送信しました",
       sentBody: "入力されたアドレスに担当者が返信します。控えをお使いの受信箱に送信しました。",
       reference: "参照番号",
-      incomplete: "メールアドレス、件名、メッセージを入力してください。",
+      incomplete: "メールアドレスとメッセージを入力してください。",
       invalid: "メールアドレスを確認し、件名とメッセージが長すぎないか確認してください。",
       tooMany: "短時間にこの接続から送信されたメッセージが多すぎます。数分後に再度お試しください。",
       failed: "メッセージを送信できませんでした。再度お試しいただくか、contact@awesome-alternatives.com までご連絡ください。",

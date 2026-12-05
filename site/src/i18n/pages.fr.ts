@@ -321,7 +321,7 @@ export const pages: Pages = {
       sentTitle: "Message envoyé",
       sentBody: "Une personne vous répondra à l'adresse indiquée. Une copie arrive dans votre boîte de réception.",
       reference: "Référence",
-      incomplete: "Indiquez votre e-mail, un sujet et un message.",
+      incomplete: "Indiquez votre e-mail et un message.",
       invalid: "Vérifiez votre adresse e-mail, et que le sujet et le message ne sont pas trop longs.",
       tooMany: "Trop de messages envoyés d'ici en peu de temps. Réessayez dans quelques minutes.",
       failed: "Le message n'a pas pu être envoyé. Réessayez, ou écrivez à contact@awesome-alternatives.com.",
