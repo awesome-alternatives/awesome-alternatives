@@ -210,3 +210,17 @@ test("text from an entry or from GitHub cannot inject structure into the markdow
   assert.ok(!/(^|[^\\])[[<]/.test(out.replaceAll("Linux (x86_64)", "")));
   assert.ok(out.includes("- Official migration guide: https://example.com/a%5D(javascript:x)"));
 });
+
+test("the homepage line shows the entry's website over the GitHub homepage", () => {
+  const out = toolMarkdown(tool({ website: "https://ruff.example" }, { homepage: "https://github-homepage.example" }), around);
+  assert.match(out, /- Homepage: https:\/\/ruff\.example/);
+  assert.ok(!out.includes("github-homepage.example"));
+});
+
+test("the homepage line falls back to the GitHub homepage without a website", () => {
+  assert.match(toolMarkdown(tool({}, { homepage: "https://github-homepage.example" }), around), /- Homepage: https:\/\/github-homepage\.example/);
+});
+
+test("no homepage line when the tool has neither a website nor a GitHub homepage", () => {
+  assert.ok(!toolMarkdown(tool(), around).includes("- Homepage:"));
+});

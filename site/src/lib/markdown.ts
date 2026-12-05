@@ -1,6 +1,7 @@
 import { ACTIVE_DAYS, HISTORY_LIMIT } from "../../../scripts/lib/contributors.ts";
 import type { Capability, DeployMethod, EnrichedTool, ReleaseFacts, Replacement, Terms } from "../../../scripts/lib/types.ts";
 import { historyUrl } from "./freshness.ts";
+import { toolWebsite } from "./href.ts";
 import { markdownText as text, markdownUrl as url } from "./markdownText.ts";
 import { vitalityOf } from "./vitality.ts";
 
@@ -117,6 +118,7 @@ function capabilitiesSection(tool: EnrichedTool, around: Surroundings): string[]
 
 export function toolMarkdown(tool: EnrichedTool, around: Surroundings): string {
   const { repo } = tool;
+  const website = toolWebsite(tool);
   return [
     `# ${text(tool.name)}`,
     "",
@@ -138,7 +140,7 @@ export function toolMarkdown(tool: EnrichedTool, around: Surroundings): string {
     "## Links",
     "",
     `- Repository: ${url(tool.repository)}`,
-    ...(repo.homepage ? [`- Homepage: ${url(repo.homepage)}`] : []),
+    ...(website ? [`- Homepage: ${url(website)}`] : []),
     `- Page: ${SITE}/tools/${tool.slug}/`,
     "",
     `Figures above are read from GitHub every night. The whole catalog, under CC BY-SA 4.0, is at ${SITE}/llms.txt`,
