@@ -19,7 +19,7 @@ export const en = {
     searchSubmit: "Search",
     languageLabel: "Language",
     feedTitle: "awesome-alternatives: new tools",
-    socialAlt: "awesome-alternatives: say what you use and what you need.",
+    socialAlt: "awesome-alternatives: say what you use and what you need",
     nav: {
       label: "Main",
       browse: "Browse",
@@ -47,7 +47,7 @@ export const en = {
     title: "awesome-alternatives: find what replaces the tool you use",
     description:
       "Search for an alternative to a developer tool by language, licence and fit. Stars, releases and signatures come straight from GitHub.",
-    heading: "Say what you use and what you need.",
+    heading: "Say what you use and what you need",
     lede: "{count} tools, release data pulled from GitHub nightly, never typed by hand",
     noscriptBefore: "Search needs JavaScript. Every tool is listed below: ",
     noscriptLink: "browse by the tool you want to replace",

@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "Sobre: selos, tipos de substituição e a atualização noturna",
     description:
       "O que uma entrada do catálogo afirma, o que é lido do GitHub toda noite e a regra por trás de cada selo exibido em uma ferramenta.",
-    heading: "O que o catálogo diz, e como ele sabe.",
+    heading: "O que o catálogo diz, e como ele sabe",
     lede: "{toolCount} ferramentas de desenvolvimento, cada uma listada com o que substitui. O resto do que você vê em uma ferramenta vem do GitHub, não de quem a adicionou.",
     entries: {
       heading: "O que uma entrada afirma",

@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "À propos : marques, niveaux de remplacement et mise à jour nocturne",
     description:
       "Ce qu'une entrée du catalogue affirme, ce qui est lu sur GitHub chaque nuit, et la règle derrière chaque marque affichée sur un outil.",
-    heading: "Ce que dit le catalogue, et comment il le sait.",
+    heading: "Ce que dit le catalogue, et comment il le sait",
     lede: "{toolCount} outils de développement, chacun listé avec ce qu'il remplace. Le reste de ce que vous voyez sur un outil vient de GitHub, pas de la personne qui l'a ajouté.",
     entries: {
       heading: "Ce qu'une entrée affirme",

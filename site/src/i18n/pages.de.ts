@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "Über den Katalog: Kennzeichen, Ersatzgrade und der nächtliche Abgleich",
     description:
       "Was ein Eintrag im Katalog angibt, was jede Nacht von GitHub gelesen wird und welche Regel hinter jedem Kennzeichen an einem Tool steht.",
-    heading: "Was der Katalog sagt, und woher er es weiß.",
+    heading: "Was der Katalog sagt, und woher er es weiß",
     lede: "{toolCount} Entwickler-Tools, jedes mit der Angabe, was es ersetzt. Alles Übrige, was an einem Tool steht, kommt von GitHub und nicht von der Person, die es eingetragen hat.",
     entries: {
       heading: "Was ein Eintrag angibt",
