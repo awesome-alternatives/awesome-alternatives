@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.0] - 2026-12-05
+
+### Features
+
+- feat(site): show a tool's website on its page (#546)
+
 ## [0.144.3] - 2026-12-05
 
 ### Bug Fixes
