@@ -19,5 +19,6 @@ Transcribe recordings, meetings and dictation with speech recognition models on 
 | [Speaches](https://github.com/speaches-ai/speaches) | Python | MIT | [v0.9.0-rc.3](https://github.com/speaches-ai/speaches/releases/tag/v0.9.0-rc.3) | 3799 | Amazon Transcribe (partial), ElevenLabs (partial) |
 | [Scriberr](https://github.com/rishikanthc/Scriberr) | Go | MIT | [v1.2.0](https://github.com/rishikanthc/Scriberr/releases/tag/v1.2.0) | 3178 | Otter.ai (partial) |
 | [Anysub](https://github.com/pluja/anysub) | TypeScript | AGPL-3.0 | [v4.4.0](https://github.com/pluja/anysub/releases/tag/v4.4.0) signed | 3118 | Otter.ai (partial) |
+| [VoxtMini](https://github.com/hehehai/VoxtMini) | Go | Apache-2.0 | [v0.1.0-beta.12](https://github.com/hehehai/VoxtMini/releases/tag/v0.1.0-beta.12) | 931 | Wispr Flow (full) |
 
 [All categories](../README.md#catalog)

@@ -12,6 +12,7 @@ Generate speech from text, with voice cloning on some models, on your own hardwa
 | [F5-TTS](https://github.com/SWivid/F5-TTS) | Python | MIT | [1.2.0](https://github.com/SWivid/F5-TTS/releases/tag/1.2.0) | 15721 | ElevenLabs (partial) |
 | [Piper](https://github.com/OHF-Voice/piper1-gpl) | C++ | GPL-3.0 | [v1.9.0](https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.0) signed | 6525 | ElevenLabs (partial) |
 | [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | Python | Apache-2.0 | [v0.10.0](https://github.com/remsky/Kokoro-FastAPI/releases/tag/v0.10.0) signed | 5762 | ElevenLabs (partial) |
+| [AudioSmith](https://github.com/hehehai/AudioSmith) | Go | AGPL-3.0 | [v0.5.0-beta.5](https://github.com/hehehai/AudioSmith/releases/tag/v0.5.0-beta.5) | 265 | ElevenLabs (partial) |
 | [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | Python | MIT | [20250606v2pro](https://github.com/RVC-Boss/GPT-SoVITS/releases/tag/20250606v2pro) signed | 129 | ElevenLabs (partial) |
 
 [All categories](../README.md#catalog)

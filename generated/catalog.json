@@ -1,6 +1,6 @@
 {
   "stats": {
-    "tools": 2759,
+    "tools": 2761,
     "categories": 344,
     "targets": 924,
     "verified": 6
@@ -19718,6 +19718,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "hehehai": {
+      "login": "hehehai",
+      "kind": "user",
+      "name": "York",
+      "bio": "✦ Web Designer & Full-Stack Engineer \r\n✦ Web Sass practitioner",
+      "website": "https://hehehai.cn",
+      "url": "https://github.com/hehehai"
     }
   },
   "tools": [
@@ -35733,6 +35741,119 @@
         "container",
         "compose"
       ]
+    },
+    {
+      "slug": "audiosmith",
+      "name": "AudioSmith",
+      "repository": "https://github.com/hehehai/AudioSmith",
+      "category": "text-to-speech",
+      "replaces": [
+        {
+          "tool": "elevenlabs",
+          "fit": "partial",
+          "note": "Native macOS app for Apple Silicon covering local text-to-speech, voice design, voice cloning, audiobooks, dubbing, and transcription offline."
+        }
+      ],
+      "affiliation": null,
+      "path": null,
+      "addedAt": "2026-12-05T10:20:58.000Z",
+      "editedAt": "2026-12-05T10:20:58.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "hehehai/AudioSmith",
+        "description": "Speech, voices, stories, audiobooks, dubbing and transcription, made on your Mac. Free and open source.",
+        "homepage": "https://actnow.dev/audiosmith",
+        "language": "Go",
+        "license": "AGPL-3.0",
+        "stars": 265,
+        "forks": 26,
+        "topics": [
+          "apple-silicon",
+          "audiobook",
+          "dubbing",
+          "local-ai",
+          "macos",
+          "mcp-server",
+          "mlx",
+          "offline",
+          "speaker-diarization",
+          "speech-synthesis",
+          "speech-to-text",
+          "text-to-speech",
+          "transcription",
+          "tts",
+          "voice-cloning",
+          "voice-design"
+        ],
+        "databaseId": 1417224313,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-10-13T14:23:48Z",
+        "pushedAt": "2026-11-28T08:13:59Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-05",
+        "stars": [265]
+      },
+      "release": {
+        "tag": "v0.5.0-beta.5",
+        "publishedAt": null,
+        "url": "https://github.com/hehehai/AudioSmith/releases/tag/v0.5.0-beta.5",
+        "source": "tag",
+        "signed": false,
+        "tagOid": "c8e4ff2f9beeedb234186e6f0dc17bb3a3822914"
+      },
+      "releases": [
+        {
+          "tag": "v0.5.0-beta.5",
+          "name": "Japanese interface: AudioSmith speaks 日本語 as well as English and 简体中文. It follows macOS's language, or pick it in Setti…",
+          "publishedAt": "2026-11-23T01:47:08Z",
+          "url": "https://github.com/hehehai/AudioSmith/releases/tag/v0.5.0-beta.5",
+          "prerelease": true
+        },
+        {
+          "tag": "v0.5.0-beta.4",
+          "name": "Download: AudioSmith-0.5.0-beta.4-arm64.dmg below (signed and notarized; macOS 15.0+, Apple silicon), or",
+          "publishedAt": "2026-11-17T04:23:24Z",
+          "url": "https://github.com/hehehai/AudioSmith/releases/tag/v0.5.0-beta.4",
+          "prerelease": true
+        },
+        {
+          "tag": "v0.5.0-beta.3",
+          "name": "Fixed a crash when logs contained malformed links: a link AudioSmith could not read (such as one with a broken % escape…",
+          "publishedAt": "2026-11-16T06:56:00Z",
+          "url": "https://github.com/hehehai/AudioSmith/releases/tag/v0.5.0-beta.3",
+          "prerelease": true
+        },
+        {
+          "tag": "v0.5.0-beta.2",
+          "name": "A release of fixes: two code reviews (11-02 and 11-03) went through speed, disk, memory, the microphone and the Local A…",
+          "publishedAt": "2026-11-03T11:39:02Z",
+          "url": "https://github.com/hehehai/AudioSmith/releases/tag/v0.5.0-beta.2",
+          "prerelease": true
+        },
+        {
+          "tag": "v0.5.0-beta.1",
+          "name": "0.5 changes how you work in AudioSmith, not how it looks: colours, type and buttons are the same. You start from one bo…",
+          "publishedAt": "2026-11-01T14:37:13Z",
+          "url": "https://github.com/hehehai/AudioSmith/releases/tag/v0.5.0-beta.1",
+          "prerelease": true
+        }
+      ],
+      "contributors": {
+        "count": 1,
+        "capped": true
+      },
+      "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
     },
     {
       "slug": "authelia",
@@ -319560,6 +319681,124 @@
       "deploy": []
     },
     {
+      "slug": "voxtmini",
+      "name": "VoxtMini",
+      "repository": "https://github.com/hehehai/VoxtMini",
+      "category": "speech-to-text",
+      "replaces": [
+        {
+          "tool": "wispr-flow",
+          "fit": "full",
+          "note": "Native macOS app for local-first voice dictation, translation, and rewrite in any focused app on Apple Silicon, with optional remote model support."
+        }
+      ],
+      "affiliation": null,
+      "path": null,
+      "addedAt": "2026-12-05T10:20:58.000Z",
+      "editedAt": "2026-12-05T10:20:58.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "hehehai/VoxtMini",
+        "description": "Voice input for macOS on local models: transcribe, translate and rewrite in any app. The successor of Voxt.",
+        "homepage": "https://actnow.dev/voxtmini",
+        "language": "Go",
+        "license": "Apache-2.0",
+        "stars": 931,
+        "forks": 68,
+        "topics": [
+          "apple-silicon",
+          "asr",
+          "dictation",
+          "go",
+          "local-llm",
+          "macos",
+          "mlx",
+          "privacy",
+          "qwen3-asr",
+          "speech-to-text",
+          "translation",
+          "voice-input",
+          "voice-typing",
+          "whisper"
+        ],
+        "databaseId": 1167178106,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-02-26T02:45:43Z",
+        "pushedAt": "2026-11-30T04:25:54Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-05",
+        "stars": [931]
+      },
+      "release": {
+        "tag": "v0.1.0-beta.12",
+        "publishedAt": "2026-11-30T04:50:44Z",
+        "url": "https://github.com/hehehai/VoxtMini/releases/tag/v0.1.0-beta.12",
+        "source": "release",
+        "signed": false,
+        "tagOid": "6fb4056ceb46b63fb8f38436786858c7bb761510"
+      },
+      "releases": [
+        {
+          "tag": "v0.1.0-beta.12",
+          "name": "VoxtMini 0.1.0-beta.12",
+          "publishedAt": "2026-11-30T04:50:44Z",
+          "url": "https://github.com/hehehai/VoxtMini/releases/tag/v0.1.0-beta.12",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.1.0-beta.11",
+          "name": "VoxtMini 0.1.0-beta.11",
+          "publishedAt": "2026-11-30T01:22:36Z",
+          "url": "https://github.com/hehehai/VoxtMini/releases/tag/v0.1.0-beta.11",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.1.0-beta.10",
+          "name": "VoxtMini 0.1.0-beta.10",
+          "publishedAt": "2026-11-27T13:59:26Z",
+          "url": "https://github.com/hehehai/VoxtMini/releases/tag/v0.1.0-beta.10",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.1.0-beta.9",
+          "name": "VoxtMini 0.1.0-beta.9",
+          "publishedAt": "2026-11-26T01:11:07Z",
+          "url": "https://github.com/hehehai/VoxtMini/releases/tag/v0.1.0-beta.9",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.1.0-beta.8",
+          "name": "VoxtMini 0.1.0-beta.8",
+          "publishedAt": "2026-11-17T04:47:19Z",
+          "url": "https://github.com/hehehai/VoxtMini/releases/tag/v0.1.0-beta.8",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 2,
+        "capped": false
+      },
+      "platforms": [
+        {
+          "os": "macos",
+          "architectures": [
+            "arm64"
+          ]
+        }
+      ],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
+    },
+    {
       "slug": "voyager",
       "name": "Voyager",
       "repository": "https://github.com/aeharding/voyager",
@@ -340532,6 +340771,14 @@
       "category": "3d-modeling",
       "description": "Adobe's software for painting PBR textures and materials onto 3D models.",
       "slug": "substance-3d-painter"
+    },
+    {
+      "name": "Sunsama",
+      "homepage": "https://www.sunsama.com",
+      "vendor": "Sunsama",
+      "category": "project-management",
+      "description": "Hosted daily planner that pulls tasks and calendar events into a guided daily plan with time blocking.",
+      "slug": "sunsama"
     },
     {
       "name": "Superhuman",
