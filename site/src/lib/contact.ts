@@ -8,7 +8,7 @@ export type ContactKind = (typeof CONTACT_KINDS)[number];
 
 export type ContactLocale = "en" | "fr";
 
-export const CONTACT_LIMITS = { email: 254, name: 100, subject: 200, message: 10_000 } as const;
+export const CONTACT_LIMITS = { email: 254, name: 100, message: 10_000 } as const;
 
 export interface ContactPayload {
   product: "awesome_alternatives";
@@ -38,17 +38,19 @@ function field(data: FormData, key: string): string {
   return typeof value === "string" ? value : "";
 }
 
-export function contactPayload(data: FormData): ContactPayload | undefined {
+export function contactPayload(
+  data: FormData,
+  subjects: Readonly<Record<ContactKind, string>>,
+): ContactPayload | undefined {
   const kind = field(data, "kind");
   const email = field(data, "email").trim();
-  const subject = field(data, "subject").trim();
   const message = field(data, "message").trim();
   const name = field(data, "name").trim();
-  if (!isContactKind(kind) || !email || !subject || !message) return undefined;
+  if (!isContactKind(kind) || !email || !message) return undefined;
   return {
     product: "awesome_alternatives",
     kind,
-    subject,
+    subject: subjects[kind],
     message,
     email,
     ...(name ? { name } : {}),

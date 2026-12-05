@@ -91,10 +91,6 @@ const mail = `mailto:${CONTACT_EMAIL}`;
         <input type="text" name="name" maxlength={CONTACT_LIMITS.name} autocomplete="name" />
       </label>
       <label class="contact-field">
-        <span>{f.subject}</span>
-        <input type="text" name="subject" required maxlength={CONTACT_LIMITS.subject} />
-      </label>
-      <label class="contact-field">
         <span>{f.message}</span>
         <textarea name="message" required rows="8" maxlength={CONTACT_LIMITS.message}></textarea>
       </label>
@@ -116,7 +112,7 @@ const mail = `mailto:${CONTACT_EMAIL}`;
 </Base>
 
 <script>
-  import { CONTACT_ENDPOINT, contactOutcome, contactPayload } from "../../lib/contact.ts";
+  import { CONTACT_ENDPOINT, type ContactKind, contactOutcome, contactPayload } from "../../lib/contact.ts";
 
   const form = document.querySelector<HTMLFormElement>("form[data-contact]");
   const error = form?.querySelector<HTMLElement>("[data-contact-error]");
@@ -132,8 +128,13 @@ const mail = `mailto:${CONTACT_EMAIL}`;
       failed: form.dataset.failed ?? "",
     };
 
+    const select = form.querySelector<HTMLSelectElement>("select[name='kind']");
+    const subjects = Object.fromEntries(
+      Array.from(select?.options ?? [], (option) => [option.value, option.text.trim()]),
+    ) as Record<ContactKind, string>;
+
     const send = async () => {
-      const payload = contactPayload(new FormData(form));
+      const payload = contactPayload(new FormData(form), subjects);
       if (!payload) {
         error.textContent = messages.incomplete;
         return;

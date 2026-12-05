@@ -13,18 +13,29 @@ const FILLED = {
   kind: "bug",
   email: " ada@example.com ",
   name: "",
-  subject: " Broken link ",
   message: "\nThe repository moved.\n",
   locale: "fr",
   website: "",
 };
 
+const SUBJECTS = {
+  question: "Question",
+  bug: "Bug report",
+  security: "Security",
+  privacy: "Privacy",
+  other: "Other",
+} as const;
+
+function payloadOf(fields: Record<string, string>) {
+  return contactPayload(form(fields), SUBJECTS);
+}
+
 describe("contactPayload", () => {
   test("trims the fields and presets the product", () => {
-    assert.deepEqual(contactPayload(form(FILLED)), {
+    assert.deepEqual(payloadOf(FILLED), {
       product: "awesome_alternatives",
       kind: "bug",
-      subject: "Broken link",
+      subject: "Bug report",
       message: "The repository moved.",
       email: "ada@example.com",
       locale: "fr",
@@ -33,28 +44,32 @@ describe("contactPayload", () => {
   });
 
   test("sends a name only when one was given", () => {
-    assert.equal(contactPayload(form({ ...FILLED, name: " Ada " }))?.name, "Ada");
-    assert.ok(!("name" in (contactPayload(form({ ...FILLED, name: "   " })) ?? {})));
+    assert.equal(payloadOf({ ...FILLED, name: " Ada " })?.name, "Ada");
+    assert.ok(!("name" in (payloadOf({ ...FILLED, name: "   " }) ?? {})));
   });
 
-  test("refuses an email, subject or message made of blanks", () => {
-    for (const key of ["email", "subject", "message"]) {
-      assert.equal(contactPayload(form({ ...FILLED, [key]: "  \n " })), undefined, key);
+  test("refuses an email or message made of blanks", () => {
+    for (const key of ["email", "message"]) {
+      assert.equal(payloadOf({ ...FILLED, [key]: "  \n " }), undefined, key);
     }
   });
 
+  test("takes the subject from the kind, whatever the form carried", () => {
+    assert.equal(payloadOf({ ...FILLED, kind: "privacy", subject: "ignored" })?.subject, "Privacy");
+  });
+
   test("refuses a kind the API does not know", () => {
-    assert.equal(contactPayload(form({ ...FILLED, kind: "billing" })), undefined);
-    assert.equal(contactPayload(form({ ...FILLED, kind: "" })), undefined);
+    assert.equal(payloadOf({ ...FILLED, kind: "billing" }), undefined);
+    assert.equal(payloadOf({ ...FILLED, kind: "" }), undefined);
   });
 
   test("passes the honeypot through untouched so the API can drop bots", () => {
-    assert.equal(contactPayload(form({ ...FILLED, website: " spam.example " }))?.website, " spam.example ");
+    assert.equal(payloadOf({ ...FILLED, website: " spam.example " })?.website, " spam.example ");
   });
 
   test("falls back to English for a locale the API does not answer in", () => {
-    assert.equal(contactPayload(form({ ...FILLED, locale: "de" }))?.locale, "en");
-    assert.equal(contactPayload(form({ ...FILLED, locale: "" }))?.locale, "en");
+    assert.equal(payloadOf({ ...FILLED, locale: "de" })?.locale, "en");
+    assert.equal(payloadOf({ ...FILLED, locale: "" })?.locale, "en");
   });
 });
 
