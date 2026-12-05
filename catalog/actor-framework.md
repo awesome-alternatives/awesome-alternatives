@@ -4,8 +4,8 @@ Actor-model runtimes for building concurrent and distributed JVM applications.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Vert.x](https://github.com/eclipse-vertx/vert.x) | Java | Other | [5.2.3](https://github.com/eclipse-vertx/vert.x/releases/tag/5.2.3) | 14686 | Akka (partial) |
-| [Akka](https://github.com/akka/akka-core) | Scala | Other | [v2.11.1](https://github.com/akka/akka-core/releases/tag/v2.11.1) signed | 13294 | none |
+| [Vert.x](https://github.com/eclipse-vertx/vert.x) | Java | Other | [5.2.3](https://github.com/eclipse-vertx/vert.x/releases/tag/5.2.3) | 14685 | Akka (partial) |
+| [Akka](https://github.com/akka/akka-core) | Scala | Other | [v2.11.1](https://github.com/akka/akka-core/releases/tag/v2.11.1) signed | 13295 | none |
 | [Apache Pekko](https://github.com/apache/pekko) | Scala | Apache-2.0 | [v2.0.0](https://github.com/apache/pekko/releases/tag/v2.0.0) signed | 1679 | Akka (full) |
 
 [All categories](../README.md#catalog)

@@ -4,7 +4,7 @@ Embed a comment thread under the pages of a static or dynamic site.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [giscus](https://github.com/giscus/giscus) | TypeScript | MIT | none | 12257 | Disqus (partial) |
+| [giscus](https://github.com/giscus/giscus) | TypeScript | MIT | none | 12256 | Disqus (partial) |
 | [Remark42](https://github.com/umputun/remark42) | Go | MIT | [v1.18.0](https://github.com/umputun/remark42/releases/tag/v1.18.0) signed | 5658 | Disqus (full) |
 | [Isso](https://github.com/isso-comments/isso) | Python | MIT | [0.14.0](https://github.com/isso-comments/isso/releases/tag/0.14.0) | 5315 | Disqus (full) |
 | [Waline](https://github.com/walinejs/waline) | TypeScript | GPL-2.0 | [@waline/vercel@1.43.4](https://github.com/walinejs/waline/releases/tag/%40waline/vercel%401.43.4) signed | 3161 | Disqus (full) |

@@ -4,13 +4,13 @@ Declare cloud infrastructure in files and apply the difference.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Terraform](https://github.com/hashicorp/terraform) | Go | Other | [v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) signed | 50499 | none |
-| [OpenTofu](https://github.com/opentofu/opentofu) | Go | MPL-2.0 | [v1.13.11](https://github.com/opentofu/opentofu/releases/tag/v1.13.11) | 31083 | Terraform (drop-in), AWS CloudFormation (full) |
+| [Terraform](https://github.com/hashicorp/terraform) | Go | Other | [v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) signed | 50500 | none |
+| [OpenTofu](https://github.com/opentofu/opentofu) | Go | MPL-2.0 | [v1.13.11](https://github.com/opentofu/opentofu/releases/tag/v1.13.11) | 31085 | Terraform (drop-in), AWS CloudFormation (full) |
 | [SST](https://github.com/anomalyco/sst) | TypeScript | MIT | [v4.17.2](https://github.com/anomalyco/sst/releases/tag/v4.17.2) signed | 26479 | Vercel (partial), AWS CDK (partial) |
 | [Pulumi](https://github.com/pulumi/pulumi) | Go | Apache-2.0 | [v3.279.0](https://github.com/pulumi/pulumi/releases/tag/v3.279.0) signed | 25981 | Terraform (full), AWS CloudFormation (full) |
 | [Packer](https://github.com/hashicorp/packer) | Go | Other | [v1.16.3](https://github.com/hashicorp/packer/releases/tag/v1.16.3) signed | 15842 | none |
-| [AWS CDK](https://github.com/aws/aws-cdk) | TypeScript | Apache-2.0 | [v2.278.0](https://github.com/aws/aws-cdk/releases/tag/v2.278.0) signed | 12999 | AWS CloudFormation (partial), Terraform (partial) |
-| [Crossplane](https://github.com/crossplane/crossplane) | Go | Apache-2.0 | [v2.5.0](https://github.com/crossplane/crossplane/releases/tag/v2.5.0) | 12302 | Terraform (partial), AWS CloudFormation (partial) |
+| [AWS CDK](https://github.com/aws/aws-cdk) | TypeScript | Apache-2.0 | [v2.278.0](https://github.com/aws/aws-cdk/releases/tag/v2.278.0) signed | 13000 | AWS CloudFormation (partial), Terraform (partial) |
+| [Crossplane](https://github.com/crossplane/crossplane) | Go | Apache-2.0 | [v2.5.0](https://github.com/crossplane/crossplane/releases/tag/v2.5.0) | 12303 | Terraform (partial), AWS CloudFormation (partial) |
 | [Terragrunt](https://github.com/gruntwork-io/terragrunt) | Go | MIT | [v1.2.4](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4) signed | 9953 | none |
 | [Atlantis](https://github.com/runatlantis/atlantis) | Go | Apache-2.0 | [v0.50.0](https://github.com/runatlantis/atlantis/releases/tag/v0.50.0) signed | 9385 | HCP Terraform (partial) |
 | [Digger](https://github.com/diggerhq/digger) | Go | MIT | [sandbox-sidecar/v0.1.0.7](https://github.com/diggerhq/digger/releases/tag/sandbox-sidecar/v0.1.0.7) | 5092 | HCP Terraform (partial) |

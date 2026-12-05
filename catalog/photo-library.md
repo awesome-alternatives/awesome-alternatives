@@ -4,11 +4,11 @@ Back up, browse and share photos and videos from your phones.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Immich](https://github.com/immich-app/immich) | TypeScript | AGPL-3.0 | [v3.4.2](https://github.com/immich-app/immich/releases/tag/v3.4.2) | 120875 | Google Photos (full) |
-| [PhotoPrism](https://github.com/photoprism/photoprism) | Go | Other | [261029-963b58c50](https://github.com/photoprism/photoprism/releases/tag/261029-963b58c50) | 40507 | Google Photos (partial) |
-| [Ente Photos](https://github.com/ente/ente) | Dart | AGPL-3.0 | [ente-cli-v0.4.7](https://github.com/ente/ente/releases/tag/ente-cli-v0.4.7) signed | 30806 | Google Photos (full) |
+| [Immich](https://github.com/immich-app/immich) | TypeScript | AGPL-3.0 | [v3.4.2](https://github.com/immich-app/immich/releases/tag/v3.4.2) | 120881 | Google Photos (full) |
+| [PhotoPrism](https://github.com/photoprism/photoprism) | Go | Other | [261029-963b58c50](https://github.com/photoprism/photoprism/releases/tag/261029-963b58c50) | 40509 | Google Photos (partial) |
+| [Ente Photos](https://github.com/ente/ente) | Dart | AGPL-3.0 | [ente-cli-v0.4.7](https://github.com/ente/ente/releases/tag/ente-cli-v0.4.7) signed | 30817 | Google Photos (full) |
 | [LibrePhotos](https://github.com/LibrePhotos/librephotos) | Python | MIT | [1.7.0](https://github.com/LibrePhotos/librephotos/releases/tag/1.7.0) signed | 8192 | Google Photos (partial) |
-| [Photoview](https://github.com/photoview/photoview) | Go | AGPL-3.0 | [v2.4.0](https://github.com/photoview/photoview/releases/tag/v2.4.0) signed | 6575 | Google Photos (partial) |
+| [Photoview](https://github.com/photoview/photoview) | Go | AGPL-3.0 | [v2.4.0](https://github.com/photoview/photoview/releases/tag/v2.4.0) signed | 6574 | Google Photos (partial) |
 | [Lychee](https://github.com/LycheeOrg/Lychee) | PHP | MIT | [v7.13.1](https://github.com/LycheeOrg/Lychee/releases/tag/v7.13.1) signed | 4342 | Flickr (partial) |
 | [Memories](https://github.com/pulsejet/memories) | Vue | AGPL-3.0 | [v11.1.4](https://github.com/pulsejet/memories/releases/tag/v11.1.4) | 3894 | Google Photos (partial) |
 | [Piwigo](https://github.com/Piwigo/Piwigo) | PHP | GPL-2.0 | [16.5.0](https://github.com/Piwigo/Piwigo/releases/tag/16.5.0) | 3890 | Flickr (partial) |

@@ -4,15 +4,15 @@ Host email for your own domains, archive and search every message for retention,
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0) signed | 19797 | Google Workspace (partial) |
-| [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17007 | SendGrid (full) |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.2.3](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 16756 | Google Workspace (partial), Microsoft 365 (partial) |
+| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0) signed | 19798 | Google Workspace (partial) |
+| [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17009 | SendGrid (full) |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.2.3](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.3) | 16763 | Google Workspace (partial), Microsoft 365 (partial) |
 | [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15488 | Google Workspace (partial) |
 | [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-11b](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-11b) signed | 13909 | Google Workspace (partial), Microsoft 365 (partial) |
 | [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.77](https://github.com/Mailu/Mailu/releases/tag/2024.06.77) signed | 7652 | Google Workspace (partial) |
 | [Maddy](https://github.com/foxcpp/maddy) | Go | GPL-3.0 | [v0.9.8](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) signed | 6146 | Google Workspace (partial) |
 | [Mox](https://github.com/mjl-/mox) | Go | MIT | [v0.0.17](https://github.com/mjl-/mox/releases/tag/v0.0.17) | 5989 | Google Workspace (partial) |
-| [Haraka](https://github.com/haraka/Haraka) | JavaScript | MIT | [v3.5.0](https://github.com/haraka/Haraka/releases/tag/v3.5.0) signed | 5649 | SendGrid (partial) |
+| [Haraka](https://github.com/haraka/Haraka) | JavaScript | MIT | [v3.5.0](https://github.com/haraka/Haraka/releases/tag/v3.5.0) signed | 5650 | SendGrid (partial) |
 | [Modoboa](https://github.com/modoboa/modoboa) | Python | ISC | [2.13.1](https://github.com/modoboa/modoboa/releases/tag/2.13.1) signed | 3544 | Google Workspace (partial) |
 | [Rspamd](https://github.com/rspamd/rspamd) | C | Other | [4.3.1](https://github.com/rspamd/rspamd/releases/tag/4.3.1) signed | 2582 | Proofpoint (partial) |
 | [Open Archiver](https://github.com/LogicLabs-OU/OpenArchiver) | TypeScript | AGPL-3.0 | [v0.7.0](https://github.com/LogicLabs-OU/OpenArchiver/releases/tag/v0.7.0) signed | 2505 | MailStore (partial), Mimecast (partial) |

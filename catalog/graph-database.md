@@ -5,9 +5,9 @@ Databases storing nodes and the relationships between them, queried by traversin
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Dgraph](https://github.com/dgraph-io/dgraph) | Go | Apache-2.0 | [v25.5.1](https://github.com/dgraph-io/dgraph/releases/tag/v25.5.1) signed | 21853 | Amazon Neptune (partial) |
-| [Neo4j](https://github.com/neo4j/neo4j) | Java | GPL-3.0 | [3.2.0-alpha08](https://github.com/neo4j/neo4j/releases/tag/3.2.0-alpha08) | 17535 | Amazon Neptune (partial), TigerGraph (partial) |
-| [NebulaGraph](https://github.com/vesoft-inc/nebula) | C++ | Apache-2.0 | [v3.8.0](https://github.com/vesoft-inc/nebula/releases/tag/v3.8.0) signed | 12491 | TigerGraph (partial), Neo4j (partial) |
-| [FalkorDB](https://github.com/FalkorDB/FalkorDB) | Rust | Other | [v6.2.1](https://github.com/FalkorDB/FalkorDB/releases/tag/v6.2.1) signed | 10584 | Neo4j (partial) |
+| [Neo4j](https://github.com/neo4j/neo4j) | Java | GPL-3.0 | [3.2.0-alpha08](https://github.com/neo4j/neo4j/releases/tag/3.2.0-alpha08) | 17536 | Amazon Neptune (partial), TigerGraph (partial) |
+| [NebulaGraph](https://github.com/vesoft-inc/nebula) | C++ | Apache-2.0 | [v3.8.0](https://github.com/vesoft-inc/nebula/releases/tag/v3.8.0) signed | 12492 | TigerGraph (partial), Neo4j (partial) |
+| [FalkorDB](https://github.com/FalkorDB/FalkorDB) | Rust | Other | [v6.2.1](https://github.com/FalkorDB/FalkorDB/releases/tag/v6.2.1) signed | 10583 | Neo4j (partial) |
 | [JanusGraph](https://github.com/JanusGraph/janusgraph) | Java | Other | [v1.2.0](https://github.com/JanusGraph/janusgraph/releases/tag/v1.2.0) | 5876 | Azure Cosmos DB for Apache Gremlin (full), Amazon Neptune (partial) |
 | [OrientDB](https://github.com/orientechnologies/orientdb) | Java | Apache-2.0 | [3.2.58](https://github.com/orientechnologies/orientdb/releases/tag/3.2.58) | 5002 | Neo4j (partial) |
 | [Apache AGE](https://github.com/apache/age) | C | Apache-2.0 | [PG18/v1.8.0-rc0](https://github.com/apache/age/releases/tag/PG18/v1.8.0-rc0) signed | 4962 | Neo4j (partial) |

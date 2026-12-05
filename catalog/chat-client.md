@@ -5,8 +5,8 @@ Desktop, mobile and web apps for Matrix, XMPP and IRC.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Element Web](https://github.com/element-hq/element-web) | TypeScript | AGPL-3.0 | [v1.12.36](https://github.com/element-hq/element-web/releases/tag/v1.12.36) signed | 13694 | Slack (partial), Discord (partial) |
-| [The Lounge](https://github.com/thelounge/thelounge) | TypeScript | MIT | [v4.5.2](https://github.com/thelounge/thelounge/releases/tag/v4.5.2) | 6383 | IRCCloud (full) |
-| [Ferdium](https://github.com/ferdium/ferdium-app) | TypeScript | Apache-2.0 | [v7.2.3](https://github.com/ferdium/ferdium-app/releases/tag/v7.2.3) | 4842 | Rambox (full) |
+| [The Lounge](https://github.com/thelounge/thelounge) | TypeScript | MIT | [v4.5.2](https://github.com/thelounge/thelounge/releases/tag/v4.5.2) | 6384 | IRCCloud (full) |
+| [Ferdium](https://github.com/ferdium/ferdium-app) | TypeScript | Apache-2.0 | [v7.2.3](https://github.com/ferdium/ferdium-app/releases/tag/v7.2.3) | 4843 | Rambox (full) |
 | [Halloy](https://github.com/squidowl/halloy) | Rust | GPL-3.0 | [2026.10](https://github.com/squidowl/halloy/releases/tag/2026.10) signed | 4661 | none |
 | [Cinny](https://github.com/cinnyapp/cinny) | TypeScript | AGPL-3.0 | [v4.12.8](https://github.com/cinnyapp/cinny/releases/tag/v4.12.8) signed | 4011 | Slack (partial), Discord (partial) |
 | [WeeChat](https://github.com/weechat/weechat) | C | GPL-3.0 | [v4.10.5](https://github.com/weechat/weechat/releases/tag/v4.10.5) | 3424 | Irssi (full) |

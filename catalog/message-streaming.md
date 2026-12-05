@@ -4,10 +4,10 @@ Durable, partitioned logs for events and messages.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Apache Kafka](https://github.com/apache/kafka) | Java | Apache-2.0 | [4.4.0](https://github.com/apache/kafka/releases/tag/4.4.0) | 34409 | Confluent Cloud (full), Amazon SQS (partial) |
+| [Apache Kafka](https://github.com/apache/kafka) | Java | Apache-2.0 | [4.4.0](https://github.com/apache/kafka/releases/tag/4.4.0) | 34411 | Confluent Cloud (full), Amazon SQS (partial) |
 | [NSQ](https://github.com/nsqio/nsq) | Go | MIT | [v1.3.0](https://github.com/nsqio/nsq/releases/tag/v1.3.0) | 25776 | Amazon SQS (partial) |
 | [Apache RocketMQ](https://github.com/apache/rocketmq) | Java | Apache-2.0 | [rocketmq-all-5.5.1](https://github.com/apache/rocketmq/releases/tag/rocketmq-all-5.5.1) signed | 22665 | Apache Kafka (full) |
-| [NATS](https://github.com/nats-io/nats-server) | Go | Apache-2.0 | [v2.15.3](https://github.com/nats-io/nats-server/releases/tag/v2.15.3) signed | 21325 | Apache Kafka (partial), Amazon SQS (partial) |
+| [NATS](https://github.com/nats-io/nats-server) | Go | Apache-2.0 | [v2.15.3](https://github.com/nats-io/nats-server/releases/tag/v2.15.3) signed | 21330 | Apache Kafka (partial), Amazon SQS (partial) |
 | [Apache Pulsar](https://github.com/apache/pulsar) | Java | Apache-2.0 | [v5.0.1](https://github.com/apache/pulsar/releases/tag/v5.0.1) signed | 15374 | Apache Kafka (full) |
 | [RabbitMQ](https://github.com/rabbitmq/rabbitmq-server) | JavaScript | Other | [v4.4.1](https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.4.1) signed | 14002 | Amazon SQS (full), Apache Kafka (partial), Amazon MQ (drop-in) |
 | [Redpanda](https://github.com/redpanda-data/redpanda) archived | C++ | none | [v26.2.2](https://github.com/redpanda-data/redpanda/releases/tag/v26.2.2) signed | 12672 | Apache Kafka (drop-in), Confluent Cloud (full) |
