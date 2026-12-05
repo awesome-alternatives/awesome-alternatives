@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { webHref } from "../src/lib/href.ts";
+import { toolWebsite, webHref } from "../src/lib/href.ts";
 
 test("webHref keeps http and https links as they are", () => {
   for (const url of ["https://example.com/docs", "http://example.com", "HTTPS://EXAMPLE.COM"]) {
@@ -25,4 +25,24 @@ test("webHref refuses every other scheme, including ones a browser would still r
   }
   assert.equal(webHref(null), null);
   assert.equal(webHref(undefined), null);
+});
+
+const GITHUB_HOMEPAGE = "https://repo-homepage.example";
+const OWN_WEBSITE = "https://tool.example";
+
+test("toolWebsite prefers the entry's website over the GitHub homepage", () => {
+  assert.equal(toolWebsite({ website: OWN_WEBSITE, repo: { homepage: GITHUB_HOMEPAGE } }), OWN_WEBSITE);
+});
+
+test("toolWebsite falls back to the GitHub homepage when the entry has no website", () => {
+  assert.equal(toolWebsite({ repo: { homepage: GITHUB_HOMEPAGE } }), GITHUB_HOMEPAGE);
+});
+
+test("toolWebsite is null when neither is set", () => {
+  assert.equal(toolWebsite({ repo: { homepage: null } }), null);
+});
+
+test("toolWebsite never returns a non-web link and skips a bad website for a good homepage", () => {
+  assert.equal(toolWebsite({ website: "javascript:alert(1)", repo: { homepage: GITHUB_HOMEPAGE } }), GITHUB_HOMEPAGE);
+  assert.equal(toolWebsite({ website: "javascript:alert(1)", repo: { homepage: "data:text/html,x" } }), null);
 });

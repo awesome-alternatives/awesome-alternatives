@@ -21,7 +21,7 @@ import { loginOf } from "../lib/owners.ts";
 import { alternativesTo, byStanding } from "../lib/filter.ts";
 import { day, stars } from "../lib/format.ts";
 import { historyUrl } from "../lib/freshness.ts";
-import { webHref } from "../lib/href.ts";
+import { toolWebsite } from "../lib/href.ts";
 import { toolDescription, toolTitle } from "../lib/intent.ts";
 import { migrationPairs } from "../lib/migrationPages.ts";
 import { migrationPath } from "../lib/migrations.ts";
@@ -37,7 +37,7 @@ interface Props {
 const { locale, tool } = Astro.props;
 const m = messages(locale);
 const { repo, release, releases } = tool;
-const homepage = webHref(repo.homepage);
+const homepage = toolWebsite(tool);
 const replacedBy = alternativesTo(tools, tool.slug);
 const category = categories[tool.category];
 const absolute = (path: string) => new URL(path, Astro.site).href;
