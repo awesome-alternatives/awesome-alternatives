@@ -47,13 +47,15 @@ function keptPublished(tool: Tool, published: EnrichedTool | undefined, editedAt
     return null;
   }
   console.error(`${tool.slug}: ${why}, kept with its last published facts and maintainer mark`);
+  const { website: _, ...unchanged } = published;
   return withMaintainerFields({
-    ...published,
+    ...unchanged,
     name: tool.name,
     repository: tool.repository,
     category: tool.category,
     replaces: tool.replaces ?? [],
     affiliation: tool.affiliation ?? null,
+    ...(tool.website ? { website: tool.website } : {}),
     path: tool.path ?? null,
     editedAt,
     terms: termsOf(tool.terms, published.repo.license),
@@ -95,6 +97,7 @@ export function createEnricher(
         category: tool.category,
         replaces: tool.replaces ?? [],
         affiliation: tool.affiliation ?? null,
+        ...(tool.website ? { website: tool.website } : {}),
         path: tool.path ?? null,
         addedAt: addedAt(tool.slug, carried, history, now),
         editedAt,
