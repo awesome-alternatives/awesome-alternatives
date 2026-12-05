@@ -278,6 +278,37 @@ describe("loadCatalog", () => {
     assert.deepEqual(findings.filter((f) => f.code === "schema"), []);
   });
 
+  it("loads a tool with an https website", async () => {
+    const root = await fixture({
+      "sited.yaml": "name: Sited\nrepository: https://github.com/acme/sited\ncategory: release-automation\nwebsite: https://sited.example.com/docs\n",
+    });
+    const { catalog, findings } = await loadCatalog(root);
+    assert.deepEqual(findings, []);
+    assert.equal(catalog.tools.find((t) => t.slug === "sited")?.website, "https://sited.example.com/docs");
+  });
+
+  it("loads a tool without a website", async () => {
+    const root = await fixture({
+      "bare.yaml": "name: Bare\nrepository: https://github.com/acme/bare\ncategory: release-automation\n",
+    });
+    const { catalog, findings } = await loadCatalog(root);
+    assert.deepEqual(findings, []);
+    assert.equal(catalog.tools[0]?.website, undefined);
+  });
+
+  it("rejects a website that is not https or not a string", async () => {
+    const head = "name: W\nrepository: https://github.com/acme/w\ncategory: release-automation\n";
+    for (const website of ["http://w.example.com", "javascript:alert(1)", "https://", "https://a b.example.com", "[https://w.example.com]", "42", "~"]) {
+      const root = await fixture({ "w.yaml": `${head}website: ${website}\n` });
+      const { findings } = await loadCatalog(root);
+      assert.deepEqual(
+        findings.map((f) => f.code),
+        ["schema"],
+        website,
+      );
+    }
+  });
+
   it("rejects a field the schema does not know, so facts cannot be smuggled in", async () => {
     const root = await fixture({
       "sneaky.yaml":

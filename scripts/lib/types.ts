@@ -19,6 +19,7 @@ export interface ToolEntry {
   name: string;
   repository: string;
   category: string;
+  website?: string;
   replaces?: Replacement[];
   affiliation?: string;
   path?: string;
