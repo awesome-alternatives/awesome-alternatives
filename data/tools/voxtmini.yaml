@@ -1,0 +1,8 @@
+name: VoxtMini
+repository: https://github.com/hehehai/VoxtMini
+website: https://actnow.dev/voxtmini
+category: speech-to-text
+replaces:
+  - tool: wispr-flow
+    fit: full
+    note: Native macOS app for local-first voice dictation, translation, and rewrite in any focused app on Apple Silicon, with optional remote model support.
