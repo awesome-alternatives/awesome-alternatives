@@ -129,6 +129,7 @@
           }
         },
         "affiliation": { "type": ["string", "null"], "minLength": 1 },
+        "website": { "type": "string", "pattern": "^https://\\S+$", "maxLength": 300 },
         "path": { "type": ["string", "null"], "minLength": 1 },
         "addedAt": { "$ref": "#/$defs/timestamp" },
         "editedAt": { "$ref": "#/$defs/timestamp" },
