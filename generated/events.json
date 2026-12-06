@@ -10749,7 +10749,6 @@
   {"type":"released","slug":"xen-orchestra","at":"2026-12-05T05:17:46.200Z","commit":"8729f4938d0b4b8e760ee883e3a22a93630d55b6","from":"xo-lite-v0.28.0","to":"xo-lite-v0.28.1"},
   {"type":"released","slug":"zotero","at":"2026-12-05T05:17:46.200Z","commit":"8729f4938d0b4b8e760ee883e3a22a93630d55b6","from":"10.0.9","to":"10.0.10"},
   {"type":"released","slug":"stashden","at":"2026-12-05T06:20:16.327Z","commit":"1f924c47d2ff4f850f106cd5127982d9bee5814b","from":"v0.62.10","to":"v0.62.11"},
-  {"type":"released","slug":"lfsx","at":"2026-12-05T10:07:04.570Z","commit":"4a9de2df2b644d338d912d398324ff1825de23b7","from":"v1.26.124","to":"v1.26.125"},
   {"type":"released","slug":"agenta","at":"2026-12-05T10:21:39.131Z","commit":"79ef9e49d1bd6f6e5fc53312c08509c8e458a71e","from":"v0.133.0","to":"v0.133.1"},
   {"type":"added","slug":"audiosmith","at":"2026-12-05T10:21:39.131Z","commit":"79ef9e49d1bd6f6e5fc53312c08509c8e458a71e"},
   {"type":"released","slug":"checkmate","at":"2026-12-05T10:21:39.131Z","commit":"79ef9e49d1bd6f6e5fc53312c08509c8e458a71e","from":"v4.2.0","to":"v4.2.1"},
@@ -10842,5 +10841,6 @@
   {"type":"released","slug":"wekan","at":"2026-12-06T05:17:52.985Z","commit":null,"from":"v13.44","to":"v13.46"},
   {"type":"released","slug":"xinference","at":"2026-12-06T05:17:52.985Z","commit":null,"from":"v4.3.0","to":"v5.0.0"},
   {"type":"released","slug":"yt-dlp","at":"2026-12-06T05:17:52.985Z","commit":null,"from":"2026.11.23","to":"2026.12.06"},
-  {"type":"released","slug":"zen-browser","at":"2026-12-06T05:17:52.985Z","commit":null,"from":"1.25b","to":"1.25.1b"}
+  {"type":"released","slug":"zen-browser","at":"2026-12-06T05:17:52.985Z","commit":null,"from":"1.25b","to":"1.25.1b"},
+  {"type":"released","slug":"lfsx","at":"2026-12-06T06:17:08.138Z","commit":null,"from":"v1.26.134","to":"v1.26.135"}
 ]
