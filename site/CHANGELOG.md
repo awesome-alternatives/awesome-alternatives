@@ -4,6 +4,74 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.11] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.10] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.9] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.8] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.7] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.6] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh lfsx
+
+## [0.145.5] - 2026-12-05
+
+### Bug Fixes
+
+- fix(site): make the contact subject optional (#549)
+
+## [0.145.4] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.3] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.2] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh lfsx
+
+## [0.145.1] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
 ## [0.145.0] - 2026-12-05
 
 ### Features
