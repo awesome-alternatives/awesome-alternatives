@@ -10765,7 +10765,6 @@
   {"type":"released","slug":"telemetry-tracker","at":"2026-12-05T10:21:39.131Z","commit":"79ef9e49d1bd6f6e5fc53312c08509c8e458a71e","from":"v1.22.40","to":"v1.22.41"},
   {"type":"added","slug":"voxtmini","at":"2026-12-05T10:21:39.131Z","commit":"79ef9e49d1bd6f6e5fc53312c08509c8e458a71e"},
   {"type":"released","slug":"stashden","at":"2026-12-05T15:11:19.914Z","commit":"aea497e9c73b519f0f8f8355f89426d518b84598","from":"v0.62.11","to":"v0.62.12"},
-  {"type":"released","slug":"lfsx","at":"2026-12-06T00:25:48.706Z","commit":"d7a1c9a7b0b1b0ab0566320f4c5aefb37c1e353b","from":"v1.26.131","to":"v1.26.132"},
   {"type":"released","slug":"lfsx","at":"2026-12-06T02:25:30.982Z","commit":"48eff70c3a3ded26ec88ac9bda034e343eb9a884","from":"v1.26.132","to":"v1.26.133"},
   {"type":"released","slug":"lfsx","at":"2026-12-06T04:26:18.941Z","commit":"46b22f464e30e819e2490a53bb0a8f0e6b5a2eb0","from":"v1.26.133","to":"v1.26.134"},
   {"type":"released","slug":"agent-qa","at":"2026-12-06T05:17:52.985Z","commit":null,"from":"v0.3.13","to":"v0.3.14"},
@@ -10842,5 +10841,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-06T12:25:41.570Z","commit":null,"from":"v1.26.137","to":"v1.26.138"},
   {"type":"released","slug":"lfsx","at":"2026-12-06T14:17:49.907Z","commit":null,"from":"v1.26.138","to":"v1.26.139"},
   {"type":"released","slug":"lfsx","at":"2026-12-06T16:15:54.157Z","commit":null,"from":"v1.26.139","to":"v1.26.140"},
-  {"type":"released","slug":"lfsx","at":"2026-12-06T18:16:45.469Z","commit":null,"from":"v1.26.140","to":"v1.26.141"}
+  {"type":"released","slug":"lfsx","at":"2026-12-06T18:16:45.469Z","commit":null,"from":"v1.26.140","to":"v1.26.141"},
+  {"type":"released","slug":"lfsx","at":"2026-12-06T20:17:03.843Z","commit":null,"from":"v1.26.141","to":"v1.26.142"}
 ]

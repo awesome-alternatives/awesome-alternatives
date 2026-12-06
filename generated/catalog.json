@@ -164171,27 +164171,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-12-06T18:15:28Z",
+        "pushedAt": "2026-12-06T20:15:48Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 3,
         "exact": true,
-        "since": "2026-11-06T18:16:17.379Z"
+        "since": "2026-11-06T20:16:36.698Z"
       },
       "starHistory": {
         "from": "2026-11-05",
         "stars": [5,5,5,5,5,5,5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8]
       },
       "release": {
-        "tag": "v1.26.141",
-        "publishedAt": "2026-12-06T18:15:40Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.141",
+        "tag": "v1.26.142",
+        "publishedAt": "2026-12-06T20:15:57Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.142",
         "source": "release",
         "signed": true,
-        "tagOid": "13141cd5768cf49237d53c7580fec8aeb40c1ff3"
+        "tagOid": "ce8793abbce9805a1ee4d16ec9e701b06e80c2a0"
       },
       "releases": [
+        {
+          "tag": "v1.26.142",
+          "name": "fix(deps): update ferrlabs npm packages to v1.26.141 (#952)",
+          "publishedAt": "2026-12-06T20:15:57Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.142",
+          "prerelease": false
+        },
         {
           "tag": "v1.26.141",
           "name": "fix(deps): update ferrlabs npm packages to v1.26.140 (#951)",
@@ -164218,13 +164225,6 @@
           "name": "fix(deps): update ferrlabs npm packages to v1.26.137 (#948)",
           "publishedAt": "2026-12-06T12:24:30Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.138",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.26.137",
-          "name": "fix(deps): update ferrlabs npm packages to v1.26.136 (#947)",
-          "publishedAt": "2026-12-06T10:18:28Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.137",
           "prerelease": false
         }
       ],
