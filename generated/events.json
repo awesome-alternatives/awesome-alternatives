@@ -10780,7 +10780,6 @@
   {"type":"released","slug":"windmill","at":"2026-12-05T05:17:46.200Z","commit":"8729f4938d0b4b8e760ee883e3a22a93630d55b6","from":"v1.896.0","to":"v1.899.0"},
   {"type":"released","slug":"xen-orchestra","at":"2026-12-05T05:17:46.200Z","commit":"8729f4938d0b4b8e760ee883e3a22a93630d55b6","from":"xo-lite-v0.28.0","to":"xo-lite-v0.28.1"},
   {"type":"released","slug":"zotero","at":"2026-12-05T05:17:46.200Z","commit":"8729f4938d0b4b8e760ee883e3a22a93630d55b6","from":"10.0.9","to":"10.0.10"},
-  {"type":"released","slug":"lfsx","at":"2026-12-05T06:08:09.050Z","commit":"ae8181dff8c99c2103dfe7976c23da3fb91ec16f","from":"v1.26.122","to":"v1.26.123"},
   {"type":"released","slug":"stashden","at":"2026-12-05T06:20:16.327Z","commit":"1f924c47d2ff4f850f106cd5127982d9bee5814b","from":"v0.62.10","to":"v0.62.11"},
   {"type":"released","slug":"lfsx","at":"2026-12-05T08:08:03.515Z","commit":"8677c77b5555ecdfd1b36c9f35f99cc1e721a3ae","from":"v1.26.123","to":"v1.26.124"},
   {"type":"released","slug":"lfsx","at":"2026-12-05T10:07:04.570Z","commit":"4a9de2df2b644d338d912d398324ff1825de23b7","from":"v1.26.124","to":"v1.26.125"},
@@ -10806,5 +10805,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-05T18:21:52.412Z","commit":null,"from":"v1.26.128","to":"v1.26.129"},
   {"type":"released","slug":"lfsx","at":"2026-12-05T20:19:03.733Z","commit":null,"from":"v1.26.129","to":"v1.26.130"},
   {"type":"released","slug":"lfsx","at":"2026-12-05T22:18:48.329Z","commit":null,"from":"v1.26.130","to":"v1.26.131"},
-  {"type":"released","slug":"lfsx","at":"2026-12-06T00:25:48.706Z","commit":null,"from":"v1.26.131","to":"v1.26.132"}
+  {"type":"released","slug":"lfsx","at":"2026-12-06T00:25:48.706Z","commit":null,"from":"v1.26.131","to":"v1.26.132"},
+  {"type":"released","slug":"lfsx","at":"2026-12-06T02:25:30.982Z","commit":null,"from":"v1.26.132","to":"v1.26.133"}
 ]
