@@ -9585,7 +9585,6 @@
   {"type":"released","slug":"sveltia-cms","at":"2026-11-27T08:12:41.807Z","commit":"c950219a3c6f438bcc21fd6ae567fe070d6c04ad","from":"v5.0.0","to":"v5.0.2"},
   {"type":"released","slug":"teable","at":"2026-11-27T08:12:41.807Z","commit":"c950219a3c6f438bcc21fd6ae567fe070d6c04ad","from":"release.2026-11-24T05-06-24Z.4043","to":"release.2026-11-26T23-38-15Z.4093"},
   {"type":"released","slug":"tolgee","at":"2026-11-27T08:12:41.807Z","commit":"c950219a3c6f438bcc21fd6ae567fe070d6c04ad","from":"v3.246.5","to":"v3.247.0"},
-  {"type":"released","slug":"stashden","at":"2026-11-28T02:22:46.687Z","commit":"35f27622a5a71b78b14c869039f31fe26c00d573","from":"v0.62.2","to":"v0.62.3"},
   {"type":"released","slug":"act","at":"2026-11-28T05:17:40.963Z","commit":"4e3bcedefa9ab5b73d7c44ea1940e16438b45864","from":"v0.2.98","to":"v0.2.99"},
   {"type":"released","slug":"adguard-browser-extension","at":"2026-11-28T05:17:40.963Z","commit":"4e3bcedefa9ab5b73d7c44ea1940e16438b45864","from":"v5.6.1","to":"v5.6.2"},
   {"type":"released","slug":"adonisjs","at":"2026-11-28T05:17:40.963Z","commit":"4e3bcedefa9ab5b73d7c44ea1940e16438b45864","from":"v7.7.0","to":"v7.7.1"},
@@ -10897,5 +10896,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-07T14:21:43.511Z","commit":null,"from":"v1.26.150","to":"v1.26.151"},
   {"type":"released","slug":"lfsx","at":"2026-12-07T16:13:54.630Z","commit":null,"from":"v1.26.151","to":"v1.26.152"},
   {"type":"released","slug":"lfsx","at":"2026-12-07T18:15:05.037Z","commit":null,"from":"v1.26.152","to":"v1.26.153"},
-  {"type":"released","slug":"lfsx","at":"2026-12-07T19:57:03.175Z","commit":null,"from":"v1.26.153","to":"site@2026.12.12"}
+  {"type":"released","slug":"lfsx","at":"2026-12-07T19:57:03.175Z","commit":null,"from":"v1.26.153","to":"site@2026.12.12"},
+  {"type":"released","slug":"stashden","at":"2026-12-07T20:15:26.971Z","commit":null,"from":"v0.62.12","to":"v0.62.13"}
 ]
