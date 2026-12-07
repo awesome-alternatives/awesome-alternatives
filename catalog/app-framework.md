@@ -4,10 +4,10 @@ Build desktop and mobile applications for several platforms from one codebase, o
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Flutter](https://github.com/flutter/flutter) | Dart | BSD-3-Clause | [3.19.0-0.1.pre](https://github.com/flutter/flutter/releases/tag/3.19.0-0.1.pre) signed | 181623 | React Native (partial) |
-| [React Native](https://github.com/react/react-native) | C++ | MIT | [v0.88.1](https://github.com/react/react-native/releases/tag/v0.88.1) | 127058 | none |
-| [Electron](https://github.com/electron/electron) | C++ | MIT | [v45.6.1](https://github.com/electron/electron/releases/tag/v45.6.1) | 124333 | none |
-| [Tauri](https://github.com/tauri-apps/tauri) | Rust | Apache-2.0 | [tauri-driver-v2.2.0](https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0) signed | 113591 | Electron (partial) |
-| [Wails](https://github.com/wailsapp/wails) | Go | MIT | [v3.1.0](https://github.com/wailsapp/wails/releases/tag/v3.1.0) | 37285 | Electron (partial) |
+| [Flutter](https://github.com/flutter/flutter) | Dart | BSD-3-Clause | [3.19.0-0.1.pre](https://github.com/flutter/flutter/releases/tag/3.19.0-0.1.pre) signed | 181670 | React Native (partial) |
+| [React Native](https://github.com/react/react-native) | C++ | MIT | [v0.88.1](https://github.com/react/react-native/releases/tag/v0.88.1) | 127063 | none |
+| [Electron](https://github.com/electron/electron) | C++ | MIT | [v45.6.1](https://github.com/electron/electron/releases/tag/v45.6.1) | 124345 | none |
+| [Tauri](https://github.com/tauri-apps/tauri) | Rust | Apache-2.0 | [tauri-driver-v2.2.0](https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0) signed | 113654 | Electron (partial) |
+| [Wails](https://github.com/wailsapp/wails) | Go | MIT | [v3.1.0](https://github.com/wailsapp/wails/releases/tag/v3.1.0) | 37296 | Electron (partial) |
 
 [All categories](../README.md#catalog)
