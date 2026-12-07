@@ -10798,7 +10798,6 @@
   {"type":"released","slug":"xinference","at":"2026-12-06T05:17:52.985Z","commit":"064d503accf3ce7d56c855974ec416e868e743f9","from":"v4.3.0","to":"v5.0.0"},
   {"type":"released","slug":"yt-dlp","at":"2026-12-06T05:17:52.985Z","commit":"064d503accf3ce7d56c855974ec416e868e743f9","from":"2026.11.23","to":"2026.12.06"},
   {"type":"released","slug":"zen-browser","at":"2026-12-06T05:17:52.985Z","commit":"064d503accf3ce7d56c855974ec416e868e743f9","from":"1.25b","to":"1.25.1b"},
-  {"type":"released","slug":"lfsx","at":"2026-12-06T18:16:45.469Z","commit":"aa8dd5d65b72bd0991c3c2edcebdc20d6d278d72","from":"v1.26.140","to":"v1.26.141"},
   {"type":"released","slug":"lfsx","at":"2026-12-06T20:17:03.843Z","commit":"4808191086915ffb143c7cc6972a980749f0ad48","from":"v1.26.141","to":"v1.26.142"},
   {"type":"released","slug":"lfsx","at":"2026-12-06T22:16:29.402Z","commit":"51719e46188257bb4dbc9b52364c9f1153a4f37b","from":"v1.26.142","to":"v1.26.143"},
   {"type":"released","slug":"lfsx","at":"2026-12-07T00:16:40.398Z","commit":"1296fd0ce6fd30422e68fbe8228979ca640121f3","from":"v1.26.143","to":"v1.26.144"},
@@ -10897,5 +10896,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-07T06:14:35.075Z","commit":null,"from":"v1.26.146","to":"v1.26.147"},
   {"type":"released","slug":"lfsx","at":"2026-12-07T08:13:33.940Z","commit":null,"from":"v1.26.147","to":"v1.26.148"},
   {"type":"released","slug":"lfsx","at":"2026-12-07T10:13:27.309Z","commit":null,"from":"v1.26.148","to":"v1.26.149"},
-  {"type":"released","slug":"lfsx","at":"2026-12-07T12:13:03.681Z","commit":null,"from":"v1.26.149","to":"v1.26.150"}
+  {"type":"released","slug":"lfsx","at":"2026-12-07T12:13:03.681Z","commit":null,"from":"v1.26.149","to":"v1.26.150"},
+  {"type":"released","slug":"lfsx","at":"2026-12-07T14:21:43.511Z","commit":null,"from":"v1.26.150","to":"v1.26.151"}
 ]
