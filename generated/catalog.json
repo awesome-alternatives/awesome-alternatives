@@ -164171,27 +164171,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-12-06T22:15:15Z",
+        "pushedAt": "2026-12-07T00:15:21Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 3,
         "exact": true,
-        "since": "2026-11-06T22:16:03.457Z"
+        "since": "2026-11-07T00:16:06.494Z"
       },
       "starHistory": {
-        "from": "2026-11-05",
-        "stars": [5,5,5,5,5,5,5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8]
+        "from": "2026-11-06",
+        "stars": [5,5,5,5,5,5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8]
       },
       "release": {
-        "tag": "v1.26.143",
-        "publishedAt": "2026-12-06T22:15:24Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.143",
+        "tag": "v1.26.144",
+        "publishedAt": "2026-12-07T00:15:30Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.144",
         "source": "release",
         "signed": true,
-        "tagOid": "ee2f7aae8e717c68b304e7b5cefd1d278e696123"
+        "tagOid": "9c4ce254b3ba0ccf7e19d2744a25feddc642ffa2"
       },
       "releases": [
+        {
+          "tag": "v1.26.144",
+          "name": "fix(deps): update ferrlabs npm packages to v1.26.143 (#954)",
+          "publishedAt": "2026-12-07T00:15:30Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.144",
+          "prerelease": false
+        },
         {
           "tag": "v1.26.143",
           "name": "fix(deps): update ferrlabs npm packages to v1.26.142 (#953)",
@@ -164218,13 +164225,6 @@
           "name": "fix(deps): update ferrlabs npm packages to v1.26.139 (#950)",
           "publishedAt": "2026-12-06T16:14:56Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.140",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.26.139",
-          "name": "fix(deps): update ferrlabs npm packages to v1.26.138 (#949)",
-          "publishedAt": "2026-12-06T14:16:42Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.139",
           "prerelease": false
         }
       ],
