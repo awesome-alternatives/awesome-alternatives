@@ -4,6 +4,14 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.34] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+- chore(catalog): refresh traduora
+- chore(catalog): refresh ever-gauzy
+
 ## [0.145.33] - 2026-12-08
 
 ### Bug Fixes
