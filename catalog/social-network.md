@@ -4,18 +4,18 @@ Self-hosted and federated social networks, for short public posts, photos and vi
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Mastodon](https://github.com/mastodon/mastodon) | Ruby | AGPL-3.0 | [v5.0.0](https://github.com/mastodon/mastodon/releases/tag/v5.0.0) | 50726 | X (Twitter) (full), Threads (full) |
+| [Mastodon](https://github.com/mastodon/mastodon) | Ruby | AGPL-3.0 | [v5.0.0](https://github.com/mastodon/mastodon/releases/tag/v5.0.0) | 50693 | X (Twitter) (full), Threads (full) |
 | [diaspora*](https://github.com/diaspora/diaspora) | Ruby | AGPL-3.0 | [v0.10.1](https://github.com/diaspora/diaspora/releases/tag/v0.10.1) signed | 13647 | Facebook (partial) |
-| [Misskey](https://github.com/misskey-dev/misskey) | TypeScript | AGPL-3.0 | [2026.11.1](https://github.com/misskey-dev/misskey/releases/tag/2026.11.1) | 11423 | X (Twitter) (full), Threads (full) |
+| [Misskey](https://github.com/misskey-dev/misskey) | TypeScript | AGPL-3.0 | [2026.11.1](https://github.com/misskey-dev/misskey/releases/tag/2026.11.1) | 11424 | X (Twitter) (full), Threads (full) |
 | [Pixelfed](https://github.com/pixelfed/pixelfed) | PHP | AGPL-3.0 | [v0.15.2](https://github.com/pixelfed/pixelfed/releases/tag/v0.15.2) signed | 7160 | Instagram (full), TikTok (partial) |
 | [HumHub](https://github.com/humhub/humhub) | PHP | Other | [v1.19.5](https://github.com/humhub/humhub/releases/tag/v1.19.5) | 6796 | Facebook (partial) |
-| [Bluesky PDS](https://github.com/bluesky-social/pds) | Shell | Other | [v0.4.5069](https://github.com/bluesky-social/pds/releases/tag/v0.4.5069) | 2669 | X (Twitter) (partial) |
+| [Bluesky PDS](https://github.com/bluesky-social/pds) | Shell | Other | [v0.4.5069](https://github.com/bluesky-social/pds/releases/tag/v0.4.5069) | 2671 | X (Twitter) (partial) |
 | [Elgg](https://github.com/Elgg/Elgg) | PHP | Other | [7.1.4](https://github.com/Elgg/Elgg/releases/tag/7.1.4) signed | 1680 | Facebook (partial) |
 | [Bonfire](https://github.com/bonfire-networks/bonfire-app) | Elixir | none | [v1.1.2](https://github.com/bonfire-networks/bonfire-app/releases/tag/v1.1.2) | 958 | Facebook (partial) |
 | [nostream](https://github.com/cameri/nostream) | TypeScript | MIT | [nostream@3.17.1](https://github.com/cameri/nostream/releases/tag/nostream%403.17.1) | 842 | X (Twitter) (partial) |
 | [strfry](https://github.com/hoytech/strfry) | C++ | GPL-3.0 | [1.1.3](https://github.com/hoytech/strfry/releases/tag/1.1.3) | 738 | X (Twitter) (partial) |
 | [nostr-rs-relay](https://github.com/scsibug/nostr-rs-relay) | Rust | MIT | [0.10.0](https://github.com/scsibug/nostr-rs-relay/releases/tag/0.10.0) | 725 | X (Twitter) (partial) |
-| [Hollo](https://github.com/fedify-dev/hollo) | TypeScript | AGPL-3.0 | [0.9.26](https://github.com/fedify-dev/hollo/releases/tag/0.9.26) signed | 495 | X (Twitter) (partial), Threads (partial) |
-| [Loops](https://github.com/joinloops/loops-server) | PHP | AGPL-3.0 | [v1.0.0-beta.15](https://github.com/joinloops/loops-server/releases/tag/v1.0.0-beta.15) signed | 474 | TikTok (partial) |
+| [Hollo](https://github.com/fedify-dev/hollo) | TypeScript | AGPL-3.0 | [0.9.26](https://github.com/fedify-dev/hollo/releases/tag/0.9.26) signed | 496 | X (Twitter) (partial), Threads (partial) |
+| [Loops](https://github.com/joinloops/loops-server) | PHP | AGPL-3.0 | [v1.0.0-beta.15](https://github.com/joinloops/loops-server/releases/tag/v1.0.0-beta.15) signed | 475 | TikTok (partial) |
 
 [All categories](../README.md#catalog)
