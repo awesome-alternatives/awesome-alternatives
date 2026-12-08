@@ -123,9 +123,9 @@ test("a missing page under a locale is answered with that locale's own 404 page"
   }
 });
 
-test("every other missing page gets the root 404, which the error_page serves from the site root", () => {
+test("every other missing page gets the default locale's 404 page", () => {
   const { fallback, pattern } = notFoundMap();
-  assert.equal(fallback, "404.html");
+  assert.equal(fallback, "404/");
   for (const path of ["/tools/nope/", "/it/tools/nope/", "/tools/fr/", "/fr", "/frog/"]) {
     assert.equal(pattern.test(path), false, path);
   }
