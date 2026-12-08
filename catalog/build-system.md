@@ -4,11 +4,11 @@ Compile, test and package projects from a declared build, for C, C++, the JVM an
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Gradle](https://github.com/gradle/gradle) | Groovy | Apache-2.0 | [v9.9.3](https://github.com/gradle/gradle/releases/tag/v9.9.3) signed | 18972 | Apache Maven (full) |
-| [Ninja](https://github.com/ninja-build/ninja) | C++ | Apache-2.0 | [v1.13.2](https://github.com/ninja-build/ninja/releases/tag/v1.13.2) | 13406 | none |
+| [Gradle](https://github.com/gradle/gradle) | Groovy | Apache-2.0 | [v9.9.3](https://github.com/gradle/gradle/releases/tag/v9.9.3) signed | 18973 | Apache Maven (full) |
+| [Ninja](https://github.com/ninja-build/ninja) | C++ | Apache-2.0 | [v1.13.2](https://github.com/ninja-build/ninja/releases/tag/v1.13.2) | 13408 | none |
 | [Xmake](https://github.com/xmake-io/xmake) | Lua | Apache-2.0 | [v3.1.3](https://github.com/xmake-io/xmake/releases/tag/v3.1.3) | 12343 | Meson (full) |
 | [CMake](https://github.com/Kitware/CMake) | C | BSD-3-Clause | [v4.5.1](https://github.com/Kitware/CMake/releases/tag/v4.5.1) signed | 8178 | none |
-| [sccache](https://github.com/mozilla/sccache) | Rust | Apache-2.0 | [v0.21.0](https://github.com/mozilla/sccache/releases/tag/v0.21.0) | 8057 | ccache (full) |
+| [sccache](https://github.com/mozilla/sccache) | Rust | Apache-2.0 | [v0.21.0](https://github.com/mozilla/sccache/releases/tag/v0.21.0) | 8058 | ccache (full) |
 | [Meson](https://github.com/mesonbuild/meson) | Python | Apache-2.0 | [1.12.1](https://github.com/mesonbuild/meson/releases/tag/1.12.1) | 6687 | CMake (full) |
 | [Apache Maven](https://github.com/apache/maven) | Java | Apache-2.0 | [maven-3.10.2](https://github.com/apache/maven/releases/tag/maven-3.10.2) | 5395 | Gradle (full) |
 | [sbt](https://github.com/sbt/sbt) | Scala | Apache-2.0 | [v2.1.2](https://github.com/sbt/sbt/releases/tag/v2.1.2) signed | 4960 | Apache Maven (partial) |

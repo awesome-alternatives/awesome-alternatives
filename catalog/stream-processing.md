@@ -4,12 +4,12 @@ Run continuous queries, joins and aggregations over event streams.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Apache Flink](https://github.com/apache/flink) | Java | Apache-2.0 | [release-2.3.1](https://github.com/apache/flink/releases/tag/release-2.3.1) | 26515 | Amazon Managed Service for Apache Flink (full), Google Cloud Dataflow (partial) |
-| [RisingWave](https://github.com/risingwavelabs/risingwave) | Rust | Apache-2.0 | [v3.1.2](https://github.com/risingwavelabs/risingwave/releases/tag/v3.1.2) signed | 9448 | ksqlDB (partial), Amazon Managed Service for Apache Flink (partial) |
+| [Apache Flink](https://github.com/apache/flink) | Java | Apache-2.0 | [release-2.3.1](https://github.com/apache/flink/releases/tag/release-2.3.1) | 26516 | Amazon Managed Service for Apache Flink (full), Google Cloud Dataflow (partial) |
+| [RisingWave](https://github.com/risingwavelabs/risingwave) | Rust | Apache-2.0 | [v3.1.2](https://github.com/risingwavelabs/risingwave/releases/tag/v3.1.2) signed | 9449 | ksqlDB (partial), Amazon Managed Service for Apache Flink (partial) |
 | [Apache Storm](https://github.com/apache/storm) | Java | Apache-2.0 | [v3.2.0](https://github.com/apache/storm/releases/tag/v3.2.0) | 6705 | Google Cloud Dataflow (partial) |
 | [Hazelcast](https://github.com/hazelcast/hazelcast) | Java | Other | [v5.7.0](https://github.com/hazelcast/hazelcast/releases/tag/v5.7.0) | 6641 | Amazon Managed Service for Apache Flink (partial) |
-| [Materialize](https://github.com/MaterializeInc/materialize) | Rust | Other | [v26.52.0](https://github.com/MaterializeInc/materialize/releases/tag/v26.52.0) | 6420 | ksqlDB (partial) |
-| [Arroyo](https://github.com/ArroyoSystems/arroyo) | Rust | Apache-2.0 | [v0.16.0](https://github.com/ArroyoSystems/arroyo/releases/tag/v0.16.0) | 5094 | Amazon Managed Service for Apache Flink (partial) |
+| [Materialize](https://github.com/MaterializeInc/materialize) | Rust | Other | [v26.52.0](https://github.com/MaterializeInc/materialize/releases/tag/v26.52.0) | 6421 | ksqlDB (partial) |
+| [Arroyo](https://github.com/ArroyoSystems/arroyo) | Rust | Apache-2.0 | [v0.16.0](https://github.com/ArroyoSystems/arroyo/releases/tag/v0.16.0) | 5096 | Amazon Managed Service for Apache Flink (partial) |
 | [Timeplus Proton](https://github.com/timeplus-io/proton) | C++ | Apache-2.0 | [v3.0.33](https://github.com/timeplus-io/proton/releases/tag/v3.0.33) | 2292 | ksqlDB (partial) |
 | [Feldera](https://github.com/feldera/feldera) | Rust | Other | [v0.395.0](https://github.com/feldera/feldera/releases/tag/v0.395.0) | 2196 | none |
 | [Bytewax](https://github.com/bytewax/bytewax) | Python | Apache-2.0 | [v0.21.1](https://github.com/bytewax/bytewax/releases/tag/v0.21.1) signed | 2076 | Google Cloud Dataflow (partial) |

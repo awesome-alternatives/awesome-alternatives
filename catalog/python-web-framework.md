@@ -4,14 +4,14 @@ Build HTTP APIs and sites in Python.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [FastAPI](https://github.com/fastapi/fastapi) | Python | MIT | [0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2) signed | 105355 | Flask (full), Django REST framework (partial) |
+| [FastAPI](https://github.com/fastapi/fastapi) | Python | MIT | [0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2) signed | 105361 | Flask (full), Django REST framework (partial) |
 | [Django](https://github.com/django/django) | Python | BSD-3-Clause | [6.1.4](https://github.com/django/django/releases/tag/6.1.4) signed | 91346 | none |
-| [Flask](https://github.com/pallets/flask) | Python | BSD-3-Clause | [3.1.3](https://github.com/pallets/flask/releases/tag/3.1.3) signed | 74779 | none |
+| [Flask](https://github.com/pallets/flask) | Python | BSD-3-Clause | [3.1.3](https://github.com/pallets/flask/releases/tag/3.1.3) signed | 74784 | none |
 | [Django REST framework](https://github.com/encode/django-rest-framework) | Python | Other | [3.18.3](https://github.com/encode/django-rest-framework/releases/tag/3.18.3) signed | 30343 | none |
-| [Reflex](https://github.com/reflex-dev/reflex) | Python | Apache-2.0 | [v0.11.0](https://github.com/reflex-dev/reflex/releases/tag/v0.11.0) signed | 29086 | none |
-| [Tornado](https://github.com/tornadoweb/tornado) | Python | Apache-2.0 | [v6.6.2](https://github.com/tornadoweb/tornado/releases/tag/v6.6.2) | 22184 | none |
-| [Sanic](https://github.com/sanic-org/sanic) | Python | MIT | [v25.12.1](https://github.com/sanic-org/sanic/releases/tag/v25.12.1) signed | 18636 | Flask (full) |
-| [Starlette](https://github.com/Kludex/starlette) | Python | BSD-3-Clause | [1.10.0](https://github.com/Kludex/starlette/releases/tag/1.10.0) signed | 12897 | Flask (partial) |
+| [Reflex](https://github.com/reflex-dev/reflex) | Python | Apache-2.0 | [v0.11.0](https://github.com/reflex-dev/reflex/releases/tag/v0.11.0) signed | 29089 | none |
+| [Tornado](https://github.com/tornadoweb/tornado) | Python | Apache-2.0 | [v6.6.2](https://github.com/tornadoweb/tornado/releases/tag/v6.6.2) | 22185 | none |
+| [Sanic](https://github.com/sanic-org/sanic) | Python | MIT | [v25.12.1](https://github.com/sanic-org/sanic/releases/tag/v25.12.1) signed | 18635 | Flask (full) |
+| [Starlette](https://github.com/Kludex/starlette) | Python | BSD-3-Clause | [1.10.0](https://github.com/Kludex/starlette/releases/tag/1.10.0) signed | 12905 | Flask (partial) |
 | [Falcon](https://github.com/falconry/falcon) | Python | Apache-2.0 | [4.4.0](https://github.com/falconry/falcon/releases/tag/4.4.0) | 9822 | Flask (partial) |
 | [Bottle](https://github.com/bottlepy/bottle) | Python | MIT | [0.13.5](https://github.com/bottlepy/bottle/releases/tag/0.13.5) | 8808 | Flask (full) |
 | [Litestar](https://github.com/litestar-org/litestar) | Python | MIT | [v2.25.0](https://github.com/litestar-org/litestar/releases/tag/v2.25.0) signed | 8585 | Flask (full), Django REST framework (partial) |

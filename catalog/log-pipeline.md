@@ -4,14 +4,14 @@ Collect, transform and ship logs and events.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Vector](https://github.com/vectordotdev/vector) | Rust | MPL-2.0 | [v0.63.0](https://github.com/vectordotdev/vector/releases/tag/v0.63.0) signed | 23132 | Logstash (full), Fluentd (full) |
+| [Vector](https://github.com/vectordotdev/vector) | Rust | MPL-2.0 | [v0.63.0](https://github.com/vectordotdev/vector/releases/tag/v0.63.0) signed | 23138 | Logstash (full), Fluentd (full) |
 | [Logstash](https://github.com/elastic/logstash) | Java | Other | [v9.6.0](https://github.com/elastic/logstash/releases/tag/v9.6.0) signed | 14990 | none |
 | [Fluentd](https://github.com/fluent/fluentd) | Ruby | Apache-2.0 | [v1.20.1](https://github.com/fluent/fluentd/releases/tag/v1.20.1) | 13639 | Logstash (full) |
 | [Beats](https://github.com/elastic/beats) | Go | Other | [v9.6.0](https://github.com/elastic/beats/releases/tag/v9.6.0) signed | 12657 | Logstash (partial) |
-| [Fluent Bit](https://github.com/fluent/fluent-bit) | C | Apache-2.0 | [v5.2.1](https://github.com/fluent/fluent-bit/releases/tag/v5.2.1) | 8229 | Logstash (full), Fluentd (full) |
-| [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) | Go | Apache-2.0 | [v0.166.0](https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.166.0) signed | 7849 | Logstash (partial), Fluentd (partial) |
+| [Fluent Bit](https://github.com/fluent/fluent-bit) | C | Apache-2.0 | [v5.2.1](https://github.com/fluent/fluent-bit/releases/tag/v5.2.1) | 8230 | Logstash (full), Fluentd (full) |
+| [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) | Go | Apache-2.0 | [v0.166.0](https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.166.0) signed | 7851 | Logstash (partial), Fluentd (partial) |
 | [Grafana Alloy](https://github.com/grafana/alloy) | Go | Apache-2.0 | [v1.22.0](https://github.com/grafana/alloy/releases/tag/v1.22.0) signed | 3732 | OpenTelemetry Collector (full) |
 | [syslog-ng](https://github.com/syslog-ng/syslog-ng) | C | Other | [syslog-ng-4.13.0](https://github.com/syslog-ng/syslog-ng/releases/tag/syslog-ng-4.13.0) signed | 2387 | rsyslog (full) |
-| [rsyslog](https://github.com/rsyslog/rsyslog) | C | LGPL-3.0 | [v8.2610.0](https://github.com/rsyslog/rsyslog/releases/tag/v8.2610.0) signed | 2354 | syslog-ng (full) |
+| [rsyslog](https://github.com/rsyslog/rsyslog) | C | LGPL-3.0 | [v8.2612.1](https://github.com/rsyslog/rsyslog/releases/tag/v8.2612.1) signed | 2355 | syslog-ng (full) |
 
 [All categories](../README.md#catalog)
