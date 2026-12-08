@@ -1,5 +1,5 @@
 name: Ever Gauzy
-repository: https://github.com/ever-co/ever-gauzy
+repository: https://github.com/ever-co/gauzy
 category: erp
 replaces:
   - tool: netsuite
