@@ -23,6 +23,7 @@ pub struct Thresholds {
     pub target: f32,
     pub margin: f32,
     pub relevance: f32,
+    pub consensus: f32,
 }
 
 pub trait Embedder: Send + Sync {
@@ -56,6 +57,7 @@ impl Embedder for LocalModel {
             target: 0.45,
             margin: 0.05,
             relevance: 0.40,
+            consensus: 0.50,
         }
     }
 }
@@ -121,6 +123,7 @@ pub mod fake {
         target: 0.3,
         margin: 0.05,
         relevance: 0.2,
+        consensus: 0.2,
     };
 
     impl Embedder for Words {

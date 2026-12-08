@@ -75,6 +75,11 @@ cannot, such as "what is the weather today" or "comment faire une tarte aux pomm
 and keeps no result at all. The lead is what separates a real answer from a near-tie between two
 unrelated tools, which is the shape a wrong target takes here.
 
+Keyboard mash such as "zzzxxqq" can still reach 0.50 on one tool, so a score alone cannot tell it from
+a short real query like "todo list". A reading without a target is kept only when five tools score
+0.50 or more, or when a word of the query starts a word of the catalog's tool texts. Otherwise it
+keeps no result and the site shows its no-result state.
+
 At startup the whole catalog is embedded, in batches of 16 texts. The ONNX session pads each batch
 to its longest text and holds the raw output of every batch until the call returns, so one call
 over the whole catalog made the startup peak grow steeply with the number of tools. Batching
