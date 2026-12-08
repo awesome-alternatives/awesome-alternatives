@@ -4,10 +4,10 @@ Convert PDFs, office files and scans into Markdown or JSON that language models 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [MarkItDown](https://github.com/microsoft/markitdown) | Python | MIT | [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) | 200303 | LlamaParse (partial) |
-| [MinerU](https://github.com/opendatalab/MinerU) | Python | Other | [mineru-4.3.0-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released) | 84854 | LlamaParse (full), Amazon Textract (partial) |
-| [Docling](https://github.com/docling-project/docling) | Python | MIT | [v2.156.0](https://github.com/docling-project/docling/releases/tag/v2.156.0) | 71600 | LlamaParse (full), Amazon Textract (partial) |
-| [Marker](https://github.com/datalab-to/marker) | Python | Apache-2.0 | [v2.2.1](https://github.com/datalab-to/marker/releases/tag/v2.2.1) signed | 41203 | LlamaParse (full), Amazon Textract (partial) |
+| [MarkItDown](https://github.com/microsoft/markitdown) | Python | MIT | [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) | 200333 | LlamaParse (partial) |
+| [MinerU](https://github.com/opendatalab/MinerU) | Python | Other | [mineru-4.4.0-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.0-released) | 84871 | LlamaParse (full), Amazon Textract (partial) |
+| [Docling](https://github.com/docling-project/docling) | Python | MIT | [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0) | 71608 | LlamaParse (full), Amazon Textract (partial) |
+| [Marker](https://github.com/datalab-to/marker) | Python | Apache-2.0 | [v2.2.1](https://github.com/datalab-to/marker/releases/tag/v2.2.1) signed | 41206 | LlamaParse (full), Amazon Textract (partial) |
 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | HTML | Apache-2.0 | [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39) signed | 15828 | LlamaParse (partial) |
 
 [All categories](../README.md#catalog)

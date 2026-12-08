@@ -6,9 +6,9 @@ Share and update application state across React components.
 |---|---|---|---|---:|---|
 | [Redux](https://github.com/reduxjs/redux) | TypeScript | MIT | [v5.0.1](https://github.com/reduxjs/redux/releases/tag/v5.0.1) | 61436 | none |
 | [Zustand](https://github.com/pmndrs/zustand) | TypeScript | MIT | [v5.1.0](https://github.com/pmndrs/zustand/releases/tag/v5.1.0) | 59246 | Redux (full) |
-| [XState](https://github.com/statelyai/xstate) | TypeScript | MIT | [xstate@5.33.5](https://github.com/statelyai/xstate/releases/tag/xstate%405.33.5) signed | 30616 | none |
+| [XState](https://github.com/statelyai/xstate) | TypeScript | MIT | [xstate@5.33.5](https://github.com/statelyai/xstate/releases/tag/xstate%405.33.5) signed | 30618 | none |
 | [MobX](https://github.com/mobxjs/mobx) | TypeScript | MIT | [mobx@7.1.8](https://github.com/mobxjs/mobx/releases/tag/mobx%407.1.8) | 28205 | Redux (full) |
-| [Jotai](https://github.com/pmndrs/jotai) | TypeScript | MIT | [v3.1.0](https://github.com/pmndrs/jotai/releases/tag/v3.1.0) | 21462 | Redux (partial) |
+| [Jotai](https://github.com/pmndrs/jotai) | TypeScript | MIT | [v3.1.0](https://github.com/pmndrs/jotai/releases/tag/v3.1.0) | 21466 | Redux (partial) |
 | [Valtio](https://github.com/pmndrs/valtio) | TypeScript | MIT | [v2.3.2](https://github.com/pmndrs/valtio/releases/tag/v2.3.2) | 10253 | Redux (partial) |
 
 [All categories](../README.md#catalog)

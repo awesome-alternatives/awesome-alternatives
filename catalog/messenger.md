@@ -4,10 +4,10 @@ End-to-end encrypted messaging apps for one-to-one and group chats on a phone or
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Signal for Android](https://github.com/signalapp/Signal-Android) | Kotlin | AGPL-3.0 | [v8.37.3](https://github.com/signalapp/Signal-Android/releases/tag/v8.37.3) | 29757 | WhatsApp (full) |
-| [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | Haskell | AGPL-3.0 | [v7.1.5](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.5) signed | 19854 | WhatsApp (full) |
+| [Signal for Android](https://github.com/signalapp/Signal-Android) | Kotlin | AGPL-3.0 | [v8.37.3](https://github.com/signalapp/Signal-Android/releases/tag/v8.37.3) | 29758 | WhatsApp (full) |
+| [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | Haskell | AGPL-3.0 | [v7.1.5](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.5) signed | 19855 | WhatsApp (full) |
 | [Signal Desktop](https://github.com/signalapp/Signal-Desktop) | TypeScript | AGPL-3.0 | [v8.37.0](https://github.com/signalapp/Signal-Desktop/releases/tag/v8.37.0) | 16778 | WhatsApp (partial) |
-| [Signal Server](https://github.com/signalapp/Signal-Server) | Java | AGPL-3.0 | [v20261207.2.0](https://github.com/signalapp/Signal-Server/releases/tag/v20261207.2.0) | 10814 | WhatsApp (partial) |
+| [Signal Server](https://github.com/signalapp/Signal-Server) | Java | AGPL-3.0 | [v20261207.2.0](https://github.com/signalapp/Signal-Server/releases/tag/v20261207.2.0) | 10815 | WhatsApp (partial) |
 | [Berty](https://github.com/berty/berty) | TypeScript | Other | [v2.472.2](https://github.com/berty/berty/releases/tag/v2.472.2) signed | 9378 | WhatsApp (partial) |
 | [Quiet](https://github.com/TryQuiet/quiet) | TypeScript | GPL-3.0 | [@quiet/mobile@11.3.1](https://github.com/TryQuiet/quiet/releases/tag/%40quiet/mobile%4011.3.1) | 2671 | Slack (partial) |
 | [Delta Chat for Android](https://github.com/deltachat/deltachat-android) | Java | GPL-3.0 | [v2.69.0](https://github.com/deltachat/deltachat-android/releases/tag/v2.69.0) signed | 1897 | WhatsApp (partial) |

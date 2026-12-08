@@ -4,11 +4,11 @@ Build websites from templates and content files.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Hugo](https://github.com/gohugoio/hugo) | Go | Apache-2.0 | [v0.171.2](https://github.com/gohugoio/hugo/releases/tag/v0.171.2) | 90663 | Jekyll (full), Hexo (full) |
-| [Astro](https://github.com/withastro/astro) | TypeScript | Other | [@astrojs/vercel@12.0.0](https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.0) signed | 64605 | Gatsby (full), Jekyll (full), Hexo (full) |
+| [Hugo](https://github.com/gohugoio/hugo) | Go | Apache-2.0 | [v0.171.2](https://github.com/gohugoio/hugo/releases/tag/v0.171.2) | 90666 | Jekyll (full), Hexo (full) |
+| [Astro](https://github.com/withastro/astro) | TypeScript | Other | [@astrojs/vercel@12.0.0](https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.0) signed | 64611 | Gatsby (full), Jekyll (full), Hexo (full) |
 | [Gatsby](https://github.com/gatsbyjs/gatsby) | JavaScript | MIT | [gatsby@5.16.1](https://github.com/gatsbyjs/gatsby/releases/tag/gatsby%405.16.1) | 55914 | Jekyll (partial) |
-| [Jekyll](https://github.com/jekyll/jekyll) | Ruby | MIT | [v4.4.1](https://github.com/jekyll/jekyll/releases/tag/v4.4.1) | 51819 | none |
-| [Hexo](https://github.com/hexojs/hexo) | TypeScript | MIT | [v8.1.2](https://github.com/hexojs/hexo/releases/tag/v8.1.2) | 41787 | Jekyll (full) |
+| [Jekyll](https://github.com/jekyll/jekyll) | Ruby | MIT | [v4.4.1](https://github.com/jekyll/jekyll/releases/tag/v4.4.1) | 51820 | none |
+| [Hexo](https://github.com/hexojs/hexo) | TypeScript | MIT | [v8.1.2](https://github.com/hexojs/hexo/releases/tag/v8.1.2) | 41786 | Jekyll (full) |
 | [Eleventy](https://github.com/11ty/buildawesome) | JavaScript | MIT | [v3.1.8](https://github.com/11ty/buildawesome/releases/tag/v3.1.8) | 20074 | Jekyll (full), Hexo (full) |
 | [Zola](https://github.com/getzola/zola) | Rust | EUPL-1.2 | [v0.23.6](https://github.com/getzola/zola/releases/tag/v0.23.6) | 17656 | Jekyll (full), Hexo (full) |
 | [Quartz](https://github.com/jackyzha0/quartz) | TypeScript | MIT | [v5.5.0](https://github.com/jackyzha0/quartz/releases/tag/v5.5.0) signed | 13682 | Obsidian Publish (full) |

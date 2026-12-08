@@ -4,10 +4,10 @@ Inspect source code for bugs, code smells and security issues, and track the fin
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Semgrep](https://github.com/semgrep/semgrep) | C | LGPL-2.1 | [v1.188.0](https://github.com/semgrep/semgrep/releases/tag/v1.188.0) | 18249 | SonarQube Cloud (partial) |
-| [SonarQube Community Build](https://github.com/SonarSource/sonarqube) | Java | LGPL-3.0 | [26.12.0.136340](https://github.com/SonarSource/sonarqube/releases/tag/26.12.0.136340) | 11242 | SonarQube Cloud (partial) |
-| [gosec](https://github.com/securego/gosec) | Go | Apache-2.0 | [v2.30.0](https://github.com/securego/gosec/releases/tag/v2.30.0) | 9039 | Snyk (partial), SonarQube Cloud (partial) |
-| [Bandit](https://github.com/PyCQA/bandit) | Python | Apache-2.0 | [1.9.4](https://github.com/PyCQA/bandit/releases/tag/1.9.4) signed | 8419 | Snyk (partial), SonarQube Cloud (partial) |
+| [Semgrep](https://github.com/semgrep/semgrep) | C | LGPL-2.1 | [v1.188.0](https://github.com/semgrep/semgrep/releases/tag/v1.188.0) | 18250 | SonarQube Cloud (partial) |
+| [SonarQube Community Build](https://github.com/SonarSource/sonarqube) | Java | LGPL-3.0 | [26.12.0.136340](https://github.com/SonarSource/sonarqube/releases/tag/26.12.0.136340) | 11246 | SonarQube Cloud (partial) |
+| [gosec](https://github.com/securego/gosec) | Go | Apache-2.0 | [v2.30.0](https://github.com/securego/gosec/releases/tag/v2.30.0) | 9038 | Snyk (partial), SonarQube Cloud (partial) |
+| [Bandit](https://github.com/PyCQA/bandit) | Python | Apache-2.0 | [1.9.4](https://github.com/PyCQA/bandit/releases/tag/1.9.4) signed | 8418 | Snyk (partial), SonarQube Cloud (partial) |
 | [Brakeman](https://github.com/presidentbeef/brakeman) | Ruby | Other | [v8.1.1](https://github.com/presidentbeef/brakeman/releases/tag/v8.1.1) | 7296 | Snyk (partial) |
 | [Cppcheck](https://github.com/cppcheck-opensource/cppcheck) | C++ | GPL-3.0 | [2.22.0](https://github.com/cppcheck-opensource/cppcheck/releases/tag/2.22.0) | 6820 | SonarQube Cloud (partial) |
 | [Opengrep](https://github.com/opengrep/opengrep) | OCaml | LGPL-2.1 | [v2.1.0](https://github.com/opengrep/opengrep/releases/tag/v2.1.0) signed | 3459 | Semgrep (drop-in) |

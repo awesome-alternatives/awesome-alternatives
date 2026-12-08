@@ -4,9 +4,9 @@ Follow sites through RSS and Atom feeds, and produce feeds for sites and account
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [RSSHub](https://github.com/DIYgod/RSSHub) | TypeScript | AGPL-3.0 | [v2026.12.8-8828.g138c503](https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.8-8828.g138c503) signed | 47592 | RSS.app (full) |
-| [Folo](https://github.com/RSSNext/Folo) | TypeScript | AGPL-3.0 | [desktop/v1.18.0](https://github.com/RSSNext/Folo/releases/tag/desktop/v1.18.0) signed | 39445 | Feedly (full), Inoreader (full) |
-| [FreshRSS](https://github.com/FreshRSS/FreshRSS) | PHP | AGPL-3.0 | [1.31.0](https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0) signed | 16737 | Feedly (full), Inoreader (full) |
+| [RSSHub](https://github.com/DIYgod/RSSHub) | TypeScript | AGPL-3.0 | [v2026.12.8-8828.g138c503](https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.8-8828.g138c503) signed | 47597 | RSS.app (full) |
+| [Folo](https://github.com/RSSNext/Folo) | TypeScript | AGPL-3.0 | [desktop/v1.18.0](https://github.com/RSSNext/Folo/releases/tag/desktop/v1.18.0) signed | 39450 | Feedly (full), Inoreader (full) |
+| [FreshRSS](https://github.com/FreshRSS/FreshRSS) | PHP | AGPL-3.0 | [1.31.0](https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0) signed | 16739 | Feedly (full), Inoreader (full) |
 | [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | Swift | MIT | [iOS-7.3.1-7244](https://github.com/Ranchero-Software/NetNewsWire/releases/tag/iOS-7.3.1-7244) | 10602 | Feedly (partial) |
 | [Miniflux](https://github.com/miniflux/v2) | Go | Apache-2.0 | [2.3.6](https://github.com/miniflux/v2/releases/tag/2.3.6) | 10019 | Feedly (full), Inoreader (partial) |
 | [Fluent Reader](https://github.com/yang991178/fluent-reader) | TypeScript | BSD-3-Clause | [v1.3.2](https://github.com/yang991178/fluent-reader/releases/tag/v1.3.2) | 9828 | Feedly (partial) |

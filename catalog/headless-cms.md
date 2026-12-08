@@ -4,10 +4,10 @@ Manage content in an admin UI and deliver it to any front end through an API.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Strapi](https://github.com/strapi/strapi) | TypeScript | Other | [v5.65.0](https://github.com/strapi/strapi/releases/tag/v5.65.0) | 73677 | Contentful (full) |
-| [Payload](https://github.com/payloadcms/payload) | TypeScript | MIT | [v3.94.2](https://github.com/payloadcms/payload/releases/tag/v3.94.2) | 46171 | Contentful (full), Strapi (full) |
-| [Directus](https://github.com/directus/directus) | TypeScript | Other | [v12.7.0](https://github.com/directus/directus/releases/tag/v12.7.0) signed | 38879 | Contentful (full) |
-| [Wagtail](https://github.com/wagtail/wagtail) | Python | BSD-3-Clause | [v8.1.1](https://github.com/wagtail/wagtail/releases/tag/v8.1.1) | 20796 | Contentful (partial) |
+| [Strapi](https://github.com/strapi/strapi) | TypeScript | Other | [v5.65.0](https://github.com/strapi/strapi/releases/tag/v5.65.0) | 73680 | Contentful (full) |
+| [Payload](https://github.com/payloadcms/payload) | TypeScript | MIT | [v3.94.2](https://github.com/payloadcms/payload/releases/tag/v3.94.2) | 46175 | Contentful (full), Strapi (full) |
+| [Directus](https://github.com/directus/directus) | TypeScript | Other | [v12.7.0](https://github.com/directus/directus/releases/tag/v12.7.0) signed | 39017 | Contentful (full) |
+| [Wagtail](https://github.com/wagtail/wagtail) | Python | BSD-3-Clause | [v8.1.1](https://github.com/wagtail/wagtail/releases/tag/v8.1.1) | 20797 | Contentful (partial) |
 | [Decap CMS](https://github.com/decaporg/decap-cms) | JavaScript | MIT | [decap-cms@3.19.0](https://github.com/decaporg/decap-cms/releases/tag/decap-cms%403.19.0) | 19511 | Contentful (partial) |
 | [TinaCMS](https://github.com/tinacms/tinacms) | TypeScript | Apache-2.0 | [tinacms@3.15.2](https://github.com/tinacms/tinacms/releases/tag/tinacms%403.15.2) signed | 13904 | Contentful (partial) |
 | [Keystone](https://github.com/keystonejs/keystone) | TypeScript | MIT | [2026-11-26](https://github.com/keystonejs/keystone/releases/tag/2026-11-26) signed | 10002 | Contentful (full) |

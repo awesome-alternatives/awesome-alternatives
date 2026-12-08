@@ -4,10 +4,10 @@ Record, edit and mix audio, and compose with DAWs, trackers, sequencers and soft
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Audacity](https://github.com/audacity/audacity) | C++ | Other | [Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) | 19277 | Adobe Audition (partial) |
+| [Audacity](https://github.com/audacity/audacity) | C++ | Other | [Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) | 19279 | Adobe Audition (partial) |
 | [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi) | C++ | Other | [v5.0.0](https://github.com/sonic-pi-net/sonic-pi/releases/tag/v5.0.0) | 12315 | none |
-| [LMMS](https://github.com/LMMS/lmms) | C++ | GPL-2.0 | [v1.2.2](https://github.com/LMMS/lmms/releases/tag/v1.2.2) signed | 10794 | FL Studio (partial), Ableton Live (partial) |
-| [Mixxx](https://github.com/mixxxdj/mixxx) | C++ | Other | [2.5.6](https://github.com/mixxxdj/mixxx/releases/tag/2.5.6) signed | 7493 | Traktor Pro (full), Serato DJ (full) |
+| [LMMS](https://github.com/LMMS/lmms) | C++ | GPL-2.0 | [v1.2.2](https://github.com/LMMS/lmms/releases/tag/v1.2.2) signed | 10796 | FL Studio (partial), Ableton Live (partial) |
+| [Mixxx](https://github.com/mixxxdj/mixxx) | C++ | Other | [2.5.6](https://github.com/mixxxdj/mixxx/releases/tag/2.5.6) signed | 7495 | Traktor Pro (full), Serato DJ (full) |
 | [Ardour](https://github.com/Ardour/ardour) | C++ | Other | [9.11](https://github.com/Ardour/ardour/releases/tag/9.11) | 5503 | none |
 | [Bespoke Synth](https://github.com/BespokeSynth/BespokeSynth) | C++ | GPL-3.0 | [v1.3.0](https://github.com/BespokeSynth/BespokeSynth/releases/tag/v1.3.0) signed | 4789 | Max/MSP (partial) |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | C | GPL-3.0 | [Nightly](https://github.com/surge-synthesizer/surge/releases/tag/Nightly) signed | 4210 | Serum (full) |

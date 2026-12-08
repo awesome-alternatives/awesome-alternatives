@@ -4,7 +4,7 @@ Collect, transform and ship logs and events.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Vector](https://github.com/vectordotdev/vector) | Rust | MPL-2.0 | [v0.63.0](https://github.com/vectordotdev/vector/releases/tag/v0.63.0) signed | 23127 | Logstash (full), Fluentd (full) |
+| [Vector](https://github.com/vectordotdev/vector) | Rust | MPL-2.0 | [v0.63.0](https://github.com/vectordotdev/vector/releases/tag/v0.63.0) signed | 23132 | Logstash (full), Fluentd (full) |
 | [Logstash](https://github.com/elastic/logstash) | Java | Other | [v9.6.0](https://github.com/elastic/logstash/releases/tag/v9.6.0) signed | 14990 | none |
 | [Fluentd](https://github.com/fluent/fluentd) | Ruby | Apache-2.0 | [v1.20.1](https://github.com/fluent/fluentd/releases/tag/v1.20.1) | 13639 | Logstash (full) |
 | [Beats](https://github.com/elastic/beats) | Go | Other | [v9.6.0](https://github.com/elastic/beats/releases/tag/v9.6.0) signed | 12657 | Logstash (partial) |
