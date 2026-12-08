@@ -283489,27 +283489,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-08T09:23:39Z",
+        "pushedAt": "2026-12-08T10:13:15Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-11-08T09:34:02.066Z"
+        "since": "2026-11-08T10:13:58.403Z"
       },
       "starHistory": {
         "from": "2026-11-07",
         "stars": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,3,3,3,3,3]
       },
       "release": {
-        "tag": "v0.62.14",
-        "publishedAt": "2026-12-08T09:41:34Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.14",
+        "tag": "v0.62.15",
+        "publishedAt": "2026-12-08T10:13:17Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.15",
         "source": "release",
         "signed": false,
-        "tagOid": "7020fcdd5390e0ac72255698260367e202e82675"
+        "tagOid": "859e122e105bf43b330cd0ca3bc985a213e44c3c"
       },
       "releases": [
+        {
+          "tag": "v0.62.15",
+          "name": "fix(desktop): ship the AppImage AppRun with mode 0755 so appimagetool accepts it (#640)",
+          "publishedAt": "2026-12-08T10:13:17Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.15",
+          "prerelease": false
+        },
         {
           "tag": "v0.62.14",
           "name": "fix(web): style the provider sign-in, zip download and retry buttons like the rest of the app (#613)",
@@ -283536,13 +283543,6 @@
           "name": "fix(deps): update rust crate tray-icon to 0.28 (#619)",
           "publishedAt": "2026-12-05T06:19:05Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.11",
-          "prerelease": false
-        },
-        {
-          "tag": "v0.62.10",
-          "name": "fix(deps): update dependency @ferrlabs/telemetry to ^0.6.4 (#620)",
-          "publishedAt": "2026-12-05T04:20:20Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.10",
           "prerelease": false
         }
       ],

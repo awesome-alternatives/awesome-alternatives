@@ -9678,7 +9678,6 @@
   {"type":"released","slug":"singlefile","at":"2026-11-28T20:04:52.349Z","commit":"5b3ca38f4cf85aa8a3ffdcaeabc69604e041148c","from":"v1.42.0","to":"v1.43.0"},
   {"type":"released","slug":"speedtest-tracker","at":"2026-11-28T20:04:52.349Z","commit":"5b3ca38f4cf85aa8a3ffdcaeabc69604e041148c","from":"v1.15.1","to":"v1.15.2"},
   {"type":"released","slug":"sqldef","at":"2026-11-28T20:04:52.349Z","commit":"5b3ca38f4cf85aa8a3ffdcaeabc69604e041148c","from":"v3.11.30","to":"v3.11.31"},
-  {"type":"released","slug":"stashden","at":"2026-11-28T20:04:52.349Z","commit":"5b3ca38f4cf85aa8a3ffdcaeabc69604e041148c","from":"v0.62.4","to":"v0.62.5"},
   {"type":"released","slug":"super-productivity","at":"2026-11-28T20:04:52.349Z","commit":"5b3ca38f4cf85aa8a3ffdcaeabc69604e041148c","from":"v20.1.0","to":"v20.2.0"},
   {"type":"released","slug":"tauri","at":"2026-11-28T20:04:52.349Z","commit":"5b3ca38f4cf85aa8a3ffdcaeabc69604e041148c","from":"tauri-cli-v2.12.6","to":"tauri-driver-v2.2.0"},
   {"type":"released","slug":"trek","at":"2026-11-28T20:04:52.349Z","commit":"5b3ca38f4cf85aa8a3ffdcaeabc69604e041148c","from":"v5.2.1","to":"v5.2.2"},
@@ -11028,5 +11027,6 @@
   {"type":"released","slug":"umbraco","at":"2026-12-08T09:34:02.066Z","commit":null,"from":"release-18.3.2","to":"release-18.3.3"},
   {"type":"released","slug":"vite","at":"2026-12-08T09:34:02.066Z","commit":null,"from":"v8.4.1","to":"v8.4.2"},
   {"type":"released","slug":"wapiti","at":"2026-12-08T09:34:02.066Z","commit":null,"from":"3.3.5","to":"3.3.6"},
-  {"type":"released","slug":"windmill","at":"2026-12-08T09:34:02.066Z","commit":null,"from":"v1.904.0","to":"v1.904.1"}
+  {"type":"released","slug":"windmill","at":"2026-12-08T09:34:02.066Z","commit":null,"from":"v1.904.0","to":"v1.904.1"},
+  {"type":"released","slug":"stashden","at":"2026-12-08T10:14:25.500Z","commit":null,"from":"v0.62.14","to":"v0.62.15"}
 ]
