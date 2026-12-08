@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.38] - 2026-12-08
+
+### Bug Fixes
+
+- perf(site): cut the site image from 2.1 GB to about 0.9 GB (#560)
+
 ## [0.145.37] - 2026-12-08
 
 ### Bug Fixes
