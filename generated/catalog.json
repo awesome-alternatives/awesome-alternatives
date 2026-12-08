@@ -98543,27 +98543,48 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-03-24T12:17:15Z",
-        "pushedAt": "2026-12-08T17:16:40Z",
+        "pushedAt": "2026-12-08T18:12:20Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-11-08T17:15:58.774Z"
+        "since": "2026-11-08T18:26:14.494Z"
       },
       "starHistory": {
         "from": "2026-11-07",
         "stars": [7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,6,6,6,6,6,6,6,6,6,6,6,6,6]
       },
       "release": {
-        "tag": "v7.37.7",
-        "publishedAt": "2026-12-04T09:31:18Z",
-        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.7",
+        "tag": "v7.37.8",
+        "publishedAt": "2026-12-08T18:25:23Z",
+        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.8",
         "source": "release",
         "signed": true,
-        "tagOid": "f386abc3d6421eeed8cc4d485bdd85df780dde70"
+        "tagOid": "44ea3929c32e04898b294eb8fddf52cf61334c0a"
       },
       "releases": [
+        {
+          "tag": "site@v2026.12.26",
+          "name": "fix(site): rewrite marketing headlines and tone down display type (#1600)",
+          "publishedAt": "2026-12-08T18:15:23Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.26",
+          "prerelease": false
+        },
+        {
+          "tag": "v7.37.8",
+          "name": "fix(site): rewrite marketing headlines and tone down display type (#1600)",
+          "publishedAt": "2026-12-08T18:25:23Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.8",
+          "prerelease": false
+        },
+        {
+          "tag": "site@v2026.12.25",
+          "name": "fix(site): drop copy button border and background (#1595)",
+          "publishedAt": "2026-12-08T17:23:34Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.25",
+          "prerelease": false
+        },
         {
           "tag": "site@v2026.12.24",
           "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.74.3 (#1597)",
@@ -98577,32 +98598,11 @@
           "publishedAt": "2026-12-08T12:50:55Z",
           "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.23",
           "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.22",
-          "name": "fix(site): show the not-found page for unknown docs slugs (#1592)",
-          "publishedAt": "2026-12-08T10:22:03Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.22",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.21",
-          "name": "fix(site): fill untranslated docs pages and repair French and broken links (#1585)",
-          "publishedAt": "2026-12-08T09:55:13Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.21",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.20",
-          "name": null,
-          "publishedAt": "2026-12-06T12:11:28Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.20",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
-        "capped": false
+        "capped": true
       },
       "platforms": [
         {
