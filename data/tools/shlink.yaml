@@ -1,5 +1,5 @@
 name: Shlink
-repository: https://github.com/shlinkio/shlink
+repository: https://github.com/getshlink/shlink
 category: url-shortener
 replaces:
   - tool: bitly
