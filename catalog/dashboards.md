@@ -4,10 +4,10 @@ Build dashboards and explore metrics, logs and traces from a web UI.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Grafana](https://github.com/grafana/grafana) | Go | AGPL-3.0 | [v13.3.2](https://github.com/grafana/grafana/releases/tag/v13.3.2) | 78502 | Kibana (partial), Datadog (partial), Splunk (partial) |
-| [Kibana](https://github.com/elastic/kibana) | TypeScript | Other | [v9.5.7](https://github.com/elastic/kibana/releases/tag/v9.5.7) signed | 21408 | Splunk (partial), Datadog (partial), Grafana (partial) |
-| [HyperDX](https://github.com/ClickHouse/ClickStack) | TypeScript | MIT | [cli-v0.9.2](https://github.com/ClickHouse/ClickStack/releases/tag/cli-v0.9.2) signed | 10105 | Datadog (partial) |
+| [Grafana](https://github.com/grafana/grafana) | Go | AGPL-3.0 | [v13.3.2](https://github.com/grafana/grafana/releases/tag/v13.3.2) | 78523 | Kibana (partial), Datadog (partial), Splunk (partial) |
+| [Kibana](https://github.com/elastic/kibana) | TypeScript | Other | [v9.6.0](https://github.com/elastic/kibana/releases/tag/v9.6.0) signed | 21414 | Splunk (partial), Datadog (partial), Grafana (partial) |
+| [HyperDX](https://github.com/ClickHouse/ClickStack) | TypeScript | MIT | [cli-v0.9.2](https://github.com/ClickHouse/ClickStack/releases/tag/cli-v0.9.2) signed | 10108 | Datadog (partial) |
 | [Perses](https://github.com/perses/perses) | Go | Apache-2.0 | [v0.55.1](https://github.com/perses/perses/releases/tag/v0.55.1) signed | 2571 | Grafana (partial) |
-| [OpenSearch Dashboards](https://github.com/opensearch-project/OpenSearch-Dashboards) | TypeScript | Apache-2.0 | [3.10.0](https://github.com/opensearch-project/OpenSearch-Dashboards/releases/tag/3.10.0) signed | 2153 | Kibana (full) |
+| [OpenSearch Dashboards](https://github.com/opensearch-project/OpenSearch-Dashboards) | TypeScript | Apache-2.0 | [3.10.0](https://github.com/opensearch-project/OpenSearch-Dashboards/releases/tag/3.10.0) signed | 2154 | Kibana (full) |
 
 [All categories](../README.md#catalog)

@@ -4,11 +4,11 @@ Query laptops and servers, hunt for threats on them and collect forensic evidenc
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [osquery](https://github.com/osquery/osquery) | C++ | Other | [5.24.1](https://github.com/osquery/osquery/releases/tag/5.24.1) | 23833 | CrowdStrike Falcon (partial) |
+| [osquery](https://github.com/osquery/osquery) | C++ | Other | [5.24.1](https://github.com/osquery/osquery/releases/tag/5.24.1) | 23847 | CrowdStrike Falcon (partial) |
 | [GRR Rapid Response](https://github.com/google/grr) | Python | Apache-2.0 | [v.4.0.0.0-release](https://github.com/google/grr/releases/tag/v.4.0.0.0-release) signed | 5123 | Velociraptor (full), CrowdStrike Falcon (partial) |
-| [Velociraptor](https://github.com/Velocidex/velociraptor) | Go | Other | [v0.77.4](https://github.com/Velocidex/velociraptor/releases/tag/v0.77.4) | 4576 | CrowdStrike Falcon (partial) |
-| [Chainsaw](https://github.com/WithSecureOpenSource/chainsaw) | Rust | GPL-3.0 | [v2.18.1](https://github.com/WithSecureOpenSource/chainsaw/releases/tag/v2.18.1) signed | 3767 | Splunk (partial) |
-| [Hayabusa](https://github.com/Yamato-Security/hayabusa) | Rust | AGPL-3.0 | [v4.5.1](https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.1) signed | 3542 | Splunk (partial) |
+| [Velociraptor](https://github.com/Velocidex/velociraptor) | Go | Other | [v0.77.4](https://github.com/Velocidex/velociraptor/releases/tag/v0.77.4) | 4585 | CrowdStrike Falcon (partial) |
+| [Chainsaw](https://github.com/WithSecureOpenSource/chainsaw) | Rust | GPL-3.0 | [v2.18.1](https://github.com/WithSecureOpenSource/chainsaw/releases/tag/v2.18.1) signed | 3771 | Splunk (partial) |
+| [Hayabusa](https://github.com/Yamato-Security/hayabusa) | Rust | AGPL-3.0 | [v4.5.1](https://github.com/Yamato-Security/hayabusa/releases/tag/v4.5.1) signed | 3551 | Splunk (partial) |
 | [OpenEDR](https://github.com/ComodoSecurity/openedr) | C++ | Other | [release-2.5.1](https://github.com/ComodoSecurity/openedr/releases/tag/release-2.5.1) signed | 2760 | CrowdStrike Falcon (partial) |
 
 [All categories](../README.md#catalog)

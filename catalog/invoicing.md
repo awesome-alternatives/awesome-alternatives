@@ -8,6 +8,6 @@ Send quotes and invoices to clients and track the payments.
 | [Invoify](https://github.com/al1abb/invoify) | TypeScript | MIT | none | 6411 | Invoice Ninja (partial), FreshBooks (partial) |
 | [InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) | PHP | Other | [v1.7.2](https://github.com/InvoicePlane/InvoicePlane/releases/tag/v1.7.2) | 3297 | FreshBooks (partial) |
 | [InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf) | PHP | AGPL-3.0 | [2.4.9](https://github.com/InvoiceShelf/InvoiceShelf/releases/tag/2.4.9) signed | 2109 | FreshBooks (partial) |
-| [SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) | PHP | MIT | [3.1.4](https://github.com/SolidInvoice/SolidInvoice/releases/tag/3.1.4) | 999 | FreshBooks (partial) |
+| [SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) | PHP | MIT | [3.1.4](https://github.com/SolidInvoice/SolidInvoice/releases/tag/3.1.4) | 1001 | FreshBooks (partial) |
 
 [All categories](../README.md#catalog)
