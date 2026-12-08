@@ -17,7 +17,8 @@ RUN pnpm build \
  && find dist -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.svg' \
       -o -name '*.json' -o -name '*.xml' -o -name '*.txt' -o -name '*.md' \
       -o -name '*.webmanifest' \) \
-      -exec gzip -9 -k {} +
+      -exec gzip -9 {} + \
+ && find dist -type f -name '*.gz' -exec sh -c 'for gz; do touch -r "$gz" "${gz%.gz}"; done' sh {} +
 
 FROM nginxinc/nginx-unprivileged:1-alpine@sha256:6a23acdfca2b9cfbcec61419e3f1426bcbedb91362f2f19306a8567423bb4612
 COPY site/nginx.conf /etc/nginx/conf.d/default.conf

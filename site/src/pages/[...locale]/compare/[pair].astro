@@ -91,7 +91,7 @@ const ranBy = (slug: string, date: string) =>
     <h1>{heading}</h1>
     <p class="lede">{m.compare.lede}</p>
 
-    <CompareTabs client:load strings={m.islands} sides={[sideOf(a), sideOf(b)]} measured={measured !== undefined}>
+    <CompareTabs client:load strings={m.islands.tabs} sides={[sideOf(a), sideOf(b)]} measured={measured !== undefined}>
       <Fragment slot="overview">
         <table class="compare" role="table">
           <caption class="visually-hidden">{heading}</caption>
