@@ -1,5 +1,5 @@
 name: build123d
-repository: https://github.com/gumyr/build123d
+repository: https://github.com/build123d/build123d
 category: cad
 replaces:
   - tool: fusion-360
