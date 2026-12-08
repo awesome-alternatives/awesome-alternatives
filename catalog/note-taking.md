@@ -25,6 +25,7 @@ Personal notes on desktop and mobile, with sync.
 | [flatnotes](https://github.com/dullage/flatnotes) | Vue | MIT | [v5.5.5](https://github.com/dullage/flatnotes/releases/tag/v5.5.5) | 3289 | Google Keep (partial) |
 | [Zim](https://github.com/zim-desktop-wiki/zim-desktop-wiki) | Python | GPL-2.0 | [0.77.2](https://github.com/zim-desktop-wiki/zim-desktop-wiki/releases/tag/0.77.2) | 2207 | OneNote (partial) |
 | [Nextcloud Notes](https://github.com/nextcloud/notes) | JavaScript | AGPL-3.0 | [v6.1.1](https://github.com/nextcloud/notes/releases/tag/v6.1.1) signed | 745 | Google Keep (partial), Evernote (partial) |
+| [Knovum](https://github.com/madebyzan/knovum) | Rust | MIT | [v0.5.0](https://github.com/madebyzan/knovum/releases/tag/v0.5.0) signed | 175 | NotebookLM (partial), Obsidian (partial), Evernote (partial) |
 | [Koru](https://github.com/koruworks/mono) | Rust | MPL-2.0 | [v0.1.12](https://github.com/koruworks/mono/releases/tag/v0.1.12) | 71 | Evernote (partial), Notion (partial), OneNote (partial) |
 
 [All categories](../README.md#catalog)

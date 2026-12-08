@@ -1,6 +1,6 @@
 {
   "stats": {
-    "tools": 2762,
+    "tools": 2763,
     "categories": 344,
     "targets": 925,
     "verified": 6
@@ -19734,6 +19734,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "madebyzan": {
+      "login": "madebyzan",
+      "kind": "user",
+      "name": "Zane",
+      "bio": "Just one step away from being irritable",
+      "website": "https://zandev.cn",
+      "url": "https://github.com/madebyzan"
     }
   },
   "tools": [
@@ -153648,6 +153656,147 @@
         "capped": false
       },
       "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
+    },
+    {
+      "slug": "knovum",
+      "name": "Knovum",
+      "repository": "https://github.com/madebyzan/knovum",
+      "category": "note-taking",
+      "replaces": [
+        {
+          "tool": "notebooklm",
+          "fit": "partial",
+          "note": "Grounded answers over your own PDFs, notes and recordings, each citing the page, paragraph or timestamp, on your machine with your own model. No audio overviews and no web app."
+        },
+        {
+          "tool": "obsidian",
+          "fit": "partial",
+          "note": "Local Markdown library, plus on-device transcription and OCR so audio and scans are searchable, and an MCP server that hands the notes to local agents. No plugin ecosystem or mobile apps."
+        },
+        {
+          "tool": "evernote",
+          "fit": "partial",
+          "note": "Captures notes, web pages, images and audio on Windows and macOS and reads the text back with local OCR. No web clipper, mobile app or shared notebooks."
+        }
+      ],
+      "affiliation": null,
+      "website": "https://madebyzan.github.io/knovum/",
+      "path": null,
+      "addedAt": "2026-12-08T17:04:57.000Z",
+      "editedAt": "2026-12-08T17:04:57.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "madebyzan/knovum",
+        "description": "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work.",
+        "homepage": "https://madebyzan.github.io/knovum/",
+        "language": "Rust",
+        "license": "MIT",
+        "stars": 175,
+        "forks": 14,
+        "topics": [
+          "ai-knowledge-base",
+          "ai-notes",
+          "desktop-app",
+          "heptabase-alternative",
+          "infinite-canvas",
+          "knowledge-graph",
+          "knowledge-management",
+          "local-ai",
+          "local-first",
+          "local-llm",
+          "mcp",
+          "note-taking",
+          "notebooklm-alternative",
+          "notion-alternative",
+          "obsidian-alternative",
+          "offline-first",
+          "pkm",
+          "research",
+          "tauri",
+          "transcription"
+        ],
+        "databaseId": 1362418755,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-09-09T08:37:54Z",
+        "pushedAt": "2026-12-08T17:05:32Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-08",
+        "stars": [175]
+      },
+      "release": {
+        "tag": "v0.5.0",
+        "publishedAt": "2026-12-03T19:48:03Z",
+        "url": "https://github.com/madebyzan/knovum/releases/tag/v0.5.0",
+        "source": "release",
+        "signed": true
+      },
+      "releases": [
+        {
+          "tag": "v0.5.0",
+          "name": "Knovum v0.5.0",
+          "publishedAt": "2026-12-03T19:48:03Z",
+          "url": "https://github.com/madebyzan/knovum/releases/tag/v0.5.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.4.1",
+          "name": "Knovum v0.4.1",
+          "publishedAt": "2026-11-25T00:19:15Z",
+          "url": "https://github.com/madebyzan/knovum/releases/tag/v0.4.1",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.4.0",
+          "name": "Knovum v0.4.0",
+          "publishedAt": "2026-11-24T00:37:16Z",
+          "url": "https://github.com/madebyzan/knovum/releases/tag/v0.4.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.3.7",
+          "name": "Knovum v0.3.7",
+          "publishedAt": "2026-11-19T07:57:40Z",
+          "url": "https://github.com/madebyzan/knovum/releases/tag/v0.3.7",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.3.6",
+          "name": "Knovum v0.3.6",
+          "publishedAt": "2026-11-16T00:30:56Z",
+          "url": "https://github.com/madebyzan/knovum/releases/tag/v0.3.6",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 4,
+        "capped": true
+      },
+      "platforms": [
+        {
+          "os": "macos",
+          "architectures": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "os": "windows",
+          "architectures": [
+            "x86_64"
+          ]
+        }
+      ],
       "maintainerVerified": false,
       "verifiedAt": null,
       "flags": [],

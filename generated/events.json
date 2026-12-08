@@ -11028,5 +11028,6 @@
   {"type":"released","slug":"windmill","at":"2026-12-08T09:34:02.066Z","commit":null,"from":"v1.904.0","to":"v1.904.1"},
   {"type":"released","slug":"stashden","at":"2026-12-08T10:14:25.500Z","commit":null,"from":"v0.62.14","to":"v0.62.15"},
   {"type":"released","slug":"lfsx","at":"2026-12-08T12:07:36.291Z","commit":null,"from":"site@2026.12.12","to":"site@2026.12.13"},
-  {"type":"released","slug":"lfsx","at":"2026-12-08T14:08:55.902Z","commit":null,"from":"site@2026.12.13","to":"site@2026.12.14"}
+  {"type":"released","slug":"lfsx","at":"2026-12-08T14:08:55.902Z","commit":null,"from":"site@2026.12.13","to":"site@2026.12.14"},
+  {"type":"added","slug":"knovum","at":"2026-12-08T17:06:03.469Z","commit":null}
 ]
