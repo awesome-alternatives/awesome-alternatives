@@ -1,5 +1,5 @@
 name: Armory
-repository: https://github.com/armory3d/armory
+repository: https://github.com/armory3d/armory_legacy
 category: game-engine
 replaces:
   - tool: unity
