@@ -164214,27 +164214,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-12-08T08:03:11Z",
+        "pushedAt": "2026-12-08T12:06:17Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 3,
         "exact": true,
-        "since": "2026-11-08T09:34:02.066Z"
+        "since": "2026-11-08T12:07:09.793Z"
       },
       "starHistory": {
         "from": "2026-11-07",
         "stars": [5,5,5,5,5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8]
       },
       "release": {
-        "tag": "site@2026.12.12",
-        "publishedAt": "2026-12-07T19:55:18Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.12",
+        "tag": "site@2026.12.13",
+        "publishedAt": "2026-12-08T12:06:28Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.13",
         "source": "release",
         "signed": true,
-        "tagOid": "7e9b8a40db99a4f95e8ecee46a6dec877016afa8"
+        "tagOid": "803456fdb51cc9e518ca98736ecf7b1e25908ffc"
       },
       "releases": [
+        {
+          "tag": "site@2026.12.13",
+          "name": "fix(deps): update ferrlabs npm packages (#976)",
+          "publishedAt": "2026-12-08T12:06:28Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.13",
+          "prerelease": false
+        },
         {
           "tag": "site@2026.12.12",
           "name": "fix(site): only rewrite real href attributes and fail early without an nginx image (#974)",
@@ -164261,13 +164268,6 @@
           "name": "fix(deps): update ferrlabs npm packages to v1.26.150 (#963)",
           "publishedAt": "2026-12-07T14:20:33Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.151",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.26.150",
-          "name": "fix(deps): update ferrlabs npm packages to v1.26.149 (#961)",
-          "publishedAt": "2026-12-07T12:12:00Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.150",
           "prerelease": false
         }
       ],

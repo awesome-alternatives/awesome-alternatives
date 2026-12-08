@@ -10715,7 +10715,6 @@
   {"type":"released","slug":"xinference","at":"2026-12-06T05:17:52.985Z","commit":"064d503accf3ce7d56c855974ec416e868e743f9","from":"v4.3.0","to":"v5.0.0"},
   {"type":"released","slug":"yt-dlp","at":"2026-12-06T05:17:52.985Z","commit":"064d503accf3ce7d56c855974ec416e868e743f9","from":"2026.11.23","to":"2026.12.06"},
   {"type":"released","slug":"zen-browser","at":"2026-12-06T05:17:52.985Z","commit":"064d503accf3ce7d56c855974ec416e868e743f9","from":"1.25b","to":"1.25.1b"},
-  {"type":"released","slug":"lfsx","at":"2026-12-07T02:27:24.268Z","commit":"c6cdb2e2af7ca1a3fe9ddddc533dcf4c108125ff","from":"v1.26.144","to":"v1.26.145"},
   {"type":"released","slug":"lfsx","at":"2026-12-07T04:15:21.218Z","commit":"04bad05e407b4a6189d0926e43be85f20ab90bb8","from":"v1.26.145","to":"v1.26.146"},
   {"type":"released","slug":"agenta","at":"2026-12-07T05:17:49.500Z","commit":"d25eb5feaa218eea2bf464d158ffb1104c95318c","from":"v0.133.1","to":"v0.133.2"},
   {"type":"released","slug":"air","at":"2026-12-07T05:17:49.500Z","commit":"d25eb5feaa218eea2bf464d158ffb1104c95318c","from":"v1.67.4","to":"v1.67.5"},
@@ -11028,5 +11027,6 @@
   {"type":"released","slug":"vite","at":"2026-12-08T09:34:02.066Z","commit":null,"from":"v8.4.1","to":"v8.4.2"},
   {"type":"released","slug":"wapiti","at":"2026-12-08T09:34:02.066Z","commit":null,"from":"3.3.5","to":"3.3.6"},
   {"type":"released","slug":"windmill","at":"2026-12-08T09:34:02.066Z","commit":null,"from":"v1.904.0","to":"v1.904.1"},
-  {"type":"released","slug":"stashden","at":"2026-12-08T10:14:25.500Z","commit":null,"from":"v0.62.14","to":"v0.62.15"}
+  {"type":"released","slug":"stashden","at":"2026-12-08T10:14:25.500Z","commit":null,"from":"v0.62.14","to":"v0.62.15"},
+  {"type":"released","slug":"lfsx","at":"2026-12-08T12:07:36.291Z","commit":null,"from":"site@2026.12.12","to":"site@2026.12.13"}
 ]
