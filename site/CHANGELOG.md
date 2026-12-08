@@ -4,6 +4,13 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.39] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh armorpaint armory
+- chore(catalog): refresh knovum
+
 ## [0.145.38] - 2026-12-08
 
 ### Bug Fixes
