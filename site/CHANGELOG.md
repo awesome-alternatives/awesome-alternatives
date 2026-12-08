@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.33] - 2026-12-08
+
+### Bug Fixes
+
+- fix(site): serve the site 404 page outside a locale prefix (#557)
+
 ## [0.145.32] - 2026-12-08
 
 ### Bug Fixes
