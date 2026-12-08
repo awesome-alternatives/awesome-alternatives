@@ -304737,7 +304737,7 @@
     {
       "slug": "traduora",
       "name": "Traduora",
-      "repository": "https://github.com/ever-co/ever-traduora",
+      "repository": "https://github.com/ever-co/traduora",
       "category": "translation-management",
       "replaces": [
         {
@@ -304764,7 +304764,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-02T15:46:56.000Z",
-      "editedAt": "2026-10-07T06:47:15.000Z",
+      "editedAt": "2026-12-08T09:33:19.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "ever-co/traduora",
@@ -304794,13 +304794,13 @@
         "fork": false,
         "private": false,
         "createdAt": "2019-03-05T07:46:09Z",
-        "pushedAt": "2026-12-08T01:48:13Z",
+        "pushedAt": "2026-12-08T07:15:32Z",
         "defaultBranch": "develop"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-11-08T05:17:44.345Z"
+        "since": "2026-11-08T09:33:53.193Z"
       },
       "starHistory": {
         "from": "2026-11-07",
@@ -304857,9 +304857,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": [
