@@ -1,5 +1,5 @@
 name: Traduora
-repository: https://github.com/ever-co/ever-traduora
+repository: https://github.com/ever-co/traduora
 category: translation-management
 replaces:
   - tool: lokalise

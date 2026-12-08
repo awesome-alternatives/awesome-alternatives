@@ -4,6 +4,146 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.34] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+- chore(catalog): refresh traduora
+- chore(catalog): refresh ever-gauzy
+
+## [0.145.33] - 2026-12-08
+
+### Bug Fixes
+
+- fix(site): serve the site 404 page outside a locale prefix (#557)
+
+## [0.145.32] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.31] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.145.30] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.29] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.28] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.27] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.26] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.25] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.24] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.23] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.22] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.21] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.20] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.19] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.18] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.17] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.16] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.15] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.14] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.13] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.12] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
 ## [0.145.11] - 2026-12-06
 
 ### Bug Fixes

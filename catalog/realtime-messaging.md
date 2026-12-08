@@ -4,8 +4,8 @@ Push events from a backend to browsers and apps over WebSocket or Server-Sent Ev
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Centrifugo](https://github.com/centrifugal/centrifugo) | Go | Apache-2.0 | [v6.10.4](https://github.com/centrifugal/centrifugo/releases/tag/v6.10.4) signed | 11073 | Pusher Channels (full) |
-| [Mercure](https://github.com/dunglas/mercure) | Go | AGPL-3.0 | [v1.1.8](https://github.com/dunglas/mercure/releases/tag/v1.1.8) | 5372 | Pusher Channels (partial) |
-| [Sockudo](https://github.com/sockudo/sockudo) | Rust | MIT | [v5.3.0](https://github.com/sockudo/sockudo/releases/tag/v5.3.0) | 868 | Pusher Channels (drop-in) |
+| [Centrifugo](https://github.com/centrifugal/centrifugo) | Go | Apache-2.0 | [v6.10.5](https://github.com/centrifugal/centrifugo/releases/tag/v6.10.5) signed | 11083 | Pusher Channels (full) |
+| [Mercure](https://github.com/dunglas/mercure) | Go | AGPL-3.0 | [v1.1.8](https://github.com/dunglas/mercure/releases/tag/v1.1.8) | 5374 | Pusher Channels (partial) |
+| [Sockudo](https://github.com/sockudo/sockudo) | Rust | MIT | [v5.3.0](https://github.com/sockudo/sockudo/releases/tag/v5.3.0) | 875 | Pusher Channels (drop-in) |
 
 [All categories](../README.md#catalog)
