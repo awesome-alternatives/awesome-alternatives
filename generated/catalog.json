@@ -32761,7 +32761,7 @@
     {
       "slug": "armorpaint",
       "name": "ArmorPaint",
-      "repository": "https://github.com/armory3d/armorpaint",
+      "repository": "https://github.com/armory3d/armory",
       "category": "3d-modeling",
       "replaces": [
         {
@@ -32773,7 +32773,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-06T15:55:24.000Z",
-      "editedAt": "2026-10-06T15:55:24.000Z",
+      "editedAt": "2026-12-08T17:15:07.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "armory3d/armory",
@@ -32782,7 +32782,7 @@
         "language": "C",
         "license": "Other",
         "stars": 5567,
-        "forks": 668,
+        "forks": 670,
         "topics": [
           "3d",
           "animation",
@@ -32798,13 +32798,13 @@
         "fork": false,
         "private": false,
         "createdAt": "2017-02-06T23:03:08Z",
-        "pushedAt": "2026-12-08T00:14:36Z",
+        "pushedAt": "2026-12-08T15:52:16Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 99,
         "exact": true,
-        "since": "2026-11-08T09:34:02.066Z"
+        "since": "2026-11-08T17:15:54.978Z"
       },
       "starHistory": {
         "from": "2026-11-07",
@@ -32861,9 +32861,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": []
@@ -32871,7 +32869,7 @@
     {
       "slug": "armory",
       "name": "Armory",
-      "repository": "https://github.com/armory3d/armory",
+      "repository": "https://github.com/armory3d/armory_legacy",
       "category": "game-engine",
       "replaces": [
         {
@@ -32883,97 +32881,92 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-06T15:55:24.000Z",
-      "editedAt": "2026-10-07T06:12:07.000Z",
-      "factsChangedAt": "2026-12-08T05:17:44.345Z",
+      "editedAt": "2026-12-08T17:15:07.000Z",
+      "factsChangedAt": "2026-12-08T17:15:46.513Z",
       "repo": {
-        "fullName": "armory3d/armory",
-        "description": "3D Graphics Creation Tools",
-        "homepage": "https://armory3d.com",
-        "language": "C",
-        "license": "Other",
-        "stars": 5567,
-        "forks": 668,
+        "fullName": "armory3d/armory_legacy",
+        "description": "3D Engine with Blender Integration",
+        "homepage": "https://github.com/armory3d/armorblend",
+        "language": "C++",
+        "license": "Zlib",
+        "stars": 3378,
+        "forks": 359,
         "topics": [
           "3d",
-          "animation",
-          "armorpaint",
-          "modeling",
-          "painting",
-          "pbr",
-          "texturing",
-          "tool"
+          "blender",
+          "game-engine",
+          "haxe",
+          "rendering"
         ],
-        "databaseId": 81142732,
+        "databaseId": 45202654,
         "archived": false,
         "fork": false,
         "private": false,
-        "createdAt": "2017-02-06T23:03:08Z",
-        "pushedAt": "2026-12-08T00:14:36Z",
+        "createdAt": "2015-10-29T18:27:56Z",
+        "pushedAt": "2026-12-07T17:47:25Z",
         "defaultBranch": "main"
       },
       "trend": {
-        "stars": 2204,
+        "stars": 15,
         "exact": true,
-        "since": "2026-11-08T09:34:02.066Z"
+        "since": "2026-11-08T17:15:46.513Z"
       },
       "starHistory": {
         "from": "2026-11-07",
-        "stars": [3363,3365,3365,3365,3366,3366,3366,3366,3371,3374,3374,3373,3373,3374,3374,3373,3373,3373,3374,3374,3374,3373,3373,3374,3374,3374,3374,3374,3374,3374,3378,5567]
+        "stars": [3363,3365,3365,3365,3366,3366,3366,3366,3371,3374,3374,3373,3373,3374,3374,3373,3373,3373,3374,3374,3374,3373,3373,3374,3374,3374,3374,3374,3374,3374,3378,3378]
       },
       "release": {
-        "tag": "26.11",
-        "publishedAt": "2026-11-18T16:45:59Z",
-        "url": "https://github.com/armory3d/armory/releases/tag/26.11",
+        "tag": "26.12",
+        "publishedAt": "2026-12-03T10:36:55Z",
+        "url": "https://github.com/armory3d/armory_legacy/releases/tag/26.12",
         "source": "release",
         "signed": false
       },
       "releases": [
         {
-          "tag": "26.11",
-          "name": "1.1",
-          "publishedAt": "2026-11-18T16:45:59Z",
-          "url": "https://github.com/armory3d/armory/releases/tag/26.11",
+          "tag": "26.12",
+          "name": "2026.12",
+          "publishedAt": "2026-12-03T10:36:55Z",
+          "url": "https://github.com/armory3d/armory_legacy/releases/tag/26.12",
           "prerelease": false
         },
         {
-          "tag": "26.09",
-          "name": "1.0",
-          "publishedAt": "2026-09-03T11:07:00Z",
-          "url": "https://github.com/armory3d/armory/releases/tag/26.09",
+          "tag": "26.02",
+          "name": "2026.2",
+          "publishedAt": "2026-02-16T10:17:28Z",
+          "url": "https://github.com/armory3d/armory_legacy/releases/tag/26.02",
           "prerelease": false
         },
         {
-          "tag": "23.08",
-          "name": "0.9-armorpaint",
-          "publishedAt": "2023-08-14T11:48:11Z",
-          "url": "https://github.com/armory3d/armory/releases/tag/23.08",
+          "tag": "25.09",
+          "name": "2025.9",
+          "publishedAt": "2025-09-10T21:34:51Z",
+          "url": "https://github.com/armory3d/armory_legacy/releases/tag/25.09",
           "prerelease": false
         },
         {
-          "tag": "21.10",
-          "name": "0.8-armorpaint",
-          "publishedAt": "2021-10-04T11:30:39Z",
-          "url": "https://github.com/armory3d/armory/releases/tag/21.10",
+          "tag": "25.06",
+          "name": "2025.6",
+          "publishedAt": "2025-06-15T14:14:52Z",
+          "url": "https://github.com/armory3d/armory_legacy/releases/tag/25.06",
           "prerelease": false
         },
         {
-          "tag": "20.01",
-          "name": "0.7-armorpaint",
-          "publishedAt": "2020-01-03T17:26:59Z",
-          "url": "https://github.com/armory3d/armory/releases/tag/20.01",
+          "tag": "25.01",
+          "name": "2025.1",
+          "publishedAt": "2025-01-02T19:35:12Z",
+          "url": "https://github.com/armory3d/armory_legacy/releases/tag/25.01",
           "prerelease": false
         }
       ],
       "contributors": {
-        "count": 5,
-        "capped": true
+        "count": 3,
+        "capped": false
       },
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "star-spike"
-      ],
+      "flags": [],
       "terms": "unknown",
       "capabilities": {},
       "deploy": []

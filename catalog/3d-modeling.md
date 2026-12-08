@@ -8,7 +8,7 @@ Model, process, texture and view 3D meshes and assets.
 | [Material Maker](https://github.com/RodZill4/material-maker) | GDScript | MIT | [1.8](https://github.com/RodZill4/material-maker/releases/tag/1.8) | 6417 | Substance 3D Designer (partial) |
 | [Blockbench](https://github.com/JannisX11/blockbench) | JavaScript | GPL-3.0 | [v5.2.4](https://github.com/JannisX11/blockbench/releases/tag/v5.2.4) | 6316 | Blender (partial) |
 | [MeshLab](https://github.com/cnr-isti-vclab/meshlab) | C++ | GPL-3.0 | [MeshLab-2025.07](https://github.com/cnr-isti-vclab/meshlab/releases/tag/MeshLab-2025.07) | 5958 | Blender (partial) |
-| [ArmorPaint](https://github.com/armory3d/armorpaint) | C | Other | [26.11](https://github.com/armory3d/armory/releases/tag/26.11) | 5567 | Substance 3D Painter (full) |
+| [ArmorPaint](https://github.com/armory3d/armory) | C | Other | [26.11](https://github.com/armory3d/armory/releases/tag/26.11) | 5567 | Substance 3D Painter (full) |
 | [F3D](https://github.com/f3d-app/f3d) | C++ | BSD-3-Clause | [v4.0.1](https://github.com/f3d-app/f3d/releases/tag/v4.0.1) | 5169 | none |
 | [Dust3D](https://github.com/huxingyi/dust3d) | C++ | MIT | [1.1.6](https://github.com/huxingyi/dust3d/releases/tag/1.1.6) | 3706 | Blender (partial) |
 | [Goxel](https://github.com/guillaumechereau/goxel) | C++ | GPL-3.0 | [v0.15.1](https://github.com/guillaumechereau/goxel/releases/tag/v0.15.1) | 3269 | MagicaVoxel (full) |

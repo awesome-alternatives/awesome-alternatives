@@ -20,10 +20,10 @@ Build 2D and 3D games with an engine, an editor or a framework, design their map
 | [Flax Engine](https://github.com/FlaxEngine/FlaxEngine) | C++ | Other | [1.13.7014.1](https://github.com/FlaxEngine/FlaxEngine/releases/tag/1.13.7014.1) | 7148 | Unreal Engine (partial) |
 | [Ren'Py](https://github.com/renpy/renpy) | Ren'Py | none | [8.6.2.26112614](https://github.com/renpy/renpy/releases/tag/8.6.2.26112614) | 7131 | none |
 | [Defold](https://github.com/defold/defold) | C++ | Other | [1.14.1](https://github.com/defold/defold/releases/tag/1.14.1) | 6517 | Unity (partial), GameMaker (partial) |
-| [Armory](https://github.com/armory3d/armory) | C | Other | [26.11](https://github.com/armory3d/armory/releases/tag/26.11) | 5567 | Unity (partial) |
 | [Panda3D](https://github.com/panda3d/panda3d) | C++ | Other | [v1.10.16](https://github.com/panda3d/panda3d/releases/tag/v1.10.16) | 5285 | Unity (partial) |
 | [LDtk](https://github.com/deepnight/ldtk) | Haxe | MIT | [v1.5.3](https://github.com/deepnight/ldtk/releases/tag/v1.5.3) | 5129 | Tiled (partial) |
 | [Heaps](https://github.com/HeapsIO/heaps) | Haxe | MIT | [2.1.1](https://github.com/HeapsIO/heaps/releases/tag/2.1.1) | 3515 | none |
+| [Armory](https://github.com/armory3d/armory_legacy) | C++ | Zlib | [26.12](https://github.com/armory3d/armory_legacy/releases/tag/26.12) | 3378 | Unity (partial) |
 | [Solar2D](https://github.com/coronalabs/corona) | C++ | MIT | [3739](https://github.com/coronalabs/corona/releases/tag/3739) | 2906 | GameMaker (partial) |
 | [Excalibur](https://github.com/excaliburjs/Excalibur) | TypeScript | BSD-2-Clause | [v1.0.1](https://github.com/excaliburjs/Excalibur/releases/tag/v1.0.1) | 2397 | Construct (partial) |
 | [Castle Game Engine](https://github.com/castle-engine/castle-engine) | Pascal | Other | [snapshot](https://github.com/castle-engine/castle-engine/releases/tag/snapshot) signed | 1279 | Unity (partial) |
