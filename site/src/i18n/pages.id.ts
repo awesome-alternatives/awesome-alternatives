@@ -32,7 +32,7 @@ export const pages: Pages = {
         "Halaman alat mengubah data ini menjadi gambaran seberapa hidup sebuah proyek, tidak pernah menjadi skor. Usianya dihitung sejak hari repositori dibuat. Frekuensi rilis adalah median jarak antara rilis stabil terbarunya, ditampilkan setelah ada tiga rilis. Kontributor aktif adalah penulis commit yang berbeda di branch default dalam {days} hari terakhir: akun yang namanya berakhiran [bot] tidak dihitung, dan commit yang tidak terhubung ke akun GitHub mana pun dihitung berdasarkan email-nya, yang tidak pernah dipublikasikan. Hanya {commits} commit terbaru yang dibaca, sehingga proyek yang lebih sibuk menampilkan batas bawah seperti 40+. Alur kerja squash-merge mencatat satu penulis per pull request, siapa pun yang ikut menulisnya, dan untuk alat yang berada di monorepo, hitungannya mencakup seluruh repositori, dan halaman itu menyebutkannya. Platform hanya ditampilkan jika nama file pada rilis terbaru menyebutkannya, dan tidak ada yang ditebak jika tidak disebutkan, begitu juga untuk alat di monorepo, yang rilis terbarunya bisa jadi milik paket lain.",
       maintainerFileBefore: "file maintainer yang dijelaskan di bagian",
       maintainerFileLink: "terverifikasi",
-      releaseBefore: "Di antara dua pembaruan malam, rilis yang baru dipublikasikan memperbarui alatnya dalam hitungan menit jika",
+      releaseBefore: "Di antara dua pembaruan malam, rilis yang baru dipublikasikan memperbarui alatnya dalam hitungan jam jika",
       releaseApp: "GitHub App awesome-alternatives",
       releaseMiddle: "terpasang di repositorinya, atau jika repositori itu menjalankan",
       releaseAfter: "di workflow rilisnya.",

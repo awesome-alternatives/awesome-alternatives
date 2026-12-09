@@ -80,7 +80,7 @@ function footer(report: Report): string[] {
     "",
     `- the refresh CronJob in the cluster, see [Daily facts and the cluster runner](${repo}/blob/main/CONTRIBUTING.md#daily-facts-and-the-cluster-runner)`,
     `- [commits of the catalog](${repo}/commits/main/generated/catalog.json), the last one being the last refresh that published`,
-    `- [Release runs](${repo}/actions/workflows/release.yml), which build the site and API images after a catalog commit`,
+    `- [Release runs](${repo}/actions/workflows/release.yml), which build the site image for new catalog data every six hours`,
     `- [Refresh](${repo}/actions/workflows/refresh.yml), to run a refresh from Actions by hand`,
     "",
     checked,

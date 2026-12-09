@@ -32,7 +32,7 @@ export const pages: Pages = {
         "A página da ferramenta transforma esses dados em quão vivo um projeto está, nunca em uma nota. A idade é contada a partir do dia em que o repositório foi criado. O ritmo de releases é o intervalo mediano entre as últimas releases estáveis, exibido a partir de três. Contribuidores ativos são os autores de commits distintos na branch padrão nos últimos {days} dias: contas cujo nome termina em [bot] ficam de fora, e um commit não vinculado a nenhuma conta do GitHub conta pelo email, que nunca é publicado. Só os {commits} commits mais recentes são lidos, então um projeto mais movimentado mostra um limite inferior como 40+. Um fluxo com squash merge credita um autor por pull request, independentemente de quem mais tenha escrito junto, e para uma ferramenta que vive em um monorepo a contagem cobre o repositório inteiro, o que a página informa. As plataformas só aparecem quando os nomes dos arquivos da última release as citam, e nada é deduzido quando não citam, nem para uma ferramenta em um monorepo, cuja última release pode ser de outro pacote.",
       maintainerFileBefore: "o arquivo de mantenedor descrito em",
       maintainerFileLink: "verificado",
-      releaseBefore: "Entre duas execuções noturnas, uma release publicada atualiza sua ferramenta em poucos minutos quando o repositório tem o",
+      releaseBefore: "Entre duas execuções noturnas, uma release publicada atualiza sua ferramenta em poucas horas quando o repositório tem o",
       releaseApp: "GitHub App do awesome-alternatives",
       releaseMiddle: "instalado, ou executa",
       releaseAfter: "no seu workflow de release.",
