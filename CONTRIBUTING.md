@@ -527,6 +527,9 @@ it had. `package` works with or without `path`, and npm is the only registry it 
 
 ## Running the checks locally
 
+The scripts and tests need Node 24 or newer (`engines` in `package.json`, pinned in `.nvmrc`). Under
+Node 22 the deadline tests in `tests/safe-link.test.ts` are cancelled instead of passing.
+
 ```bash
 pnpm install
 pnpm test
