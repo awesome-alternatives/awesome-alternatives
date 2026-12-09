@@ -4,7 +4,7 @@ Route audio and video between WebRTC peers through an SFU, or relay it through a
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [LiveKit](https://github.com/livekit/livekit) | Go | Apache-2.0 | [v1.13.11](https://github.com/livekit/livekit/releases/tag/v1.13.11) signed | 22594 | Agora (full) |
+| [LiveKit](https://github.com/livekit/livekit) | Go | Apache-2.0 | [v1.13.11](https://github.com/livekit/livekit/releases/tag/v1.13.11) signed | 22600 | Agora (full) |
 | [coturn](https://github.com/coturn/coturn) | C | Other | [docker/4.19.2-r0](https://github.com/coturn/coturn/releases/tag/docker/4.19.2-r0) signed | 14619 | Twilio (partial) |
 | [Janus](https://github.com/meetecho/janus-gateway) | C | GPL-3.0 | [v1.4.5](https://github.com/meetecho/janus-gateway/releases/tag/v1.4.5) | 9218 | Agora (partial) |
 | [mediasoup](https://github.com/versatica/mediasoup) | C++ | ISC | [rust-0.36.0](https://github.com/versatica/mediasoup/releases/tag/rust-0.36.0) | 7435 | Agora (partial) |

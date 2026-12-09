@@ -662,16 +662,19 @@ as `awesome-alternatives-refresh[bot]`, the write app's bot user, here and in Gi
 it runs the migration and nothing else, needing only `DATABASE_URL`, so a Job or an init
 container can apply the schema with the owner role before the refresh starts.
 
-### Gone and renamed repositories
+### Gone, renamed and taken-over repositories
 
 A repository that GitHub no longer answers for, because it was deleted or made private, does not
 stop the refresh: the tool stays in the catalog with its last published facts, as one behind an IP
 allow list does. A repository that answers under another name is still read through GitHub's
 redirect, but its maintainer file is not applied until the entry names the repository it really is.
+A name that another repository took over is told apart by its GitHub id: when the id changes under
+the same `repository:` URL, the tool keeps its last published facts instead of taking the new
+repository's stars, language, license and releases, until the entry names another repository.
 
-Both need a person, so the [Repository moves](.github/workflows/repo-moves.yml) workflow asks every
-day which repositories in `data/tools` are gone or renamed, and opens a pull request for each on a
-`repository/<slug>` branch: one that removes the entry of a gone repository, one that points
+All three need a person, so the [Repository moves](.github/workflows/repo-moves.yml) workflow asks every
+day which repositories in `data/tools` are gone, renamed or taken over, and opens a pull request for each on a
+`repository/<slug>` branch: one that removes the entry of a gone or taken-over repository, one that points
 `repository:` at the new name. Merge it, or close it and fix the entry by hand: a closed pull
 request is not opened again for the same finding, only when the repository moves again. It opens at
 most five a run and leaves the rest to the next one. To run it now, start it from Actions.

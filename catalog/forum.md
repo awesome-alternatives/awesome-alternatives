@@ -4,7 +4,7 @@ Community forums, link aggregators and question and answer sites.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Discourse](https://github.com/discourse/discourse) | Ruby | GPL-2.0 | [v2026.11.0](https://github.com/discourse/discourse/releases/tag/v2026.11.0) | 48179 | Circle (full), Reddit (partial), Stack Internal (partial) |
+| [Discourse](https://github.com/discourse/discourse) | Ruby | GPL-2.0 | [v2026.11.0](https://github.com/discourse/discourse/releases/tag/v2026.11.0) | 48181 | Circle (full), Reddit (partial), Stack Internal (partial) |
 | [Apache Answer](https://github.com/apache/answer) | Go | Apache-2.0 | [v2.0.3](https://github.com/apache/answer/releases/tag/v2.0.3) | 15728 | Stack Internal (full) |
 | [NodeBB](https://github.com/NodeBB/NodeBB) | JavaScript | GPL-3.0 | [v4.16.9](https://github.com/NodeBB/NodeBB/releases/tag/v4.16.9) | 15261 | Circle (partial), Reddit (partial) |
 | [Lemmy](https://github.com/LemmyNet/lemmy) | Rust | AGPL-3.0 | [0.19.22](https://github.com/LemmyNet/lemmy/releases/tag/0.19.22) | 14708 | Reddit (full) |
@@ -16,6 +16,6 @@ Community forums, link aggregators and question and answer sites.
 | [MyBB](https://github.com/mybb/mybb) | PHP | LGPL-3.0 | [mybb_1841](https://github.com/mybb/mybb/releases/tag/mybb_1841) | 1250 | vBulletin (full), Invision Community (partial) |
 | [Scoold](https://github.com/Erudika/scoold) | Java | Apache-2.0 | [1.70.5](https://github.com/Erudika/scoold/releases/tag/1.70.5) signed | 919 | Stack Internal (partial) |
 | [Simple Machines Forum](https://github.com/SimpleMachines/SMF) | PHP | Other | [v2.1.8](https://github.com/SimpleMachines/SMF/releases/tag/v2.1.8) signed | 763 | vBulletin (full), Invision Community (partial) |
-| [Mbin](https://github.com/MbinOrg/mbin) | PHP | AGPL-3.0 | [v1.11.2](https://github.com/MbinOrg/mbin/releases/tag/v1.11.2) signed | 436 | Reddit (full) |
+| [Mbin](https://github.com/MbinOrg/mbin) | PHP | AGPL-3.0 | [v1.11.2](https://github.com/MbinOrg/mbin/releases/tag/v1.11.2) signed | 437 | Reddit (full) |
 
 [All categories](../README.md#catalog)

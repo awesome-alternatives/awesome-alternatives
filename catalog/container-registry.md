@@ -4,8 +4,8 @@ Store and serve OCI images and artefacts.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Harbor](https://github.com/goharbor/harbor) | Go | Apache-2.0 | [v2.15.5](https://github.com/goharbor/harbor/releases/tag/v2.15.5) signed | 30086 | Docker Hub (full), Distribution (full) |
-| [Distribution](https://github.com/distribution/distribution) | Go | Apache-2.0 | [v3.1.4](https://github.com/distribution/distribution/releases/tag/v3.1.4) signed | 10716 | Docker Hub (partial) |
+| [Harbor](https://github.com/goharbor/harbor) | Go | Apache-2.0 | [v2.15.5](https://github.com/goharbor/harbor/releases/tag/v2.15.5) signed | 30130 | Docker Hub (full), Distribution (full) |
+| [Distribution](https://github.com/distribution/distribution) | Go | Apache-2.0 | [v3.1.4](https://github.com/distribution/distribution/releases/tag/v3.1.4) signed | 10717 | Docker Hub (partial) |
 | [Kraken](https://github.com/uber/kraken) | Go | Apache-2.0 | [v0.1.38](https://github.com/uber/kraken/releases/tag/v0.1.38) signed | 6789 | Distribution (partial) |
 | [Spegel](https://github.com/spegel-org/spegel) | Go | MIT | [v0.8.3](https://github.com/spegel-org/spegel/releases/tag/v0.8.3) signed | 3851 | Dragonfly (partial), Kraken (partial) |
 | [Docker Registry UI](https://github.com/Joxit/docker-registry-ui) | Riot | AGPL-3.0 | [2.6.0](https://github.com/Joxit/docker-registry-ui/releases/tag/2.6.0) signed | 3561 | Harbor (partial) |

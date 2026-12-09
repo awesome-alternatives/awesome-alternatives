@@ -7,7 +7,7 @@ Generate traffic to measure how a service holds up.
 | [k6](https://github.com/grafana/k6) | Go | AGPL-3.0 | [v2.4.0](https://github.com/grafana/k6/releases/tag/v2.4.0) | 32505 | Apache JMeter (full), Gatling (full) |
 | [Locust](https://github.com/locustio/locust) | Python | MIT | [2.48.0](https://github.com/locustio/locust/releases/tag/2.48.0) signed | 28331 | Apache JMeter (full), Gatling (full) |
 | [Vegeta](https://github.com/tsenart/vegeta) | Go | MIT | [v12.13.0](https://github.com/tsenart/vegeta/releases/tag/v12.13.0) | 25263 | Apache JMeter (partial) |
-| [oha](https://github.com/hatoo/oha) | Rust | MIT | [v1.17.0](https://github.com/hatoo/oha/releases/tag/v1.17.0) signed | 10868 | Vegeta (partial) |
+| [oha](https://github.com/hatoo/oha) | Rust | MIT | [v1.17.0](https://github.com/hatoo/oha/releases/tag/v1.17.0) signed | 10869 | Vegeta (partial) |
 | [Apache JMeter](https://github.com/apache/jmeter) | Java | Apache-2.0 | [rel/v5.6.3](https://github.com/apache/jmeter/releases/tag/rel/v5.6.3) | 9626 | none |
 | [Artillery](https://github.com/artilleryio/artillery) | TypeScript | MPL-2.0 | [artillery-2.0.34](https://github.com/artilleryio/artillery/releases/tag/artillery-2.0.34) signed | 9133 | Apache JMeter (full), Gatling (full) |
 | [autocannon](https://github.com/mcollina/autocannon) | JavaScript | MIT | [v8.0.0](https://github.com/mcollina/autocannon/releases/tag/v8.0.0) | 8553 | Vegeta (partial) |
@@ -17,6 +17,6 @@ Generate traffic to measure how a service holds up.
 | [Fortio](https://github.com/fortio/fortio) | Go | Apache-2.0 | [v1.77.0](https://github.com/fortio/fortio/releases/tag/v1.77.0) signed | 3743 | Vegeta (partial) |
 | [ghz](https://github.com/bojand/ghz) | Go | Apache-2.0 | [v0.121.0](https://github.com/bojand/ghz/releases/tag/v0.121.0) | 3361 | k6 (partial) |
 | [Yandex Tank](https://github.com/yandex/yandex-tank) | Python | Other | [Python2](https://github.com/yandex/yandex-tank/releases/tag/Python2) signed | 2598 | none |
-| [Taurus](https://github.com/Blazemeter/taurus) | Python | Apache-2.0 | [1.17.3](https://github.com/Blazemeter/taurus/releases/tag/1.17.3) | 2119 | Apache JMeter (partial) |
+| [Taurus](https://github.com/Blazemeter/taurus) | Python | Apache-2.0 | [1.17.3](https://github.com/Blazemeter/taurus/releases/tag/1.17.3) | 2120 | Apache JMeter (partial) |
 
 [All categories](../README.md#catalog)

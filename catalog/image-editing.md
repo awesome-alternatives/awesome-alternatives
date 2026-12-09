@@ -4,7 +4,7 @@ Edit raster and vector images, from retouching photos to drawing graphics.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Graphite](https://github.com/GraphiteEditor/Graphite) | Rust | Apache-2.0 | [latest-stable](https://github.com/GraphiteEditor/Graphite/releases/tag/latest-stable) | 28175 | Photoshop (partial), Procreate (partial) |
+| [Graphite](https://github.com/GraphiteEditor/Graphite) | Rust | Apache-2.0 | [latest-stable](https://github.com/GraphiteEditor/Graphite/releases/tag/latest-stable) | 28178 | Photoshop (partial), Procreate (partial) |
 | [SVG-Edit](https://github.com/SVG-Edit/svgedit) | JavaScript | MIT | [v7.5.0](https://github.com/SVG-Edit/svgedit/releases/tag/v7.5.0) signed | 7920 | Canva (partial) |
 | [GIMP](https://github.com/GNOME/gimp) | C | Other | [GIMP_3_2_8](https://github.com/GNOME/gimp/releases/tag/GIMP_3_2_8) | 6650 | Photoshop (partial) |
 | [Pinta](https://github.com/PintaProject/Pinta) | C# | MIT | [3.1.2](https://github.com/PintaProject/Pinta/releases/tag/3.1.2) signed | 4182 | Photoshop (partial) |

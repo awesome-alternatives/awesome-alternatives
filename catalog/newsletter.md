@@ -4,10 +4,10 @@ Mailing lists, campaigns and subscriber management.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Ghost](https://github.com/TryGhost/Ghost) | TypeScript | MIT | [v6.82.0](https://github.com/TryGhost/Ghost/releases/tag/v6.82.0) | 56003 | Substack (full), Mailchimp (partial), Squarespace (partial), Wix (partial) |
-| [listmonk](https://github.com/knadh/listmonk) | Go | AGPL-3.0 | [v7.0.0-beta.3](https://github.com/knadh/listmonk/releases/tag/v7.0.0-beta.3) | 24624 | Mailchimp (partial) |
-| [BillionMail](https://github.com/Billionmail/BillionMail) | Go | AGPL-3.0 | [v4.9](https://github.com/Billionmail/BillionMail/releases/tag/v4.9) | 16529 | Mailchimp (partial) |
-| [Mautic](https://github.com/mautic/mautic) | PHP | Other | [7.2.3](https://github.com/mautic/mautic/releases/tag/7.2.3) signed | 11189 | Mailchimp (full) |
+| [Ghost](https://github.com/TryGhost/Ghost) | TypeScript | MIT | [v6.82.0](https://github.com/TryGhost/Ghost/releases/tag/v6.82.0) | 56004 | Substack (full), Mailchimp (partial), Squarespace (partial), Wix (partial) |
+| [listmonk](https://github.com/knadh/listmonk) | Go | AGPL-3.0 | [v7.0.0-beta.3](https://github.com/knadh/listmonk/releases/tag/v7.0.0-beta.3) | 24627 | Mailchimp (partial) |
+| [BillionMail](https://github.com/Billionmail/BillionMail) | Go | AGPL-3.0 | [v4.9](https://github.com/Billionmail/BillionMail/releases/tag/v4.9) | 16531 | Mailchimp (partial) |
+| [Mautic](https://github.com/mautic/mautic) | PHP | Other | [7.2.3](https://github.com/mautic/mautic/releases/tag/7.2.3) signed | 11190 | Mailchimp (full) |
 | [Plunk](https://github.com/useplunk/plunk) | TypeScript | AGPL-3.0 | [v0.19.0](https://github.com/useplunk/plunk/releases/tag/v0.19.0) signed | 5658 | Mailchimp (partial), SendGrid (partial) |
 | [WriteFreely](https://github.com/writefreely/writefreely) | Go | AGPL-3.0 | [v0.17.3](https://github.com/writefreely/writefreely/releases/tag/v0.17.3) | 5306 | Substack (partial) |
 | [useSend](https://github.com/usesend/useSend) | TypeScript | AGPL-3.0 | [v1.10.4](https://github.com/usesend/useSend/releases/tag/v1.10.4) signed | 4853 | SendGrid (full) |
