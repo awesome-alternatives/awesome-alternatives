@@ -4,11 +4,11 @@ Collect, store and query time series.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Netdata](https://github.com/netdata/netdata) | Go | GPL-3.0 | [v2.13.0](https://github.com/netdata/netdata/releases/tag/v2.13.0) | 81835 | Datadog (partial) |
-| [Prometheus](https://github.com/prometheus/prometheus) | Go | Apache-2.0 | [v3.16.0](https://github.com/prometheus/prometheus/releases/tag/v3.16.0) signed | 68443 | Datadog (partial) |
-| [Beszel](https://github.com/henrygd/beszel) | Go | MIT | [v0.21.2](https://github.com/henrygd/beszel/releases/tag/v0.21.2) signed | 27987 | Netdata (partial), Datadog (partial) |
-| [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Go | Apache-2.0 | [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0) | 18394 | Prometheus (full), InfluxDB (partial), Datadog (partial) |
-| [Telegraf](https://github.com/influxdata/telegraf) | Go | MIT | [v1.40.4](https://github.com/influxdata/telegraf/releases/tag/v1.40.4) | 17944 | collectd (full), Datadog (partial) |
+| [Netdata](https://github.com/netdata/netdata) | Go | GPL-3.0 | [v2.13.0](https://github.com/netdata/netdata/releases/tag/v2.13.0) | 81840 | Datadog (partial) |
+| [Prometheus](https://github.com/prometheus/prometheus) | Go | Apache-2.0 | [v3.16.0](https://github.com/prometheus/prometheus/releases/tag/v3.16.0) signed | 68480 | Datadog (partial) |
+| [Beszel](https://github.com/henrygd/beszel) | Go | MIT | [v0.21.2](https://github.com/henrygd/beszel/releases/tag/v0.21.2) signed | 27990 | Netdata (partial), Datadog (partial) |
+| [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Go | Apache-2.0 | [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0) | 18397 | Prometheus (full), InfluxDB (partial), Datadog (partial) |
+| [Telegraf](https://github.com/influxdata/telegraf) | Go | MIT | [v1.40.4](https://github.com/influxdata/telegraf/releases/tag/v1.40.4) | 17945 | collectd (full), Datadog (partial) |
 | [Thanos](https://github.com/thanos-io/thanos) | Go | Apache-2.0 | [v0.42.5](https://github.com/thanos-io/thanos/releases/tag/v0.42.5) | 14303 | Prometheus (partial), Datadog (partial) |
 | [Apache HertzBeat](https://github.com/apache/hertzbeat) | Java | Apache-2.0 | [v1.9.1](https://github.com/apache/hertzbeat/releases/tag/v1.9.1) signed | 7494 | Zabbix (full), Datadog (partial), PRTG Network Monitor (partial) |
 | [Zabbix](https://github.com/zabbix/zabbix) | Go Template | AGPL-3.0 | [8.0.0](https://github.com/zabbix/zabbix/releases/tag/8.0.0) | 6665 | Datadog (partial) |

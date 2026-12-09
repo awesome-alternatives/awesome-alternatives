@@ -4,10 +4,10 @@ Measure bandwidth and latency to your own server, or track your connection over 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [LibreSpeed](https://github.com/librespeed/speedtest) | JavaScript | LGPL-3.0 | [v6.3.2](https://github.com/librespeed/speedtest/releases/tag/v6.3.2) | 15353 | Speedtest by Ookla (partial) |
+| [LibreSpeed](https://github.com/librespeed/speedtest) | JavaScript | LGPL-3.0 | [v6.3.2](https://github.com/librespeed/speedtest/releases/tag/v6.3.2) | 15354 | Speedtest by Ookla (partial) |
 | [iperf](https://github.com/esnet/iperf) | C | Other | [3.22.1](https://github.com/esnet/iperf/releases/tag/3.22.1) | 8936 | Speedtest by Ookla (partial) |
 | [Speedtest Tracker](https://github.com/alexjustesen/speedtest-tracker) | PHP | MIT | [v1.15.3](https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.15.3) signed | 6126 | Speedtest by Ookla (partial) |
-| [OpenSpeedTest](https://github.com/openspeedtest/Speed-Test) | JavaScript | MIT | none | 3890 | Speedtest by Ookla (partial) |
+| [OpenSpeedTest](https://github.com/openspeedtest/Speed-Test) | JavaScript | MIT | none | 3891 | Speedtest by Ookla (partial) |
 | [speedtest-go](https://github.com/showwin/speedtest-go) | Go | MIT | [v1.8.3](https://github.com/showwin/speedtest-go/releases/tag/v1.8.3) | 887 | Speedtest by Ookla (partial) |
 
 [All categories](../README.md#catalog)
