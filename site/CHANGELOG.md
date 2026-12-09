@@ -4,6 +4,36 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.48] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.47] - 2026-12-09
+
+### Bug Fixes
+
+- fix(refresh): detect a repository name taken over by another repository (#567)
+
+## [0.145.46] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.45] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.44] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh build123d
+
 ## [0.145.43] - 2026-12-09
 
 ### Bug Fixes

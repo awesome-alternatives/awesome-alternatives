@@ -4,10 +4,10 @@ Control and automate smart home devices locally.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Home Assistant](https://github.com/home-assistant/core) | Python | Apache-2.0 | [2026.12.1](https://github.com/home-assistant/core/releases/tag/2026.12.1) signed | 92794 | SmartThings (full), Homey (full) |
+| [Home Assistant](https://github.com/home-assistant/core) | Python | Apache-2.0 | [2026.12.1](https://github.com/home-assistant/core/releases/tag/2026.12.1) signed | 92795 | SmartThings (full), Homey (full) |
 | [Homebridge](https://github.com/homebridge/homebridge) | TypeScript | Apache-2.0 | [v2.5.1](https://github.com/homebridge/homebridge/releases/tag/v2.5.1) | 25582 | none |
 | [Tasmota](https://github.com/arendst/Tasmota) | C | GPL-3.0 | [v16.0.0](https://github.com/arendst/Tasmota/releases/tag/v16.0.0) | 25067 | none |
-| [WLED](https://github.com/wled/WLED) | C++ | EUPL-1.2 | [v16.0.1](https://github.com/wled/WLED/releases/tag/v16.0.1) | 19197 | none |
+| [WLED](https://github.com/wled/WLED) | C++ | EUPL-1.2 | [v16.0.1](https://github.com/wled/WLED/releases/tag/v16.0.1) | 19198 | none |
 | [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) | TypeScript | GPL-3.0 | [2.14.4](https://github.com/Koenkk/zigbee2mqtt/releases/tag/2.14.4) signed | 15903 | SmartThings (partial) |
 | [ESPHome](https://github.com/esphome/esphome) | C++ | Other | [2026.11.2](https://github.com/esphome/esphome/releases/tag/2026.11.2) signed | 12253 | none |
 | [evcc](https://github.com/evcc-io/evcc) | Go | MIT | [0.320.0](https://github.com/evcc-io/evcc/releases/tag/0.320.0) signed | 7710 | none |

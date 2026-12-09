@@ -95,7 +95,6 @@ const REQUEST_HEADERS = {
   accept: "*/*",
   "accept-language": "*",
   "accept-encoding": "gzip, deflate",
-  "sec-fetch-mode": "cors",
 };
 
 export const HTTPS_TRANSPORT: LinkTransport = {

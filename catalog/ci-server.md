@@ -6,7 +6,7 @@ Self-hosted servers that run build and deployment pipelines.
 |---|---|---|---|---:|---|
 | [act](https://github.com/nektos/act) | Go | MIT | [v0.2.99](https://github.com/nektos/act/releases/tag/v0.2.99) | 72910 | none |
 | [Jenkins](https://github.com/jenkinsci/jenkins) | Java | MIT | [jenkins-2.594](https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.594) | 26862 | CircleCI (full) |
-| [Dagger](https://github.com/dagger/dagger) | Go | Apache-2.0 | [v0.21.12](https://github.com/dagger/dagger/releases/tag/v0.21.12) signed | 16684 | none |
+| [Dagger](https://github.com/dagger/dagger) | Go | Apache-2.0 | [v0.21.12](https://github.com/dagger/dagger/releases/tag/v0.21.12) signed | 16686 | none |
 | [Tekton](https://github.com/tektoncd/pipeline) | Go | Apache-2.0 | [v1.19.0](https://github.com/tektoncd/pipeline/releases/tag/v1.19.0) | 9126 | Jenkins (partial) |
 | [Woodpecker CI](https://github.com/woodpecker-ci/woodpecker) | Go | Apache-2.0 | [v3.21.0](https://github.com/woodpecker-ci/woodpecker/releases/tag/v3.21.0) signed | 8352 | Jenkins (full), CircleCI (full) |
 | [Concourse](https://github.com/concourse/concourse) | Go | Apache-2.0 | [v8.3.4](https://github.com/concourse/concourse/releases/tag/v8.3.4) | 7943 | Jenkins (full), CircleCI (full) |

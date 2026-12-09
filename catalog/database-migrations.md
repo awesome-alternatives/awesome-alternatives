@@ -4,10 +4,10 @@ Version and apply database schema changes.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [migrate](https://github.com/golang-migrate/migrate) | Go | Other | [v4.20.1](https://github.com/golang-migrate/migrate/releases/tag/v4.20.1) signed | 19241 | Flyway (partial) |
+| [migrate](https://github.com/golang-migrate/migrate) | Go | Other | [v4.20.1](https://github.com/golang-migrate/migrate/releases/tag/v4.20.1) signed | 19243 | Flyway (partial) |
 | [Bytebase](https://github.com/bytebase/bytebase) | TypeScript | Other | [3.25.1](https://github.com/bytebase/bytebase/releases/tag/3.25.1) signed | 14777 | Flyway (partial) |
 | [gh-ost](https://github.com/github/gh-ost) | Go | MIT | [v1.1.11](https://github.com/github/gh-ost/releases/tag/v1.1.11) signed | 13674 | none |
-| [goose](https://github.com/pressly/goose) | Go | Other | [v3.30.2](https://github.com/pressly/goose/releases/tag/v3.30.2) signed | 11914 | migrate (full) |
+| [goose](https://github.com/pressly/goose) | Go | Other | [v3.30.2](https://github.com/pressly/goose/releases/tag/v3.30.2) signed | 11915 | migrate (full) |
 | [Flyway](https://github.com/flyway/flyway) | Java | Apache-2.0 | [flyway-13.13.0](https://github.com/flyway/flyway/releases/tag/flyway-13.13.0) | 10242 | Liquibase (full) |
 | [Atlas](https://github.com/ariga/atlas) | Go | Apache-2.0 | [v1.4.0](https://github.com/ariga/atlas/releases/tag/v1.4.0) signed | 8869 | Liquibase (full), Flyway (full) |
 | [dbmate](https://github.com/amacneil/dbmate) | Go | MIT | [v2.39.0](https://github.com/amacneil/dbmate/releases/tag/v2.39.0) signed | 7593 | Flyway (full), Liquibase (partial) |
