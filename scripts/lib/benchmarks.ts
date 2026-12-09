@@ -96,7 +96,7 @@ export async function checkBenchmarks(
       const found = checkBenchmarkFile(file, text, tools, now);
       if (found.length > 0) return found;
       const { benchmarks } = parse(text) as { benchmarks: Benchmark[] };
-      const links = await Promise.all(benchmarks.map((b) => unreachable(b.url, fetchImpl, undefined, token)));
+      const links = await Promise.all(benchmarks.map((b) => unreachable(b.url, undefined, undefined, token, fetchImpl)));
       return links.flatMap((problem): Finding[] =>
         problem ? [{ slug: file, severity: "error", code: "benchmark-unreachable", message: problem }] : [],
       );
