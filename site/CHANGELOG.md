@@ -4,6 +4,13 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.43] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh phase
+- chore(catalog): refresh shlink
+
 ## [0.145.42] - 2026-12-09
 
 ### Bug Fixes
