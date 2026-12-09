@@ -4,6 +4,12 @@ All notable changes to `refresh` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.23.2] - 2026-12-09
+
+### Bug Fixes
+
+- fix(validate): stop archive.org rate limiting benchmark link checks (#569)
+
 ## [0.23.1] - 2026-12-09
 
 ### Bug Fixes
