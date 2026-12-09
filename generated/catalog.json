@@ -229887,7 +229887,7 @@
     {
       "slug": "phase",
       "name": "Phase",
-      "repository": "https://github.com/phasehq/console",
+      "repository": "https://github.com/phasehq/phase",
       "category": "secrets-manager",
       "replaces": [
         {
@@ -229899,7 +229899,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-06T09:34:31.000Z",
-      "editedAt": "2026-10-06T09:34:31.000Z",
+      "editedAt": "2026-12-09T08:54:44.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "phasehq/phase",
@@ -229936,13 +229936,13 @@
         "fork": false,
         "private": false,
         "createdAt": "2023-05-30T08:11:58Z",
-        "pushedAt": "2026-12-08T13:50:15Z",
+        "pushedAt": "2026-12-09T08:50:16Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 18,
         "exact": true,
-        "since": "2026-11-09T05:17:56.030Z"
+        "since": "2026-11-09T08:55:29.616Z"
       },
       "starHistory": {
         "from": "2026-11-08",
@@ -229999,9 +229999,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": [
