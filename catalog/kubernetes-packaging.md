@@ -4,10 +4,10 @@ Template, package and version Kubernetes manifests so one application can be ins
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Helm](https://github.com/helm/helm) | Go | Apache-2.0 | [v4.3.3](https://github.com/helm/helm/releases/tag/v4.3.3) signed | 30680 | none |
-| [Kustomize](https://github.com/kubernetes-sigs/kustomize) | Go | Apache-2.0 | [kustomize/v5.8.3](https://github.com/kubernetes-sigs/kustomize/releases/tag/kustomize/v5.8.3) | 12228 | Helm (partial) |
-| [Helmfile](https://github.com/helmfile/helmfile) | Go | MIT | [v1.8.7](https://github.com/helmfile/helmfile/releases/tag/v1.8.7) signed | 5240 | none |
-| [cdk8s](https://github.com/cdk8s-team/cdk8s) | JavaScript | Apache-2.0 | [redirect](https://github.com/cdk8s-team/cdk8s/releases/tag/redirect) signed | 4862 | Helm (partial) |
+| [Helm](https://github.com/helm/helm) | Go | Apache-2.0 | [v4.3.3](https://github.com/helm/helm/releases/tag/v4.3.3) signed | 30769 | none |
+| [Kustomize](https://github.com/kubernetes-sigs/kustomize) | Go | Apache-2.0 | [kustomize/v5.8.3](https://github.com/kubernetes-sigs/kustomize/releases/tag/kustomize/v5.8.3) | 12227 | Helm (partial) |
+| [Helmfile](https://github.com/helmfile/helmfile) | Go | MIT | [v1.8.7](https://github.com/helmfile/helmfile/releases/tag/v1.8.7) signed | 5241 | none |
+| [cdk8s](https://github.com/cdk8s-team/cdk8s) | JavaScript | Apache-2.0 | [redirect](https://github.com/cdk8s-team/cdk8s/releases/tag/redirect) signed | 4864 | Helm (partial) |
 | [Timoni](https://github.com/stefanprodan/timoni) | Go | Apache-2.0 | [v0.38.0](https://github.com/stefanprodan/timoni/releases/tag/v0.38.0) signed | 2032 | Helm (full) |
 | [ytt](https://github.com/carvel-dev/ytt) | Go | Apache-2.0 | [v0.56.0](https://github.com/carvel-dev/ytt/releases/tag/v0.56.0) signed | 1890 | Helm (partial), Kustomize (partial) |
 

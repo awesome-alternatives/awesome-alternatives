@@ -4,10 +4,10 @@ Install command-line tools and applications on macOS, Windows or Linux from pack
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Homebrew](https://github.com/Homebrew/brew) | Ruby | BSD-2-Clause | [7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20) signed | 50538 | none |
-| [WinGet](https://github.com/microsoft/winget-cli) | C++ | MIT | [v1.29.380](https://github.com/microsoft/winget-cli/releases/tag/v1.29.380) signed | 26688 | Chocolatey (full) |
-| [Scoop](https://github.com/ScoopInstaller/Scoop) | PowerShell | Other | [v0.6.0](https://github.com/ScoopInstaller/Scoop/releases/tag/v0.6.0) signed | 24864 | Chocolatey (partial) |
-| [Nix](https://github.com/NixOS/nix) | C++ | LGPL-2.1 | [2.36.0](https://github.com/NixOS/nix/releases/tag/2.36.0) signed | 18142 | Homebrew (partial) |
+| [Homebrew](https://github.com/Homebrew/brew) | Ruby | BSD-2-Clause | [7.0.20](https://github.com/Homebrew/brew/releases/tag/7.0.20) signed | 50543 | none |
+| [WinGet](https://github.com/microsoft/winget-cli) | C++ | MIT | [v1.30.320](https://github.com/microsoft/winget-cli/releases/tag/v1.30.320) signed | 26692 | Chocolatey (full) |
+| [Scoop](https://github.com/ScoopInstaller/Scoop) | PowerShell | Other | [v0.6.0](https://github.com/ScoopInstaller/Scoop/releases/tag/v0.6.0) signed | 24866 | Chocolatey (partial) |
+| [Nix](https://github.com/NixOS/nix) | C++ | LGPL-2.1 | [2.36.0](https://github.com/NixOS/nix/releases/tag/2.36.0) signed | 18143 | Homebrew (partial) |
 | [Chocolatey](https://github.com/chocolatey/choco) | C# | Other | [2.8.0](https://github.com/chocolatey/choco/releases/tag/2.8.0) signed | 11581 | none |
 | [pkgx](https://github.com/pkgxdev/pkgx) | Rust | Apache-2.0 | [v2.11.1](https://github.com/pkgxdev/pkgx/releases/tag/v2.11.1) signed | 9940 | Homebrew (partial), asdf (partial) |
 | [Flatpak](https://github.com/flatpak/flatpak) | C | LGPL-2.1 | [1.18.6](https://github.com/flatpak/flatpak/releases/tag/1.18.6) | 5137 | none |

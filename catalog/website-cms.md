@@ -4,13 +4,13 @@ Run a website from a web back office, with pages, menus, themes and plugins.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [WordPress](https://github.com/WordPress/WordPress) | PHP | Other | [7.2](https://github.com/WordPress/WordPress/releases/tag/7.2) | 21577 | Squarespace (partial), Wix (partial) |
-| [Grav](https://github.com/getgrav/grav) | PHP | MIT | [2.2.40](https://github.com/getgrav/grav/releases/tag/2.2.40) signed | 15744 | Squarespace (partial) |
+| [WordPress](https://github.com/WordPress/WordPress) | PHP | Other | [7.2](https://github.com/WordPress/WordPress/releases/tag/7.2) | 21582 | Squarespace (partial), Wix (partial) |
+| [Grav](https://github.com/getgrav/grav) | PHP | MIT | [2.2.41](https://github.com/getgrav/grav/releases/tag/2.2.41) signed | 15742 | Squarespace (partial) |
 | [October CMS](https://github.com/octobercms/october) | PHP | Other | [v4.4.0](https://github.com/octobercms/october/releases/tag/v4.4.0) | 11150 | WordPress (partial) |
 | [django CMS](https://github.com/django-cms/django-cms) | Python | Other | [5.1.3](https://github.com/django-cms/django-cms/releases/tag/5.1.3) signed | 10685 | Wagtail (partial) |
 | [Orchard Core](https://github.com/OrchardCMS/OrchardCore) | C# | BSD-3-Clause | [v3.0.1](https://github.com/OrchardCMS/OrchardCore/releases/tag/v3.0.1) signed | 8237 | Contentful (partial) |
-| [Umbraco](https://github.com/umbraco/Umbraco-CMS) | C# | MIT | [release-18.3.3](https://github.com/umbraco/Umbraco-CMS/releases/tag/release-18.3.3) | 5302 | Contentful (partial) |
-| [Joomla](https://github.com/joomla/joomla-cms) | PHP | GPL-2.0 | [6.2.2](https://github.com/joomla/joomla-cms/releases/tag/6.2.2) signed | 5177 | Wix (partial), Squarespace (partial) |
+| [Umbraco](https://github.com/umbraco/Umbraco-CMS) | C# | MIT | [release-18.3.3](https://github.com/umbraco/Umbraco-CMS/releases/tag/release-18.3.3) | 5310 | Contentful (partial) |
+| [Joomla](https://github.com/joomla/joomla-cms) | PHP | GPL-2.0 | [6.2.2](https://github.com/joomla/joomla-cms/releases/tag/6.2.2) signed | 5176 | Wix (partial), Squarespace (partial) |
 | [Statamic](https://github.com/statamic/cms) | PHP | Other | [v6.44.2](https://github.com/statamic/cms/releases/tag/v6.44.2) | 4924 | Contentful (partial) |
 | [Drupal](https://github.com/drupal/drupal) | PHP | none | [11.4.14](https://github.com/drupal/drupal/releases/tag/11.4.14) | 4304 | WordPress (partial) |
 | [Craft CMS](https://github.com/craftcms/cms) | PHP | Other | [5.12.5](https://github.com/craftcms/cms/releases/tag/5.12.5) | 3635 | Contentful (partial) |
@@ -21,7 +21,7 @@ Run a website from a web back office, with pages, menus, themes and plugins.
 | [TYPO3](https://github.com/TYPO3/typo3) | PHP | GPL-2.0 | [v14.3.13](https://github.com/TYPO3/typo3/releases/tag/v14.3.13) signed | 1226 | WordPress (partial) |
 | [ProcessWire](https://github.com/processwire/processwire) | PHP | Other | [3.0.261](https://github.com/processwire/processwire/releases/tag/3.0.261) | 1162 | Craft CMS (partial), Kirby (partial) |
 | [Backdrop CMS](https://github.com/backdrop/backdrop) | PHP | GPL-2.0 | [1.35.2](https://github.com/backdrop/backdrop/releases/tag/1.35.2) | 1054 | Drupal (full) |
-| [ClassicPress](https://github.com/ClassicPress/ClassicPress) | PHP | GPL-2.0 | [2.7.4+dev](https://github.com/ClassicPress/ClassicPress/releases/tag/2.7.4%2Bdev) | 865 | WordPress (full) |
+| [ClassicPress](https://github.com/ClassicPress/ClassicPress) | PHP | GPL-2.0 | [2.7.4+dev](https://github.com/ClassicPress/ClassicPress/releases/tag/2.7.4%2Bdev) | 866 | WordPress (full) |
 | [Concrete CMS](https://github.com/concretecms/concretecms) | PHP | MIT | [9.5.7](https://github.com/concretecms/concretecms/releases/tag/9.5.7) signed | 855 | Squarespace (partial) |
 | [WonderCMS](https://github.com/WonderCMS/wondercms) | PHP | MIT | [3.7.2](https://github.com/WonderCMS/wondercms/releases/tag/3.7.2) | 749 | Grav (partial) |
 | [Typemill](https://github.com/typemill/typemill) | JavaScript | MIT | [v2.28.3](https://github.com/typemill/typemill/releases/tag/v2.28.3) | 625 | GitBook (partial) |

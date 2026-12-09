@@ -4,10 +4,10 @@ Send push notifications to phones and desktops from a plain HTTP request.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ntfy](https://github.com/binwiederhier/ntfy) | Go | Apache-2.0 | [v2.38.4](https://github.com/binwiederhier/ntfy/releases/tag/v2.38.4) | 35968 | Pushover (full) |
-| [Apprise](https://github.com/caronc/apprise) | Python | BSD-2-Clause | [v2.4.0](https://github.com/caronc/apprise/releases/tag/v2.4.0) | 18000 | Pushover (partial), Courier (partial) |
+| [ntfy](https://github.com/binwiederhier/ntfy) | Go | Apache-2.0 | [v2.38.4](https://github.com/binwiederhier/ntfy/releases/tag/v2.38.4) | 35983 | Pushover (full) |
+| [Apprise](https://github.com/caronc/apprise) | Python | BSD-2-Clause | [v2.4.0](https://github.com/caronc/apprise/releases/tag/v2.4.0) | 18005 | Pushover (partial), Courier (partial) |
 | [Gotify](https://github.com/gotify/server) | Go | Other | [v3.2.0](https://github.com/gotify/server/releases/tag/v3.2.0) signed | 16272 | Pushover (partial) |
-| [Bark](https://github.com/Finb/bark-server) | Go | MIT | [v2.4.0](https://github.com/Finb/bark-server/releases/tag/v2.4.0) | 3744 | Pushover (partial) |
+| [Bark](https://github.com/Finb/bark-server) | Go | MIT | [v2.4.0](https://github.com/Finb/bark-server/releases/tag/v2.4.0) | 3745 | Pushover (partial) |
 | [Shoutrrr](https://github.com/containrrr/shoutrrr) | Go | MIT | [v0.8.0](https://github.com/containrrr/shoutrrr/releases/tag/v0.8.0) | 1731 | Pushover (partial) |
 | [Apprise API](https://github.com/caronc/apprise-api) | Python | MIT | [v2.4.0](https://github.com/caronc/apprise-api/releases/tag/v2.4.0) | 1373 | Pushover (partial) |
 
