@@ -4,6 +4,7 @@ import { join } from "node:path";
 import { loadListedCatalog } from "./lib/catalog.ts";
 import { createGraphQL } from "./lib/graphql.ts";
 import { createProposalHost } from "./lib/maintainer-host.ts";
+import { readPublished } from "./lib/publish.ts";
 import { movesOf, proposeMoves, readNames } from "./lib/repo-moves.ts";
 
 const { GH_TOKEN, GITHUB_REPOSITORY } = process.env;
@@ -14,8 +15,9 @@ if (!GH_TOKEN || !GITHUB_REPOSITORY) {
 
 const root = process.cwd();
 const { tools } = await loadListedCatalog(root);
-const moves = movesOf(tools, await readNames(createGraphQL(GH_TOKEN), tools));
-console.log(`${moves.length} of ${tools.length} repositories moved or gone`);
+const published = new Map((await readPublished(root)).tools.map((tool) => [tool.slug, tool]));
+const moves = movesOf(tools, await readNames(createGraphQL(GH_TOKEN), tools), published);
+console.log(`${moves.length} of ${tools.length} repositories moved, gone or taken over`);
 
 const outcomes = await proposeMoves(moves, {
   base: execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(),
