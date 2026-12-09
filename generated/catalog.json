@@ -48431,7 +48431,7 @@
     {
       "slug": "build123d",
       "name": "build123d",
-      "repository": "https://github.com/gumyr/build123d",
+      "repository": "https://github.com/build123d/build123d",
       "category": "cad",
       "replaces": [
         {
@@ -48448,7 +48448,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-06T15:55:24.000Z",
-      "editedAt": "2026-10-07T06:12:07.000Z",
+      "editedAt": "2026-12-09T08:55:16.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "build123d/build123d",
@@ -48456,7 +48456,7 @@
         "homepage": null,
         "language": "Python",
         "license": "Apache-2.0",
-        "stars": 4021,
+        "stars": 4024,
         "forks": 372,
         "topics": [
           "3d",
@@ -48478,13 +48478,13 @@
         "defaultBranch": "dev"
       },
       "trend": {
-        "stars": 360,
+        "stars": 363,
         "exact": true,
-        "since": "2026-11-09T05:17:56.030Z"
+        "since": "2026-11-09T08:56:00.415Z"
       },
       "starHistory": {
         "from": "2026-11-08",
-        "stars": [3661,3669,3679,3685,3696,3703,3717,3726,3737,3741,3749,3762,3780,3800,3816,3825,3834,3846,3868,3870,3890,3894,3906,3915,3928,3945,3953,3971,3981,3992,4014,4021]
+        "stars": [3661,3669,3679,3685,3696,3703,3717,3726,3737,3741,3749,3762,3780,3800,3816,3825,3834,3846,3868,3870,3890,3894,3906,3915,3928,3945,3953,3971,3981,3992,4014,4024]
       },
       "release": {
         "tag": "v0.14.0",
@@ -48537,9 +48537,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": []
