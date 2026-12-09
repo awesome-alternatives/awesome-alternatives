@@ -270009,7 +270009,7 @@
     {
       "slug": "shlink",
       "name": "Shlink",
-      "repository": "https://github.com/shlinkio/shlink",
+      "repository": "https://github.com/getshlink/shlink",
       "category": "url-shortener",
       "replaces": [
         {
@@ -270021,7 +270021,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-09-24T17:57:37.549Z",
-      "editedAt": "2026-09-24T18:14:14.000Z",
+      "editedAt": "2026-12-09T08:54:32.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "getshlink/shlink",
@@ -270049,7 +270049,7 @@
       "trend": {
         "stars": 53,
         "exact": true,
-        "since": "2026-11-09T05:17:56.030Z"
+        "since": "2026-11-09T08:55:18.322Z"
       },
       "starHistory": {
         "from": "2026-11-08",
@@ -270107,9 +270107,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": [
