@@ -283649,27 +283649,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-09T06:35:17Z",
+        "pushedAt": "2026-12-09T22:06:36Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-11-09T08:55:59.135Z"
+        "since": "2026-11-09T22:07:24.880Z"
       },
       "starHistory": {
         "from": "2026-11-08",
         "stars": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,3,3,3,3,3,3]
       },
       "release": {
-        "tag": "v0.62.15",
-        "publishedAt": "2026-12-08T10:13:17Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.15",
+        "tag": "v0.63.0",
+        "publishedAt": "2026-12-09T22:06:39Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.0",
         "source": "release",
         "signed": false,
-        "tagOid": "859e122e105bf43b330cd0ca3bc985a213e44c3c"
+        "tagOid": "3a8a74e02158e3f0af595ddead54c476fb768320"
       },
       "releases": [
+        {
+          "tag": "v0.63.0",
+          "name": "feat(site): publish the marketing site as a container image (#647)",
+          "publishedAt": "2026-12-09T22:06:39Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.0",
+          "prerelease": false
+        },
         {
           "tag": "v0.62.15",
           "name": "fix(desktop): ship the AppImage AppRun with mode 0755 so appimagetool accepts it (#640)",
@@ -283697,33 +283704,13 @@
           "publishedAt": "2026-12-05T15:10:04Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.12",
           "prerelease": false
-        },
-        {
-          "tag": "v0.62.11",
-          "name": "fix(deps): update rust crate tray-icon to 0.28 (#619)",
-          "publishedAt": "2026-12-05T06:19:05Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.11",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": false
       },
-      "platforms": [
-        {
-          "os": "linux",
-          "architectures": [
-            "x86_64"
-          ]
-        },
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],

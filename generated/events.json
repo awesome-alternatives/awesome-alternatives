@@ -9629,7 +9629,6 @@
   {"type":"released","slug":"sim","at":"2026-11-29T05:17:41.847Z","commit":"0ce8301d8a5fa68d35be0903b305806c2233e475","from":"v0.9.68","to":"v0.9.70"},
   {"type":"released","slug":"sveltia-cms","at":"2026-11-29T05:17:41.847Z","commit":"0ce8301d8a5fa68d35be0903b305806c2233e475","from":"v5.0.3","to":"v5.0.4"},
   {"type":"released","slug":"ty","at":"2026-11-29T05:17:41.847Z","commit":"0ce8301d8a5fa68d35be0903b305806c2233e475","from":"0.0.112","to":"0.0.113"},
-  {"type":"released","slug":"stashden","at":"2026-11-29T16:22:18.563Z","commit":"756bb5cea0e80bb666430c9d239d286f1b5eb1d1","from":"v0.62.5","to":"v0.62.6"},
   {"type":"released","slug":"2fauth","at":"2026-11-30T05:17:40.912Z","commit":"c30605ef5e2af9d85c3ceb98ea832c537803344a","from":"v9.0.3","to":"v9.1.0"},
   {"type":"released","slug":"agenta","at":"2026-11-30T05:17:40.912Z","commit":"c30605ef5e2af9d85c3ceb98ea832c537803344a","from":"v0.131.2","to":"v0.131.3"},
   {"type":"released","slug":"apache-openmeetings","at":"2026-11-30T05:17:40.912Z","commit":"c30605ef5e2af9d85c3ceb98ea832c537803344a","from":"9.1.0","to":"9.2.0"},
@@ -11132,5 +11131,6 @@
   {"type":"released","slug":"vertx","at":"2026-12-09T08:55:59.135Z","commit":null,"from":"5.2.3","to":"5.2.4"},
   {"type":"released","slug":"yylo","at":"2026-12-09T08:55:59.135Z","commit":null,"from":"v0.2.16","to":"v0.2.17"},
   {"type":"released","slug":"lfsx","at":"2026-12-09T10:41:47.325Z","commit":null,"from":"site@2026.12.14","to":"site@2026.12.15"},
-  {"type":"released","slug":"lfsx","at":"2026-12-09T14:34:06.142Z","commit":null,"from":"site@2026.12.15","to":"site@2026.12.16"}
+  {"type":"released","slug":"lfsx","at":"2026-12-09T14:34:06.142Z","commit":null,"from":"site@2026.12.15","to":"site@2026.12.16"},
+  {"type":"released","slug":"stashden","at":"2026-12-09T22:07:50.396Z","commit":null,"from":"v0.62.15","to":"v0.63.0"}
 ]
