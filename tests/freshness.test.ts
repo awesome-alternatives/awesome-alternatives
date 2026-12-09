@@ -191,8 +191,8 @@ describe("readApi", () => {
 });
 
 describe("thresholdsFrom", () => {
-  it("defaults to 26 hours stale and 3 hours of deploy grace, and refuses a threshold that is not positive", () => {
-    assert.deepEqual(thresholdsFrom({}), { staleAfterHours: 26, deployGraceHours: 3 });
+  it("defaults to 26 hours stale and 8 hours of deploy grace, and refuses a threshold that is not positive", () => {
+    assert.deepEqual(thresholdsFrom({}), { staleAfterHours: 26, deployGraceHours: 8 });
     assert.deepEqual(thresholdsFrom({ STALE_AFTER_HOURS: "0.5" }).staleAfterHours, 0.5);
     assert.throws(() => thresholdsFrom({ STALE_AFTER_HOURS: "0" }), /positive/);
     assert.throws(() => thresholdsFrom({ DEPLOY_GRACE_HOURS: "soon" }), /positive/);

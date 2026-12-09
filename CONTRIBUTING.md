@@ -451,7 +451,7 @@ nightly run in the cluster applies the fields above but does not open pull reque
 
 ### Refreshing your entry after a release
 
-The catalog is rebuilt every night. To have a new release show up within minutes instead, either
+The catalog is rebuilt every night. To have a new release picked up within minutes instead, either
 install the app above, which refreshes the repository's entries whenever it publishes a release, or
 add [`refresh-action`](https://github.com/awesome-alternatives/refresh-action) to your release
 workflow if you would rather not install an app:
@@ -524,6 +524,14 @@ category: monorepo-tool
 
 The version is the one npm tags `latest`. If the registry cannot be read, the entry keeps the version
 it had. `package` works with or without `path`, and npm is the only registry it reads for now.
+
+## When the site is released
+
+The API reads the catalog from `main`, so it follows a catalog commit within minutes. The site bakes
+the catalog into its image, so commits that only refresh data (`chore(catalog)`) are released
+together every six hours, and not at all when there is none. Any other releasable commit is released
+as soon as it lands, and takes the waiting data with it. Starting the Release workflow by hand
+releases at once.
 
 ## Running the checks locally
 
@@ -690,7 +698,7 @@ tool on the site (its "Read from GitHub" day and its star count) and the first p
 
 - the catalog on main was read from GitHub more than 26 hours ago (`STALE_AFTER_HOURS`), one missed
   nightly run and some margin
-- the site or the API still serves an older catalog 3 hours after the last catalog commit
+- the site or the API still serves an older catalog 8 hours after the last catalog commit
   (`DEPLOY_GRACE_HOURS`), a refresh that committed but never went out
 - the site or the API does not answer after three attempts
 

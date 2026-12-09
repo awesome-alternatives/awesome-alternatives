@@ -302,7 +302,7 @@ internal CA; plain TCP inside the cluster works without it.
 ## Release-triggered refresh
 
 A tool's entry normally catches up with a new release at the nightly refresh. These two endpoints
-let a maintainer have it refreshed within minutes instead, by dispatching `refresh-tools.yml` on
+let a maintainer have it refreshed within minutes instead (the site follows within about six hours), by dispatching `refresh-tools.yml` on
 `awesome-alternatives/awesome-alternatives` with the slugs the repository backs, space-separated in
 its `slugs` input. A monorepo can back several tools, and they all go in the same dispatch.
 
