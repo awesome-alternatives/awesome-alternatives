@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.47] - 2026-12-09
+
+### Bug Fixes
+
+- fix(refresh): detect a repository name taken over by another repository (#567)
+
 ## [0.145.46] - 2026-12-09
 
 ### Bug Fixes
