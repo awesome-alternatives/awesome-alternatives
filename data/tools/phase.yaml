@@ -1,5 +1,5 @@
 name: Phase
-repository: https://github.com/phasehq/console
+repository: https://github.com/phasehq/phase
 category: secrets-manager
 terms: open
 replaces:
