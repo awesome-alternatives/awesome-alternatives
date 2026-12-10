@@ -4,12 +4,12 @@ Record, watch and analyse IP camera streams on your own hardware.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Frigate](https://github.com/blakeblackshear/frigate) | Python | MIT | [v0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4) signed | 38393 | Blue Iris (full), Ring (partial), Google Nest Aware (partial) |
-| [go2rtc](https://github.com/AlexxIT/go2rtc) | Go | MIT | [v1.10.0](https://github.com/AlexxIT/go2rtc/releases/tag/v1.10.0) signed | 14872 | Scrypted (partial) |
-| [Scrypted](https://github.com/koush/scrypted) | TypeScript | Other | [v0.149.1](https://github.com/koush/scrypted/releases/tag/v0.149.1) | 6084 | Blue Iris (partial), Google Nest Aware (partial), Ring (partial) |
+| [Frigate](https://github.com/blakeblackshear/frigate) | Python | MIT | [v0.18.4](https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4) signed | 38431 | Blue Iris (full), Ring (partial), Google Nest Aware (partial) |
+| [go2rtc](https://github.com/AlexxIT/go2rtc) | Go | MIT | [v1.10.0](https://github.com/AlexxIT/go2rtc/releases/tag/v1.10.0) signed | 14875 | Scrypted (partial) |
+| [Scrypted](https://github.com/koush/scrypted) | TypeScript | Other | [v0.149.1](https://github.com/koush/scrypted/releases/tag/v0.149.1) | 6085 | Blue Iris (partial), Google Nest Aware (partial), Ring (partial) |
 | [ZoneMinder](https://github.com/ZoneMinder/zoneminder) | PHP | GPL-2.0 | [1.38.6](https://github.com/ZoneMinder/zoneminder/releases/tag/1.38.6) | 6007 | Blue Iris (full) |
 | [motionEye](https://github.com/motioneye-project/motioneye) | Python | GPL-3.0 | [0.44.0](https://github.com/motioneye-project/motioneye/releases/tag/0.44.0) signed | 4741 | Blue Iris (partial) |
-| [Viseron](https://github.com/roflcoopter/viseron) | Python | MIT | [v3.7.0](https://github.com/roflcoopter/viseron/releases/tag/v3.7.0) signed | 3751 | Blue Iris (partial), Google Nest Aware (partial), Ring (partial) |
+| [Viseron](https://github.com/roflcoopter/viseron) | Python | MIT | [v3.7.0](https://github.com/roflcoopter/viseron/releases/tag/v3.7.0) signed | 3752 | Blue Iris (partial), Google Nest Aware (partial), Ring (partial) |
 | [Moonfire NVR](https://github.com/scottlamb/moonfire-nvr) | Rust | Other | [v0.7.33](https://github.com/scottlamb/moonfire-nvr/releases/tag/v0.7.33) | 1785 | Blue Iris (partial) |
 | [Kerberos Agent](https://github.com/kerberos-io/agent) | Go | MIT | [v3.16.0](https://github.com/kerberos-io/agent/releases/tag/v3.16.0) signed | 1138 | Blue Iris (partial) |
 

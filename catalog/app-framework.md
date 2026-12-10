@@ -4,10 +4,10 @@ Build desktop and mobile applications for several platforms from one codebase, o
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Flutter](https://github.com/flutter/flutter) | Dart | BSD-3-Clause | [3.19.0-0.1.pre](https://github.com/flutter/flutter/releases/tag/3.19.0-0.1.pre) signed | 181631 | React Native (partial) |
+| [Flutter](https://github.com/flutter/flutter) | Dart | BSD-3-Clause | [3.19.0-0.1.pre](https://github.com/flutter/flutter/releases/tag/3.19.0-0.1.pre) signed | 181633 | React Native (partial) |
 | [React Native](https://github.com/react/react-native) | C++ | MIT | [v0.89.0](https://github.com/react/react-native/releases/tag/v0.89.0) | 127084 | none |
-| [Electron](https://github.com/electron/electron) | C++ | MIT | [v45.7.0](https://github.com/electron/electron/releases/tag/v45.7.0) | 124379 | none |
-| [Tauri](https://github.com/tauri-apps/tauri) | Rust | Apache-2.0 | [tauri-driver-v2.2.0](https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0) signed | 113603 | Electron (partial) |
-| [Wails](https://github.com/wailsapp/wails) | Go | MIT | [v3.1.0](https://github.com/wailsapp/wails/releases/tag/v3.1.0) | 37326 | Electron (partial) |
+| [Electron](https://github.com/electron/electron) | C++ | MIT | [v45.7.0](https://github.com/electron/electron/releases/tag/v45.7.0) | 124387 | none |
+| [Tauri](https://github.com/tauri-apps/tauri) | Rust | Apache-2.0 | [tauri-driver-v2.2.0](https://github.com/tauri-apps/tauri/releases/tag/tauri-driver-v2.2.0) signed | 113618 | Electron (partial) |
+| [Wails](https://github.com/wailsapp/wails) | Go | MIT | [v3.1.0](https://github.com/wailsapp/wails/releases/tag/v3.1.0) | 37328 | Electron (partial) |
 
 [All categories](../README.md#catalog)

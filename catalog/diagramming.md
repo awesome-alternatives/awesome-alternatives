@@ -4,18 +4,18 @@ Draw diagrams and sketch on a shared canvas.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Excalidraw](https://github.com/excalidraw/excalidraw) | TypeScript | MIT | [v0.18.1](https://github.com/excalidraw/excalidraw/releases/tag/v0.18.1) | 137179 | Miro (partial), Lucidchart (partial) |
-| [Mermaid](https://github.com/mermaid-js/mermaid) | TypeScript | MIT | [@mermaid-js/tiny@12.4.1](https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js/tiny%4012.4.1) | 91406 | Lucidchart (partial) |
+| [Excalidraw](https://github.com/excalidraw/excalidraw) | TypeScript | MIT | [v0.18.1](https://github.com/excalidraw/excalidraw/releases/tag/v0.18.1) | 137202 | Miro (partial), Lucidchart (partial) |
+| [Mermaid](https://github.com/mermaid-js/mermaid) | TypeScript | MIT | [@mermaid-js/tiny@12.4.1](https://github.com/mermaid-js/mermaid/releases/tag/%40mermaid-js/tiny%4012.4.1) | 91415 | Lucidchart (partial) |
 | [tldraw](https://github.com/tldraw/tldraw) | TypeScript | Other | [v5.7.0](https://github.com/tldraw/tldraw/releases/tag/v5.7.0) | 51805 | Miro (partial) |
-| [Diagrams](https://github.com/mingrammer/diagrams) | Python | MIT | [v0.25.1](https://github.com/mingrammer/diagrams/releases/tag/v0.25.1) signed | 42851 | Lucidchart (partial) |
+| [Diagrams](https://github.com/mingrammer/diagrams) | Python | MIT | [v0.25.1](https://github.com/mingrammer/diagrams/releases/tag/v0.25.1) signed | 42853 | Lucidchart (partial) |
 | [drawDB](https://github.com/drawdb-io/drawdb) | JavaScript | AGPL-3.0 | [v1.9.0](https://github.com/drawdb-io/drawdb/releases/tag/v1.9.0) signed | 40506 | Lucidchart (partial), dbdiagram.io (full) |
-| [D2](https://github.com/d2lang/d2) | Go | MPL-2.0 | [v0.11.0](https://github.com/d2lang/d2/releases/tag/v0.11.0) signed | 26089 | Lucidchart (partial) |
-| [ChartDB](https://github.com/chartdb/chartdb) | TypeScript | AGPL-3.0 | [v1.21.0](https://github.com/chartdb/chartdb/releases/tag/v1.21.0) signed | 23217 | dbdiagram.io (partial) |
-| [Drawnix](https://github.com/plait-board/drawnix) | TypeScript | MIT | [v0.4.0](https://github.com/plait-board/drawnix/releases/tag/v0.4.0) | 15164 | Miro (partial), XMind (partial) |
-| [PlantUML](https://github.com/plantuml/plantuml) | Java | LGPL-3.0 | [v1.2026.10](https://github.com/plantuml/plantuml/releases/tag/v1.2026.10) | 13475 | Lucidchart (partial) |
-| [markmap](https://github.com/markmap/markmap) | TypeScript | MIT | [v1.1.0](https://github.com/markmap/markmap/releases/tag/v1.1.0) | 13357 | XMind (partial) |
-| [SimpleMindMap](https://github.com/wanglin2/mind-map) | JavaScript | MIT | [0.21.1](https://github.com/wanglin2/mind-map/releases/tag/0.21.1) | 13192 | XMind (full) |
-| [draw.io](https://github.com/jgraph/drawio) | JavaScript | Apache-2.0 | [v32.8.3](https://github.com/jgraph/drawio/releases/tag/v32.8.3) | 9829 | Lucidchart (full), Miro (partial) |
+| [D2](https://github.com/d2lang/d2) | Go | MPL-2.0 | [v0.11.0](https://github.com/d2lang/d2/releases/tag/v0.11.0) signed | 26091 | Lucidchart (partial) |
+| [ChartDB](https://github.com/chartdb/chartdb) | TypeScript | AGPL-3.0 | [v1.21.0](https://github.com/chartdb/chartdb/releases/tag/v1.21.0) signed | 23220 | dbdiagram.io (partial) |
+| [Drawnix](https://github.com/plait-board/drawnix) | TypeScript | MIT | [v0.4.0](https://github.com/plait-board/drawnix/releases/tag/v0.4.0) | 15165 | Miro (partial), XMind (partial) |
+| [PlantUML](https://github.com/plantuml/plantuml) | Java | LGPL-3.0 | [v1.2026.10](https://github.com/plantuml/plantuml/releases/tag/v1.2026.10) | 13476 | Lucidchart (partial) |
+| [markmap](https://github.com/markmap/markmap) | TypeScript | MIT | [v1.1.0](https://github.com/markmap/markmap/releases/tag/v1.1.0) | 13358 | XMind (partial) |
+| [SimpleMindMap](https://github.com/wanglin2/mind-map) | JavaScript | MIT | [0.21.1](https://github.com/wanglin2/mind-map/releases/tag/0.21.1) | 13195 | XMind (full) |
+| [draw.io](https://github.com/jgraph/drawio) | JavaScript | Apache-2.0 | [v32.8.3](https://github.com/jgraph/drawio/releases/tag/v32.8.3) | 9836 | Lucidchart (full), Miro (partial) |
 | [Freeplane](https://github.com/freeplane/freeplane) | Java | GPL-2.0 | [release-1.13.5](https://github.com/freeplane/freeplane/releases/tag/release-1.13.5) | 4575 | XMind (full) |
 | [Kroki](https://github.com/yuzutech/kroki) | JavaScript | MIT | [v0.37.1](https://github.com/yuzutech/kroki/releases/tag/v0.37.1) | 4430 | none |
 | [Flowchart Fun](https://github.com/tone-row/flowchart-fun) | TypeScript | MIT | [1.72.4](https://github.com/tone-row/flowchart-fun/releases/tag/1.72.4) signed | 3411 | Lucidchart (partial) |

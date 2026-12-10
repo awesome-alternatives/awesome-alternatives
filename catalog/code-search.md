@@ -4,12 +4,12 @@ Search file contents recursively, or find files by name, type, size or date, fro
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ripgrep](https://github.com/BurntSushi/ripgrep) | Rust | Unlicense | [16.0.0](https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0) signed | 71029 | The Silver Searcher (full), ack (full) |
-| [fd](https://github.com/sharkdp/fd) | Rust | Apache-2.0 | [v10.5.2](https://github.com/sharkdp/fd/releases/tag/v10.5.2) | 45488 | none |
+| [ripgrep](https://github.com/BurntSushi/ripgrep) | Rust | Unlicense | [16.0.0](https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0) signed | 71038 | The Silver Searcher (full), ack (full) |
+| [fd](https://github.com/sharkdp/fd) | Rust | Apache-2.0 | [v10.5.2](https://github.com/sharkdp/fd/releases/tag/v10.5.2) | 45489 | none |
 | [The Silver Searcher](https://github.com/ggreer/the_silver_searcher) | C | Apache-2.0 | [2.2.0](https://github.com/ggreer/the_silver_searcher/releases/tag/2.2.0) | 27127 | ack (full) |
-| [ast-grep](https://github.com/ast-grep/ast-grep) | Rust | MIT | [0.51.3](https://github.com/ast-grep/ast-grep/releases/tag/0.51.3) signed | 17089 | ripgrep (partial) |
-| [ripgrep-all](https://github.com/phiresky/ripgrep-all) | Rust | Other | [v0.10.10](https://github.com/phiresky/ripgrep-all/releases/tag/v0.10.10) | 9963 | none |
-| [ugrep](https://github.com/Genivia/ugrep) | C++ | BSD-3-Clause | [v7.8.5](https://github.com/Genivia/ugrep/releases/tag/v7.8.5) | 3350 | The Silver Searcher (full), ack (full) |
+| [ast-grep](https://github.com/ast-grep/ast-grep) | Rust | MIT | [0.51.3](https://github.com/ast-grep/ast-grep/releases/tag/0.51.3) signed | 17092 | ripgrep (partial) |
+| [ripgrep-all](https://github.com/phiresky/ripgrep-all) | Rust | Other | [v0.10.10](https://github.com/phiresky/ripgrep-all/releases/tag/v0.10.10) | 9965 | none |
+| [ugrep](https://github.com/Genivia/ugrep) | C++ | BSD-3-Clause | [v7.8.5](https://github.com/Genivia/ugrep/releases/tag/v7.8.5) | 3351 | The Silver Searcher (full), ack (full) |
 | [bfs](https://github.com/tavianator/bfs) | C | 0BSD | [4.1.7](https://github.com/tavianator/bfs/releases/tag/4.1.7) signed | 1288 | none |
 | [ack](https://github.com/beyondgrep/ack3) | Perl | Other | [v3.10.0](https://github.com/beyondgrep/ack3/releases/tag/v3.10.0) | 838 | none |
 

@@ -6,19 +6,19 @@ Host email for your own domains, archive and search every message for retention,
 |---|---|---|---|---:|---|
 | [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0) signed | 19801 | Google Workspace (partial) |
 | [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17020 | SendGrid (full) |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.2.4](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.4) | 16844 | Google Workspace (partial), Microsoft 365 (partial) |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.2.4](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.4) | 16851 | Google Workspace (partial), Microsoft 365 (partial) |
 | [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15490 | Google Workspace (partial) |
-| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-11b](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-11b) signed | 13923 | Google Workspace (partial), Microsoft 365 (partial) |
-| [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.78](https://github.com/Mailu/Mailu/releases/tag/2024.06.78) signed | 7657 | Google Workspace (partial) |
-| [Maddy](https://github.com/foxcpp/maddy) | Go | GPL-3.0 | [v0.9.8](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) signed | 6146 | Google Workspace (partial) |
-| [Mox](https://github.com/mjl-/mox) | Go | MIT | [v0.0.17](https://github.com/mjl-/mox/releases/tag/v0.0.17) | 5996 | Google Workspace (partial) |
+| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-11b](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-11b) signed | 13922 | Google Workspace (partial), Microsoft 365 (partial) |
+| [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.79](https://github.com/Mailu/Mailu/releases/tag/2024.06.79) signed | 7657 | Google Workspace (partial) |
+| [Maddy](https://github.com/foxcpp/maddy) | Go | GPL-3.0 | [v0.9.8](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) signed | 6147 | Google Workspace (partial) |
+| [Mox](https://github.com/mjl-/mox) | Go | MIT | [v0.0.17](https://github.com/mjl-/mox/releases/tag/v0.0.17) | 5995 | Google Workspace (partial) |
 | [Haraka](https://github.com/haraka/Haraka) | JavaScript | MIT | [v3.5.3](https://github.com/haraka/Haraka/releases/tag/v3.5.3) signed | 5650 | SendGrid (partial) |
 | [Modoboa](https://github.com/modoboa/modoboa) | Python | ISC | [2.14.0](https://github.com/modoboa/modoboa/releases/tag/2.14.0) | 3545 | Google Workspace (partial) |
 | [Rspamd](https://github.com/rspamd/rspamd) | C | Other | [4.3.2](https://github.com/rspamd/rspamd/releases/tag/4.3.2) signed | 2582 | Proofpoint (partial) |
-| [Open Archiver](https://github.com/LogicLabs-OU/OpenArchiver) | TypeScript | AGPL-3.0 | [v0.7.0](https://github.com/LogicLabs-OU/OpenArchiver/releases/tag/v0.7.0) signed | 2518 | MailStore (partial), Mimecast (partial) |
+| [Open Archiver](https://github.com/LogicLabs-OU/OpenArchiver) | TypeScript | AGPL-3.0 | [v0.7.0](https://github.com/LogicLabs-OU/OpenArchiver/releases/tag/v0.7.0) signed | 2519 | MailStore (partial), Mimecast (partial) |
 | [WildDuck](https://github.com/zone-eu/wildduck) | JavaScript | EUPL-1.2 | [v1.56.0](https://github.com/zone-eu/wildduck/releases/tag/v1.56.0) signed | 2116 | Google Workspace (partial) |
 | [iRedMail](https://github.com/iredmail/iRedMail) | Shell | GPL-3.0 | [1.8.11](https://github.com/iredmail/iRedMail/releases/tag/1.8.11) | 1862 | Google Workspace (partial) |
-| [parsedmarc](https://github.com/domainaware/parsedmarc) | Python | Apache-2.0 | [11.3.0](https://github.com/domainaware/parsedmarc/releases/tag/11.3.0) | 1324 | dmarcian (partial) |
+| [parsedmarc](https://github.com/domainaware/parsedmarc) | Python | Apache-2.0 | [11.3.0](https://github.com/domainaware/parsedmarc/releases/tag/11.3.0) | 1326 | dmarcian (partial) |
 | [Dovecot](https://github.com/dovecot/core) | C | Other | [2.4.5](https://github.com/dovecot/core/releases/tag/2.4.5) | 1304 | Google Workspace (partial) |
 | [PostfixAdmin](https://github.com/postfixadmin/postfixadmin) | PHP | Other | [v4.0.7](https://github.com/postfixadmin/postfixadmin/releases/tag/v4.0.7) signed | 1272 | Google Workspace (partial) |
 | [Apache James](https://github.com/apache/james-project) | Java | Apache-2.0 | [james-project-3.9.1](https://github.com/apache/james-project/releases/tag/james-project-3.9.1) | 1056 | Google Workspace (partial) |
