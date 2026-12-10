@@ -91,7 +91,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 
 | Category | Tools | What it covers |
 |---|---:|---|
-| [Release automation](catalog/release-automation.md) | 11 | Version bumps, changelogs, tags and published releases from commit history. |
+| [Release automation](catalog/release-automation.md) | 12 | Version bumps, changelogs, tags and published releases from commit history. |
 | [Changelog generation](catalog/changelog.md) | 5 | Changelogs built from commits or pull requests, without driving the release itself. |
 | [JavaScript runtimes](catalog/javascript-runtime.md) | 5 | Engines that run JavaScript and TypeScript outside the browser. |
 | [JavaScript package managers](catalog/javascript-package-manager.md) | 3 | Install and lock npm dependencies. |
@@ -127,7 +127,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Git forges](catalog/git-forge.md) | 7 | Self-hosted repositories, code review and issues. |
 | [Password manager servers](catalog/password-manager-server.md) | 5 | Self-hosted back ends for password vaults. |
 | [Web analytics](catalog/web-analytics.md) | 15 | Self-hostable, privacy-friendly site analytics. |
-| [Uptime monitoring](catalog/uptime-monitoring.md) | 13 | Check that services answer, alert when they do not, and publish a status page. |
+| [Uptime monitoring](catalog/uptime-monitoring.md) | 14 | Check that services answer, alert when they do not, and publish a status page. |
 | [Log pipelines](catalog/log-pipeline.md) | 9 | Collect, transform and ship logs and events. |
 | [Team chat](catalog/team-chat.md) | 18 | Self-hosted messaging for teams. |
 | [Terminal emulators](catalog/terminal-emulator.md) | 16 | Desktop terminal applications. |
@@ -165,9 +165,9 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Mesh VPNs](catalog/mesh-vpn.md) | 10 | Connect devices and servers in a private WireGuard network, wherever they are. |
 | [Remote desktop](catalog/remote-desktop.md) | 9 | Control another computer over the network, for support or remote work. |
 | [Wikis and knowledge bases](catalog/knowledge-base.md) | 18 | Shared pages and documentation for teams, edited in the browser. |
-| [Note-taking apps](catalog/note-taking.md) | 21 | Personal notes on desktop and mobile, with sync. |
+| [Note-taking apps](catalog/note-taking.md) | 23 | Personal notes on desktop and mobile, with sync. |
 | [Recipe managers](catalog/recipe-manager.md) | 8 | Keep recipes, plan meals and build shopping lists from them. |
-| [Project management](catalog/project-management.md) | 25 | Issues, tasks and boards for planning team work. |
+| [Project management](catalog/project-management.md) | 26 | Issues, tasks and boards for planning team work. |
 | [Video conferencing](catalog/video-conferencing.md) | 11 | Video meetings in the browser or an app. |
 | [Newsletters and email marketing](catalog/newsletter.md) | 11 | Mailing lists, campaigns and subscriber management. |
 | [Forms and surveys](catalog/forms-surveys.md) | 9 | Build forms and surveys and collect the answers. |
@@ -188,7 +188,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Kubernetes UIs](catalog/kubernetes-ui.md) | 10 | Browse and operate Kubernetes clusters from a desktop, web or terminal UI. |
 | [Virtualization](catalog/virtualization.md) | 12 | Run virtual machines and system containers across a cluster of hosts. |
 | [Code search servers](catalog/code-search-server.md) | 4 | Index many repositories and search them from a web UI. |
-| [Data integration](catalog/data-integration.md) | 23 | Extract data from applications and databases and load it into a warehouse. |
+| [Data integration](catalog/data-integration.md) | 22 | Extract data from applications and databases and load it into a warehouse. |
 | [JavaScript HTTP clients](catalog/javascript-http-client.md) | 6 | Send HTTP requests from Node.js and browsers. |
 | [JavaScript utility libraries](catalog/javascript-utility.md) | 5 | Helpers for arrays, objects, strings and functions. |
 | [CSS processing](catalog/css-processing.md) | 7 | Compile, transform, prefix and minify stylesheets. |
@@ -196,7 +196,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [React state management](catalog/react-state.md) | 6 | Share and update application state across React components. |
 | [Python task queues](catalog/python-task-queue.md) | 6 | Run background jobs from Python through a broker. |
 | [DataFrame libraries](catalog/dataframe.md) | 8 | Load, transform and analyse tabular data in memory. |
-| [System monitors](catalog/system-monitor.md) | 8 | Watch processes and resource use from a terminal. |
+| [System monitors](catalog/system-monitor.md) | 9 | Watch processes and resource use from a terminal. |
 | [Directory jumpers](catalog/directory-jumper.md) | 4 | Jump to frequently used directories with a few keystrokes. |
 | [Fuzzy finders and history search](catalog/fuzzy-finder.md) | 8 | Filter lists interactively in a terminal, for files, anything piped in and the shell history, which some also sync between machines. |
 | [Shells](catalog/shell.md) | 8 | Interactive command-line shells. |
@@ -314,11 +314,11 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [LLM app builders](catalog/llm-app-builder.md) | 8 | Build chatbots, agents and RAG workflows in a visual editor and serve them behind an API. |
 | [Document Q&A](catalog/document-qa.md) | 9 | Ask questions about your own documents and sources through retrieval-augmented generation, with cited answers. |
 | [AI search engines](catalog/ai-search.md) | 5 | Answer questions from live web searches with a language model, citing the pages it read. |
-| [Autonomous AI agents](catalog/autonomous-agent.md) | 6 | Agents that plan and carry out multi-step tasks on their own, browsing, running code and calling tools. |
+| [Autonomous AI agents](catalog/autonomous-agent.md) | 7 | Agents that plan and carry out multi-step tasks on their own, browsing, running code and calling tools. |
 | [AI browser agents](catalog/browser-agent.md) | 8 | Let a language model drive a web browser to navigate sites, fill forms and extract data. |
 | [AI app builders](catalog/ai-app-builder.md) | 5 | Generate and edit a web app or interface from a chat prompt, with a live preview. |
-| [Speech to text](catalog/speech-to-text.md) | 15 | Transcribe recordings, meetings and dictation with speech recognition models on your own hardware. |
-| [Text to speech](catalog/text-to-speech.md) | 9 | Generate speech from text, with voice cloning on some models, on your own hardware. |
+| [Speech to text](catalog/speech-to-text.md) | 16 | Transcribe recordings, meetings and dictation with speech recognition models on your own hardware. |
+| [Text to speech](catalog/text-to-speech.md) | 10 | Generate speech from text, with voice cloning on some models, on your own hardware. |
 | [OCR](catalog/ocr.md) | 5 | Recognise text in scanned documents and images. |
 | [Document parsing](catalog/document-parsing.md) | 5 | Convert PDFs, office files and scans into Markdown or JSON that language models and pipelines can read. |
 | [Model fine-tuning](catalog/model-fine-tuning.md) | 8 | Fine-tune language and diffusion models on your own data and GPUs. |

@@ -1,4 +1,5 @@
 ---
+import { Icon } from "../../components/Icon.tsx";
 import type { GetStaticPaths } from "astro";
 
 import { Content } from "../../../../CONTRIBUTING.md";
@@ -23,14 +24,14 @@ const m = messages(locale);
     <h1>{m.contribute.heading}</h1>
     <p class="lede">{m.contribute.lede}</p>
     <p class="links paths">
-      <a class="repo-link" href={NEW_TOOL_URL}>{m.contribute.openPullRequest}</a>
-      <a href={SUGGEST_TOOL_URL}>{m.contribute.suggest}</a>
+      <a class="repo-link" href={NEW_TOOL_URL}>{m.contribute.openPullRequest} <Icon name="external" /></a>
+      <a href={SUGGEST_TOOL_URL}>{m.contribute.suggest} <Icon name="external" /></a>
     </p>
   </section>
 
   <hr class="divider" />
 
-  {locale !== DEFAULT_LOCALE && <p class="context">{m.contribute.guideInEnglish}</p>}
+  {locale !== DEFAULT_LOCALE && <p class="page-note">{m.contribute.guideInEnglish}</p>}
 
   <article class="prose">
     <Content />

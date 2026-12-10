@@ -6,6 +6,7 @@ import { retryBehindAllowList } from "./facts-anonymous.ts";
 import { completeRepositories, readRepositories, type RepositoryFacts } from "./facts-graphql.ts";
 import type { GitHub } from "./github.ts";
 import type { GraphQL } from "./graphql.ts";
+import { withholdTakenOver } from "./repo-moves.ts";
 import { type Applied, applyMaintainerFiles, type MaintainerApply } from "./maintainer-apply.ts";
 import type { Proposal } from "./maintainer-editorial.ts";
 import type { Snapshot } from "./publish.ts";
@@ -50,7 +51,7 @@ export async function refreshTools(
   const releases = new Map(previous.tools.map((t) => [t.slug, t.release]));
   const readFacts = async () => {
     const read = await timed("repositories", () => readRepositories(gql, targets, now, force ? new Map() : published));
-    const mapped = await retryBehindAllowList(anonymous, targets, read);
+    const mapped = withholdTakenOver(targets, await retryBehindAllowList(anonymous, targets, read), published);
     return Promise.all([
       completeRepositories(gql, gh, targets, mapped, now, { releases, windows }).then(async (completed) => ({
         ...completed,

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { checkCapabilityDocs, checkHomepage, checkMigrations, githubContentsApi, unreachable } from "../scripts/lib/links.ts";
+import { checkCapabilityDocs, checkHomepage, checkMigrations, githubContentsApi, unreachable, type LinkCheck } from "../scripts/lib/links.ts";
 
 const product = { slug: "closed", homepage: "https://example.com/" };
 const answering = (status: number) => async (url: string) => (status < 400 ? null : `${url} answered ${status}`);
@@ -74,44 +74,86 @@ describe("the default link check", () => {
 });
 
 describe("unreachable", () => {
-  const answers = (...statuses: number[]) => {
-    const calls: string[] = [];
-    const fetchImpl = (async (url: string) => {
-      calls.push(url);
-      return new Response(null, { status: statuses[Math.min(calls.length - 1, statuses.length - 1)] ?? 200 });
-    }) as unknown as typeof fetch;
-    return { calls, fetchImpl };
-  };
+  const url = "https://example.com/a";
   const noWait = async () => {};
+  const replies = (...problems: (string | null)[]) => {
+    const calls: string[] = [];
+    const check: LinkCheck = async (link) => {
+      calls.push(link);
+      return problems[Math.min(calls.length - 1, problems.length - 1)] ?? null;
+    };
+    return { calls, check };
+  };
 
   it("accepts a page that answers a transient 503 and then 200", async () => {
-    const { calls, fetchImpl } = answers(503, 200);
-    assert.equal(await unreachable("https://example.com/a", fetchImpl, noWait), null);
+    const { calls, check } = replies(`${url} answered 503`, null);
+    assert.equal(await unreachable(url, check, noWait), null);
     assert.equal(calls.length, 2);
   });
 
   it("gives up after three attempts on a page that keeps failing", async () => {
-    const { calls, fetchImpl } = answers(503);
-    assert.match((await unreachable("https://example.com/a", fetchImpl, noWait)) ?? "", /answered 503/);
+    const { calls, check } = replies(`${url} answered 503`);
+    assert.match((await unreachable(url, check, noWait)) ?? "", /answered 503/);
     assert.equal(calls.length, 3);
   });
 
-  it("does not retry a page that is really gone", async () => {
-    const { calls, fetchImpl } = answers(404);
-    assert.match((await unreachable("https://example.com/a", fetchImpl, noWait)) ?? "", /answered 404/);
+  it("does not retry a page that is gone", async () => {
+    const { calls, check } = replies(`${url} answered 404`);
+    assert.match((await unreachable(url, check, noWait)) ?? "", /answered 404/);
+    assert.equal(calls.length, 1);
+  });
+
+  it("does not retry a link that is refused as unsafe", async () => {
+    const { calls, check } = replies(`${url} resolves to an address that is not public`);
+    assert.match((await unreachable(url, check, noWait)) ?? "", /not public/);
     assert.equal(calls.length, 1);
   });
 
   it("retries a rate limit and a network error", async () => {
-    let n = 0;
-    const fetchImpl = (async () => {
-      n++;
-      if (n === 1) return new Response(null, { status: 429 });
-      if (n === 2) throw new Error("socket hang up");
-      return new Response(null, { status: 200 });
+    const { calls, check } = replies(`${url} answered 429`, `${url} did not answer: socket hang up`, null);
+    assert.equal(await unreachable(url, check, noWait), null);
+    assert.equal(calls.length, 3);
+  });
+});
+
+describe("unreachable with a token", () => {
+  const blob = "https://github.com/acme/tool/blob/main/docs/bench.md";
+  const noWait = async () => {};
+
+  function server(apiStatus: number) {
+    const seen: { url: string; authorization: string | null }[] = [];
+    const pages: string[] = [];
+    const fetchImpl = (async (url: string, init?: RequestInit) => {
+      seen.push({ url, authorization: new Headers(init?.headers).get("authorization") });
+      return new Response(null, { status: apiStatus });
     }) as unknown as typeof fetch;
-    assert.equal(await unreachable("https://example.com/a", fetchImpl, noWait), null);
-    assert.equal(n, 3);
+    const check: LinkCheck = async (link) => {
+      pages.push(link);
+      return null;
+    };
+    return { seen, pages, fetchImpl, check };
+  }
+
+  it("takes the API's word and never loads the page", async () => {
+    const { seen, pages, fetchImpl, check } = server(200);
+    assert.equal(await unreachable(blob, check, noWait, "t0ken", fetchImpl), null);
+    assert.equal(seen.length, 1);
+    assert.equal(seen[0]?.authorization, "Bearer t0ken");
+    assert.deepEqual(pages, []);
+  });
+
+  it("falls back to the page when the API does not confirm it", async () => {
+    const { seen, pages, fetchImpl, check } = server(404);
+    assert.equal(await unreachable(blob, check, noWait, "t0ken", fetchImpl), null);
+    assert.equal(seen.length, 1);
+    assert.deepEqual(pages, [blob]);
+  });
+
+  it("never sends the token to another host", async () => {
+    const { seen, pages, fetchImpl, check } = server(200);
+    await unreachable("https://example.com/a", check, noWait, "t0ken", fetchImpl);
+    assert.deepEqual(seen, []);
+    assert.deepEqual(pages, ["https://example.com/a"]);
   });
 });
 
@@ -126,39 +168,5 @@ describe("githubContentsApi", () => {
   it("leaves anything else alone", () => {
     assert.equal(githubContentsApi("https://github.com/acme/tool"), null);
     assert.equal(githubContentsApi("https://example.com/acme/tool/blob/main/a.md"), null);
-  });
-});
-
-describe("unreachable with a token", () => {
-  const blob = "https://github.com/acme/tool/blob/main/docs/bench.md";
-  const noWait = async () => {};
-
-  function server(answer: (url: string) => number) {
-    const seen: { url: string; authorization: string | null }[] = [];
-    const fetchImpl = (async (url: string, init?: RequestInit) => {
-      seen.push({ url, authorization: new Headers(init?.headers).get("authorization") });
-      return new Response(null, { status: answer(url) });
-    }) as unknown as typeof fetch;
-    return { seen, fetchImpl };
-  }
-
-  it("takes the API's word and never loads the page", async () => {
-    const { seen, fetchImpl } = server((url) => (url.startsWith("https://api.github.com/") ? 200 : 503));
-    assert.equal(await unreachable(blob, fetchImpl, noWait, "t0ken"), null);
-    assert.equal(seen.length, 1);
-    assert.equal(seen[0]?.authorization, "Bearer t0ken");
-  });
-
-  it("falls back to the page when the API does not confirm it", async () => {
-    const { seen, fetchImpl } = server((url) => (url.startsWith("https://api.github.com/") ? 404 : 200));
-    assert.equal(await unreachable(blob, fetchImpl, noWait, "t0ken"), null);
-    assert.deepEqual(seen.map((s) => s.url.startsWith("https://api.github.com/")), [true, false]);
-    assert.equal(seen[1]?.authorization, null);
-  });
-
-  it("never sends the token to another host", async () => {
-    const { seen, fetchImpl } = server(() => 200);
-    await unreachable("https://example.com/a", fetchImpl, noWait, "t0ken");
-    assert.deepEqual(seen.map((s) => s.authorization), [null]);
   });
 });

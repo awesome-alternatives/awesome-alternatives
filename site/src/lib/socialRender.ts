@@ -2,11 +2,11 @@ import { readFile } from "node:fs/promises";
 import { createRequire } from "node:module";
 import satori from "satori";
 import sharp from "sharp";
+import { PALETTE as COLORS } from "./palette.ts";
 import { type SocialCard, titleSize } from "./socialImage.ts";
 
 const WIDTH = 1200;
 const HEIGHT = 630;
-const COLORS = { bg: "#0b0b0b", text: "#ececec", muted: "#999999", dim: "#808080", accent: "#b8ff3c" };
 
 type Node = { type: string; props: { style?: Record<string, unknown>; children?: Node | Node[] | string } };
 

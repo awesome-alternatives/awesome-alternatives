@@ -1,3 +1,4 @@
+import { Icon } from "../Icon.tsx";
 import { format } from "../../i18n/index.ts";
 import type { Islands } from "../../i18n/islands.en.ts";
 import { security } from "../../lib/api.ts";
@@ -11,12 +12,14 @@ type TabStrings = Islands["tabs"];
 
 export function SecurityPanel({
   strings,
+  heading,
   active,
   slug,
   repository,
   latest,
 }: {
   strings: TabStrings;
+  heading: "h2" | "h3";
   active: boolean;
   slug: string;
   repository: string;
@@ -30,7 +33,9 @@ export function SecurityPanel({
         {!latest && copy.noRelease}
         {latest?.signed && (
           <>
-            <span className="mark mark-good">{copy.signedMark}</span>{" "}
+            <span className="mark mark-good">
+              <Icon name="check" /> {copy.signedMark}
+            </span>{" "}
             {format(copy.signedText, { tag: latest.tag })}
           </>
         )}
@@ -49,17 +54,19 @@ export function SecurityPanel({
           {copy.errorAfter}
         </p>
       )}
-      {state.kind === "done" && <Report strings={strings} report={state.value} repository={repository} />}
+      {state.kind === "done" && <Report strings={strings} heading={heading} report={state.value} repository={repository} />}
     </div>
   );
 }
 
 function Report({
   strings,
+  heading: Heading,
   report,
   repository,
 }: {
   strings: TabStrings;
+  heading: "h2" | "h3";
   report: SecurityReport;
   repository: string;
 }) {
@@ -67,7 +74,7 @@ function Report({
   const { scorecard, advisories } = report;
   return (
     <>
-      <p className="section-label">{copy.scorecard}</p>
+      <Heading className="section-label">{copy.scorecard}</Heading>
       {scorecard ? (
         <>
           <p className="scorecard-total">
@@ -89,7 +96,7 @@ function Report({
       ) : (
         <p className="empty">{copy.scorecardEmpty}</p>
       )}
-      <p className="section-label">{copy.advisories}</p>
+      <Heading className="section-label">{copy.advisories}</Heading>
       {advisories.length === 0 ? (
         <p className="empty">
           {copy.advisoriesEmptyBefore}

@@ -60,11 +60,12 @@ test("thrown errors never surface the raw browser message", () => {
   assert.deepEqual(failureFromThrown(limited), { kind: "rate-limited", retryAfter: 1 });
 });
 
-test("only outages point at the prerendered pages", () => {
+test("outages and unexplained refusals point at the prerendered pages", () => {
   assert.equal(offersFallback({ kind: "unavailable" }), true);
   assert.equal(offersFallback({ kind: "timeout" }), true);
   assert.equal(offersFallback({ kind: "rate-limited", retryAfter: 5 }), false);
-  assert.equal(offersFallback({ kind: "rejected", status: 400, message: null }), false);
+  assert.equal(offersFallback({ kind: "rejected", status: 404, message: null }), true);
+  assert.equal(offersFallback({ kind: "rejected", status: 400, message: "the query is empty" }), false);
 });
 
 test("rate limit message uses the wait when known", () => {

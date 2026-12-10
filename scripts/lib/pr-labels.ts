@@ -19,7 +19,8 @@ export interface Comment {
 }
 
 export interface LabelHost {
-  headSha(number: number): Promise<string>;
+  pull(number: number): Promise<{ headSha: string; author: string }>;
+  canWrite(login: string): Promise<boolean>;
   labels(number: number): Promise<string[]>;
   add(number: number, labels: readonly string[]): Promise<void>;
   remove(number: number, label: string): Promise<void>;
@@ -27,6 +28,8 @@ export interface LabelHost {
   comment(number: number, body: string): Promise<void>;
   editComment(id: number, body: string): Promise<void>;
 }
+
+const WRITE_ROLES = new Set(["admin", "maintain", "write"]);
 
 const TOO_NEW_MARKER = "<!-- awesome-alternatives:too-new -->";
 
@@ -40,7 +43,7 @@ export function labelsFor(findings: readonly Finding[], checked: readonly string
 
 export function readyOn(findings: readonly Finding[]): string | null {
   const dates = findings.flatMap((f) => (f.code === "too-new" && f.clearsOn ? [f.clearsOn] : []));
-  return dates.toSorted().at(-1) ?? null;
+  return dates.toSorted((one, other) => one.localeCompare(other)).at(-1) ?? null;
 }
 
 export function tooNewComment(date: string): string {
@@ -74,18 +77,24 @@ export async function applyVerdict(
   verdict: Verdict,
   headSha: string,
 ): Promise<{ added: string[]; removed: string[]; commented: boolean }> {
-  const current = await host.headSha(verdict.number);
-  if (current !== headSha) throw new Error(`#${verdict.number} is at ${current}, not the validated ${headSha}`);
+  const pull = await host.pull(verdict.number);
+  if (pull.headSha !== headSha) throw new Error(`#${verdict.number} is at ${pull.headSha}, not the validated ${headSha}`);
 
+  const labels = await resolveLabels(host, verdict.labels, pull.author);
   const present = new Set(await host.labels(verdict.number));
-  const wanted = new Set<string>(verdict.labels);
-  const added = verdict.labels.filter((label) => !present.has(label));
+  const wanted = new Set<string>(labels);
+  const added = labels.filter((label) => !present.has(label));
   const removed = PR_LABELS.filter((label) => present.has(label) && !wanted.has(label));
 
   if (added.length) await host.add(verdict.number, added);
   for (const label of removed) await host.remove(verdict.number, label);
   const commented = verdict.readyOn ? await upsertTooNewComment(host, verdict.number, verdict.readyOn) : false;
   return { added, removed, commented };
+}
+
+async function resolveLabels(host: LabelHost, labels: readonly PrLabel[], author: string): Promise<PrLabel[]> {
+  if (!labels.includes("needs-review") || !(await host.canWrite(author))) return [...labels];
+  return labels.map((label) => (label === "needs-review" ? "ready" : label));
 }
 
 async function upsertTooNewComment(host: LabelHost, number: number, date: string): Promise<boolean> {
@@ -112,15 +121,22 @@ export function createLabelHost(repository: string, token: string, fetchImpl: ty
       },
       ...(body && { body: JSON.stringify(body) }),
     });
-    if (method === "DELETE" && res.status === 404) return null as T;
+    if (res.status === 404 && (method === "DELETE" || path.endsWith("/permission"))) return null as T;
     if (!res.ok) throw new GitHubError(res.status, path, (await res.text()).slice(0, 200));
     return (res.status === 204 ? null : await res.json()) as T;
   }
 
   return {
-    async headSha(number) {
-      const pull = await call<{ head: { sha: string } }>("GET", `${base}/pulls/${number}`);
-      return pull.head.sha;
+    async pull(number) {
+      const pull = await call<{ head: { sha: string }; user: { login: string } }>("GET", `${base}/pulls/${number}`);
+      return { headSha: pull.head.sha, author: pull.user.login };
+    },
+    async canWrite(login) {
+      const access = await call<{ permission: string; role_name?: string } | null>(
+        "GET",
+        `${base}/collaborators/${encodeURIComponent(login)}/permission`,
+      );
+      return !!access && [access.permission, access.role_name].some((role) => role !== undefined && WRITE_ROLES.has(role));
     },
     async labels(number) {
       const labels = await call<{ name: string }[]>("GET", `${base}/issues/${number}/labels?per_page=100`);

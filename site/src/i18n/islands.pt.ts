@@ -2,8 +2,8 @@ import type { Islands } from "./messages.ts";
 
 export const islands: Islands = {
   card: {
-    migrationNotes: "Notas de migração →",
-    migration: "Guia oficial de migração ↗",
+    migrationNotes: "Notas de migração",
+    migration: "Guia oficial de migração",
     compare: "Comparar com {name}",
     archived: "arquivado",
     factReplaces: "Substitui",
@@ -93,9 +93,8 @@ export const islands: Islands = {
     nearHeading: "Quase, mas falta algo",
     missing: "Falta {list}",
     unchecked: "{label}, ainda não verificado",
-    openTarget: "Abrir a página de {name} com estes filtros →",
+    openTarget: "Abrir a página de {name} com estes filtros",
     removeChip: "Remover {label}",
-    removeGlyph: "×",
     closest: "Resultados mais próximos da sua descrição",
     fallbackTargeted: {
       before: "Abra as ",
@@ -120,7 +119,7 @@ export const islands: Islands = {
     timeout: "A pesquisa demorou demais para responder. Todas as páginas de ferramentas continuam funcionando sem ela.",
     rateLimited: "Muitas pesquisas a partir da sua conexão. Espere um minuto e tente de novo.",
     rateLimitedWait: "Muitas pesquisas a partir da sua conexão. Tente de novo em {wait}.",
-    refused: "A pesquisa foi recusada ({status}).",
+    refused: "Não foi possível fazer a pesquisa (erro {status}). Tente de novo em instantes.",
     seconds: { one: "{n} segundo", other: "{n} segundos" },
   },
   facets: {
@@ -161,6 +160,7 @@ export const islands: Islands = {
       errorBefore: "Não foi possível carregar o README agora. ",
       errorLink: "Leia no GitHub",
       errorAfter: ".",
+      retry: "Tentar de novo",
       empty: "Este repositório não tem README.",
     },
     releases: {
@@ -170,7 +170,7 @@ export const islands: Islands = {
     },
     security: {
       noRelease: "Nenhuma release ou tag para verificar uma assinatura.",
-      signedMark: "✓ assinada",
+      signedMark: "assinada",
       signedText: "A última release, {tag}, tem uma assinatura verificada pelo GitHub.",
       unsignedMark: "não assinada",
       unsignedText: "A última release, {tag}, não tem nenhuma assinatura que o GitHub consiga verificar.",

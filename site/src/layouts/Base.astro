@@ -1,9 +1,11 @@
 ---
+import { Icon } from "../components/Icon.tsx";
 import "@fontsource/courier-prime/latin-700.css";
 import monoFont from "@fontsource-variable/jetbrains-mono/files/jetbrains-mono-latin-wght-normal.woff2?url";
 import "../styles/fonts.css";
 import "../styles/global.css";
 import { DEFAULT_LOCALE, localeOf, LOCALES, messages, pathFor, stripLocale } from "../i18n/index.ts";
+import { PALETTE } from "../lib/palette.ts";
 import { REPO } from "../lib/repo.ts";
 import { SEARCHING_SCRIPT } from "../lib/searching.ts";
 import type { FeedLink } from "../lib/types.ts";
@@ -96,7 +98,7 @@ const link = (path: string) => pathFor(locale, path);
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0b0b0b" />
+    <meta name="theme-color" content={PALETTE.bg} />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={m.chrome.feedTitle} href={feed} />
@@ -142,12 +144,12 @@ const link = (path: string) => pathFor(locale, path);
               />
             </div>
             <button type="submit" aria-label={m.chrome.searchSubmit}>
-              →
+              <Icon name="arrow-right" />
             </button>
           </form>
         )
       }
-      <nav>
+      <nav aria-label={m.chrome.nav.label}>
         <a href={`${link("/")}#browse`}>{m.chrome.nav.browse}</a>
         <a href={link("/about/")}>{m.chrome.nav.about}</a>
         <a href={link("/contribute/")}>{m.chrome.nav.contribute}</a>
@@ -204,7 +206,7 @@ const link = (path: string) => pathFor(locale, path);
         <a href={link("/contact/")}>{m.chrome.footer.contact}</a>
         <a href={link("/legal-notice/")}>{m.chrome.footer.legalNotice}</a>
         <a href={link("/privacy/")}>{m.chrome.footer.privacy}</a>
-        <a href={REPO}>{m.chrome.footer.github}</a>
+        <a href={REPO}>{m.chrome.footer.github} <Icon name="external" /></a>
       </nav>
     </footer>
     <script>
@@ -348,7 +350,7 @@ const link = (path: string) => pathFor(locale, path);
             );
             list.append(...rows);
           }
-          field.append(list);
+          if (!list.isConnected) field.append(list);
           input.setAttribute("aria-expanded", "true");
         };
 
@@ -376,7 +378,10 @@ const link = (path: string) => pathFor(locale, path);
         });
 
         input.addEventListener("keydown", (event) => {
-          if (event.key === "Escape") return close();
+          if (event.key === "Escape") {
+            if (list.isConnected) event.preventDefault();
+            return close();
+          }
           if (rows.length === 0) return;
           if (event.key === "ArrowDown") {
             event.preventDefault();

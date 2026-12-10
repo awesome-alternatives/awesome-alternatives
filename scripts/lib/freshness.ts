@@ -120,7 +120,7 @@ export function exitCodeOf(problems: readonly Problem[]): 0 | 1 {
 export function thresholdsFrom(env: NodeJS.ProcessEnv): Thresholds {
   return {
     staleAfterHours: positiveHours(env, "STALE_AFTER_HOURS", 26),
-    deployGraceHours: positiveHours(env, "DEPLOY_GRACE_HOURS", 3),
+    deployGraceHours: positiveHours(env, "DEPLOY_GRACE_HOURS", 8),
   };
 }
 

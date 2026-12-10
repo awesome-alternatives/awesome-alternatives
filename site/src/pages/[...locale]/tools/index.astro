@@ -22,7 +22,6 @@ const sorted = [...tools].sort((a, b) => a.name.localeCompare(b.name));
   locale={locale}
   title={m.index.tools.title}
   description={format(m.index.tools.description, { count: tools.length })}
-  context={m.listing.browse}
   parent={`${pathFor(locale, "/")}#browse`}
   heading={m.index.tools.heading}
   lede={m.index.tools.lede}

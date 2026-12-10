@@ -1,3 +1,4 @@
+import { Icon } from "./Icon.tsx";
 import { useEffect, useMemo, useState } from "preact/hooks";
 
 import { format, type Locale, plural } from "../i18n/index.ts";
@@ -172,7 +173,7 @@ export default function AlternativesList({
                 aria-label={format(copy.removeFilter, { label: chip.label })}
                 onClick={chip.remove}
               >
-                {strings.search.removeGlyph}
+                <Icon name="close" />
               </button>
             </span>
           ))}

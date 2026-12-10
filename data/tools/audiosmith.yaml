@@ -1,0 +1,8 @@
+name: AudioSmith
+repository: https://github.com/hehehai/AudioSmith
+website: https://actnow.dev/audiosmith
+category: text-to-speech
+replaces:
+  - tool: elevenlabs
+    fit: partial
+    note: Native macOS app for Apple Silicon covering local text-to-speech, voice design, voice cloning, audiobooks, dubbing, and transcription offline.

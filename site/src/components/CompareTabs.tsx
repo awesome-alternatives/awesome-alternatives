@@ -16,7 +16,7 @@ export interface CompareSide {
 }
 
 interface Props {
-  strings: Islands;
+  strings: Islands["tabs"];
   sides: [CompareSide, CompareSide];
   measured: boolean;
   overview?: ComponentChildren;
@@ -33,12 +33,11 @@ export function compareTabs(measured: boolean): [CompareTab, ...CompareTab[]] {
 }
 
 export default function CompareTabs({ strings, sides, measured, overview, performance, resources }: Props) {
-  const copy = strings.tabs;
   const columns = (render: (side: CompareSide) => ComponentChildren) => (
     <div className="compare-columns">
       {sides.map((side) => (
         <div key={side.slug} className="compare-column">
-          <h3>{side.name}</h3>
+          <h2>{side.name}</h2>
           {render(side)}
         </div>
       ))}
@@ -46,20 +45,21 @@ export default function CompareTabs({ strings, sides, measured, overview, perfor
   );
   return (
     <Tabs
-      label={copy.label}
+      label={strings.label}
       className="tool-tabs compare-tabs"
       tabs={compareTabs(measured)}
-      names={copy.names}
+      names={strings.names}
       panel={(tab, active) => (
         <>
           {tab === "overview" && overview}
           {tab === "performance" && performance}
           {tab === "releases" &&
-            columns((side) => <ReleasesPanel strings={copy} releases={side.releases} latest={side.latest} />)}
+            columns((side) => <ReleasesPanel strings={strings} releases={side.releases} latest={side.latest} />)}
           {tab === "security" &&
             columns((side) => (
               <SecurityPanel
-                strings={copy}
+                strings={strings}
+                heading="h3"
                 active={active}
                 slug={side.slug}
                 repository={side.repository}

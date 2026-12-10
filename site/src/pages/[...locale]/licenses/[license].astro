@@ -30,7 +30,6 @@ const m = messages(locale).license;
   locale={locale}
   title={format(m.title, { name: license })}
   description={format(m.description, { name: license, count: tools.length })}
-  context={m.context}
   parent={pathFor(locale, "/licenses/")}
   heading={license}
   lede={format(m.lede, { name: license })}

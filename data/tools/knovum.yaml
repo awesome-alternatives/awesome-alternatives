@@ -1,0 +1,14 @@
+name: Knovum
+repository: https://github.com/madebyzan/knovum
+category: note-taking
+website: https://madebyzan.github.io/knovum/
+replaces:
+  - tool: notebooklm
+    fit: partial
+    note: "Grounded answers over your own PDFs, notes and recordings, each citing the page, paragraph or timestamp, on your machine with your own model. No audio overviews and no web app."
+  - tool: obsidian
+    fit: partial
+    note: "Local Markdown library, plus on-device transcription and OCR so audio and scans are searchable, and an MCP server that hands the notes to local agents. No plugin ecosystem or mobile apps."
+  - tool: evernote
+    fit: partial
+    note: "Captures notes, web pages, images and audio on Windows and macOS and reads the text back with local OCR. No web clipper, mobile app or shared notebooks."

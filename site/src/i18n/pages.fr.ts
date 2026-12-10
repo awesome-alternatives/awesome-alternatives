@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "À propos : marques, niveaux de remplacement et mise à jour nocturne",
     description:
       "Ce qu'une entrée du catalogue affirme, ce qui est lu sur GitHub chaque nuit, et la règle derrière chaque marque affichée sur un outil.",
-    heading: "Ce que dit le catalogue, et comment il le sait.",
+    heading: "Ce que dit le catalogue, et comment il le sait",
     lede: "{toolCount} outils de développement, chacun listé avec ce qu'il remplace. Le reste de ce que vous voyez sur un outil vient de GitHub, pas de la personne qui l'a ajouté.",
     entries: {
       heading: "Ce qu'une entrée affirme",
@@ -33,7 +33,7 @@ export const pages: Pages = {
         "La page de l'outil en tire à quel point un projet est vivant, jamais une note. Son âge compte depuis la création du dépôt. Le rythme des releases est l'écart médian entre ses dernières releases stables, affiché à partir de trois. Les contributeurs actifs sont les auteurs de commits distincts sur la branche par défaut ces {days} derniers jours : les comptes dont le nom finit par [bot] sont écartés, et un commit lié à aucun compte GitHub compte par son email, qui n'est jamais publié. Seuls les {commits} derniers commits sont lus, un projet plus actif affiche donc un minimum comme 40+. Un workflow en squash merge ne crédite qu'un auteur par pull request, même à plusieurs mains, et pour un outil logé dans un monorepo le nombre couvre tout le dépôt, ce que la page précise. Les plateformes n'apparaissent que si les noms de fichiers de la dernière release les nomment, et rien n'est deviné sinon, ni pour un outil dans un monorepo, dont la dernière release peut être celle d'un autre paquet.",
       maintainerFileBefore: "le fichier mainteneur décrit sous",
       maintainerFileLink: "vérifié",
-      releaseBefore: "Entre deux passages nocturnes, une release publiée met à jour son outil en quelques minutes quand le dépôt a installé",
+      releaseBefore: "Entre deux passages nocturnes, une release publiée met à jour son outil en quelques heures quand le dépôt a installé",
       releaseApp: "l'app GitHub awesome-alternatives",
       releaseMiddle: "ou lance",
       releaseAfter: "dans son workflow de release.",
@@ -48,7 +48,7 @@ export const pages: Pages = {
     marks: {
       heading: "Marques",
       signed: {
-        term: "✓ signée",
+        term: "signée",
         body: "À côté de la dernière version. Le tag porte une signature vérifiée par GitHub ou, pour un tag léger, c'est le commit qu'il désigne qui la porte. Seule la dernière release est vérifiée.",
       },
       verified: {
@@ -321,7 +321,7 @@ export const pages: Pages = {
       sentTitle: "Message envoyé",
       sentBody: "Une personne vous répondra à l'adresse indiquée. Une copie arrive dans votre boîte de réception.",
       reference: "Référence",
-      incomplete: "Indiquez votre e-mail, un sujet et un message.",
+      incomplete: "Indiquez votre e-mail et un message.",
       invalid: "Vérifiez votre adresse e-mail, et que le sujet et le message ne sont pas trop longs.",
       tooMany: "Trop de messages envoyés d'ici en peu de temps. Réessayez dans quelques minutes.",
       failed: "Le message n'a pas pu être envoyé. Réessayez, ou écrivez à contact@awesome-alternatives.com.",

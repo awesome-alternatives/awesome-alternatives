@@ -2,8 +2,8 @@ import type { Islands } from "./messages.ts";
 
 export const islands: Islands = {
   card: {
-    migrationNotes: "Catatan migrasi →",
-    migration: "Panduan migrasi resmi ↗",
+    migrationNotes: "Catatan migrasi",
+    migration: "Panduan migrasi resmi",
     compare: "Bandingkan dengan {name}",
     archived: "diarsipkan",
     factReplaces: "Menggantikan",
@@ -93,9 +93,8 @@ export const islands: Islands = {
     nearHeading: "Hampir cocok, tapi ada yang kurang",
     missing: "Tidak memiliki {list}",
     unchecked: "{label}, belum diperiksa",
-    openTarget: "Buka halaman {name} dengan filter ini →",
+    openTarget: "Buka halaman {name} dengan filter ini",
     removeChip: "Hapus {label}",
-    removeGlyph: "×",
     closest: "Hasil terdekat dengan deskripsi Anda",
     fallbackTargeted: {
       before: "Buka ",
@@ -120,7 +119,7 @@ export const islands: Islands = {
     timeout: "Pencarian terlalu lama merespons. Semua halaman alat tetap berfungsi tanpanya.",
     rateLimited: "Terlalu banyak pencarian dari koneksi Anda. Tunggu satu menit lalu coba lagi.",
     rateLimitedWait: "Terlalu banyak pencarian dari koneksi Anda. Coba lagi dalam {wait}.",
-    refused: "Pencarian ditolak ({status}).",
+    refused: "Pencarian tidak dapat dijalankan (galat {status}). Coba lagi sebentar lagi.",
     seconds: { one: "1 detik", other: "{n} detik" },
   },
   facets: {
@@ -161,6 +160,7 @@ export const islands: Islands = {
       errorBefore: "README tidak dapat dimuat saat ini. ",
       errorLink: "Baca di GitHub",
       errorAfter: ".",
+      retry: "Coba lagi",
       empty: "Repositori ini tidak memiliki README.",
     },
     releases: {
@@ -170,7 +170,7 @@ export const islands: Islands = {
     },
     security: {
       noRelease: "Tidak ada rilis atau tag untuk diperiksa tanda tangannya.",
-      signedMark: "✓ bertanda tangan",
+      signedMark: "bertanda tangan",
       signedText: "Rilis terbaru, {tag}, memiliki tanda tangan yang diverifikasi GitHub.",
       unsignedMark: "tanpa tanda tangan",
       unsignedText: "Rilis terbaru, {tag}, tidak memiliki tanda tangan yang dapat diverifikasi GitHub.",

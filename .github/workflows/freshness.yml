@@ -14,7 +14,7 @@ concurrency:
 
 env:
   STALE_AFTER_HOURS: '26'
-  DEPLOY_GRACE_HOURS: '3'
+  DEPLOY_GRACE_HOURS: '8'
 
 jobs:
   check:

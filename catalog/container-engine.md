@@ -4,23 +4,23 @@ Build and run OCI containers.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Docker Engine (Moby)](https://github.com/moby/moby) | Go | Apache-2.0 | [docker-v29.10.0](https://github.com/moby/moby/releases/tag/docker-v29.10.0) signed | 72308 | none |
-| [Podman](https://github.com/podman-container-tools/podman) | Go | Apache-2.0 | [v6.2.0](https://github.com/podman-container-tools/podman/releases/tag/v6.2.0) signed | 33376 | Docker Engine (Moby) (drop-in) |
-| [containerd](https://github.com/containerd/containerd) | Go | Apache-2.0 | [v2.4.2](https://github.com/containerd/containerd/releases/tag/v2.4.2) signed | 21526 | Docker Engine (Moby) (partial) |
-| [gVisor](https://github.com/gvisor/gvisor) | Go | Apache-2.0 | [release-20261116.0](https://github.com/gvisor/gvisor/releases/tag/release-20261116.0) | 20099 | runc (drop-in) |
-| [Jib](https://github.com/GoogleContainerTools/jib) | Java | Apache-2.0 | [v3.5.4-gradle](https://github.com/GoogleContainerTools/jib/releases/tag/v3.5.4-gradle) | 14455 | Docker Engine (Moby) (partial) |
-| [runc](https://github.com/opencontainers/runc) | Go | Apache-2.0 | [v1.5.3](https://github.com/opencontainers/runc/releases/tag/v1.5.3) signed | 13575 | none |
-| [nerdctl](https://github.com/containerd/nerdctl) | Go | Apache-2.0 | [v2.4.2](https://github.com/containerd/nerdctl/releases/tag/v2.4.2) signed | 10497 | Docker Engine (Moby) (full) |
-| [BuildKit](https://github.com/moby/buildkit) | Go | Apache-2.0 | [v0.35.1](https://github.com/moby/buildkit/releases/tag/v0.35.1) signed | 10437 | none |
-| [Kata Containers](https://github.com/kata-containers/kata-containers) | Rust | Apache-2.0 | [4.4.0](https://github.com/kata-containers/kata-containers/releases/tag/4.4.0) signed | 9207 | runc (drop-in) |
-| [Buildah](https://github.com/podman-container-tools/buildah) | Go | Apache-2.0 | [v1.46.1](https://github.com/podman-container-tools/buildah/releases/tag/v1.46.1) | 9199 | Docker Engine (Moby) (partial) |
-| [ko](https://github.com/ko-build/ko) | Go | Apache-2.0 | [v0.19.1](https://github.com/ko-build/ko/releases/tag/v0.19.1) | 8593 | Docker Engine (Moby) (partial) |
-| [youki](https://github.com/youki-dev/youki) | Rust | Apache-2.0 | [v0.8.0](https://github.com/youki-dev/youki/releases/tag/v0.8.0) signed | 7711 | runc (drop-in) |
-| [CRI-O](https://github.com/cri-o/cri-o) | Go | Apache-2.0 | [v1.37.4](https://github.com/cri-o/cri-o/releases/tag/v1.37.4) | 5695 | containerd (full) |
-| [LXC](https://github.com/lxc/lxc) | C | Other | [v7.0.0](https://github.com/lxc/lxc/releases/tag/v7.0.0) signed | 5304 | none |
-| [crun](https://github.com/containers/crun) | C | GPL-2.0 | [1.31](https://github.com/containers/crun/releases/tag/1.31) signed | 4241 | runc (drop-in) |
-| [Sysbox](https://github.com/nestybox/sysbox) | Shell | Apache-2.0 | [v0.7.2](https://github.com/nestybox/sysbox/releases/tag/v0.7.2) signed | 3989 | none |
-| [pack](https://github.com/buildpacks/pack) | Go | Apache-2.0 | [v0.40.11](https://github.com/buildpacks/pack/releases/tag/v0.40.11) signed | 3026 | Docker Engine (Moby) (partial) |
-| [Apptainer](https://github.com/apptainer/apptainer) | Go | Other | [v1.5.5](https://github.com/apptainer/apptainer/releases/tag/v1.5.5) | 2030 | Docker Engine (Moby) (partial) |
+| [Docker Engine (Moby)](https://github.com/moby/moby) | Go | Apache-2.0 | [docker-v29.10.1](https://github.com/moby/moby/releases/tag/docker-v29.10.1) signed | 72380 | none |
+| [Podman](https://github.com/podman-container-tools/podman) | Go | Apache-2.0 | [v6.2.1](https://github.com/podman-container-tools/podman/releases/tag/v6.2.1) signed | 33493 | Docker Engine (Moby) (drop-in) |
+| [containerd](https://github.com/containerd/containerd) | Go | Apache-2.0 | [v2.4.3](https://github.com/containerd/containerd/releases/tag/v2.4.3) signed | 21578 | Docker Engine (Moby) (partial) |
+| [gVisor](https://github.com/gvisor/gvisor) | Go | Apache-2.0 | [release-20261207.2](https://github.com/gvisor/gvisor/releases/tag/release-20261207.2) | 20278 | runc (drop-in) |
+| [Jib](https://github.com/GoogleContainerTools/jib) | Java | Apache-2.0 | [v3.5.5-gradle](https://github.com/GoogleContainerTools/jib/releases/tag/v3.5.5-gradle) | 14461 | Docker Engine (Moby) (partial) |
+| [runc](https://github.com/opencontainers/runc) | Go | Apache-2.0 | [v1.6.0](https://github.com/opencontainers/runc/releases/tag/v1.6.0) signed | 13613 | none |
+| [nerdctl](https://github.com/containerd/nerdctl) | Go | Apache-2.0 | [v2.4.3](https://github.com/containerd/nerdctl/releases/tag/v2.4.3) signed | 10505 | Docker Engine (Moby) (full) |
+| [BuildKit](https://github.com/moby/buildkit) | Go | Apache-2.0 | [v0.35.1](https://github.com/moby/buildkit/releases/tag/v0.35.1) signed | 10472 | none |
+| [Kata Containers](https://github.com/kata-containers/kata-containers) | Rust | Apache-2.0 | [4.4.0](https://github.com/kata-containers/kata-containers/releases/tag/4.4.0) signed | 9304 | runc (drop-in) |
+| [Buildah](https://github.com/podman-container-tools/buildah) | Go | Apache-2.0 | [v1.46.1](https://github.com/podman-container-tools/buildah/releases/tag/v1.46.1) | 9217 | Docker Engine (Moby) (partial) |
+| [ko](https://github.com/ko-build/ko) | Go | Apache-2.0 | [v0.19.1](https://github.com/ko-build/ko/releases/tag/v0.19.1) | 8602 | Docker Engine (Moby) (partial) |
+| [youki](https://github.com/youki-dev/youki) | Rust | Apache-2.0 | [v0.8.0](https://github.com/youki-dev/youki/releases/tag/v0.8.0) signed | 7740 | runc (drop-in) |
+| [CRI-O](https://github.com/cri-o/cri-o) | Go | Apache-2.0 | [v1.37.5](https://github.com/cri-o/cri-o/releases/tag/v1.37.5) | 5702 | containerd (full) |
+| [LXC](https://github.com/lxc/lxc) | C | Other | [v7.0.0](https://github.com/lxc/lxc/releases/tag/v7.0.0) signed | 5316 | none |
+| [crun](https://github.com/containers/crun) | C | GPL-2.0 | [1.31](https://github.com/containers/crun/releases/tag/1.31) signed | 4260 | runc (drop-in) |
+| [Sysbox](https://github.com/nestybox/sysbox) | Shell | Apache-2.0 | [v0.7.2](https://github.com/nestybox/sysbox/releases/tag/v0.7.2) signed | 4011 | none |
+| [pack](https://github.com/buildpacks/pack) | Go | Apache-2.0 | [v0.40.11](https://github.com/buildpacks/pack/releases/tag/v0.40.11) signed | 3033 | Docker Engine (Moby) (partial) |
+| [Apptainer](https://github.com/apptainer/apptainer) | Go | Other | [v1.6.0](https://github.com/apptainer/apptainer/releases/tag/v1.6.0) | 2044 | Docker Engine (Moby) (partial) |
 
 [All categories](../README.md#catalog)

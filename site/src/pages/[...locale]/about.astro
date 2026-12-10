@@ -1,4 +1,5 @@
 ---
+import { Icon } from "../../components/Icon.tsx";
 import type { GetStaticPaths } from "astro";
 import { ACTIVE_DAYS, HISTORY_LIMIT } from "../../../../scripts/lib/contributors.ts";
 import { INACTIVE_DAYS, MIN_AGE_DAYS, SPIKE_FACTOR, SPIKE_SHARE_PERCENT, SPIKE_THRESHOLD } from "../../../../scripts/lib/rules.ts";
@@ -60,16 +61,16 @@ const mcpUrl = new URL("/api/mcp", Astro.site).href;
     <h2>{m.marks.heading}</h2>
     <dl class="glossary">
       <div id="signed">
-        <dt><span class="mark mark-good">{m.marks.signed.term}</span></dt>
+        <dt><span class="mark mark-good"><Icon name="check" /> {m.marks.signed.term}</span></dt>
         <dd>{m.marks.signed.body}</dd>
       </div>
       <div id="verified">
         <dt><span class="mark mark-good">{m.marks.verified.term}</span></dt>
         <dd>
-          {m.marks.verified.fileBefore} <code>.awesome-alternatives</code> {m.marks.verified.fileAfter}
-          <code>slug:</code> {m.marks.verified.slugAfter}
-          {m.marks.verified.appBefore} <a href={APP}>{m.marks.verified.appLink}</a> {m.marks.verified.appAfter}
-          {m.marks.verified.stale}
+          {m.marks.verified.fileBefore} <code>.awesome-alternatives</code> {m.marks.verified.fileAfter}{" "}
+          <code>slug:</code> {m.marks.verified.slugAfter}{" "}
+          {m.marks.verified.appBefore} <a href={APP}>{m.marks.verified.appLink}</a> {m.marks.verified.appAfter}{" "}
+          {m.marks.verified.stale}{" "}
           {m.marks.verified.ranking}
         </dd>
       </div>

@@ -37,6 +37,8 @@ replaces:
 - `migration` is optional, on a `replaces` item: a link to the replacing project's own guide for moving
   off that tool. Only an official page counts, not a blog post or a third-party tutorial. CI fails the
   entry if the link does not answer.
+- `website` is optional: the tool's own site, when it has one apart from the repository. It must
+  start with `https://`.
 - `capabilities` is optional, for a category that lists a vocabulary under `capabilities` in
   [`data/categories.yaml`](data/categories.yaml). Declare only keys from that list, each with a link to
   the tool's own documentation for it, and a short `note` for a known limit:
@@ -259,7 +261,8 @@ Reviewed by a maintainer before merge, without blocking:
 
 Once the checks finish, the pull request gets a label from the verdict: `ready` when nothing was
 found, `needs-review` when only warnings remain, nothing when a check blocks it, and `too-new` on
-top of either when an entry's repository is under 30 days old. Each new push relabels it, and a pull
+top of either when an entry's repository is under 30 days old. A pull request opened by someone
+with write access gets `ready` instead of `needs-review`. Each new push relabels it, and a pull
 request that touches no entry gets none of these. The labels are set by the
 [Label pull request](.github/workflows/pr-labels.yml) workflow, which reads the verdict the
 validation left behind and only labels the commit that was validated. Alongside `too-new`, it
@@ -448,7 +451,7 @@ nightly run in the cluster applies the fields above but does not open pull reque
 
 ### Refreshing your entry after a release
 
-The catalog is rebuilt every night. To have a new release show up within minutes instead, either
+The catalog is rebuilt every night. To have a new release picked up within minutes instead, either
 install the app above, which refreshes the repository's entries whenever it publishes a release, or
 add [`refresh-action`](https://github.com/awesome-alternatives/refresh-action) to your release
 workflow if you would rather not install an app:
@@ -522,7 +525,18 @@ category: monorepo-tool
 The version is the one npm tags `latest`. If the registry cannot be read, the entry keeps the version
 it had. `package` works with or without `path`, and npm is the only registry it reads for now.
 
+## When the site is released
+
+The API reads the catalog from `main`, so it follows a catalog commit within minutes. The site bakes
+the catalog into its image, so commits that only refresh data (`chore(catalog)`) are released
+together every six hours, and not at all when there is none. Any other releasable commit is released
+as soon as it lands, and takes the waiting data with it. Starting the Release workflow by hand
+releases at once.
+
 ## Running the checks locally
+
+The scripts and tests need Node 24 or newer (`engines` in `package.json`, pinned in `.nvmrc`). Under
+Node 22 the deadline tests in `tests/safe-link.test.ts` are cancelled instead of passing.
 
 ```bash
 pnpm install
@@ -616,14 +630,32 @@ be, or when the owners cannot be. Each phase logs its duration, as in `phase his
 
 With `DATABASE_URL` set, `pnpm refresh` reads the last commit walks from the
 `contributor_windows` table before it starts, and once the catalog is published writes one row per
-tool to the `tool_facts` table in TimescaleDB and the new walks to `contributor_windows`. It
-creates the schema in [`scripts/db/schema.sql`](scripts/db/schema.sql) on the way. A database it
-cannot read only means every history is walked in full. Without it, the refresh does exactly
-what it does in Actions. To seed the table from every day in the catalog's git history, which is
-safe to run again:
+tool to the `tool_facts` table in TimescaleDB and the new walks to `contributor_windows`. It never
+changes the schema: that is a separate step, run first with a role that may create objects.
 
 ```bash
-DATABASE_URL=postgres://... pnpm backfill-facts
+DATABASE_URL=postgres://owner@... pnpm migrate
+```
+
+`pnpm migrate` applies [`scripts/db/schema.sql`](scripts/db/schema.sql), including the `SELECT` grant
+on `tool_facts_daily` to `awesome_alternatives_api` when that role exists. It is safe to run again
+and on an empty database. Run it before the first refresh and after any change to the schema file.
+A refresh against a database that was never migrated finds no tables: it walks every history in
+full and exits with the record-failed code (75) once the catalog is published.
+
+The role the refresh connects as needs only:
+
+```sql
+GRANT SELECT, INSERT, UPDATE ON tool_facts, contributor_windows TO awesome_alternatives_refresh;
+```
+
+The tables have no sequences. `pnpm backfill-facts` also refreshes the `tool_facts_daily` aggregate,
+which Timescale only allows its owner to do, so run it with the owner role. Without `DATABASE_URL`,
+the refresh does exactly what it does in Actions. To seed the table from every day in the catalog's
+git history, which is safe to run again:
+
+```bash
+DATABASE_URL=postgres://owner@... pnpm backfill-facts
 ```
 
 The image built from [`scripts/runner/Dockerfile`](scripts/runner/Dockerfile) runs the nightly
@@ -634,18 +666,23 @@ private app that is installed on this repository alone (`WRITE_APP_ID`, `WRITE_A
 same app as the API's dispatch app; `APP_ID` is used until they are set), with Contents: write on
 this repository alone, and hands it to the push. The refresh process itself never sees the write key. Commits are authored
 as `awesome-alternatives-refresh[bot]`, the write app's bot user, here and in GitHub Actions. Given
-`backfill` as its argument, it clones the same way and runs the backfill instead.
+`backfill` as its argument, it clones the same way and runs the backfill instead. Given `migrate`,
+it runs the migration and nothing else, needing only `DATABASE_URL`, so a Job or an init
+container can apply the schema with the owner role before the refresh starts.
 
-### Gone and renamed repositories
+### Gone, renamed and taken-over repositories
 
 A repository that GitHub no longer answers for, because it was deleted or made private, does not
 stop the refresh: the tool stays in the catalog with its last published facts, as one behind an IP
 allow list does. A repository that answers under another name is still read through GitHub's
 redirect, but its maintainer file is not applied until the entry names the repository it really is.
+A name that another repository took over is told apart by its GitHub id: when the id changes under
+the same `repository:` URL, the tool keeps its last published facts instead of taking the new
+repository's stars, language, license and releases, until the entry names another repository.
 
-Both need a person, so the [Repository moves](.github/workflows/repo-moves.yml) workflow asks every
-day which repositories in `data/tools` are gone or renamed, and opens a pull request for each on a
-`repository/<slug>` branch: one that removes the entry of a gone repository, one that points
+All three need a person, so the [Repository moves](.github/workflows/repo-moves.yml) workflow asks every
+day which repositories in `data/tools` are gone, renamed or taken over, and opens a pull request for each on a
+`repository/<slug>` branch: one that removes the entry of a gone or taken-over repository, one that points
 `repository:` at the new name. Merge it, or close it and fix the entry by hand: a closed pull
 request is not opened again for the same finding, only when the repository moves again. It opens at
 most five a run and leaves the rest to the next one. To run it now, start it from Actions.
@@ -661,7 +698,7 @@ tool on the site (its "Read from GitHub" day and its star count) and the first p
 
 - the catalog on main was read from GitHub more than 26 hours ago (`STALE_AFTER_HOURS`), one missed
   nightly run and some margin
-- the site or the API still serves an older catalog 3 hours after the last catalog commit
+- the site or the API still serves an older catalog 8 hours after the last catalog commit
   (`DEPLOY_GRACE_HOURS`), a refresh that committed but never went out
 - the site or the API does not answer after three attempts
 

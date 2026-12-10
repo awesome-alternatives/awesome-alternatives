@@ -1,0 +1,8 @@
+name: SiteWatcher
+repository: https://github.com/NikKurkov/sitewatcher
+category: uptime-monitoring
+replaces:
+  - tool: uptimerobot
+    fit: partial
+    note: HTTP checks, certificate and domain expiry alerts and public status pages, from a single self-hosted probe rather than a multi-region fleet.
+deploy: [container, compose]

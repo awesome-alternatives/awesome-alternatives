@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "Über den Katalog: Kennzeichen, Ersatzgrade und der nächtliche Abgleich",
     description:
       "Was ein Eintrag im Katalog angibt, was jede Nacht von GitHub gelesen wird und welche Regel hinter jedem Kennzeichen an einem Tool steht.",
-    heading: "Was der Katalog sagt, und woher er es weiß.",
+    heading: "Was der Katalog sagt, und woher er es weiß",
     lede: "{toolCount} Entwickler-Tools, jedes mit der Angabe, was es ersetzt. Alles Übrige, was an einem Tool steht, kommt von GitHub und nicht von der Person, die es eingetragen hat.",
     entries: {
       heading: "Was ein Eintrag angibt",
@@ -33,7 +33,7 @@ export const pages: Pages = {
         "Die Tool-Seite macht daraus, wie lebendig ein Projekt ist, nie eine Bewertung. Sein Alter zählt ab der Erstellung des Repositorys. Der Release-Rhythmus ist der mittlere Abstand (Median) zwischen den letzten stabilen Releases und erscheint ab drei. Aktive Mitwirkende sind die verschiedenen Commit-Autoren auf dem Standard-Branch in den letzten {days} Tagen: Konten, deren Name auf [bot] endet, zählen nicht, und ein Commit ohne verknüpftes GitHub-Konto zählt über seine E-Mail, die nie veröffentlicht wird. Gelesen werden nur die letzten {commits} Commits, ein aktiveres Projekt zeigt daher eine Untergrenze wie 40+. Ein Squash-Merge-Workflow rechnet jeden Pull Request einem einzigen Autor zu, auch wenn mehrere daran geschrieben haben, und bei einem Tool in einem Monorepo gilt die Zahl für das ganze Repository, was die Seite dazusagt. Plattformen erscheinen nur, wenn die Dateinamen des neuesten Releases sie nennen, und geraten wird nichts, auch nicht bei einem Tool in einem Monorepo, dessen neuestes Release zu einem anderen Paket gehören kann.",
       maintainerFileBefore: "die Maintainer-Datei, beschrieben unter",
       maintainerFileLink: "Von den Maintainern bestätigt",
-      releaseBefore: "Zwischen zwei nächtlichen Läufen aktualisiert ein veröffentlichtes Release sein Tool innerhalb weniger Minuten, wenn im Repository",
+      releaseBefore: "Zwischen zwei nächtlichen Läufen aktualisiert ein veröffentlichtes Release sein Tool innerhalb weniger Stunden, wenn im Repository",
       releaseApp: "die GitHub App awesome-alternatives",
       releaseMiddle: "installiert ist oder der Release-Workflow",
       releaseAfter: "ausführt.",
@@ -48,7 +48,7 @@ export const pages: Pages = {
     marks: {
       heading: "Kennzeichen",
       signed: {
-        term: "✓ signiert",
+        term: "signiert",
         body: "Steht neben der neuesten Version. Der Tag trägt eine Signatur, die GitHub geprüft hat, oder bei einem Lightweight-Tag der Commit, auf den er zeigt. Geprüft wird nur das neueste Release.",
       },
       verified: {
@@ -318,7 +318,7 @@ export const pages: Pages = {
       sentTitle: "Nachricht gesendet",
       sentBody: "Ein Mensch antwortet an die angegebene Adresse. Eine Kopie auf Englisch ist auf dem Weg in dein Postfach.",
       reference: "Referenz",
-      incomplete: "Gib deine E-Mail, einen Betreff und eine Nachricht an.",
+      incomplete: "Gib deine E-Mail und eine Nachricht an.",
       invalid: "Prüfe deine E-Mail-Adresse und ob Betreff und Nachricht nicht zu lang sind.",
       tooMany: "Zu viele Nachrichten von hier in kurzer Zeit. Versuch es in ein paar Minuten noch einmal.",
       failed: "Die Nachricht konnte nicht gesendet werden. Versuch es noch einmal, oder schreib an contact@awesome-alternatives.com.",

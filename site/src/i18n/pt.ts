@@ -20,8 +20,9 @@ export const pt: Messages = {
     searchSubmit: "Pesquisar",
     languageLabel: "Idioma",
     feedTitle: "awesome-alternatives: novas ferramentas",
-    socialAlt: "awesome-alternatives: diga o que você usa e do que você precisa.",
+    socialAlt: "awesome-alternatives: diga o que você usa e do que você precisa",
     nav: {
+      label: "Principal",
       browse: "Explorar",
       about: "Sobre",
       contribute: "Adicionar uma ferramenta",
@@ -39,7 +40,7 @@ export const pt: Messages = {
       contact: "Contato",
       legalNotice: "Aviso legal",
       privacy: "Privacidade",
-      github: "GitHub ↗",
+      github: "GitHub",
     },
   },
 
@@ -47,7 +48,7 @@ export const pt: Messages = {
     title: "awesome-alternatives: encontre o que substitui a ferramenta que você usa",
     description:
       "Procure uma alternativa a uma ferramenta de desenvolvimento por linguagem, licença e tipo de substituição. Estrelas, releases e assinaturas vêm direto do GitHub.",
-    heading: "Diga o que você usa e do que você precisa.",
+    heading: "Diga o que você usa e do que você precisa",
     lede: "{count} ferramentas, dados de release buscados no GitHub toda noite, nunca digitados à mão",
     noscriptBefore: "A pesquisa precisa de JavaScript. Todas as ferramentas estão listadas abaixo: ",
     noscriptLink: "explore pela ferramenta que você quer substituir",
@@ -63,8 +64,8 @@ export const pt: Messages = {
     migrations: "Guias de migração",
     owners: "Proprietários",
     sponsorNote: "O catálogo é gratuito e não tem anúncios.",
-    sponsorOpenCollective: "Open Collective ↗",
-    sponsorGitHub: "GitHub Sponsors ↗",
+    sponsorOpenCollective: "Open Collective",
+    sponsorGitHub: "GitHub Sponsors",
     examples: [
       "semantic-release, mas escrito em Rust",
       "um drop-in para o webpack, mais rápido",
@@ -84,8 +85,7 @@ export const pt: Messages = {
   },
 
   listing: {
-    back: "← voltar",
-    browse: "explorar",
+    back: "voltar",
     toolCount: { one: "{n} ferramenta", other: "{n} ferramentas" },
   },
 
@@ -143,7 +143,6 @@ export const pt: Messages = {
   },
 
   category: {
-    context: "categoria",
     title: { one: "{name}: {n} ferramenta", other: "{name}: {n} ferramentas" },
     titleOpen: { one: "{name}: {n} ferramenta de código aberto", other: "{name}: {n} ferramentas de código aberto" },
     titleSelfHost: { one: "{n} ferramenta auto-hospedada: {lower}", other: "{n} ferramentas auto-hospedadas: {lower}" },
@@ -154,21 +153,18 @@ export const pt: Messages = {
   },
 
   language: {
-    context: "linguagem",
     title: "Ferramentas de desenvolvimento escritas em {name}",
     description: "{count} ferramentas do catálogo escritas em {name}, com licença, estrelas e última release.",
     lede: "Ferramentas cujo repositório o GitHub informa como majoritariamente em {name}.",
   },
 
   license: {
-    context: "licença",
     title: "Ferramentas de desenvolvimento sob {name}",
     description: "{count} ferramentas do catálogo sob a licença {name}, com linguagem, estrelas e última release.",
     lede: "Ferramentas cujo repositório o GitHub informa sob a licença {name}.",
   },
 
   owner: {
-    context: "proprietário",
     title: "Ferramentas publicadas por {name}",
     description: "{count} ferramentas do catálogo que pertencem a {name} no GitHub, com linguagem, licença, estrelas e última release.",
     lede: "Repositórios que pertencem a {name} no GitHub.",
@@ -176,8 +172,8 @@ export const pt: Messages = {
       organization: "Repositórios que pertencem a {name}, uma organização no GitHub.",
       user: "Repositórios que pertencem a {name}, uma pessoa no GitHub.",
     },
-    profile: "Perfil no GitHub ↗",
-    website: "Site ↗",
+    profile: "Perfil no GitHub",
+    website: "Site",
   },
 
   breadcrumb: {
@@ -188,18 +184,17 @@ export const pt: Messages = {
   migrate: {
     title: "Migrar de {from} para {to}",
     description: "Como migrar de {from} para {to}: licença, compatibilidade, os passos e as armadilhas, segundo o guia oficial.",
-    context: "migração",
     terms: "Licença e termos",
     fit: "Tipo de substituição",
     englishOnly: "Esta página está escrita em inglês.",
     guide: "Guia oficial",
-    guideLink: "Guia de migração de {name} ↗",
+    guideLink: "Guia de migração de {name}",
     sources: "Fontes",
     reviewed: "Revisado em {date}.",
     due: "Precisa de revisão: {reasons}.",
     dueAge: "última revisão há mais de um ano",
     dueMajor: "{name} lançou uma nova versão major desde então",
-    alternativesLink: "Outras alternativas a {name} →",
+    alternativesLink: "Outras alternativas a {name}",
   },
 
   target: {
@@ -221,9 +216,9 @@ export const pt: Messages = {
     context: "alternativas",
     contextTo: "a",
     archived: "arquivado",
-    aboutLink: "Sobre {name} →",
+    aboutLink: "Sobre {name}",
     closed: "Um produto fechado de {vendor}.",
-    productSite: "Site de {name} ↗",
+    productSite: "Site de {name}",
   },
 
   tool: {
@@ -258,10 +253,10 @@ export const pt: Messages = {
     related: "Outras ferramentas em {category}",
     selfHostYes: "Sim",
     deploy: "Deploy com",
-    website: "Site ↗",
+    website: "Site",
     edit: "Editar esta entrada",
     capabilities: "Recursos",
-    capabilityDocs: "docs ↗",
+    capabilityDocs: "docs",
     checked: "Lido do GitHub em {date}.",
     edited: "Entrada editada pela última vez em {date}.",
     editedSinceVerification: "editada desde a verificação",
@@ -281,7 +276,6 @@ export const pt: Messages = {
     pageTitle: "{a} vs {b}: comparação",
     description:
       "{a} e {b} lado a lado: linguagem, licença, estrelas, releases, e o tipo de substituição e a nota revisados que os ligam.",
-    context: "comparar",
     lede: "Os mesmos fatos para os dois, lidos do GitHub toda noite, e a relação que uma pessoa revisou.",
     factColumn: "Fato",
     factCadence: "Ritmo de releases",
@@ -292,18 +286,18 @@ export const pt: Messages = {
     relationLabel: "Como se relacionam",
     replacesLine: "{from} substitui {to}.",
     sharedLine: "Os dois substituem {target}.",
-    targetLink: "Alternativas a {name} →",
-    entry: "Comparar {a} e {b} →",
-    sourceLink: "Código-fonte no GitHub ↗",
-    homepageLink: "Site ↗",
-    toolLink: "Tudo sobre {name} →",
+    targetLink: "Alternativas a {name}",
+    entry: "Comparar {a} e {b}",
+    sourceLink: "Código-fonte no GitHub",
+    homepageLink: "Site",
+    toolLink: "Tudo sobre {name}",
     guidesLabel: "Guias de migração",
     contributorsUnknown: "não contado",
     benchmarksLede:
       "Benchmarks publicados, cada um com link para a fonte. Os números dependem do hardware e da carga de trabalho em que foram medidos.",
     ranByProject: "Feito pelo projeto {name}, {date}",
     ranByThirdParty: "Benchmark de terceiros, {date}",
-    benchmarkSource: "Ler o benchmark ↗",
+    benchmarkSource: "Ler o benchmark",
   },
 
   contribute: {
@@ -312,8 +306,8 @@ export const pt: Messages = {
       "Como listar uma ferramenta de desenvolvimento no catálogo: a entrada em YAML, o que a CI verifica, como os mantenedores verificam a ferramenta.",
     heading: "Adicionar uma ferramenta",
     lede: "Cada entrada é um arquivo YAML curto no repositório. Escreva você mesmo em um pull request, ou descreva a ferramenta em uma issue e um mantenedor escreve para você.",
-    openPullRequest: "Abrir um pull request ↗",
-    suggest: "Sugerir uma ferramenta ↗",
+    openPullRequest: "Abrir um pull request",
+    suggest: "Sugerir uma ferramenta",
     guideInEnglish: "O guia abaixo está em inglês, assim como o repositório que ele descreve.",
   },
 

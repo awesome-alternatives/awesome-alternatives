@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "Tentang: tanda, tingkat kecocokan, dan pembaruan setiap malam",
     description:
       "Apa yang dinyatakan sebuah entri di katalog, apa yang dibaca dari GitHub setiap malam, dan aturan di balik setiap tanda yang ditampilkan pada sebuah alat.",
-    heading: "Apa yang dikatakan katalog, dan dari mana ia tahu.",
+    heading: "Apa yang dikatakan katalog, dan dari mana ia tahu",
     lede: "{toolCount} tool developer, masing-masing dicantumkan bersama apa yang digantikannya. Selebihnya yang Anda lihat pada sebuah alat berasal dari GitHub, bukan dari orang yang menambahkannya.",
     entries: {
       heading: "Apa yang dinyatakan sebuah entri",
@@ -32,7 +32,7 @@ export const pages: Pages = {
         "Halaman alat mengubah data ini menjadi gambaran seberapa hidup sebuah proyek, tidak pernah menjadi skor. Usianya dihitung sejak hari repositori dibuat. Frekuensi rilis adalah median jarak antara rilis stabil terbarunya, ditampilkan setelah ada tiga rilis. Kontributor aktif adalah penulis commit yang berbeda di branch default dalam {days} hari terakhir: akun yang namanya berakhiran [bot] tidak dihitung, dan commit yang tidak terhubung ke akun GitHub mana pun dihitung berdasarkan email-nya, yang tidak pernah dipublikasikan. Hanya {commits} commit terbaru yang dibaca, sehingga proyek yang lebih sibuk menampilkan batas bawah seperti 40+. Alur kerja squash-merge mencatat satu penulis per pull request, siapa pun yang ikut menulisnya, dan untuk alat yang berada di monorepo, hitungannya mencakup seluruh repositori, dan halaman itu menyebutkannya. Platform hanya ditampilkan jika nama file pada rilis terbaru menyebutkannya, dan tidak ada yang ditebak jika tidak disebutkan, begitu juga untuk alat di monorepo, yang rilis terbarunya bisa jadi milik paket lain.",
       maintainerFileBefore: "file maintainer yang dijelaskan di bagian",
       maintainerFileLink: "terverifikasi",
-      releaseBefore: "Di antara dua pembaruan malam, rilis yang baru dipublikasikan memperbarui alatnya dalam hitungan menit jika",
+      releaseBefore: "Di antara dua pembaruan malam, rilis yang baru dipublikasikan memperbarui alatnya dalam hitungan jam jika",
       releaseApp: "GitHub App awesome-alternatives",
       releaseMiddle: "terpasang di repositorinya, atau jika repositori itu menjalankan",
       releaseAfter: "di workflow rilisnya.",
@@ -47,7 +47,7 @@ export const pages: Pages = {
     marks: {
       heading: "Tanda",
       signed: {
-        term: "✓ bertanda tangan",
+        term: "bertanda tangan",
         body: "Di samping versi terbaru. Tag tersebut memiliki tanda tangan yang diverifikasi GitHub, atau, untuk lightweight tag, commit yang ditunjuknya memiliki tanda tangan itu. Hanya rilis terbaru yang diperiksa.",
       },
       verified: {
@@ -317,7 +317,7 @@ export const pages: Pages = {
       sentTitle: "Pesan terkirim",
       sentBody: "Seseorang akan membalas ke alamat yang Anda berikan. Salinannya sedang dikirim ke kotak masuk Anda.",
       reference: "Referensi",
-      incomplete: "Isi email, subjek, dan pesan Anda.",
+      incomplete: "Isi email dan pesan Anda.",
       invalid: "Periksa alamat email Anda, dan pastikan subjek serta pesannya tidak terlalu panjang.",
       tooMany: "Terlalu banyak pesan dari sini dalam waktu singkat. Silakan coba lagi dalam beberapa menit.",
       failed: "Pesan tidak dapat dikirim. Silakan coba lagi, atau kirim surat ke contact@awesome-alternatives.com.",

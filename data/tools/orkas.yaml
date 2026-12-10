@@ -1,0 +1,7 @@
+name: Orkas
+repository: https://github.com/Orkas-AI/Orkas
+category: autonomous-agent
+replaces:
+  - tool: manus
+    fit: partial
+    note: A desktop app where a coordinating agent splits a project's research and document work across specialist agents and keeps the outputs with the project files.

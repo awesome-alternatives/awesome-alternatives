@@ -1,16 +1,17 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { applyVerdict, type Comment, type LabelHost, labelsFor, parseVerdict, readyOn, tooNewComment } from "../scripts/lib/pr-labels.ts";
+import { applyVerdict, type Comment, createLabelHost, type LabelHost, labelsFor, parseVerdict, readyOn, tooNewComment } from "../scripts/lib/pr-labels.ts";
 import type { Finding } from "../scripts/lib/types.ts";
 
 const SHA = "0123456789abcdef0123456789abcdef01234567";
 
 const finding = (severity: Finding["severity"], code: Finding["code"]): Finding => ({ slug: "sample", severity, code, message: "" });
 
-function host(present: string[], head = SHA, comments: Comment[] = []) {
+function host(present: string[], head = SHA, comments: Comment[] = [], writer = false) {
   const calls: string[] = [];
   const fake: LabelHost = {
-    headSha: async () => head,
+    pull: async () => ({ headSha: head, author: "someone" }),
+    canWrite: async () => writer,
     labels: async () => present,
     add: async (_, labels) => void calls.push(`add ${labels.join(",")}`),
     remove: async (_, label) => void calls.push(`remove ${label}`),
@@ -102,6 +103,61 @@ describe("applyVerdict", () => {
     const { fake, calls } = host([], "f".repeat(40));
     await assert.rejects(applyVerdict(fake, { number: 7, labels: ["ready"], readyOn: null }, SHA), /not the validated/);
     assert.deepEqual(calls, []);
+  });
+});
+
+describe("applyVerdict for a maintainer", () => {
+  it("marks warnings ready and drops a stale needs-review", async () => {
+    const { fake, calls } = host(["needs-review"], SHA, [], true);
+    const result = await applyVerdict(fake, { number: 7, labels: ["needs-review"], readyOn: null }, SHA);
+    assert.deepEqual(result, { added: ["ready"], removed: ["needs-review"], commented: false });
+    assert.deepEqual(calls, ["add ready", "remove needs-review"]);
+  });
+
+  it("keeps too-new next to ready", async () => {
+    const { fake, calls } = host([], SHA, [], true);
+    await applyVerdict(fake, { number: 7, labels: ["needs-review", "too-new"], readyOn: "2026-11-21" }, SHA);
+    assert.deepEqual(calls.slice(0, 1), ["add ready,too-new"]);
+  });
+
+  it("labels nothing when a check blocks the pull request", async () => {
+    const { fake, calls } = host([], SHA, [], true);
+    await applyVerdict(fake, { number: 7, labels: [], readyOn: null }, SHA);
+    assert.deepEqual(calls, []);
+  });
+
+  it("leaves a non-maintainer on needs-review", async () => {
+    const { fake, calls } = host([], SHA, [], false);
+    await applyVerdict(fake, { number: 7, labels: ["needs-review"], readyOn: null }, SHA);
+    assert.deepEqual(calls, ["add needs-review"]);
+  });
+});
+
+describe("createLabelHost canWrite", () => {
+  const permissionFetch = (status: number, body: object): typeof fetch =>
+    (async () => new Response(JSON.stringify(body), { status })) as typeof fetch;
+  const canWrite = (status: number, body: object) =>
+    createLabelHost("o/r", "token", permissionFetch(status, body)).canWrite("someone");
+
+  it("accepts admin, maintain and write from either field", async () => {
+    assert.equal(await canWrite(200, { permission: "admin", role_name: "admin" }), true);
+    assert.equal(await canWrite(200, { permission: "write", role_name: "maintain" }), true);
+    assert.equal(await canWrite(200, { permission: "write", role_name: "write" }), true);
+    assert.equal(await canWrite(200, { permission: "admin" }), true);
+  });
+
+  it("refuses triage, read and none", async () => {
+    assert.equal(await canWrite(200, { permission: "read", role_name: "triage" }), false);
+    assert.equal(await canWrite(200, { permission: "read", role_name: "read" }), false);
+    assert.equal(await canWrite(200, { permission: "none", role_name: "none" }), false);
+  });
+
+  it("treats an unknown user as having no permission", async () => {
+    assert.equal(await canWrite(404, { message: "Not Found" }), false);
+  });
+
+  it("surfaces other failures", async () => {
+    await assert.rejects(canWrite(500, { message: "boom" }), /500/);
   });
 });
 

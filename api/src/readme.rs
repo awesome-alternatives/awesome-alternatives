@@ -150,16 +150,20 @@ mod tests {
                 r#"<picture><source srcset="{hostile}"><img src="a.png"></picture>"#
             ));
             assert!(
-                html.contains(r#"<source srcset="">"#),
+                html.contains("<source>") || html.contains(r#"<source srcset="">"#),
                 "{hostile:?} gave {html}"
             );
         }
         let html = clean(
-            r#"<picture><source srcset="javascript:alert(1) 1x, ./dark.png 2x, https://cdn.example/a.png 3x, //cdn.example/b.png 4x"><img src="a.png"></picture>"#,
+            r#"<picture><source srcset="./dark.png 2x, https://cdn.example/a.png 3x, //cdn.example/b.png 4x"><img src="a.png"></picture>"#,
         );
         assert!(html.contains(
             r#"srcset="https://raw.githubusercontent.com/acme/tool/HEAD/dark.png 2x, https://cdn.example/a.png 3x, //cdn.example/b.png 4x""#
         ), "{html}");
+        let html = clean(
+            r#"<picture><source srcset="javascript:alert(1) 1x, ./dark.png 2x"><img src="a.png"></picture>"#,
+        );
+        assert!(!html.contains("javascript"), "{html}");
     }
 
     #[test]

@@ -20,8 +20,9 @@ export const id: Messages = {
     searchSubmit: "Cari",
     languageLabel: "Bahasa",
     feedTitle: "awesome-alternatives: alat baru",
-    socialAlt: "awesome-alternatives: sebutkan apa yang Anda pakai dan apa yang Anda butuhkan.",
+    socialAlt: "awesome-alternatives: sebutkan apa yang Anda pakai dan apa yang Anda butuhkan",
     nav: {
+      label: "Utama",
       browse: "Jelajahi",
       about: "Tentang",
       contribute: "Tambah alat",
@@ -39,7 +40,7 @@ export const id: Messages = {
       contact: "Kontak",
       legalNotice: "Informasi hukum",
       privacy: "Privasi",
-      github: "GitHub ↗",
+      github: "GitHub",
     },
   },
 
@@ -47,7 +48,7 @@ export const id: Messages = {
     title: "awesome-alternatives: temukan pengganti alat yang Anda pakai",
     description:
       "Cari alternatif tool developer berdasarkan bahasa, lisensi, dan tingkat kecocokan. Bintang, rilis, dan tanda tangan diambil langsung dari GitHub.",
-    heading: "Sebutkan apa yang Anda pakai dan apa yang Anda butuhkan.",
+    heading: "Sebutkan apa yang Anda pakai dan apa yang Anda butuhkan",
     lede: "{count} alat, data rilis diambil dari GitHub setiap malam, tidak pernah diketik manual",
     noscriptBefore: "Pencarian membutuhkan JavaScript. Semua alat tercantum di bawah: ",
     noscriptLink: "jelajahi berdasarkan alat yang ingin Anda ganti",
@@ -63,8 +64,8 @@ export const id: Messages = {
     migrations: "Panduan migrasi",
     owners: "Pemilik",
     sponsorNote: "Katalog ini gratis dan tanpa iklan.",
-    sponsorOpenCollective: "Open Collective ↗",
-    sponsorGitHub: "GitHub Sponsors ↗",
+    sponsorOpenCollective: "Open Collective",
+    sponsorGitHub: "GitHub Sponsors",
     examples: [
       "semantic-release, tapi ditulis dengan Rust",
       "pengganti drop-in untuk webpack, lebih cepat",
@@ -84,8 +85,7 @@ export const id: Messages = {
   },
 
   listing: {
-    back: "← kembali",
-    browse: "jelajahi",
+    back: "kembali",
     toolCount: { one: "1 alat", other: "{n} alat" },
   },
 
@@ -143,7 +143,6 @@ export const id: Messages = {
   },
 
   category: {
-    context: "kategori",
     title: { one: "{name}: 1 alat", other: "{name}: {n} alat" },
     titleOpen: { one: "{name}: 1 alat open source", other: "{name}: {n} alat open source" },
     titleSelfHost: { one: "{lower} self-hosted: 1 alat", other: "{lower} self-hosted: {n} alat" },
@@ -154,21 +153,18 @@ export const id: Messages = {
   },
 
   language: {
-    context: "bahasa",
     title: "Tool developer yang ditulis dengan {name}",
     description: "{count} alat di katalog yang ditulis dengan {name}, lengkap dengan lisensi, bintang, dan rilis terbaru.",
     lede: "Alat yang repositorinya dilaporkan GitHub sebagian besar ditulis dengan {name}.",
   },
 
   license: {
-    context: "lisensi",
     title: "Tool developer berlisensi {name}",
     description: "{count} alat di katalog berlisensi {name}, lengkap dengan bahasa, bintang, dan rilis terbaru.",
     lede: "Alat yang repositorinya dilaporkan GitHub berada di bawah lisensi {name}.",
   },
 
   owner: {
-    context: "pemilik",
     title: "Alat yang diterbitkan oleh {name}",
     description: "{count} alat di katalog milik {name} di GitHub, lengkap dengan bahasa, lisensi, bintang, dan rilis terbaru.",
     lede: "Repositori milik {name} di GitHub.",
@@ -176,8 +172,8 @@ export const id: Messages = {
       organization: "Repositori milik {name}, sebuah organisasi di GitHub.",
       user: "Repositori milik {name}, seorang pengguna di GitHub.",
     },
-    profile: "Profil GitHub ↗",
-    website: "Situs web ↗",
+    profile: "Profil GitHub",
+    website: "Situs web",
   },
 
   breadcrumb: {
@@ -188,18 +184,17 @@ export const id: Messages = {
   migrate: {
     title: "Migrasi dari {from} ke {to}",
     description: "Pindah dari {from} ke {to}: lisensi, kompatibilitas, langkah, dan jebakan, berdasarkan panduan resmi.",
-    context: "migrasi",
     terms: "Lisensi dan ketentuan",
     fit: "Kecocokan",
     englishOnly: "Halaman ini ditulis dalam bahasa Inggris.",
     guide: "Panduan resmi",
-    guideLink: "Panduan migrasi {name} ↗",
+    guideLink: "Panduan migrasi {name}",
     sources: "Sumber",
     reviewed: "Ditinjau pada {date}.",
     due: "Perlu ditinjau ulang: {reasons}.",
     dueAge: "terakhir ditinjau lebih dari setahun lalu",
     dueMajor: "{name} sudah merilis versi mayor baru sejak saat itu",
-    alternativesLink: "Alternatif lain untuk {name} →",
+    alternativesLink: "Alternatif lain untuk {name}",
   },
 
   target: {
@@ -221,9 +216,9 @@ export const id: Messages = {
     context: "alternatif",
     contextTo: "untuk",
     archived: "diarsipkan",
-    aboutLink: "Tentang {name} →",
+    aboutLink: "Tentang {name}",
     closed: "Produk tertutup dari {vendor}.",
-    productSite: "Situs web {name} ↗",
+    productSite: "Situs web {name}",
   },
 
   tool: {
@@ -258,10 +253,10 @@ export const id: Messages = {
     related: "Alat lain di {category}",
     selfHostYes: "Ya",
     deploy: "Deploy dengan",
-    website: "Situs web ↗",
+    website: "Situs web",
     edit: "Edit entri ini",
     capabilities: "Kemampuan",
-    capabilityDocs: "dokumentasi ↗",
+    capabilityDocs: "dokumentasi",
     checked: "Dibaca dari GitHub pada {date}.",
     edited: "Entri terakhir diedit pada {date}.",
     editedSinceVerification: "diedit sejak verifikasi",
@@ -281,7 +276,6 @@ export const id: Messages = {
     pageTitle: "{a} vs {b}: perbandingan",
     description:
       "{a} dan {b} berdampingan: bahasa, lisensi, bintang, rilis, serta kecocokan dan catatan yang sudah ditinjau yang menghubungkan keduanya.",
-    context: "bandingkan",
     lede: "Fakta yang sama untuk keduanya, dibaca dari GitHub setiap malam, dan hubungan keduanya yang ditinjau oleh manusia.",
     factColumn: "Fakta",
     factCadence: "Frekuensi rilis",
@@ -292,18 +286,18 @@ export const id: Messages = {
     relationLabel: "Hubungan keduanya",
     replacesLine: "{from} menggantikan {to}.",
     sharedLine: "Keduanya menggantikan {target}.",
-    targetLink: "Alternatif {name} →",
-    entry: "Bandingkan {a} dan {b} →",
-    sourceLink: "Kode sumber di GitHub ↗",
-    homepageLink: "Situs web ↗",
-    toolLink: "Semua tentang {name} →",
+    targetLink: "Alternatif {name}",
+    entry: "Bandingkan {a} dan {b}",
+    sourceLink: "Kode sumber di GitHub",
+    homepageLink: "Situs web",
+    toolLink: "Semua tentang {name}",
     guidesLabel: "Panduan migrasi",
     contributorsUnknown: "tidak dihitung",
     benchmarksLede:
       "Benchmark yang sudah dipublikasikan, masing-masing ditautkan ke sumbernya. Angkanya bergantung pada perangkat keras dan beban kerja saat diukur.",
     ranByProject: "Dijalankan oleh proyek {name}, {date}",
     ranByThirdParty: "Benchmark pihak ketiga, {date}",
-    benchmarkSource: "Baca benchmark-nya ↗",
+    benchmarkSource: "Baca benchmark-nya",
   },
 
   contribute: {
@@ -312,8 +306,8 @@ export const id: Messages = {
       "Cara mencantumkan tool developer di katalog: entri YAML, apa yang diperiksa CI, dan cara maintainer memverifikasi alatnya.",
     heading: "Tambah alat",
     lede: "Setiap entri adalah file YAML singkat di repositori. Tulis sendiri lewat pull request, atau jelaskan alatnya di sebuah issue dan maintainer akan menuliskannya untuk Anda.",
-    openPullRequest: "Buka pull request ↗",
-    suggest: "Atau usulkan alat ↗",
+    openPullRequest: "Buka pull request",
+    suggest: "Atau usulkan alat",
     guideInEnglish: "Panduan di bawah ini dalam bahasa Inggris, sama seperti repositori yang dijelaskannya.",
   },
 

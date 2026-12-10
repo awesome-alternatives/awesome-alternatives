@@ -20,8 +20,9 @@ export const ja: Messages = {
     searchSubmit: "検索",
     languageLabel: "言語",
     feedTitle: "awesome-alternatives：新着ツール",
-    socialAlt: "awesome-alternatives：使っているツールと、求めるものを入力してください。",
+    socialAlt: "awesome-alternatives：使っているツールと、求めるものを入力してください",
     nav: {
+      label: "メイン",
       browse: "一覧",
       about: "概要",
       contribute: "ツールを追加",
@@ -39,7 +40,7 @@ export const ja: Messages = {
       contact: "お問い合わせ",
       legalNotice: "運営者情報",
       privacy: "プライバシー",
-      github: "GitHub ↗",
+      github: "GitHub",
     },
   },
 
@@ -47,7 +48,7 @@ export const ja: Messages = {
     title: "awesome-alternatives：今使っている開発ツールの代替を探す",
     description:
       "開発ツールの代替を、言語、ライセンス、置き換えの度合いで検索できます。スター数、リリース、署名は GitHub から直接取得しています。",
-    heading: "使っているツールと、求めるものを入力してください。",
+    heading: "使っているツールと、求めるものを入力してください",
     lede: "{count}件のツール。リリース情報は毎晩 GitHub から取得し、手入力は一切ありません",
     noscriptBefore: "検索には JavaScript が必要です。すべてのツールは下に掲載しています：",
     noscriptLink: "置き換えたいツールから探す",
@@ -63,8 +64,8 @@ export const ja: Messages = {
     migrations: "移行ガイド",
     owners: "公開者",
     sponsorNote: "カタログは無料で、広告もありません。",
-    sponsorOpenCollective: "Open Collective ↗",
-    sponsorGitHub: "GitHub Sponsors ↗",
+    sponsorOpenCollective: "Open Collective",
+    sponsorGitHub: "GitHub Sponsors",
     examples: [
       "semantic-release の Rust 版",
       "webpack のドロップイン置換で、もっと速いもの",
@@ -84,8 +85,7 @@ export const ja: Messages = {
   },
 
   listing: {
-    back: "← 戻る",
-    browse: "一覧",
+    back: "戻る",
     toolCount: { one: "{n}件のツール", other: "{n}件のツール" },
   },
 
@@ -143,7 +143,6 @@ export const ja: Messages = {
   },
 
   category: {
-    context: "カテゴリ",
     title: { one: "{name}：{n}件のツール", other: "{name}：{n}件のツール" },
     titleOpen: { one: "{name}：オープンソースツール{n}件", other: "{name}：オープンソースツール{n}件" },
     titleSelfHost: { one: "セルフホストできる{lower}：{n}件", other: "セルフホストできる{lower}：{n}件" },
@@ -154,21 +153,18 @@ export const ja: Messages = {
   },
 
   language: {
-    context: "言語",
     title: "{name}で書かれた開発ツール",
     description: "カタログ内の{name}製ツール{count}件。ライセンス、スター数、最新リリースを掲載しています。",
     lede: "GitHub がリポジトリの主要言語を{name}と報告しているツールです。",
   },
 
   license: {
-    context: "ライセンス",
     title: "{name}ライセンスの開発ツール",
     description: "カタログ内の{name}ライセンスのツール{count}件。言語、スター数、最新リリースを掲載しています。",
     lede: "GitHub がリポジトリのライセンスを{name}と報告しているツールです。",
   },
 
   owner: {
-    context: "公開者",
     title: "{name}が公開しているツール",
     description: "GitHub で{name}が所有する、カタログ内のツール{count}件。言語、ライセンス、スター数、最新リリースを掲載しています。",
     lede: "GitHub で{name}が所有するリポジトリです。",
@@ -176,8 +172,8 @@ export const ja: Messages = {
       organization: "GitHub の Organization である{name}が所有するリポジトリです。",
       user: "GitHub の個人ユーザーである{name}が所有するリポジトリです。",
     },
-    profile: "GitHub プロフィール ↗",
-    website: "Web サイト ↗",
+    profile: "GitHub プロフィール",
+    website: "Web サイト",
   },
 
   breadcrumb: {
@@ -188,18 +184,17 @@ export const ja: Messages = {
   migrate: {
     title: "{from} から {to} への移行",
     description: "{from} から {to} への移行：ライセンス、互換性、手順、注意点を公式ガイドに基づいて解説します。",
-    context: "移行",
     terms: "ライセンスと利用条件",
     fit: "置き換えの度合い",
     englishOnly: "このページは英語で書かれています。",
     guide: "公式ガイド",
-    guideLink: "{name}の移行ガイド ↗",
+    guideLink: "{name}の移行ガイド",
     sources: "出典",
     reviewed: "{date}にレビュー済み。",
     due: "要レビュー：{reasons}。",
     dueAge: "最終レビューから1年以上経過",
     dueMajor: "その後{name}が新しいメジャーバージョンをリリース",
-    alternativesLink: "{name}のその他の代替 →",
+    alternativesLink: "{name}のその他の代替",
   },
 
   target: {
@@ -221,9 +216,9 @@ export const ja: Messages = {
     context: "代替ツール",
     contextTo: "",
     archived: "アーカイブ済み",
-    aboutLink: "{name}について →",
+    aboutLink: "{name}について",
     closed: "{vendor}のクローズドな製品です。",
-    productSite: "{name}の Web サイト ↗",
+    productSite: "{name}の Web サイト",
   },
 
   tool: {
@@ -258,10 +253,10 @@ export const ja: Messages = {
     related: "{category}のその他のツール",
     selfHostYes: "可",
     deploy: "デプロイ方法",
-    website: "Web サイト ↗",
+    website: "Web サイト",
     edit: "このエントリを編集",
     capabilities: "機能",
-    capabilityDocs: "ドキュメント ↗",
+    capabilityDocs: "ドキュメント",
     checked: "{date}に GitHub から取得。",
     edited: "エントリの最終編集日：{date}。",
     editedSinceVerification: "確認後に編集あり",
@@ -281,7 +276,6 @@ export const ja: Messages = {
     pageTitle: "{a} vs {b}：比較",
     description:
       "{a} と {b} を比較：言語、ライセンス、スター数、リリース、そしてレビュー済みの置き換えの度合いと両者をつなぐメモ。",
-    context: "比較",
     lede: "両方について毎晩 GitHub から取得した同じ項目と、人がレビューした両者の関係です。",
     factColumn: "項目",
     factCadence: "リリース間隔",
@@ -292,18 +286,18 @@ export const ja: Messages = {
     relationLabel: "両者の関係",
     replacesLine: "{from} は {to} を置き換えます。",
     sharedLine: "どちらも {target} を置き換えます。",
-    targetLink: "{name}の代替 →",
-    entry: "{a} と {b} を比較 →",
-    sourceLink: "GitHub のソース ↗",
-    homepageLink: "Web サイト ↗",
-    toolLink: "{name}の詳細 →",
+    targetLink: "{name}の代替",
+    entry: "{a} と {b} を比較",
+    sourceLink: "GitHub のソース",
+    homepageLink: "Web サイト",
+    toolLink: "{name}の詳細",
     guidesLabel: "移行ガイド",
     contributorsUnknown: "未集計",
     benchmarksLede:
       "公開されているベンチマークで、それぞれ出典にリンクしています。数値は測定に使われたハードウェアとワークロードに依存します。",
     ranByProject: "{name}プロジェクトによる測定、{date}",
     ranByThirdParty: "第三者によるベンチマーク、{date}",
-    benchmarkSource: "ベンチマークを読む ↗",
+    benchmarkSource: "ベンチマークを読む",
   },
 
   contribute: {
@@ -312,8 +306,8 @@ export const ja: Messages = {
       "開発ツールをカタログに掲載する方法：YAML エントリの書き方、CI のチェック内容、メンテナーによるツールの確認方法。",
     heading: "ツールを追加",
     lede: "各エントリはリポジトリ内の短い YAML ファイルです。プルリクエストで自分で書くか、Issue でツールを説明すればメンテナーが代わりに書きます。",
-    openPullRequest: "プルリクエストを作成 ↗",
-    suggest: "Issue でツールを提案 ↗",
+    openPullRequest: "プルリクエストを作成",
+    suggest: "Issue でツールを提案",
     guideInEnglish: "以下のガイドは、対象のリポジトリと同じく英語で書かれています。",
   },
 

@@ -2,8 +2,8 @@ import type { Islands } from "./messages.ts";
 
 export const islands: Islands = {
   card: {
-    migrationNotes: "Migrationshinweise →",
-    migration: "Offizielle Migrationsanleitung ↗",
+    migrationNotes: "Migrationshinweise",
+    migration: "Offizielle Migrationsanleitung",
     compare: "Mit {name} vergleichen",
     archived: "archiviert",
     factReplaces: "Ersetzt",
@@ -93,9 +93,8 @@ export const islands: Islands = {
     nearHeading: "Fast: etwas fehlt",
     missing: "Fehlt: {list}",
     unchecked: "{label}, noch nicht geprüft",
-    openTarget: "Die Seite zu {name} mit diesen Filtern öffnen →",
+    openTarget: "Die Seite zu {name} mit diesen Filtern öffnen",
     removeChip: "{label} entfernen",
-    removeGlyph: "×",
     closest: "Nächste Treffer zu deiner Beschreibung",
     fallbackTargeted: {
       before: "Die ",
@@ -120,7 +119,7 @@ export const islands: Islands = {
     timeout: "Die Suche hat zu lange gebraucht. Jede Tool-Seite funktioniert auch ohne sie.",
     rateLimited: "Zu viele Suchanfragen von deinem Anschluss. Warte eine Minute und versuch es erneut.",
     rateLimitedWait: "Zu viele Suchanfragen von deinem Anschluss. Versuch es in {wait} erneut.",
-    refused: "Die Suche wurde abgelehnt ({status}).",
+    refused: "Die Suche konnte nicht ausgeführt werden (Fehler {status}). Versuch es gleich noch einmal.",
     seconds: { one: "1 Sekunde", other: "{n} Sekunden" },
   },
   facets: {
@@ -161,6 +160,7 @@ export const islands: Islands = {
       errorBefore: "Die README lässt sich gerade nicht laden. ",
       errorLink: "Auf GitHub lesen",
       errorAfter: ".",
+      retry: "Erneut versuchen",
       empty: "Dieses Repository hat keine README.",
     },
     releases: {
@@ -170,7 +170,7 @@ export const islands: Islands = {
     },
     security: {
       noRelease: "Weder Release noch Tag, an dem sich eine Signatur prüfen ließe.",
-      signedMark: "✓ signiert",
+      signedMark: "signiert",
       signedText: "Das neueste Release, {tag}, trägt eine Signatur, die GitHub geprüft hat.",
       unsignedMark: "unsigniert",
       unsignedText: "Das neueste Release, {tag}, trägt keine Signatur, die GitHub prüfen könnte.",

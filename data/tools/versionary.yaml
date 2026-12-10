@@ -1,0 +1,11 @@
+name: Versionary
+repository: https://github.com/jolars/versionary
+website: https://versionary.dev/
+category: release-automation
+replaces:
+  - tool: semantic-release
+    fit: partial
+    note: Automates version bumps, changelogs, tags, and GitHub releases from Conventional Commits. Registry publishing runs separately in CI.
+  - tool: release-please
+    fit: full
+    note: Opens release pull requests with version bumps and changelogs, then creates tags and GitHub releases after merge.
