@@ -20,7 +20,7 @@ export const pt: Messages = {
     searchSubmit: "Pesquisar",
     languageLabel: "Idioma",
     feedTitle: "awesome-alternatives: novas ferramentas",
-    socialAlt: "awesome-alternatives: diga o que você usa e do que você precisa.",
+    socialAlt: "awesome-alternatives: diga o que você usa e do que você precisa",
     nav: {
       label: "Principal",
       browse: "Explorar",
@@ -48,7 +48,7 @@ export const pt: Messages = {
     title: "awesome-alternatives: encontre o que substitui a ferramenta que você usa",
     description:
       "Procure uma alternativa a uma ferramenta de desenvolvimento por linguagem, licença e tipo de substituição. Estrelas, releases e assinaturas vêm direto do GitHub.",
-    heading: "Diga o que você usa e do que você precisa.",
+    heading: "Diga o que você usa e do que você precisa",
     lede: "{count} ferramentas, dados de release buscados no GitHub toda noite, nunca digitados à mão",
     noscriptBefore: "A pesquisa precisa de JavaScript. Todas as ferramentas estão listadas abaixo: ",
     noscriptLink: "explore pela ferramenta que você quer substituir",

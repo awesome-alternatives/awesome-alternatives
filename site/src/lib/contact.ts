@@ -38,10 +38,10 @@ function field(data: FormData, key: string): string {
   return typeof value === "string" ? value : "";
 }
 
-export function contactPayload(data: FormData): ContactPayload | undefined {
+export function contactPayload(data: FormData, fallbackSubject: string): ContactPayload | undefined {
   const kind = field(data, "kind");
   const email = field(data, "email").trim();
-  const subject = field(data, "subject").trim();
+  const subject = field(data, "subject").trim() || fallbackSubject.trim();
   const message = field(data, "message").trim();
   const name = field(data, "name").trim();
   if (!isContactKind(kind) || !email || !subject || !message) return undefined;

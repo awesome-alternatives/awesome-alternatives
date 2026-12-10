@@ -4,17 +4,17 @@ Run virtual machines and system containers across a cluster of hosts.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Firecracker](https://github.com/firecracker-microvm/firecracker) | Rust | Apache-2.0 | [v1.18.0](https://github.com/firecracker-microvm/firecracker/releases/tag/v1.18.0) | 38359 | Cloud Hypervisor (partial) |
+| [Firecracker](https://github.com/firecracker-microvm/firecracker) | Rust | Apache-2.0 | [v1.18.0](https://github.com/firecracker-microvm/firecracker/releases/tag/v1.18.0) | 38437 | Cloud Hypervisor (partial) |
 | [Vagrant](https://github.com/hashicorp/vagrant) | Ruby | MIT | [v2.4.9](https://github.com/hashicorp/vagrant/releases/tag/v2.4.9) | 27243 | none |
-| [QEMU](https://github.com/qemu/qemu) | C | Other | [v11.1.4](https://github.com/qemu/qemu/releases/tag/v11.1.4) | 14136 | none |
-| [KubeVirt](https://github.com/kubevirt/kubevirt) | Go | Apache-2.0 | [v1.10.0](https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0) signed | 7272 | VMware vSphere (partial) |
-| [Incus](https://github.com/lxc/incus) | Go | Apache-2.0 | [v7.7.0](https://github.com/lxc/incus/releases/tag/v7.7.0) signed | 6823 | LXD (full), VMware vSphere (partial) |
-| [Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) | Rust | none | [v55.0](https://github.com/cloud-hypervisor/cloud-hypervisor/releases/tag/v55.0) signed | 6624 | Firecracker (partial) |
-| [Harvester](https://github.com/harvester/harvester) | Go | Apache-2.0 | [v1.9.1](https://github.com/harvester/harvester/releases/tag/v1.9.1) | 5257 | VMware vSphere (full) |
-| [LXD](https://github.com/canonical/lxd) | Go | AGPL-3.0 | [lxd-6.10.3](https://github.com/canonical/lxd/releases/tag/lxd-6.10.3) signed | 4869 | VMware vSphere (partial) |
-| [Apache CloudStack](https://github.com/apache/cloudstack) | Java | Apache-2.0 | [4.23.0.0](https://github.com/apache/cloudstack/releases/tag/4.23.0.0) signed | 3145 | VMware vSphere (partial) |
-| [OpenNebula](https://github.com/OpenNebula/one) | JavaScript | Apache-2.0 | [release-7.4.1](https://github.com/OpenNebula/one/releases/tag/release-7.4.1) signed | 1779 | VMware vSphere (full) |
-| [VirtualBox](https://github.com/VirtualBox/virtualbox) | C | GPL-3.0 | [v7.2.22](https://github.com/VirtualBox/virtualbox/releases/tag/v7.2.22) | 1526 | none |
+| [QEMU](https://github.com/qemu/qemu) | C | Other | [v11.1.4](https://github.com/qemu/qemu/releases/tag/v11.1.4) | 14168 | none |
+| [KubeVirt](https://github.com/kubevirt/kubevirt) | Go | Apache-2.0 | [v1.10.0](https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0) signed | 7290 | VMware vSphere (partial) |
+| [Incus](https://github.com/lxc/incus) | Go | Apache-2.0 | [v7.7.0](https://github.com/lxc/incus/releases/tag/v7.7.0) signed | 6860 | LXD (full), VMware vSphere (partial) |
+| [Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) | Rust | none | [v55.0](https://github.com/cloud-hypervisor/cloud-hypervisor/releases/tag/v55.0) signed | 6643 | Firecracker (partial) |
+| [Harvester](https://github.com/harvester/harvester) | Go | Apache-2.0 | [v1.9.1](https://github.com/harvester/harvester/releases/tag/v1.9.1) | 5264 | VMware vSphere (full) |
+| [LXD](https://github.com/canonical/lxd) | Go | AGPL-3.0 | [lxd-6.10.3](https://github.com/canonical/lxd/releases/tag/lxd-6.10.3) signed | 4871 | VMware vSphere (partial) |
+| [Apache CloudStack](https://github.com/apache/cloudstack) | Java | Apache-2.0 | [4.23.0.0](https://github.com/apache/cloudstack/releases/tag/4.23.0.0) signed | 3148 | VMware vSphere (partial) |
+| [OpenNebula](https://github.com/OpenNebula/one) | JavaScript | Apache-2.0 | [release-7.4.1](https://github.com/OpenNebula/one/releases/tag/release-7.4.1) signed | 1781 | VMware vSphere (full) |
+| [VirtualBox](https://github.com/VirtualBox/virtualbox) | C | GPL-3.0 | [v7.2.22](https://github.com/VirtualBox/virtualbox/releases/tag/v7.2.22) | 1532 | none |
 | [Xen Orchestra](https://github.com/vatesfr/xen-orchestra) | JavaScript | Other | [xo-lite-v0.28.1](https://github.com/vatesfr/xen-orchestra/releases/tag/xo-lite-v0.28.1) signed | 1012 | VMware vSphere (partial) |
 
 [All categories](../README.md#catalog)

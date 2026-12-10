@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "Sobre: selos, tipos de substituição e a atualização noturna",
     description:
       "O que uma entrada do catálogo afirma, o que é lido do GitHub toda noite e a regra por trás de cada selo exibido em uma ferramenta.",
-    heading: "O que o catálogo diz, e como ele sabe.",
+    heading: "O que o catálogo diz, e como ele sabe",
     lede: "{toolCount} ferramentas de desenvolvimento, cada uma listada com o que substitui. O resto do que você vê em uma ferramenta vem do GitHub, não de quem a adicionou.",
     entries: {
       heading: "O que uma entrada afirma",
@@ -32,7 +32,7 @@ export const pages: Pages = {
         "A página da ferramenta transforma esses dados em quão vivo um projeto está, nunca em uma nota. A idade é contada a partir do dia em que o repositório foi criado. O ritmo de releases é o intervalo mediano entre as últimas releases estáveis, exibido a partir de três. Contribuidores ativos são os autores de commits distintos na branch padrão nos últimos {days} dias: contas cujo nome termina em [bot] ficam de fora, e um commit não vinculado a nenhuma conta do GitHub conta pelo email, que nunca é publicado. Só os {commits} commits mais recentes são lidos, então um projeto mais movimentado mostra um limite inferior como 40+. Um fluxo com squash merge credita um autor por pull request, independentemente de quem mais tenha escrito junto, e para uma ferramenta que vive em um monorepo a contagem cobre o repositório inteiro, o que a página informa. As plataformas só aparecem quando os nomes dos arquivos da última release as citam, e nada é deduzido quando não citam, nem para uma ferramenta em um monorepo, cuja última release pode ser de outro pacote.",
       maintainerFileBefore: "o arquivo de mantenedor descrito em",
       maintainerFileLink: "verificado",
-      releaseBefore: "Entre duas execuções noturnas, uma release publicada atualiza sua ferramenta em poucos minutos quando o repositório tem o",
+      releaseBefore: "Entre duas execuções noturnas, uma release publicada atualiza sua ferramenta em poucas horas quando o repositório tem o",
       releaseApp: "GitHub App do awesome-alternatives",
       releaseMiddle: "instalado, ou executa",
       releaseAfter: "no seu workflow de release.",
@@ -317,7 +317,7 @@ export const pages: Pages = {
       sentTitle: "Mensagem enviada",
       sentBody: "Uma pessoa vai responder no endereço que você informou. Uma cópia está a caminho da sua caixa de entrada.",
       reference: "Referência",
-      incomplete: "Preencha seu email, um assunto e uma mensagem.",
+      incomplete: "Preencha seu email e uma mensagem.",
       invalid: "Confira seu endereço de email, e se o assunto e a mensagem não estão longos demais.",
       tooMany: "Muitas mensagens daqui em pouco tempo. Tente de novo em alguns minutos.",
       failed: "Não foi possível enviar a mensagem. Tente de novo, ou escreva para contact@awesome-alternatives.com.",

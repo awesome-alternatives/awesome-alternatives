@@ -41,6 +41,15 @@ describe("refresh of a tool behind an IP allow list", () => {
     );
   });
 
+  it("follows the entry's website, adding it, changing it and dropping it", async () => {
+    const before = { ...published(neon, 23132, true), website: "https://stale.example" };
+    const snapshot = { checkedAt: "2026-09-25T03:17:00.000Z", owners: {}, tools: [before] };
+    const enricher = createEnricher(await checkout(snapshot), snapshot, null, [neon, ripgrep], NOW);
+
+    assert.equal(enricher.enrich({ ...neon, website: "https://neon.example" }, BEHIND_ALLOW_LIST, null)?.website, "https://neon.example");
+    assert.equal("website" in (enricher.enrich(neon, BEHIND_ALLOW_LIST, null) ?? {}), false);
+  });
+
   it("leaves out a tool no run has read yet, which the lost-tool guard does not count", async () => {
     const listed = published(ripgrep, 68622, false);
     const snapshot = { checkedAt: "2026-09-25T03:17:00.000Z", owners: {}, tools: [listed] };

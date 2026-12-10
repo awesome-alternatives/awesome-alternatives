@@ -4,6 +4,30 @@ All notable changes to `refresh` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.23.2] - 2026-12-09
+
+### Bug Fixes
+
+- fix(validate): stop archive.org rate limiting benchmark link checks (#569)
+
+## [0.23.1] - 2026-12-09
+
+### Bug Fixes
+
+- fix(refresh): detect a repository name taken over by another repository (#567)
+
+## [0.23.0] - 2026-12-05
+
+### Features
+
+- feat(site): show a tool's website on its page (#546)
+
+## [0.22.0] - 2026-12-05
+
+### Features
+
+- feat(schema): accept an optional website on tool entries (#544)
+
 ## [0.21.2] - 2026-12-01
 
 ### Bug Fixes

@@ -4,8 +4,8 @@ Send product notifications across email, SMS, push, chat and in-app feeds from o
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Novu](https://github.com/novuhq/novu) | TypeScript | Other | [@novu/react-native@v3.21.1](https://github.com/novuhq/novu/releases/tag/%40novu/react-native%40v3.21.1) signed | 40469 | Courier (full), Knock (full) |
-| [Dittofeed](https://github.com/dittofeed/dittofeed) | TypeScript | MIT | [v0.23.0](https://github.com/dittofeed/dittofeed/releases/tag/v0.23.0) signed | 3095 | Courier (partial), Knock (partial) |
+| [Novu](https://github.com/novuhq/novu) | TypeScript | Other | [@novu/framework@v2.15.1](https://github.com/novuhq/novu/releases/tag/%40novu/framework%40v2.15.1) signed | 40492 | Courier (full), Knock (full) |
+| [Dittofeed](https://github.com/dittofeed/dittofeed) | TypeScript | MIT | [v0.23.0](https://github.com/dittofeed/dittofeed/releases/tag/v0.23.0) signed | 3111 | Courier (partial), Knock (partial) |
 | [Laudspeaker](https://github.com/laudspeaker/laudspeaker) | TypeScript | Other | [v.1.7.0](https://github.com/laudspeaker/laudspeaker/releases/tag/v.1.7.0) signed | 2637 | Knock (partial), Courier (partial) |
 
 [All categories](../README.md#catalog)

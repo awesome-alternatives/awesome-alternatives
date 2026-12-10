@@ -91,8 +91,8 @@ const mail = `mailto:${CONTACT_EMAIL}`;
         <input type="text" name="name" maxlength={CONTACT_LIMITS.name} autocomplete="name" />
       </label>
       <label class="contact-field">
-        <span>{f.subject}</span>
-        <input type="text" name="subject" required maxlength={CONTACT_LIMITS.subject} />
+        <span>{f.subject} <small>({f.optional})</small></span>
+        <input type="text" name="subject" maxlength={CONTACT_LIMITS.subject} />
       </label>
       <label class="contact-field">
         <span>{f.message}</span>
@@ -133,7 +133,9 @@ const mail = `mailto:${CONTACT_EMAIL}`;
     };
 
     const send = async () => {
-      const payload = contactPayload(new FormData(form));
+      const kind = form.elements.namedItem("kind");
+      const kindLabel = kind instanceof HTMLSelectElement ? (kind.selectedOptions[0]?.text ?? "") : "";
+      const payload = contactPayload(new FormData(form), kindLabel);
       if (!payload) {
         error.textContent = messages.incomplete;
         return;

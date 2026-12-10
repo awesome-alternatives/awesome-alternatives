@@ -5,7 +5,7 @@ export const pages: Pages = {
     title: "Acerca de: marcas, niveles de sustitución y la actualización nocturna",
     description:
       "Qué declara una entrada del catálogo, qué se lee de GitHub cada noche y la regla detrás de cada marca que se muestra en una herramienta.",
-    heading: "Lo que dice el catálogo, y cómo lo sabe.",
+    heading: "Lo que dice el catálogo, y cómo lo sabe",
     lede: "{toolCount} herramientas de desarrollo, cada una con lo que sustituye. El resto de lo que ves en una herramienta viene de GitHub, no de quien la añadió.",
     entries: {
       heading: "Qué declara una entrada",
@@ -32,7 +32,7 @@ export const pages: Pages = {
         "La página de la herramienta convierte esto en lo vivo que está un proyecto, nunca en una puntuación. Su edad se cuenta desde la creación del repositorio. El ritmo de versiones es la separación mediana entre sus últimas versiones estables, y aparece a partir de tres. Los colaboradores activos son los autores de commits distintos en la rama por defecto en los últimos {days} días: las cuentas cuyo nombre termina en [bot] quedan fuera, y un commit sin cuenta de GitHub vinculada cuenta por su email, que nunca se publica. Solo se leen los {commits} últimos commits, así que un proyecto más activo muestra un mínimo como 40+. Un flujo con squash merge atribuye cada pull request a un solo autor, aunque la escribieran varios, y para una herramienta que vive en un monorepo el número cubre todo el repositorio, y la página lo indica. Las plataformas solo aparecen cuando los nombres de archivo de la última versión las nombran, y no se adivina nada cuando no lo hacen, ni para una herramienta en un monorepo, cuya última versión puede ser la de otro paquete.",
       maintainerFileBefore: "el archivo de mantenedores descrito en",
       maintainerFileLink: "verificada",
-      releaseBefore: "Entre dos pasadas nocturnas, una release publicada actualiza su herramienta en pocos minutos si el repositorio tiene instalada",
+      releaseBefore: "Entre dos pasadas nocturnas, una release publicada actualiza su herramienta en pocas horas si el repositorio tiene instalada",
       releaseApp: "la app de GitHub awesome-alternatives",
       releaseMiddle: "o ejecuta",
       releaseAfter: "en su workflow de release.",
@@ -317,7 +317,7 @@ export const pages: Pages = {
       sentTitle: "Mensaje enviado",
       sentBody: "Una persona te responderá en la dirección que indicaste. Recibirás una copia en tu bandeja de entrada, en inglés.",
       reference: "Referencia",
-      incomplete: "Indica tu correo, un asunto y un mensaje.",
+      incomplete: "Indica tu correo y un mensaje.",
       invalid: "Revisa tu dirección de correo, y que el asunto y el mensaje no sean demasiado largos.",
       tooMany: "Demasiados mensajes desde aquí en poco tiempo. Vuelve a intentarlo en unos minutos.",
       failed: "No se pudo enviar el mensaje. Vuelve a intentarlo, o escribe a contact@awesome-alternatives.com.",

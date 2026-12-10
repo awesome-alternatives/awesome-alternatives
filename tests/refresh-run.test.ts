@@ -10,6 +10,7 @@ import type { FieldChecks } from "../scripts/lib/maintainer-apply.ts";
 import type { GraphQL, GraphQLErrorEntry, GraphQLResponse } from "../scripts/lib/graphql.ts";
 import { CATALOG_PATH, publish, type Snapshot } from "../scripts/lib/publish.ts";
 import { refreshTools } from "../scripts/lib/refresh-run.ts";
+import type { EnrichedTool, Tool } from "../scripts/lib/types.ts";
 import { catalogOf, checkout, declared, published } from "./catalog-checkout.ts";
 
 const NOW = new Date("2026-09-26T03:17:00.000Z");
@@ -222,5 +223,56 @@ describe("refreshTools", () => {
     const root = await checkout(snapshot);
     const clients = { gql: github(new Set(["fine", "other"])), gh: rest, anonymous: rest, installations: null };
     await assert.rejects(refreshTools(root, snapshot, clients, [fine, other], [fine, other], NOW), /rejected the batch/);
+  });
+
+  describe("a repository name reused by another repository", () => {
+    const ids = (byName: Record<string, number>): GraphQL => {
+      const inner = github(new Set());
+      return {
+        async query<T>(query: string, variables: Record<string, string>) {
+          const answer = await inner.query<Record<string, GqlPulse | null>>(query, variables);
+          if (query.includes("...Pulse")) {
+            for (const node of Object.values(answer.data ?? {})) {
+              if (node) node.databaseId = byName[node.nameWithOwner.split("/")[1] ?? ""] ?? null;
+            }
+          }
+          return answer as GraphQLResponse<T>;
+        },
+        spent: inner.spent,
+      };
+    };
+    const earlier = (tool: Tool, databaseId?: number, repository = tool.repository): EnrichedTool => {
+      const entry = published(tool, 1, false);
+      return { ...entry, repository, repo: { ...entry.repo, ...(databaseId ? { databaseId } : {}) } };
+    };
+    const refresh = async (before: EnrichedTool, gql: GraphQL) => {
+      const snapshot: Snapshot = { checkedAt: "2026-09-25T03:17:00.000Z", owners: {}, tools: [before] };
+      const clients = { gql, gh: rest, anonymous: rest, installations: null };
+      const { tools } = await refreshTools(await checkout(snapshot), snapshot, clients, [fine], [fine], NOW);
+      return tools[0];
+    };
+
+    it("keeps the published facts when the id changes under the same URL", async () => {
+      const kept = await refresh(earlier(fine, 1), ids({ fine: 2 }));
+      assert.equal(kept?.repo.databaseId, 1);
+      assert.equal(kept?.repo.stars, 1);
+    });
+
+    it("publishes the facts and records the id when no earlier run saw one", async () => {
+      const read = await refresh(earlier(fine), ids({ fine: 2 }));
+      assert.equal(read?.repo.databaseId, 2);
+      assert.notEqual(read?.repo.stars, 1);
+    });
+
+    it("publishes the facts when the id is the same", async () => {
+      const read = await refresh(earlier(fine, 2), ids({ fine: 2 }));
+      assert.equal(read?.repo.databaseId, 2);
+      assert.notEqual(read?.repo.stars, 1);
+    });
+
+    it("publishes the facts once the entry names another repository", async () => {
+      const read = await refresh(earlier(fine, 1, "https://github.com/acme/fine_legacy"), ids({ fine: 2 }));
+      assert.equal(read?.repo.databaseId, 2);
+    });
   });
 });

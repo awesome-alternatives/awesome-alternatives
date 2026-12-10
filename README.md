@@ -91,7 +91,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 
 | Category | Tools | What it covers |
 |---|---:|---|
-| [Release automation](catalog/release-automation.md) | 11 | Version bumps, changelogs, tags and published releases from commit history. |
+| [Release automation](catalog/release-automation.md) | 12 | Version bumps, changelogs, tags and published releases from commit history. |
 | [Changelog generation](catalog/changelog.md) | 5 | Changelogs built from commits or pull requests, without driving the release itself. |
 | [JavaScript runtimes](catalog/javascript-runtime.md) | 5 | Engines that run JavaScript and TypeScript outside the browser. |
 | [JavaScript package managers](catalog/javascript-package-manager.md) | 3 | Install and lock npm dependencies. |
@@ -165,9 +165,9 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Mesh VPNs](catalog/mesh-vpn.md) | 10 | Connect devices and servers in a private WireGuard network, wherever they are. |
 | [Remote desktop](catalog/remote-desktop.md) | 9 | Control another computer over the network, for support or remote work. |
 | [Wikis and knowledge bases](catalog/knowledge-base.md) | 18 | Shared pages and documentation for teams, edited in the browser. |
-| [Note-taking apps](catalog/note-taking.md) | 22 | Personal notes on desktop and mobile, with sync. |
+| [Note-taking apps](catalog/note-taking.md) | 23 | Personal notes on desktop and mobile, with sync. |
 | [Recipe managers](catalog/recipe-manager.md) | 8 | Keep recipes, plan meals and build shopping lists from them. |
-| [Project management](catalog/project-management.md) | 25 | Issues, tasks and boards for planning team work. |
+| [Project management](catalog/project-management.md) | 26 | Issues, tasks and boards for planning team work. |
 | [Video conferencing](catalog/video-conferencing.md) | 11 | Video meetings in the browser or an app. |
 | [Newsletters and email marketing](catalog/newsletter.md) | 11 | Mailing lists, campaigns and subscriber management. |
 | [Forms and surveys](catalog/forms-surveys.md) | 9 | Build forms and surveys and collect the answers. |

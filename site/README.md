@@ -52,6 +52,12 @@ docker run -p 8080:8080 awesome-alternatives-site
 nginx serves it on port 8080, with `/healthz` for probes. A page URL without its trailing slash
 answers 301 to the slashed one, so every page lives at a single URL.
 
+The image keeps only the gzip copy of each text file (`gzip_static always`), next to an empty
+file of the same name that lets nginx resolve `index.html` and directory redirects. nginx
+decompresses the copy on the fly (`gunzip on`) for a client that does not accept gzip. Keeping
+both copies doubled the image. `scripts/smoke-image.sh <base-url>` checks a running image answers
+the same body with and without gzip; CI runs it on every build.
+
 `pnpm build` also writes `sitemap-index.xml` and fails when the sitemap misses a tool, a target or a
 comparison from `generated/catalog.json`.
 

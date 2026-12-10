@@ -196,7 +196,7 @@ impl Search {
             });
         }
         let relevance = match (&filters.replaces, &loaded.index, &vector) {
-            (None, Some(index), Some(v)) => Some(index.relevance(v)),
+            (None, Some(index), Some(v)) => Some(index.relevance(query, v)),
             _ => None,
         };
         Interpretation {

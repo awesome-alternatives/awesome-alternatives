@@ -10,10 +10,6 @@ const BACKOFF_MS = 1000;
 
 const pause = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 
-function transient(status: number): boolean {
-  return status === 429 || status >= 500;
-}
-
 const GITHUB_BLOB = /^https:\/\/github\.com\/([A-Za-z0-9-]+)\/([A-Za-z0-9._-]+)\/blob\/([^/#?]+)\/([^#?]+)/;
 
 export function githubContentsApi(url: string): string | null {
@@ -34,29 +30,21 @@ async function confirmedByApi(api: string, token: string, fetchImpl: typeof fetc
   }
 }
 
+const TRANSIENT_PROBLEM = / answered (?:429|5\d\d)$|did not answer/;
+
 export async function unreachable(
   url: string,
-  fetchImpl: typeof fetch = fetch,
+  check: LinkCheck = safely,
   wait: (ms: number) => Promise<void> = pause,
   token?: string,
+  fetchImpl: typeof fetch = fetch,
 ): Promise<string | null> {
   const api = token ? githubContentsApi(url) : null;
   if (api && token && (await confirmedByApi(api, token, fetchImpl))) return null;
-  let problem = "";
+  let problem: string | null = null;
   for (let attempt = 1; attempt <= ATTEMPTS; attempt++) {
-    try {
-      const res = await fetchImpl(url, {
-        headers: { "user-agent": USER_AGENT },
-        redirect: "follow",
-        signal: AbortSignal.timeout(TIMEOUT_MS),
-      });
-      await res.body?.cancel();
-      if (res.ok) return null;
-      problem = `${url} answered ${res.status}`;
-      if (!transient(res.status)) return problem;
-    } catch (e) {
-      problem = `${url} did not answer: ${(e as Error).message}`;
-    }
+    problem = await check(url);
+    if (!problem || !TRANSIENT_PROBLEM.test(problem)) return problem;
     if (attempt < ATTEMPTS) await wait(BACKOFF_MS * attempt);
   }
   return problem;

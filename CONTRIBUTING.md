@@ -451,7 +451,7 @@ nightly run in the cluster applies the fields above but does not open pull reque
 
 ### Refreshing your entry after a release
 
-The catalog is rebuilt every night. To have a new release show up within minutes instead, either
+The catalog is rebuilt every night. To have a new release picked up within minutes instead, either
 install the app above, which refreshes the repository's entries whenever it publishes a release, or
 add [`refresh-action`](https://github.com/awesome-alternatives/refresh-action) to your release
 workflow if you would rather not install an app:
@@ -525,7 +525,18 @@ category: monorepo-tool
 The version is the one npm tags `latest`. If the registry cannot be read, the entry keeps the version
 it had. `package` works with or without `path`, and npm is the only registry it reads for now.
 
+## When the site is released
+
+The API reads the catalog from `main`, so it follows a catalog commit within minutes. The site bakes
+the catalog into its image, so commits that only refresh data (`chore(catalog)`) are released
+together every six hours, and not at all when there is none. Any other releasable commit is released
+as soon as it lands, and takes the waiting data with it. Starting the Release workflow by hand
+releases at once.
+
 ## Running the checks locally
+
+The scripts and tests need Node 24 or newer (`engines` in `package.json`, pinned in `.nvmrc`). Under
+Node 22 the deadline tests in `tests/safe-link.test.ts` are cancelled instead of passing.
 
 ```bash
 pnpm install
@@ -659,16 +670,19 @@ as `awesome-alternatives-refresh[bot]`, the write app's bot user, here and in Gi
 it runs the migration and nothing else, needing only `DATABASE_URL`, so a Job or an init
 container can apply the schema with the owner role before the refresh starts.
 
-### Gone and renamed repositories
+### Gone, renamed and taken-over repositories
 
 A repository that GitHub no longer answers for, because it was deleted or made private, does not
 stop the refresh: the tool stays in the catalog with its last published facts, as one behind an IP
 allow list does. A repository that answers under another name is still read through GitHub's
 redirect, but its maintainer file is not applied until the entry names the repository it really is.
+A name that another repository took over is told apart by its GitHub id: when the id changes under
+the same `repository:` URL, the tool keeps its last published facts instead of taking the new
+repository's stars, language, license and releases, until the entry names another repository.
 
-Both need a person, so the [Repository moves](.github/workflows/repo-moves.yml) workflow asks every
-day which repositories in `data/tools` are gone or renamed, and opens a pull request for each on a
-`repository/<slug>` branch: one that removes the entry of a gone repository, one that points
+All three need a person, so the [Repository moves](.github/workflows/repo-moves.yml) workflow asks every
+day which repositories in `data/tools` are gone, renamed or taken over, and opens a pull request for each on a
+`repository/<slug>` branch: one that removes the entry of a gone or taken-over repository, one that points
 `repository:` at the new name. Merge it, or close it and fix the entry by hand: a closed pull
 request is not opened again for the same finding, only when the repository moves again. It opens at
 most five a run and leaves the rest to the next one. To run it now, start it from Actions.
@@ -684,7 +698,7 @@ tool on the site (its "Read from GitHub" day and its star count) and the first p
 
 - the catalog on main was read from GitHub more than 26 hours ago (`STALE_AFTER_HOURS`), one missed
   nightly run and some margin
-- the site or the API still serves an older catalog 3 hours after the last catalog commit
+- the site or the API still serves an older catalog 8 hours after the last catalog commit
   (`DEPLOY_GRACE_HOURS`), a refresh that committed but never went out
 - the site or the API does not answer after three attempts
 

@@ -3,7 +3,7 @@ export const pages = {
     title: "About: marks, fit levels and the nightly refresh",
     description:
       "What an entry in the catalog states, what is read from GitHub every night, and the rule behind every mark shown on a tool.",
-    heading: "What the catalog says, and how it knows.",
+    heading: "What the catalog says, and how it knows",
     lede: "{toolCount} developer tools, each listed with what it replaces. The rest of what you see on a tool comes from GitHub, not from whoever added it.",
     entries: {
       heading: "What an entry states",
@@ -30,7 +30,7 @@ export const pages = {
         "The tool page turns these into how alive a project is, never into a score. Its age is counted from the day the repository was created. The release cadence is the median gap between its latest stable releases, shown once there are three. Active contributors are the distinct commit authors on the default branch in the last {days} days: accounts whose name ends in [bot] are left out, and a commit linked to no GitHub account counts by its email, which is never published. Only the latest {commits} commits are read, so a busier project shows a lower bound such as 40+. A squash-merge workflow credits one author per pull request, whoever else co-wrote it, and for a tool that lives in a monorepo the count covers the whole repository, which the page says. Platforms are shown only when the file names of the latest release name them, and nothing is guessed when they do not, nor for a tool in a monorepo, whose latest release may be another package's.",
       maintainerFileBefore: "the maintainer file described under",
       maintainerFileLink: "verified",
-      releaseBefore: "Between two nightly runs, a published release refreshes its tool within minutes when the repository has the",
+      releaseBefore: "Between two nightly runs, a published release refreshes its tool within hours when the repository has the",
       releaseApp: "awesome-alternatives GitHub App",
       releaseMiddle: "installed, or runs",
       releaseAfter: "in its release workflow.",
@@ -315,7 +315,7 @@ export const pages = {
       sentTitle: "Message sent",
       sentBody: "A person will answer at the address you gave. A copy is on its way to your inbox.",
       reference: "Reference",
-      incomplete: "Fill in your email, a subject and a message.",
+      incomplete: "Fill in your email and a message.",
       invalid: "Check your email address, and that the subject and message are not too long.",
       tooMany: "Too many messages from here in a short time. Please try again in a few minutes.",
       failed: "The message could not be sent. Please try again, or write to contact@awesome-alternatives.com.",

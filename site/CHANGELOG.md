@@ -4,6 +4,355 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.51] - 2026-12-10
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.50] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.49] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.145.48] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.47] - 2026-12-09
+
+### Bug Fixes
+
+- fix(refresh): detect a repository name taken over by another repository (#567)
+
+## [0.145.46] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.45] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.44] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh build123d
+
+## [0.145.43] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh phase
+- chore(catalog): refresh shlink
+
+## [0.145.42] - 2026-12-09
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.41] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh ferrflow
+
+## [0.145.40] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.39] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh armorpaint armory
+- chore(catalog): refresh knovum
+
+## [0.145.38] - 2026-12-08
+
+### Bug Fixes
+
+- perf(site): cut the site image from 2.1 GB to about 0.9 GB (#560)
+
+## [0.145.37] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.36] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.35] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+- chore(catalog): refresh from GitHub
+
+## [0.145.34] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+- chore(catalog): refresh traduora
+- chore(catalog): refresh ever-gauzy
+
+## [0.145.33] - 2026-12-08
+
+### Bug Fixes
+
+- fix(site): serve the site 404 page outside a locale prefix (#557)
+
+## [0.145.32] - 2026-12-08
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.31] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.145.30] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.29] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.28] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.27] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.26] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.25] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.24] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.23] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.22] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.21] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.20] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.19] - 2026-12-07
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.18] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.17] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.16] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.15] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.14] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.13] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.12] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.11] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.10] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.9] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.8] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.7] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.6] - 2026-12-06
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh lfsx
+
+## [0.145.5] - 2026-12-05
+
+### Bug Fixes
+
+- fix(site): make the contact subject optional (#549)
+
+## [0.145.4] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.3] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.2] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh lfsx
+
+## [0.145.1] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.145.0] - 2026-12-05
+
+### Features
+
+- feat(site): show a tool's website on its page (#546)
+
+## [0.144.3] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.144.2] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh lfsx
+
+## [0.144.1] - 2026-12-05
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.144.0] - 2026-12-05
+
+### Features
+
+- feat(schema): accept an optional website on tool entries (#544)
+
+### Bug Fixes
+
+- chore(catalog): refresh open-sunsama
+- chore(catalog): refresh audiosmith voxtmini
+
 ## [0.143.110] - 2026-12-05
 
 ### Bug Fixes

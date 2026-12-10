@@ -4,11 +4,11 @@ Store, rotate and hand out secrets to applications.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [HashiCorp Vault](https://github.com/hashicorp/vault) | Go | Other | [v2.2.2](https://github.com/hashicorp/vault/releases/tag/v2.2.2) signed | 36598 | AWS Secrets Manager (full), Doppler (partial) |
-| [Infisical](https://github.com/Infisical/infisical) | TypeScript | Other | [v0.167.23](https://github.com/Infisical/infisical/releases/tag/v0.167.23) signed | 31456 | HashiCorp Vault (partial), Doppler (full) |
-| [OpenBao](https://github.com/openbao/openbao) | Go | MPL-2.0 | [v2.7.3](https://github.com/openbao/openbao/releases/tag/v2.7.3) signed | 9465 | HashiCorp Vault (drop-in), Doppler (partial) |
-| [External Secrets Operator](https://github.com/external-secrets/external-secrets) | Go | Apache-2.0 | [helm-chart-2.15.0](https://github.com/external-secrets/external-secrets/releases/tag/helm-chart-2.15.0) signed | 6982 | none |
+| [HashiCorp Vault](https://github.com/hashicorp/vault) | Go | Other | [v2.2.2](https://github.com/hashicorp/vault/releases/tag/v2.2.2) signed | 36622 | AWS Secrets Manager (full), Doppler (partial) |
+| [Infisical](https://github.com/Infisical/infisical) | TypeScript | Other | [v0.167.23](https://github.com/Infisical/infisical/releases/tag/v0.167.23) signed | 33549 | HashiCorp Vault (partial), Doppler (full) |
+| [OpenBao](https://github.com/openbao/openbao) | Go | MPL-2.0 | [v2.7.3](https://github.com/openbao/openbao/releases/tag/v2.7.3) signed | 9548 | HashiCorp Vault (drop-in), Doppler (partial) |
+| [External Secrets Operator](https://github.com/external-secrets/external-secrets) | Go | Apache-2.0 | [helm-chart-2.15.0](https://github.com/external-secrets/external-secrets/releases/tag/helm-chart-2.15.0) signed | 6993 | none |
+| [Phase](https://github.com/phasehq/phase) | Python | Other | [v2.84.0](https://github.com/phasehq/phase/releases/tag/v2.84.0) signed | 964 | Doppler (full) |
 | [Conjur](https://github.com/cyberark/conjur) | Ruby | Other | [v1.27.0](https://github.com/cyberark/conjur/releases/tag/v1.27.0) | 959 | HashiCorp Vault (partial) |
-| [Phase](https://github.com/phasehq/console) | TypeScript | Other | [v2.82.0](https://github.com/phasehq/console/releases/tag/v2.82.0) signed | 959 | Doppler (full) |
 
 [All categories](../README.md#catalog)

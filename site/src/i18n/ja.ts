@@ -20,7 +20,7 @@ export const ja: Messages = {
     searchSubmit: "検索",
     languageLabel: "言語",
     feedTitle: "awesome-alternatives：新着ツール",
-    socialAlt: "awesome-alternatives：使っているツールと、求めるものを入力してください。",
+    socialAlt: "awesome-alternatives：使っているツールと、求めるものを入力してください",
     nav: {
       label: "メイン",
       browse: "一覧",
@@ -48,7 +48,7 @@ export const ja: Messages = {
     title: "awesome-alternatives：今使っている開発ツールの代替を探す",
     description:
       "開発ツールの代替を、言語、ライセンス、置き換えの度合いで検索できます。スター数、リリース、署名は GitHub から直接取得しています。",
-    heading: "使っているツールと、求めるものを入力してください。",
+    heading: "使っているツールと、求めるものを入力してください",
     lede: "{count}件のツール。リリース情報は毎晩 GitHub から取得し、手入力は一切ありません",
     noscriptBefore: "検索には JavaScript が必要です。すべてのツールは下に掲載しています：",
     noscriptLink: "置き換えたいツールから探す",

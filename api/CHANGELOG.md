@@ -4,6 +4,18 @@ All notable changes to `api` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.28.2] - 2026-12-08
+
+### Bug Fixes
+
+- fix(api): return no tools for a query nothing in the catalog answers (#548)
+
+## [0.28.1] - 2026-12-05
+
+### Bug Fixes
+
+- fix(api): bump dependencies to clear cargo audit advisories (#550)
+
 ## [0.28.0] - 2026-10-10
 
 ### Features
