@@ -15,5 +15,6 @@ Version bumps, changelogs, tags and published releases from commit history.
 | [cocogitto](https://github.com/cocogitto/cocogitto) | Rust | MIT | [7.0.0](https://github.com/cocogitto/cocogitto/releases/tag/7.0.0) | 1242 | semantic-release (full), conventional-changelog (partial) |
 | [knope](https://github.com/knope-dev/knope) | Rust | MIT | [config/v0.4.5](https://github.com/knope-dev/knope/releases/tag/config/v0.4.5) signed | 217 | semantic-release (full), Changesets (full) |
 | [FerrFlow](https://github.com/FerrLabs/FerrFlow) verified | Rust | MIT | [v7.37.8](https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.8) signed | 6 | semantic-release (full), release-please (full), Changesets (full), release-plz (full), knope (full), cocogitto (full), git-cliff (partial), Lerna (partial), conventional-changelog (partial), cargo-release (full) |
+| [Versionary](https://github.com/jolars/versionary) | TypeScript | MIT | [v1.11.1](https://github.com/jolars/versionary/releases/tag/v1.11.1) signed | 6 | semantic-release (partial), release-please (full) |
 
 [All categories](../README.md#catalog)

@@ -91,7 +91,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 
 | Category | Tools | What it covers |
 |---|---:|---|
-| [Release automation](catalog/release-automation.md) | 11 | Version bumps, changelogs, tags and published releases from commit history. |
+| [Release automation](catalog/release-automation.md) | 12 | Version bumps, changelogs, tags and published releases from commit history. |
 | [Changelog generation](catalog/changelog.md) | 5 | Changelogs built from commits or pull requests, without driving the release itself. |
 | [JavaScript runtimes](catalog/javascript-runtime.md) | 5 | Engines that run JavaScript and TypeScript outside the browser. |
 | [JavaScript package managers](catalog/javascript-package-manager.md) | 3 | Install and lock npm dependencies. |

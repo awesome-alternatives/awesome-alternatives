@@ -1,6 +1,6 @@
 {
   "stats": {
-    "tools": 2763,
+    "tools": 2764,
     "categories": 344,
     "targets": 925,
     "verified": 6
@@ -19742,6 +19742,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "jolars": {
+      "login": "jolars",
+      "kind": "user",
+      "name": "Johan Larsson",
+      "bio": "Postdoc in statistics at the Department of Mathematical Sciences, University of Copenhagen",
+      "website": "https://jolars.co",
+      "url": "https://github.com/jolars"
     }
   },
   "tools": [
@@ -316560,6 +316568,114 @@
       "deploy": [
         "container"
       ]
+    },
+    {
+      "slug": "versionary",
+      "name": "Versionary",
+      "repository": "https://github.com/jolars/versionary",
+      "category": "release-automation",
+      "replaces": [
+        {
+          "tool": "semantic-release",
+          "fit": "partial",
+          "note": "Automates version bumps, changelogs, tags, and GitHub releases from Conventional Commits. Registry publishing runs separately in CI."
+        },
+        {
+          "tool": "release-please",
+          "fit": "full",
+          "note": "Opens release pull requests with version bumps and changelogs, then creates tags and GitHub releases after merge."
+        }
+      ],
+      "affiliation": null,
+      "website": "https://versionary.dev/",
+      "path": null,
+      "addedAt": "2026-12-10T14:07:57.000Z",
+      "editedAt": "2026-12-10T14:07:57.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "jolars/versionary",
+        "description": null,
+        "homepage": "https://versionary.dev",
+        "language": "TypeScript",
+        "license": "MIT",
+        "stars": 6,
+        "forks": 0,
+        "topics": [
+          "conventional-changelog",
+          "conventional-commits",
+          "release-automation",
+          "semantic-versioning",
+          "semver",
+          "versioning"
+        ],
+        "databaseId": 1210277556,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-04-14T08:55:16Z",
+        "pushedAt": "2026-12-10T12:40:58Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-10",
+        "stars": [6]
+      },
+      "release": {
+        "tag": "v1.11.1",
+        "publishedAt": "2026-12-01T07:46:40Z",
+        "url": "https://github.com/jolars/versionary/releases/tag/v1.11.1",
+        "source": "release",
+        "signed": true
+      },
+      "releases": [
+        {
+          "tag": "v1.11.1",
+          "name": "retry transient GitHub pull request listing failures (5ee5501)",
+          "publishedAt": "2026-12-01T07:46:40Z",
+          "url": "https://github.com/jolars/versionary/releases/tag/v1.11.1",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.11.0",
+          "name": "support {{date}} in regex replacements (82e68dd)",
+          "publishedAt": "2026-11-13T22:15:52Z",
+          "url": "https://github.com/jolars/versionary/releases/tag/v1.11.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.10.0",
+          "name": "support per-package release modes (a09e593)",
+          "publishedAt": "2026-11-03T21:08:49Z",
+          "url": "https://github.com/jolars/versionary/releases/tag/v1.10.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.9.0",
+          "name": "add configurable checks for release PRs (5333fee)",
+          "publishedAt": "2026-10-30T08:05:03Z",
+          "url": "https://github.com/jolars/versionary/releases/tag/v1.9.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.8.0",
+          "name": "support external release workflows (3754ab4)",
+          "publishedAt": "2026-10-28T14:45:13Z",
+          "url": "https://github.com/jolars/versionary/releases/tag/v1.8.0",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 1,
+        "capped": false
+      },
+      "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
     },
     {
       "slug": "vert",
