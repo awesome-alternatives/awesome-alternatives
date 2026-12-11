@@ -1,6 +1,6 @@
 {
   "name": "awesome-alternatives-site",
-  "version": "0.145.56",
+  "version": "0.145.57",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@11.20.0",
