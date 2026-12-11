@@ -5,7 +5,7 @@ Run functions and scale-to-zero services on your own cluster, triggered by HTTP 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [OpenFaaS](https://github.com/openfaas/faas) | Go | Other | [0.27.13](https://github.com/openfaas/faas/releases/tag/0.27.13) | 26274 | AWS Lambda (partial) |
-| [Fission](https://github.com/fission/fission) | Go | Apache-2.0 | [v1.27.0](https://github.com/fission/fission/releases/tag/v1.27.0) signed | 8958 | AWS Lambda (full) |
+| [Fission](https://github.com/fission/fission) | Go | Apache-2.0 | [v1.27.0](https://github.com/fission/fission/releases/tag/v1.27.0) signed | 8959 | AWS Lambda (full) |
 | [Apache OpenWhisk](https://github.com/apache/openwhisk) | Scala | Apache-2.0 | [2.0.0](https://github.com/apache/openwhisk/releases/tag/2.0.0) signed | 6804 | AWS Lambda (full) |
 | [Spin](https://github.com/spinframework/spin) | Rust | Apache-2.0 | [v4.3.1](https://github.com/spinframework/spin/releases/tag/v4.3.1) signed | 6598 | AWS Lambda (partial) |
 | [Knative Serving](https://github.com/knative/serving) | Go | Apache-2.0 | [knative-v1.24.2](https://github.com/knative/serving/releases/tag/knative-v1.24.2) | 6135 | AWS Lambda (partial) |

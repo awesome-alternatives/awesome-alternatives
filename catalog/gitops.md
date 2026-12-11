@@ -5,10 +5,10 @@ Keep Kubernetes clusters in sync with manifests stored in git.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Argo CD](https://github.com/argoproj/argo-cd) | Go | Apache-2.0 | [v3.6.6](https://github.com/argoproj/argo-cd/releases/tag/v3.6.6) signed | 24793 | Flux (full), Spinnaker (partial), Octopus Deploy (partial) |
-| [Flux](https://github.com/fluxcd/flux2) | Go | Apache-2.0 | [v2.10.2](https://github.com/fluxcd/flux2/releases/tag/v2.10.2) signed | 8781 | Argo CD (full) |
-| [werf](https://github.com/werf/werf) | Go | Apache-2.0 | [v3.14.0](https://github.com/werf/werf/releases/tag/v3.14.0) | 4739 | Argo CD (partial) |
-| [Kargo](https://github.com/akuity/kargo) | Go | Apache-2.0 | [v1.12.8](https://github.com/akuity/kargo/releases/tag/v1.12.8) signed | 3844 | Spinnaker (partial) |
-| [Fleet](https://github.com/rancher/fleet) | Go | Apache-2.0 | [v0.17.0](https://github.com/rancher/fleet/releases/tag/v0.17.0) signed | 1742 | Argo CD (full) |
+| [Flux](https://github.com/fluxcd/flux2) | Go | Apache-2.0 | [v2.10.2](https://github.com/fluxcd/flux2/releases/tag/v2.10.2) signed | 8786 | Argo CD (full) |
+| [werf](https://github.com/werf/werf) | Go | Apache-2.0 | [v3.14.0](https://github.com/werf/werf/releases/tag/v3.14.0) | 4740 | Argo CD (partial) |
+| [Kargo](https://github.com/akuity/kargo) | Go | Apache-2.0 | [v1.12.8](https://github.com/akuity/kargo/releases/tag/v1.12.8) signed | 3847 | Spinnaker (partial) |
+| [Fleet](https://github.com/rancher/fleet) | Go | Apache-2.0 | [v0.17.0](https://github.com/rancher/fleet/releases/tag/v0.17.0) signed | 1743 | Argo CD (full) |
 | [Kluctl](https://github.com/kluctl/kluctl) | Go | Apache-2.0 | [v2.28.2](https://github.com/kluctl/kluctl/releases/tag/v2.28.2) | 888 | Argo CD (partial), Flux (partial) |
 
 [All categories](../README.md#catalog)

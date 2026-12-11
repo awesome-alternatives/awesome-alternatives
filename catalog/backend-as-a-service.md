@@ -4,14 +4,14 @@ Auth, database, storage and APIs for an app, without writing the backend.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Supabase](https://github.com/supabase/supabase) | TypeScript | Apache-2.0 | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) signed | 115954 | Firebase (full) |
-| [PocketBase](https://github.com/pocketbase/pocketbase) archived | Go | MIT | [v0.40.6](https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6) | 61626 | Firebase (partial) |
-| [Appwrite](https://github.com/appwrite/appwrite) | TypeScript | BSD-3-Clause | [2.8.0](https://github.com/appwrite/appwrite/releases/tag/2.8.0) signed | 58914 | Firebase (full) |
-| [Hasura GraphQL Engine](https://github.com/hasura/graphql-engine) | TypeScript | Apache-2.0 | [v2.51.9](https://github.com/hasura/graphql-engine/releases/tag/v2.51.9) | 32125 | Firebase (partial) |
+| [Supabase](https://github.com/supabase/supabase) | TypeScript | Apache-2.0 | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) signed | 115966 | Firebase (full) |
+| [PocketBase](https://github.com/pocketbase/pocketbase) archived | Go | MIT | [v0.40.6](https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6) | 61623 | Firebase (partial) |
+| [Appwrite](https://github.com/appwrite/appwrite) | TypeScript | BSD-3-Clause | [2.8.0](https://github.com/appwrite/appwrite/releases/tag/2.8.0) signed | 58920 | Firebase (full) |
+| [Hasura GraphQL Engine](https://github.com/hasura/graphql-engine) | TypeScript | Apache-2.0 | [v2.51.9](https://github.com/hasura/graphql-engine/releases/tag/v2.51.9) | 32124 | Firebase (partial) |
 | [Parse Server](https://github.com/parse-community/parse-server) | JavaScript | Apache-2.0 | [9.12.0](https://github.com/parse-community/parse-server/releases/tag/9.12.0) | 21402 | Firebase (full) |
-| [Convex](https://github.com/convex/convex-backend) | TypeScript | Other | [precompiled-2026-11-30-e48d3c8](https://github.com/convex/convex-backend/releases/tag/precompiled-2026-11-30-e48d3c8) | 12847 | Firebase (full) |
+| [Convex](https://github.com/convex/convex-backend) | TypeScript | Other | [precompiled-2026-11-30-e48d3c8](https://github.com/convex/convex-backend/releases/tag/precompiled-2026-11-30-e48d3c8) | 12848 | Firebase (full) |
 | [Instant](https://github.com/instantdb/instant) | TypeScript | Apache-2.0 | none | 10592 | Firebase (partial) |
-| [Nhost](https://github.com/nhost/nhost) | TypeScript | MIT | [cli@1.54.2](https://github.com/nhost/nhost/releases/tag/cli%401.54.2) signed | 9404 | Firebase (full) |
+| [Nhost](https://github.com/nhost/nhost) | TypeScript | MIT | [cli@1.54.2](https://github.com/nhost/nhost/releases/tag/cli%401.54.2) signed | 9406 | Firebase (full) |
 | [TrailBase](https://github.com/trailbaseio/trailbase) | Rust | OSL-3.0 | [v0.37.5](https://github.com/trailbaseio/trailbase/releases/tag/v0.37.5) | 5803 | Firebase (partial), PocketBase (full) |
 | [Kuzzle](https://github.com/kuzzleio/kuzzle) | TypeScript | Apache-2.0 | [v2.63.1](https://github.com/kuzzleio/kuzzle/releases/tag/v2.63.1) | 1666 | Firebase (partial) |
 

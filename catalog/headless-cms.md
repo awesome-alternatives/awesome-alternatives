@@ -4,19 +4,19 @@ Manage content in an admin UI and deliver it to any front end through an API.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Strapi](https://github.com/strapi/strapi) | TypeScript | Other | [v5.66.0](https://github.com/strapi/strapi/releases/tag/v5.66.0) | 73691 | Contentful (full) |
-| [Payload](https://github.com/payloadcms/payload) | TypeScript | MIT | [v3.95.0](https://github.com/payloadcms/payload/releases/tag/v3.95.0) | 46204 | Contentful (full), Strapi (full) |
-| [Directus](https://github.com/directus/directus) | TypeScript | Other | [v12.7.0](https://github.com/directus/directus/releases/tag/v12.7.0) signed | 39075 | Contentful (full) |
-| [Wagtail](https://github.com/wagtail/wagtail) | Python | BSD-3-Clause | [v8.1.1](https://github.com/wagtail/wagtail/releases/tag/v8.1.1) | 20731 | Contentful (partial) |
-| [Decap CMS](https://github.com/decaporg/decap-cms) | JavaScript | MIT | [decap-cms@3.19.0](https://github.com/decaporg/decap-cms/releases/tag/decap-cms%403.19.0) | 19515 | Contentful (partial) |
+| [Strapi](https://github.com/strapi/strapi) | TypeScript | Other | [v5.66.0](https://github.com/strapi/strapi/releases/tag/v5.66.0) | 73696 | Contentful (full) |
+| [Payload](https://github.com/payloadcms/payload) | TypeScript | MIT | [v3.96.0](https://github.com/payloadcms/payload/releases/tag/v3.96.0) | 46216 | Contentful (full), Strapi (full) |
+| [Directus](https://github.com/directus/directus) | TypeScript | Other | [v12.7.0](https://github.com/directus/directus/releases/tag/v12.7.0) signed | 39074 | Contentful (full) |
+| [Wagtail](https://github.com/wagtail/wagtail) | Python | BSD-3-Clause | [v8.1.1](https://github.com/wagtail/wagtail/releases/tag/v8.1.1) | 20733 | Contentful (partial) |
+| [Decap CMS](https://github.com/decaporg/decap-cms) | JavaScript | MIT | [decap-cms@3.19.0](https://github.com/decaporg/decap-cms/releases/tag/decap-cms%403.19.0) | 19517 | Contentful (partial) |
 | [TinaCMS](https://github.com/tinacms/tinacms) | TypeScript | Apache-2.0 | [tinacms@3.15.2](https://github.com/tinacms/tinacms/releases/tag/tinacms%403.15.2) signed | 13908 | Contentful (partial) |
-| [Keystone](https://github.com/keystonejs/keystone) | TypeScript | MIT | [2026-11-26](https://github.com/keystonejs/keystone/releases/tag/2026-11-26) signed | 10007 | Contentful (full) |
+| [Keystone](https://github.com/keystonejs/keystone) | TypeScript | MIT | [2026-11-26](https://github.com/keystonejs/keystone/releases/tag/2026-11-26) signed | 10009 | Contentful (full) |
 | [Webiny](https://github.com/webiny/webiny-js) | TypeScript | Other | [v6.5.4](https://github.com/webiny/webiny-js/releases/tag/v6.5.4) | 8060 | Contentful (full) |
 | [ApostropheCMS](https://github.com/apostrophecms/apostrophe) | JavaScript | none | [apostrophe@4.34.1](https://github.com/apostrophecms/apostrophe/releases/tag/apostrophe%404.34.1) | 4682 | Contentful (partial) |
-| [Pages CMS](https://github.com/hunvreus/pagescms) | TypeScript | MIT | [3.2.0](https://github.com/hunvreus/pagescms/releases/tag/3.2.0) | 4376 | Decap CMS (full) |
+| [Pages CMS](https://github.com/hunvreus/pagescms) | TypeScript | MIT | [3.2.0](https://github.com/hunvreus/pagescms/releases/tag/3.2.0) | 4380 | Decap CMS (full) |
 | [Outstatic](https://github.com/avitorio/outstatic) | TypeScript | Other | [v2.2.5](https://github.com/avitorio/outstatic/releases/tag/v2.2.5) signed | 3171 | Decap CMS (partial) |
-| [Sveltia CMS](https://github.com/sveltia/sveltia-cms) | JavaScript | MIT | [v5.7.0](https://github.com/sveltia/sveltia-cms/releases/tag/v5.7.0) | 3167 | Decap CMS (drop-in) |
-| [Keystatic](https://github.com/Thinkmill/keystatic) | TypeScript | MIT | [@keystatic/next@5.0.5](https://github.com/Thinkmill/keystatic/releases/tag/%40keystatic/next%405.0.5) | 2557 | Decap CMS (full) |
+| [Sveltia CMS](https://github.com/sveltia/sveltia-cms) | JavaScript | MIT | [v5.7.1](https://github.com/sveltia/sveltia-cms/releases/tag/v5.7.1) | 3169 | Decap CMS (drop-in) |
+| [Keystatic](https://github.com/Thinkmill/keystatic) | TypeScript | MIT | [@keystatic/next@5.0.5](https://github.com/Thinkmill/keystatic/releases/tag/%40keystatic/next%405.0.5) | 2559 | Decap CMS (full) |
 | [Squidex](https://github.com/Squidex/squidex) | C# | MIT | [7.24.0](https://github.com/Squidex/squidex/releases/tag/7.24.0) | 2517 | Contentful (full) |
 | [Cockpit](https://github.com/Cockpit-HQ/Cockpit) | PHP | Other | [v2.14.2](https://github.com/Cockpit-HQ/Cockpit/releases/tag/v2.14.2) | 765 | Contentful (partial) |
 

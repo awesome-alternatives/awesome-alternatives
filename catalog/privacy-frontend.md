@@ -6,6 +6,6 @@ Alternative web front ends to YouTube, Reddit and other sites, without ads, trac
 |---|---|---|---|---:|---|
 | [Invidious](https://github.com/iv-org/invidious) | Crystal | AGPL-3.0 | [v2.20261114.0](https://github.com/iv-org/invidious/releases/tag/v2.20261114.0) signed | 26363 | YouTube (partial) |
 | [Piped](https://github.com/TeamPiped/Piped) | Vue | AGPL-3.0 | none | 10343 | YouTube (partial) |
-| [Redlib](https://github.com/redlib-org/redlib) | Rust | AGPL-3.0 | [v0.40.0](https://github.com/redlib-org/redlib/releases/tag/v0.40.0) | 4073 | Reddit (partial) |
+| [Redlib](https://github.com/redlib-org/redlib) | Rust | AGPL-3.0 | [v0.40.0](https://github.com/redlib-org/redlib/releases/tag/v0.40.0) | 4076 | Reddit (partial) |
 
 [All categories](../README.md#catalog)
