@@ -10548,7 +10548,6 @@
   {"type":"released","slug":"windmill","at":"2026-12-07T05:17:49.500Z","commit":"d25eb5feaa218eea2bf464d158ffb1104c95318c","from":"v1.899.0","to":"v1.901.0"},
   {"type":"released","slug":"xstate","at":"2026-12-07T05:17:49.500Z","commit":"d25eb5feaa218eea2bf464d158ffb1104c95318c","from":"xstate@5.33.4","to":"xstate@5.33.5"},
   {"type":"released","slug":"zot","at":"2026-12-07T05:17:49.500Z","commit":"d25eb5feaa218eea2bf464d158ffb1104c95318c","from":"v2.1.23","to":"v2.1.24"},
-  {"type":"released","slug":"lfsx","at":"2026-12-07T14:21:43.511Z","commit":"83cb2ec7cc5e761aaaf283969d191cdf325035b0","from":"v1.26.150","to":"v1.26.151"},
   {"type":"released","slug":"lfsx","at":"2026-12-07T16:13:54.630Z","commit":"b44ffeea1ecd845bbe0b6939f165ad5355e4cd3b","from":"v1.26.151","to":"v1.26.152"},
   {"type":"released","slug":"lfsx","at":"2026-12-07T18:15:05.037Z","commit":"beb4b23ccf9de9547e8dc8a66554ba20bd8678d2","from":"v1.26.152","to":"v1.26.153"},
   {"type":"released","slug":"lfsx","at":"2026-12-07T19:57:03.175Z","commit":"fdf4170cedcada67b383b45f648081b6bc453e65","from":"v1.26.153","to":"site@2026.12.12"},
@@ -11327,5 +11326,6 @@
   {"type":"released","slug":"whitebophir","at":"2026-12-11T05:17:47.063Z","commit":null,"from":"v2.18.52","to":"v2.18.53"},
   {"type":"released","slug":"windmill","at":"2026-12-11T05:17:47.063Z","commit":null,"from":"v1.906.0","to":"v1.907.0"},
   {"type":"released","slug":"yeti","at":"2026-12-11T05:17:47.063Z","commit":null,"from":"2.13.1","to":"2.14.0"},
-  {"type":"released","slug":"lfsx","at":"2026-12-11T16:29:11.911Z","commit":null,"from":"site@2026.12.17","to":"site@2026.12.18"}
+  {"type":"released","slug":"lfsx","at":"2026-12-11T16:29:11.911Z","commit":null,"from":"site@2026.12.17","to":"site@2026.12.18"},
+  {"type":"released","slug":"lfsx","at":"2026-12-11T22:26:26.614Z","commit":null,"from":"site@2026.12.18","to":"site@2026.12.19"}
 ]
