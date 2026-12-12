@@ -10479,7 +10479,6 @@
   {"type":"released","slug":"windmill","at":"2026-12-07T05:17:49.500Z","commit":"d25eb5feaa218eea2bf464d158ffb1104c95318c","from":"v1.899.0","to":"v1.901.0"},
   {"type":"released","slug":"xstate","at":"2026-12-07T05:17:49.500Z","commit":"d25eb5feaa218eea2bf464d158ffb1104c95318c","from":"xstate@5.33.4","to":"xstate@5.33.5"},
   {"type":"released","slug":"zot","at":"2026-12-07T05:17:49.500Z","commit":"d25eb5feaa218eea2bf464d158ffb1104c95318c","from":"v2.1.23","to":"v2.1.24"},
-  {"type":"released","slug":"lfsx","at":"2026-12-07T19:57:03.175Z","commit":"fdf4170cedcada67b383b45f648081b6bc453e65","from":"v1.26.153","to":"site@2026.12.12"},
   {"type":"released","slug":"stashden","at":"2026-12-07T20:15:26.971Z","commit":"df63c845b4040877a9d532cf8e5814c044d5dede","from":"v0.62.12","to":"v0.62.13"},
   {"type":"released","slug":"adguard-home","at":"2026-12-08T05:17:44.345Z","commit":"c91008183876129760a15543af50008e30137fa4","from":"v1.0.1","to":"v1.0.2"},
   {"type":"released","slug":"agent-qa","at":"2026-12-08T05:17:44.345Z","commit":"c91008183876129760a15543af50008e30137fa4","from":"v0.3.14","to":"v0.3.15"},
@@ -11411,5 +11410,6 @@
   {"type":"released","slug":"zulip","at":"2026-12-12T05:17:47.394Z","commit":null,"from":"13.4","to":"13.5"},
   {"type":"released","slug":"zwave-js-ui","at":"2026-12-12T05:17:47.394Z","commit":null,"from":"v11.27.3","to":"v11.28.0"},
   {"type":"released","slug":"stashden","at":"2026-12-12T09:57:51.029Z","commit":null,"from":"v0.63.1","to":"v0.63.2"},
-  {"type":"released","slug":"lfsx","at":"2026-12-12T12:07:39.532Z","commit":null,"from":"site@2026.12.20","to":"site@2026.12.21"}
+  {"type":"released","slug":"lfsx","at":"2026-12-12T12:07:39.532Z","commit":null,"from":"site@2026.12.20","to":"site@2026.12.21"},
+  {"type":"released","slug":"lfsx","at":"2026-12-12T14:07:45.878Z","commit":null,"from":"site@2026.12.21","to":"site@2026.12.22"}
 ]
