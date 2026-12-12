@@ -1,5 +1,5 @@
 name: Kilobat CLI
-repository: https://github.com/seifip/kilobat-cli
+repository: https://github.com/72-Hands/kilobat-cli
 category: system-monitor
 replaces:
   - tool: bandwhich
