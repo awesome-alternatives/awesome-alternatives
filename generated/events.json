@@ -9682,7 +9682,6 @@
   {"type":"released","slug":"tandoor-recipes","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"2.7.8","to":"2.7.9"},
   {"type":"released","slug":"uptime-kuma","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"2.5.12","to":"2.5.13"},
   {"type":"released","slug":"xen-orchestra","at":"2026-12-01T08:04:38.082Z","commit":"6824ce396a37c16280a3afec60241ef83e722f5a","from":"xo-lite-v0.27.0","to":"xo-lite-v0.28.0"},
-  {"type":"released","slug":"stashden","at":"2026-12-01T18:29:33.838Z","commit":"86db589e205553f37c07ef996dbd582500375700","from":"v0.62.7","to":"v0.62.8"},
   {"type":"released","slug":"ferrflow","at":"2026-12-01T22:54:52.611Z","commit":"d3b1ca2f149e3b1438d52f218b10f4e8b4276dec","from":"v7.37.5","to":"v7.37.6"},
   {"type":"released","slug":"389-directory-server","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"389-ds-base-3.3.1","to":"389-ds-base-3.4.1"},
   {"type":"released","slug":"activepieces","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"0.94.0","to":"0.94.0-hotfix.1"},
@@ -11411,5 +11410,6 @@
   {"type":"released","slug":"workout-tracker","at":"2026-12-12T05:17:47.394Z","commit":null,"from":"v2.12.0","to":"v2.12.1"},
   {"type":"released","slug":"zettlr","at":"2026-12-12T05:17:47.394Z","commit":null,"from":"v4.11.0","to":"v4.11.1"},
   {"type":"released","slug":"zulip","at":"2026-12-12T05:17:47.394Z","commit":null,"from":"13.4","to":"13.5"},
-  {"type":"released","slug":"zwave-js-ui","at":"2026-12-12T05:17:47.394Z","commit":null,"from":"v11.27.3","to":"v11.28.0"}
+  {"type":"released","slug":"zwave-js-ui","at":"2026-12-12T05:17:47.394Z","commit":null,"from":"v11.27.3","to":"v11.28.0"},
+  {"type":"released","slug":"stashden","at":"2026-12-12T09:57:51.029Z","commit":null,"from":"v0.63.1","to":"v0.63.2"}
 ]

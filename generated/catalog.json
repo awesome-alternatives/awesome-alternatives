@@ -283650,27 +283650,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-11T22:31:43Z",
+        "pushedAt": "2026-12-12T09:56:44Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-11-12T05:17:47.394Z"
+        "since": "2026-11-12T09:57:26.417Z"
       },
       "starHistory": {
         "from": "2026-11-11",
         "stars": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3]
       },
       "release": {
-        "tag": "v0.63.1",
-        "publishedAt": "2026-12-11T22:31:45Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.1",
+        "tag": "v0.63.2",
+        "publishedAt": "2026-12-12T09:56:46Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.2",
         "source": "release",
         "signed": false,
-        "tagOid": "af7d21b07129dd9152141aac9eacca7b14cce643"
+        "tagOid": "160a58e96db438fd31ea00fbe36e536d81a2b4b7"
       },
       "releases": [
+        {
+          "tag": "v0.63.2",
+          "name": "fix(sonar): drop the committed test key and the backtracking locale regexes (#655)",
+          "publishedAt": "2026-12-12T09:56:46Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.2",
+          "prerelease": false
+        },
         {
           "tag": "v0.63.1",
           "name": "fix(deps): update dependency @ferrlabs/telemetry to ^0.6.5 (#656)",
@@ -283698,33 +283705,13 @@
           "publishedAt": "2026-12-08T09:41:34Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.14",
           "prerelease": false
-        },
-        {
-          "tag": "v0.62.13",
-          "name": "fix(site): keep the page and its language on skip link, query and fragment (#636)",
-          "publishedAt": "2026-12-07T20:14:11Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.13",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": false
       },
-      "platforms": [
-        {
-          "os": "linux",
-          "architectures": [
-            "x86_64"
-          ]
-        },
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],
