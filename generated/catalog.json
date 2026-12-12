@@ -164345,27 +164345,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-12-11T22:24:57Z",
+        "pushedAt": "2026-12-12T00:25:13Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 3,
         "exact": true,
-        "since": "2026-11-11T22:25:57.924Z"
+        "since": "2026-11-12T00:26:02.943Z"
       },
       "starHistory": {
-        "from": "2026-11-10",
-        "stars": [5,5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8]
+        "from": "2026-11-11",
+        "stars": [5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8]
       },
       "release": {
-        "tag": "site@2026.12.19",
-        "publishedAt": "2026-12-11T22:25:06Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.19",
+        "tag": "site@2026.12.20",
+        "publishedAt": "2026-12-12T00:25:22Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.20",
         "source": "release",
         "signed": true,
-        "tagOid": "c3cad3b91896c71262f5019962d07824dcfa1dd9"
+        "tagOid": "235a9d20c5a0fffd668c2a832a44397adf6fd018"
       },
       "releases": [
+        {
+          "tag": "site@2026.12.20",
+          "name": "fix(deps): update dependency @ferrlabs/ui-ng to v2 (#992)",
+          "publishedAt": "2026-12-12T00:25:22Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.20",
+          "prerelease": false
+        },
         {
           "tag": "site@2026.12.19",
           "name": "fix(deps): update ferrlabs npm packages (#991)",
@@ -164392,13 +164399,6 @@
           "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.76.1 (#981)",
           "publishedAt": "2026-12-09T14:32:45Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.16",
-          "prerelease": false
-        },
-        {
-          "tag": "site@2026.12.15",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.76.0 (#980)",
-          "publishedAt": "2026-12-09T10:40:49Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.15",
           "prerelease": false
         }
       ],
