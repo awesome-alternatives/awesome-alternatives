@@ -4,16 +4,16 @@ Track contacts, companies and deals.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Twenty](https://github.com/twentyhq/twenty) | TypeScript | Other | [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0) signed | 62125 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
-| [Monica](https://github.com/monicahq/monica) | PHP | AGPL-3.0 | [v4.1.2](https://github.com/monicahq/monica/releases/tag/v4.1.2) signed | 26000 | none |
-| [Krayin CRM](https://github.com/krayin/laravel-crm) | PHP | MIT | [v2.2.8](https://github.com/krayin/laravel-crm/releases/tag/v2.2.8) signed | 24323 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
-| [IDURAR](https://github.com/idurar/idurar-erp-crm) | TypeScript | AGPL-3.0 | [5.1.0](https://github.com/idurar/idurar-erp-crm/releases/tag/5.1.0) signed | 8990 | QuickBooks (partial) |
-| [SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | PHP | AGPL-3.0 | [v7.15.2](https://github.com/SuiteCRM/SuiteCRM/releases/tag/v7.15.2) | 5909 | Salesforce (full) |
-| [Frappe CRM](https://github.com/frappe/crm) | Vue | AGPL-3.0 | [v16.8.0](https://github.com/frappe/crm/releases/tag/v16.8.0) | 4115 | Pipedrive (full), Salesforce (partial) |
-| [EspoCRM](https://github.com/espocrm/espocrm) | PHP | AGPL-3.0 | [10.1.5](https://github.com/espocrm/espocrm/releases/tag/10.1.5) | 3717 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
+| [Twenty](https://github.com/twentyhq/twenty) | TypeScript | Other | [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0) signed | 62163 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
+| [Monica](https://github.com/monicahq/monica) | PHP | AGPL-3.0 | [v4.1.2](https://github.com/monicahq/monica/releases/tag/v4.1.2) signed | 26007 | none |
+| [Krayin CRM](https://github.com/krayin/laravel-crm) | PHP | MIT | [v2.2.8](https://github.com/krayin/laravel-crm/releases/tag/v2.2.8) signed | 24336 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
+| [IDURAR](https://github.com/idurar/idurar-erp-crm) | TypeScript | AGPL-3.0 | [5.1.0](https://github.com/idurar/idurar-erp-crm/releases/tag/5.1.0) signed | 8995 | QuickBooks (partial) |
+| [SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | PHP | AGPL-3.0 | [v7.15.2](https://github.com/SuiteCRM/SuiteCRM/releases/tag/v7.15.2) | 5910 | Salesforce (full) |
+| [Frappe CRM](https://github.com/frappe/crm) | JavaScript | AGPL-3.0 | [v16.8.0](https://github.com/frappe/crm/releases/tag/v16.8.0) | 4120 | Pipedrive (full), Salesforce (partial) |
+| [EspoCRM](https://github.com/espocrm/espocrm) | PHP | AGPL-3.0 | [10.1.6](https://github.com/espocrm/espocrm/releases/tag/10.1.6) | 3716 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
 | [Fat Free CRM](https://github.com/fatfreecrm/fat_free_crm) | Ruby | Other | [v0.28.0](https://github.com/fatfreecrm/fat_free_crm/releases/tag/v0.28.0) signed | 3631 | Salesforce (partial) |
 | [Relaticle](https://github.com/relaticle/relaticle) | PHP | AGPL-3.0 | [v3.17.0](https://github.com/relaticle/relaticle/releases/tag/v3.17.0) signed | 1971 | Pipedrive (partial) |
-| [Atomic CRM](https://github.com/marmelab/atomic-crm) | TypeScript | MIT | [v2.0.0](https://github.com/marmelab/atomic-crm/releases/tag/v2.0.0) | 1484 | Pipedrive (partial) |
+| [Atomic CRM](https://github.com/marmelab/atomic-crm) | TypeScript | MIT | [v2.0.0](https://github.com/marmelab/atomic-crm/releases/tag/v2.0.0) | 1490 | Pipedrive (partial) |
 | [CiviCRM](https://github.com/civicrm/civicrm-core) | PHP | AGPL-3.0 | [6.21.2](https://github.com/civicrm/civicrm-core/releases/tag/6.21.2) signed | 801 | Salesforce (partial) |
 | [OroCRM](https://github.com/oroinc/crm) | PHP | Other | [2.0.6](https://github.com/oroinc/crm/releases/tag/2.0.6) | 688 | Salesforce (partial) |
 

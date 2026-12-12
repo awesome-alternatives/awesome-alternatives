@@ -4,10 +4,10 @@ Linters and formatters for Python.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Ruff](https://github.com/astral-sh/ruff) | Rust | MIT | [0.17.7](https://github.com/astral-sh/ruff/releases/tag/0.17.7) signed | 51926 | Flake8 (full), Black (drop-in), Pylint (partial), isort (full) |
-| [Black](https://github.com/psf/black) | Python | MIT | [26.12.0](https://github.com/psf/black/releases/tag/26.12.0) signed | 42280 | YAPF (full) |
+| [Ruff](https://github.com/astral-sh/ruff) | Rust | MIT | [0.17.7](https://github.com/astral-sh/ruff/releases/tag/0.17.7) signed | 51925 | Flake8 (full), Black (drop-in), Pylint (partial), isort (full) |
+| [Black](https://github.com/psf/black) | Python | MIT | [26.12.0](https://github.com/psf/black/releases/tag/26.12.0) signed | 42286 | YAPF (full) |
 | [YAPF](https://github.com/google/yapf) | Python | Apache-2.0 | [v0.43.0](https://github.com/google/yapf/releases/tag/v0.43.0) | 13989 | Black (full) |
-| [isort](https://github.com/PyCQA/isort) | Python | MIT | [9.0.2](https://github.com/PyCQA/isort/releases/tag/9.0.2) | 6968 | none |
+| [isort](https://github.com/PyCQA/isort) | Python | MIT | [9.0.2](https://github.com/PyCQA/isort/releases/tag/9.0.2) | 6967 | none |
 | [Pylint](https://github.com/pylint-dev/pylint) | Python | GPL-2.0 | [v4.2.0](https://github.com/pylint-dev/pylint/releases/tag/v4.2.0) | 5752 | none |
 | [Flake8](https://github.com/PyCQA/flake8) | Python | Other | [7.5.0](https://github.com/PyCQA/flake8/releases/tag/7.5.0) signed | 3839 | Pylint (partial) |
 

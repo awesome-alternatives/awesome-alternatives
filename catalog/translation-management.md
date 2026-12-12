@@ -4,9 +4,9 @@ Localisation platforms where teams translate and review an application's strings
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Weblate](https://github.com/WeblateOrg/weblate) verified | Python | GPL-3.0 | [weblate-2026.12.1](https://github.com/WeblateOrg/weblate/releases/tag/weblate-2026.12.1) | 6206 | Crowdin (full), Lokalise (full), Phrase (full), Transifex (full) |
-| [Tolgee](https://github.com/tolgee/tolgee-platform) | TypeScript | Other | [v3.256.5](https://github.com/tolgee/tolgee-platform/releases/tag/v3.256.5) | 4172 | Crowdin (full), Lokalise (full), Phrase (partial), Transifex (partial) |
-| [Traduora](https://github.com/ever-co/traduora) | TypeScript | AGPL-3.0 | [v0.23.0](https://github.com/ever-co/traduora/releases/tag/v0.23.0) signed | 2138 | Lokalise (partial), Crowdin (partial), Phrase (partial), Transifex (partial) |
+| [Weblate](https://github.com/WeblateOrg/weblate) verified | Python | GPL-3.0 | [weblate-2026.12.2](https://github.com/WeblateOrg/weblate/releases/tag/weblate-2026.12.2) | 6207 | Crowdin (full), Lokalise (full), Phrase (full), Transifex (full) |
+| [Tolgee](https://github.com/tolgee/tolgee-platform) | TypeScript | Other | [v3.258.0](https://github.com/tolgee/tolgee-platform/releases/tag/v3.258.0) | 4172 | Crowdin (full), Lokalise (full), Phrase (partial), Transifex (partial) |
+| [Traduora](https://github.com/ever-co/traduora) | TypeScript | AGPL-3.0 | [v0.23.0](https://github.com/ever-co/traduora/releases/tag/v0.23.0) signed | 2140 | Lokalise (partial), Crowdin (partial), Phrase (partial), Transifex (partial) |
 | [Pontoon](https://github.com/mozilla/pontoon) | Python | BSD-3-Clause | [v2026.12.10](https://github.com/mozilla/pontoon/releases/tag/v2026.12.10) signed | 1683 | Transifex (partial), Crowdin (partial), Phrase (partial) |
 
 [All categories](../README.md#catalog)

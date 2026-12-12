@@ -4,28 +4,28 @@ Single sign-on, user directories and MFA over OpenID Connect, SAML or LDAP, incl
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Keycloak](https://github.com/keycloak/keycloak) | Java | Apache-2.0 | [26.8.2](https://github.com/keycloak/keycloak/releases/tag/26.8.2) | 38327 | Okta (full), Auth0 (full) |
-| [Authelia](https://github.com/authelia/authelia) | Go | Apache-2.0 | [v4.39.28](https://github.com/authelia/authelia/releases/tag/v4.39.28) signed | 29906 | Okta (partial), Duo (partial) |
-| [authentik](https://github.com/goauthentik/authentik) | Python | Other | [version/2026.11.0](https://github.com/goauthentik/authentik/releases/tag/version/2026.11.0) | 26636 | Okta (full), Auth0 (full), Keycloak (full) |
-| [Ory Hydra](https://github.com/ory/hydra) | Go | Apache-2.0 | [v26.2.0](https://github.com/ory/hydra/releases/tag/v26.2.0) | 17715 | Auth0 (partial) |
-| [ZITADEL](https://github.com/zitadel/zitadel) | Go | AGPL-3.0 | [v4.22.0](https://github.com/zitadel/zitadel/releases/tag/v4.22.0) signed | 15776 | Auth0 (full), Okta (partial) |
-| [SuperTokens](https://github.com/supertokens/supertokens-core) | Java | Other | [v12.5.1](https://github.com/supertokens/supertokens-core/releases/tag/v12.5.1) | 15354 | Auth0 (full), Clerk (partial) |
-| [Casdoor](https://github.com/casdoor/casdoor) | Go | Apache-2.0 | [v4.35.0](https://github.com/casdoor/casdoor/releases/tag/v4.35.0) | 15071 | Auth0 (full), Okta (partial) |
-| [Logto](https://github.com/logto-io/logto) | TypeScript | MPL-2.0 | [v1.47.0](https://github.com/logto-io/logto/releases/tag/v1.47.0) signed | 15056 | Auth0 (full), Clerk (full) |
-| [Ory Kratos](https://github.com/ory/kratos) | Go | Apache-2.0 | [v26.2.0](https://github.com/ory/kratos/releases/tag/v26.2.0) | 14041 | Auth0 (partial) |
-| [Apereo CAS](https://github.com/apereo/cas) | Java | Apache-2.0 | [v8.0.4](https://github.com/apereo/cas/releases/tag/v8.0.4) | 11412 | Okta (partial) |
-| [Dex](https://github.com/dexidp/dex) | Go | Apache-2.0 | [v2.46.1](https://github.com/dexidp/dex/releases/tag/v2.46.1) signed | 11302 | Okta (partial) |
-| [Pocket ID](https://github.com/pocket-id/pocket-id) | Go | BSD-2-Clause | [v3.0.0](https://github.com/pocket-id/pocket-id/releases/tag/v3.0.0) | 10730 | Keycloak (partial), authentik (partial) |
-| [Hanko](https://github.com/teamhanko/hanko) | Go | AGPL-3.0 | [backend/v3.2.0](https://github.com/teamhanko/hanko/releases/tag/backend/v3.2.0) | 9094 | Clerk (partial), Auth0 (partial) |
+| [Keycloak](https://github.com/keycloak/keycloak) | Java | Apache-2.0 | [26.8.2](https://github.com/keycloak/keycloak/releases/tag/26.8.2) | 38341 | Okta (full), Auth0 (full) |
+| [Authelia](https://github.com/authelia/authelia) | Go | Apache-2.0 | [v4.39.28](https://github.com/authelia/authelia/releases/tag/v4.39.28) signed | 29914 | Okta (partial), Duo (partial) |
+| [authentik](https://github.com/goauthentik/authentik) | Python | Other | [version/2026.11.0](https://github.com/goauthentik/authentik/releases/tag/version/2026.11.0) | 26647 | Okta (full), Auth0 (full), Keycloak (full) |
+| [Ory Hydra](https://github.com/ory/hydra) | Go | Apache-2.0 | [v26.2.0](https://github.com/ory/hydra/releases/tag/v26.2.0) | 17717 | Auth0 (partial) |
+| [ZITADEL](https://github.com/zitadel/zitadel) | Go | AGPL-3.0 | [v4.22.0](https://github.com/zitadel/zitadel/releases/tag/v4.22.0) signed | 15790 | Auth0 (full), Okta (partial) |
+| [SuperTokens](https://github.com/supertokens/supertokens-core) | Java | Other | [v12.5.2](https://github.com/supertokens/supertokens-core/releases/tag/v12.5.2) | 15345 | Auth0 (full), Clerk (partial) |
+| [Casdoor](https://github.com/casdoor/casdoor) | Go | Apache-2.0 | [v4.36.0](https://github.com/casdoor/casdoor/releases/tag/v4.36.0) | 15077 | Auth0 (full), Okta (partial) |
+| [Logto](https://github.com/logto-io/logto) | TypeScript | MPL-2.0 | [v1.47.0](https://github.com/logto-io/logto/releases/tag/v1.47.0) signed | 15061 | Auth0 (full), Clerk (full) |
+| [Ory Kratos](https://github.com/ory/kratos) | Go | Apache-2.0 | [v26.2.0](https://github.com/ory/kratos/releases/tag/v26.2.0) | 14042 | Auth0 (partial) |
+| [Apereo CAS](https://github.com/apereo/cas) | Java | Apache-2.0 | [v8.0.4](https://github.com/apereo/cas/releases/tag/v8.0.4) | 11413 | Okta (partial) |
+| [Dex](https://github.com/dexidp/dex) | Go | Apache-2.0 | [v2.46.1](https://github.com/dexidp/dex/releases/tag/v2.46.1) signed | 11305 | Okta (partial) |
+| [Pocket ID](https://github.com/pocket-id/pocket-id) | Go | BSD-2-Clause | [v3.0.0](https://github.com/pocket-id/pocket-id/releases/tag/v3.0.0) | 10840 | Keycloak (partial), authentik (partial) |
+| [Hanko](https://github.com/teamhanko/hanko) | Go | AGPL-3.0 | [backend/v3.2.2](https://github.com/teamhanko/hanko/releases/tag/backend/v3.2.2) | 9094 | Clerk (partial), Auth0 (partial) |
 | [Tinyauth](https://github.com/tinyauthapp/tinyauth) | Go | AGPL-3.0 | [v5.2.0](https://github.com/tinyauthapp/tinyauth/releases/tag/v5.2.0) signed | 8590 | Authelia (partial) |
 | [Hexclave](https://github.com/hexclave/hexclave) | TypeScript | Other | [dashboard-v1.0.139](https://github.com/hexclave/hexclave/releases/tag/dashboard-v1.0.139) | 6904 | Clerk (full) |
-| [Kanidm](https://github.com/kanidm/kanidm) | Rust | MPL-2.0 | [v1.12.3](https://github.com/kanidm/kanidm/releases/tag/v1.12.3) | 5654 | Okta (partial), Keycloak (partial), Active Directory (partial) |
-| [VoidAuth](https://github.com/voidauth/voidauth) | TypeScript | AGPL-3.0 | [v1.19.3](https://github.com/voidauth/voidauth/releases/tag/v1.19.3) signed | 2952 | authentik (partial), Authelia (partial) |
-| [Authorizer](https://github.com/authorizerdev/authorizer) | Go | Apache-2.0 | [2.5.2](https://github.com/authorizerdev/authorizer/releases/tag/2.5.2) signed | 2128 | Auth0 (partial) |
+| [Kanidm](https://github.com/kanidm/kanidm) | Rust | MPL-2.0 | [v1.12.3](https://github.com/kanidm/kanidm/releases/tag/v1.12.3) | 5660 | Okta (partial), Keycloak (partial), Active Directory (partial) |
+| [VoidAuth](https://github.com/voidauth/voidauth) | TypeScript | AGPL-3.0 | [v1.19.3](https://github.com/voidauth/voidauth/releases/tag/v1.19.3) signed | 2954 | authentik (partial), Authelia (partial) |
+| [Authorizer](https://github.com/authorizerdev/authorizer) | Go | Apache-2.0 | [2.5.2](https://github.com/authorizerdev/authorizer/releases/tag/2.5.2) signed | 2130 | Auth0 (partial) |
 | [privacyIDEA](https://github.com/privacyidea/privacyidea) | Python | AGPL-3.0 | [v3.14.1](https://github.com/privacyidea/privacyidea/releases/tag/v3.14.1) | 1810 | Duo (full) |
-| [Rauthy](https://github.com/sebadob/rauthy) | Rust | Apache-2.0 | [v0.38.2](https://github.com/sebadob/rauthy/releases/tag/v0.38.2) signed | 1523 | Okta (partial) |
+| [Rauthy](https://github.com/sebadob/rauthy) | Rust | Apache-2.0 | [v0.38.3](https://github.com/sebadob/rauthy/releases/tag/v0.38.3) signed | 1525 | Okta (partial) |
 | [SimpleSAMLphp](https://github.com/simplesamlphp/simplesamlphp) | PHP | LGPL-2.1 | [v2.4.13](https://github.com/simplesamlphp/simplesamlphp/releases/tag/v2.4.13) | 1146 | Keycloak (partial) |
-| [Janssen](https://github.com/JanssenProject/jans) | Java | Apache-2.0 | [v2.7.1](https://github.com/JanssenProject/jans/releases/tag/v2.7.1) | 660 | Okta (partial) |
+| [Janssen](https://github.com/JanssenProject/jans) | Java | Apache-2.0 | [v2.7.1](https://github.com/JanssenProject/jans/releases/tag/v2.7.1) | 659 | Okta (partial) |
 | [LinOTP](https://github.com/LinOTP/LinOTP) | Python | AGPL-3.0 | [release/4.0.1](https://github.com/LinOTP/LinOTP/releases/tag/release/4.0.1) | 552 | Duo (partial) |
 | [Zen IdP](https://github.com/varavelio/zen-idp) | Go | MIT | [v0.1.0](https://github.com/varavelio/zen-idp/releases/tag/v0.1.0) | 18 | Okta (partial), Keycloak (partial), Pocket ID (partial) |
 

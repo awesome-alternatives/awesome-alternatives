@@ -4,7 +4,7 @@ Send product notifications across email, SMS, push, chat and in-app feeds from o
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Novu](https://github.com/novuhq/novu) | TypeScript | Other | [@novu/framework@v2.15.1](https://github.com/novuhq/novu/releases/tag/%40novu/framework%40v2.15.1) signed | 40494 | Courier (full), Knock (full) |
+| [Novu](https://github.com/novuhq/novu) | TypeScript | Other | [@novu/framework@v2.15.1](https://github.com/novuhq/novu/releases/tag/%40novu/framework%40v2.15.1) signed | 40501 | Courier (full), Knock (full) |
 | [Dittofeed](https://github.com/dittofeed/dittofeed) | TypeScript | MIT | [v0.23.0](https://github.com/dittofeed/dittofeed/releases/tag/v0.23.0) signed | 3112 | Courier (partial), Knock (partial) |
 | [Laudspeaker](https://github.com/laudspeaker/laudspeaker) | TypeScript | Other | [v.1.7.0](https://github.com/laudspeaker/laudspeaker/releases/tag/v.1.7.0) signed | 2637 | Knock (partial), Courier (partial) |
 

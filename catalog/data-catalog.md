@@ -4,13 +4,13 @@ Search, document and trace the lineage of tables, dashboards and pipelines acros
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Java | Apache-2.0 | [2.1.1-release](https://github.com/open-metadata/OpenMetadata/releases/tag/2.1.1-release) signed | 16012 | Alation (partial), Collibra (partial), Atlan (full), Monte Carlo (partial) |
-| [DataHub](https://github.com/datahub-project/datahub) | Python | Apache-2.0 | [v1.9.1](https://github.com/datahub-project/datahub/releases/tag/v1.9.1) signed | 13071 | Alation (partial), Atlan (partial), Collibra (full), Monte Carlo (partial) |
-| [Unity Catalog](https://github.com/unitycatalog/unitycatalog) | Java | Apache-2.0 | [v0.8.0](https://github.com/unitycatalog/unitycatalog/releases/tag/v0.8.0) signed | 3604 | Databricks (partial) |
-| [Apache Gravitino](https://github.com/apache/gravitino) | Java | Apache-2.0 | [v2.0.0](https://github.com/apache/gravitino/releases/tag/v2.0.0) | 3467 | Unity Catalog (full) |
+| [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Java | Apache-2.0 | [2.1.1-release](https://github.com/open-metadata/OpenMetadata/releases/tag/2.1.1-release) signed | 16023 | Alation (partial), Collibra (partial), Atlan (full), Monte Carlo (partial) |
+| [DataHub](https://github.com/datahub-project/datahub) | Python | Apache-2.0 | [v1.10.0](https://github.com/datahub-project/datahub/releases/tag/v1.10.0) signed | 13079 | Alation (partial), Atlan (partial), Collibra (full), Monte Carlo (partial) |
+| [Unity Catalog](https://github.com/unitycatalog/unitycatalog) | Java | Apache-2.0 | [v0.8.0](https://github.com/unitycatalog/unitycatalog/releases/tag/v0.8.0) signed | 3603 | Databricks (partial) |
+| [Apache Gravitino](https://github.com/apache/gravitino) | Java | Apache-2.0 | [v2.0.0](https://github.com/apache/gravitino/releases/tag/v2.0.0) | 3473 | Unity Catalog (full) |
 | [Marquez](https://github.com/MarquezProject/marquez) | Java | Apache-2.0 | [0.50.0](https://github.com/MarquezProject/marquez/releases/tag/0.50.0) | 2321 | DataHub (partial) |
-| [Apache Atlas](https://github.com/apache/atlas) | Java | Apache-2.0 | [release-2.5.0](https://github.com/apache/atlas/releases/tag/release-2.5.0) | 2168 | Collibra (partial), Alation (partial), Atlan (partial) |
-| [Apache Polaris](https://github.com/apache/polaris) | Java | Apache-2.0 | [apache-polaris-1.9.1](https://github.com/apache/polaris/releases/tag/apache-polaris-1.9.1) | 2137 | Unity Catalog (partial), AWS Glue Data Catalog (partial) |
-| [Lakekeeper](https://github.com/lakekeeper/lakekeeper) | Rust | Apache-2.0 | [v0.15.2](https://github.com/lakekeeper/lakekeeper/releases/tag/v0.15.2) signed | 1539 | Unity Catalog (partial), AWS Glue Data Catalog (partial) |
+| [Apache Atlas](https://github.com/apache/atlas) | Java | Apache-2.0 | [release-2.5.0](https://github.com/apache/atlas/releases/tag/release-2.5.0) | 2166 | Collibra (partial), Alation (partial), Atlan (partial) |
+| [Apache Polaris](https://github.com/apache/polaris) | Java | Apache-2.0 | [apache-polaris-1.9.1](https://github.com/apache/polaris/releases/tag/apache-polaris-1.9.1) | 2138 | Unity Catalog (partial), AWS Glue Data Catalog (partial) |
+| [Lakekeeper](https://github.com/lakekeeper/lakekeeper) | Rust | Apache-2.0 | [v0.15.3](https://github.com/lakekeeper/lakekeeper/releases/tag/v0.15.3) signed | 1541 | Unity Catalog (partial), AWS Glue Data Catalog (partial) |
 
 [All categories](../README.md#catalog)

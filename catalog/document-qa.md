@@ -4,14 +4,14 @@ Ask questions about your own documents and sources through retrieval-augmented g
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [RAGFlow](https://github.com/infiniflow/ragflow) | Go | Apache-2.0 | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) signed | 95432 | NotebookLM (partial) |
-| [PrivateGPT](https://github.com/zylon-ai/private-gpt) | Python | Apache-2.0 | [v1.0.1](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.1) signed | 57681 | NotebookLM (partial) |
-| [Open Notebook](https://github.com/lfnovo/open-notebook) | TypeScript | MIT | [v1.16.0](https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0) signed | 42723 | NotebookLM (full) |
-| [LightRAG](https://github.com/HKUDS/LightRAG) | Python | MIT | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) | 41107 | NotebookLM (partial) |
-| [Onyx](https://github.com/onyx-dot-app/onyx) | Python | Other | [v5.2.0](https://github.com/onyx-dot-app/onyx/releases/tag/v5.2.0) signed | 33751 | Glean (full) |
-| [kotaemon](https://github.com/Cinnamon/kotaemon) | Python | Apache-2.0 | [v0.12.0](https://github.com/Cinnamon/kotaemon/releases/tag/v0.12.0) | 25957 | NotebookLM (partial) |
-| [DocsGPT](https://github.com/arc53/DocsGPT) | Python | MIT | [1.2.0](https://github.com/arc53/DocsGPT/releases/tag/1.2.0) signed | 18414 | Glean (partial) |
-| [SurfSense](https://github.com/MODSetter/SurfSense) | Python | Apache-2.0 | [v2.4.0](https://github.com/MODSetter/SurfSense/releases/tag/v2.4.0) signed | 17467 | NotebookLM (full), Glean (partial) |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | Go | Apache-2.0 | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) signed | 95458 | NotebookLM (partial) |
+| [PrivateGPT](https://github.com/zylon-ai/private-gpt) | Python | Apache-2.0 | [v1.0.1](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.1) signed | 57678 | NotebookLM (partial) |
+| [Open Notebook](https://github.com/lfnovo/open-notebook) | TypeScript | MIT | [v1.16.0](https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0) signed | 42760 | NotebookLM (full) |
+| [LightRAG](https://github.com/HKUDS/LightRAG) | Python | MIT | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) | 41123 | NotebookLM (partial) |
+| [Onyx](https://github.com/onyx-dot-app/onyx) | Python | Other | [v5.2.0](https://github.com/onyx-dot-app/onyx/releases/tag/v5.2.0) signed | 33763 | Glean (full) |
+| [kotaemon](https://github.com/Cinnamon/kotaemon) | Python | Apache-2.0 | [v0.12.0](https://github.com/Cinnamon/kotaemon/releases/tag/v0.12.0) | 25963 | NotebookLM (partial) |
+| [DocsGPT](https://github.com/arc53/DocsGPT) | Python | MIT | [1.2.0](https://github.com/arc53/DocsGPT/releases/tag/1.2.0) signed | 18411 | Glean (partial) |
+| [SurfSense](https://github.com/MODSetter/SurfSense) | Python | Apache-2.0 | [v2.4.0](https://github.com/MODSetter/SurfSense/releases/tag/v2.4.0) signed | 17479 | NotebookLM (full), Glean (partial) |
 | [Morphik](https://github.com/morphik-org/morphik-core) | Python | Other | none | 3722 | none |
 
 [All categories](../README.md#catalog)

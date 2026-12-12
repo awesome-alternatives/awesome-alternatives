@@ -4,13 +4,13 @@ Load, transform and analyse tabular data in memory.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [pandas](https://github.com/pandas-dev/pandas) | Python | BSD-3-Clause | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) | 50831 | none |
-| [Polars](https://github.com/pola-rs/polars) | Rust | MIT | [py-2.2.0](https://github.com/pola-rs/polars/releases/tag/py-2.2.0) signed | 40822 | pandas (full) |
-| [Dask](https://github.com/dask/dask) | Python | BSD-3-Clause | [2026.11.0](https://github.com/dask/dask/releases/tag/2026.11.0) | 13975 | pandas (partial) |
-| [Modin](https://github.com/modin-project/modin) | Python | Apache-2.0 | [0.37.1](https://github.com/modin-project/modin/releases/tag/0.37.1) signed | 10393 | pandas (drop-in) |
-| [Apache DataFusion](https://github.com/apache/datafusion) | Rust | Apache-2.0 | [56.0.0](https://github.com/apache/datafusion/releases/tag/56.0.0) signed | 9850 | pandas (partial), Apache Spark (partial) |
-| [cuDF](https://github.com/NVIDIA/cudf) | C++ | Apache-2.0 | [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) | 9826 | pandas (drop-in) |
+| [pandas](https://github.com/pandas-dev/pandas) | Python | BSD-3-Clause | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) | 50750 | none |
+| [Polars](https://github.com/pola-rs/polars) | Rust | MIT | [py-2.2.0](https://github.com/pola-rs/polars/releases/tag/py-2.2.0) signed | 40816 | pandas (full) |
+| [Dask](https://github.com/dask/dask) | Python | BSD-3-Clause | [2026.11.0](https://github.com/dask/dask/releases/tag/2026.11.0) | 13973 | pandas (partial) |
+| [Modin](https://github.com/modin-project/modin) | Python | Apache-2.0 | [0.37.1](https://github.com/modin-project/modin/releases/tag/0.37.1) signed | 10391 | pandas (drop-in) |
+| [Apache DataFusion](https://github.com/apache/datafusion) | Rust | Apache-2.0 | [56.0.0](https://github.com/apache/datafusion/releases/tag/56.0.0) signed | 9847 | pandas (partial), Apache Spark (partial) |
+| [cuDF](https://github.com/NVIDIA/cudf) | C++ | Apache-2.0 | [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) | 9828 | pandas (drop-in) |
 | [Ibis](https://github.com/ibis-project/ibis) | Python | Apache-2.0 | [12.0.0](https://github.com/ibis-project/ibis/releases/tag/12.0.0) | 6715 | pandas (partial) |
-| [Daft](https://github.com/Eventual-Inc/Daft) | Rust | Apache-2.0 | [v0.7.26](https://github.com/Eventual-Inc/Daft/releases/tag/v0.7.26) | 5891 | Apache Spark (partial) |
+| [Daft](https://github.com/Eventual-Inc/Daft) | Rust | Apache-2.0 | [v0.7.26](https://github.com/Eventual-Inc/Daft/releases/tag/v0.7.26) | 5892 | Apache Spark (partial) |
 
 [All categories](../README.md#catalog)

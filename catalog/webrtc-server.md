@@ -4,10 +4,10 @@ Route audio and video between WebRTC peers through an SFU, or relay it through a
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [LiveKit](https://github.com/livekit/livekit) | Go | Apache-2.0 | [v1.14.0](https://github.com/livekit/livekit/releases/tag/v1.14.0) signed | 22641 | Agora (full) |
-| [coturn](https://github.com/coturn/coturn) | C | Other | [docker/4.19.2-r0](https://github.com/coturn/coturn/releases/tag/docker/4.19.2-r0) signed | 14617 | Twilio (partial) |
-| [Janus](https://github.com/meetecho/janus-gateway) | C | GPL-3.0 | [v1.4.5](https://github.com/meetecho/janus-gateway/releases/tag/v1.4.5) | 9220 | Agora (partial) |
-| [mediasoup](https://github.com/versatica/mediasoup) | C++ | ISC | [rust-0.36.0](https://github.com/versatica/mediasoup/releases/tag/rust-0.36.0) | 7435 | Agora (partial) |
+| [LiveKit](https://github.com/livekit/livekit) | Go | Apache-2.0 | [v1.14.0](https://github.com/livekit/livekit/releases/tag/v1.14.0) signed | 22651 | Agora (full) |
+| [coturn](https://github.com/coturn/coturn) | C | Other | [docker/4.19.2-r0](https://github.com/coturn/coturn/releases/tag/docker/4.19.2-r0) signed | 14620 | Twilio (partial) |
+| [Janus](https://github.com/meetecho/janus-gateway) | C | GPL-3.0 | [v1.4.5](https://github.com/meetecho/janus-gateway/releases/tag/v1.4.5) | 9221 | Agora (partial) |
+| [mediasoup](https://github.com/versatica/mediasoup) | C++ | ISC | [rust-0.36.0](https://github.com/versatica/mediasoup/releases/tag/rust-0.36.0) | 7434 | Agora (partial) |
 | [Jitsi Videobridge](https://github.com/jitsi/jitsi-videobridge) | Kotlin | Apache-2.0 | [stable/jitsi-meet_11509](https://github.com/jitsi/jitsi-videobridge/releases/tag/stable/jitsi-meet_11509) | 3116 | Agora (partial), mediasoup (full) |
 | [OpenVidu](https://github.com/OpenVidu/openvidu) | TypeScript | Apache-2.0 | [v3.10.0](https://github.com/OpenVidu/openvidu/releases/tag/v3.10.0) | 2151 | Agora (full) |
 | [STUNner](https://github.com/l7mp/stunner) | Go | MIT | [v2.0.2](https://github.com/l7mp/stunner/releases/tag/v2.0.2) | 1074 | coturn (partial), Twilio (partial) |
