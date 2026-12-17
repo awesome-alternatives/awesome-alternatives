@@ -1,5 +1,5 @@
 name: plugNmeet
-repository: https://github.com/mynaparrot/plugNmeet-server
+repository: https://github.com/mynaparrot/plugNmeet
 category: video-conferencing
 replaces:
   - tool: zoom
