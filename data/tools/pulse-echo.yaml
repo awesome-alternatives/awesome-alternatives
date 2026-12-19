@@ -1,0 +1,7 @@
+name: Pulse and Echo
+repository: https://github.com/wahammi4-cmd/pulse-echo
+category: remote-desktop
+replaces:
+  - tool: parsec
+    fit: partial
+    note: Controls a Windows PC with NVIDIA NVENC from a Mac on the same LAN, with desktop audio and file copy and paste.
