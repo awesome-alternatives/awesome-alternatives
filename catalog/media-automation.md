@@ -4,8 +4,8 @@ Search for, grab and organise TV shows, movies and other media for a home librar
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Sonarr](https://github.com/Sonarr/Sonarr) | C# | GPL-3.0 | [v4.0.20.3014](https://github.com/Sonarr/Sonarr/releases/tag/v4.0.20.3014) signed | 18036 | none |
-| [Radarr](https://github.com/Radarr/Radarr) | C# | GPL-3.0 | [v7.0.3.10918](https://github.com/Radarr/Radarr/releases/tag/v7.0.3.10918) | 14988 | none |
-| [Prowlarr](https://github.com/Prowlarr/Prowlarr) | C# | GPL-3.0 | [v3.1.0.5799](https://github.com/Prowlarr/Prowlarr/releases/tag/v3.1.0.5799) | 7763 | none |
+| [Sonarr](https://github.com/Sonarr/Sonarr) | C# | GPL-3.0 | [v4.0.20.3014](https://github.com/Sonarr/Sonarr/releases/tag/v4.0.20.3014) signed | 18097 | none |
+| [Radarr](https://github.com/Radarr/Radarr) | C# | GPL-3.0 | [v7.0.3.10918](https://github.com/Radarr/Radarr/releases/tag/v7.0.3.10918) | 15042 | none |
+| [Prowlarr](https://github.com/Prowlarr/Prowlarr) | C# | GPL-3.0 | [v3.1.0.5799](https://github.com/Prowlarr/Prowlarr/releases/tag/v3.1.0.5799) | 7798 | none |
 
 [All categories](../README.md#catalog)

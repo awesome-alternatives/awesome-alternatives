@@ -4,23 +4,23 @@ Self-hosted messaging for teams.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | TypeScript | Other | [9.1.0](https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.0) | 46566 | Mattermost (full), Slack (full), Microsoft Teams (partial) |
-| [Mattermost](https://github.com/mattermost/mattermost) | TypeScript | Other | [v12.1.1](https://github.com/mattermost/mattermost/releases/tag/v12.1.1) signed | 39848 | Slack (full), Microsoft Teams (partial) |
-| [Zulip](https://github.com/zulip/zulip) | Python | Apache-2.0 | [13.5](https://github.com/zulip/zulip/releases/tag/13.5) | 26439 | Mattermost (full), Slack (full) |
-| [Tinode](https://github.com/tinode/chat) | Go | GPL-3.0 | [v0.25.5](https://github.com/tinode/chat/releases/tag/v0.25.5) signed | 13597 | WhatsApp (partial) |
-| [Fluxer](https://github.com/fluxerapp/fluxer) | TypeScript | AGPL-3.0 | [fluxer-release@2026.1213.20510](https://github.com/fluxerapp/fluxer/releases/tag/fluxer-release%402026.1213.20510) signed | 11634 | Discord (full) |
-| [Mumble](https://github.com/mumble-voip/mumble) | C++ | Other | [v1.5.939](https://github.com/mumble-voip/mumble/releases/tag/v1.5.939) | 8466 | Discord (partial) |
-| [ejabberd](https://github.com/processone/ejabberd) | Erlang | Other | [26.09](https://github.com/processone/ejabberd/releases/tag/26.09) | 6762 | Slack (partial) |
-| [Synapse](https://github.com/element-hq/synapse) | Python | AGPL-3.0 | [v1.167.0](https://github.com/element-hq/synapse/releases/tag/v1.167.0) signed | 4877 | Slack (partial), Microsoft Teams (partial), Discord (partial) |
-| [Campfire](https://github.com/basecamp/once-campfire) | Ruby | MIT | [v1.8.0](https://github.com/basecamp/once-campfire/releases/tag/v1.8.0) | 4867 | Slack (partial) |
-| [Stoat](https://github.com/stoatchat/stoatchat) | Rust | Other | [v0.16.6](https://github.com/stoatchat/stoatchat/releases/tag/v0.16.6) | 3513 | Discord (full) |
+| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | TypeScript | Other | [9.1.1](https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.1) | 46683 | Mattermost (full), Slack (full), Microsoft Teams (partial) |
+| [Mattermost](https://github.com/mattermost/mattermost) | TypeScript | Other | [v12.2.1](https://github.com/mattermost/mattermost/releases/tag/v12.2.1) signed | 39885 | Slack (full), Microsoft Teams (partial) |
+| [Zulip](https://github.com/zulip/zulip) | Python | Apache-2.0 | [13.5](https://github.com/zulip/zulip/releases/tag/13.5) | 26471 | Mattermost (full), Slack (full) |
+| [Tinode](https://github.com/tinode/chat) | Go | GPL-3.0 | [v0.25.5](https://github.com/tinode/chat/releases/tag/v0.25.5) signed | 13608 | WhatsApp (partial) |
+| [Fluxer](https://github.com/fluxerapp/fluxer) | TypeScript | AGPL-3.0 | [fluxer-release@2026.1220.24258](https://github.com/fluxerapp/fluxer/releases/tag/fluxer-release%402026.1220.24258) signed | 11786 | Discord (full) |
+| [Mumble](https://github.com/mumble-voip/mumble) | C++ | Other | [v1.5.939](https://github.com/mumble-voip/mumble/releases/tag/v1.5.939) | 8486 | Discord (partial) |
+| [ejabberd](https://github.com/processone/ejabberd) | Erlang | Other | [26.09](https://github.com/processone/ejabberd/releases/tag/26.09) | 6765 | Slack (partial) |
+| [Synapse](https://github.com/element-hq/synapse) | Python | AGPL-3.0 | [v1.167.1](https://github.com/element-hq/synapse/releases/tag/v1.167.1) signed | 4892 | Slack (partial), Microsoft Teams (partial), Discord (partial) |
+| [Campfire](https://github.com/basecamp/once-campfire) | Ruby | MIT | [v1.10.0](https://github.com/basecamp/once-campfire/releases/tag/v1.10.0) signed | 4874 | Slack (partial) |
+| [Stoat](https://github.com/stoatchat/stoatchat) | Rust | Other | [v0.16.6](https://github.com/stoatchat/stoatchat/releases/tag/v0.16.6) | 3524 | Discord (full) |
 | [Openfire](https://github.com/igniterealtime/Openfire) | Java | Apache-2.0 | [v5.1.2](https://github.com/igniterealtime/Openfire/releases/tag/v5.1.2) signed | 3073 | Slack (partial) |
-| [Tuwunel](https://github.com/matrix-construct/tuwunel) | Rust | Apache-2.0 | [v2.1.0](https://github.com/matrix-construct/tuwunel/releases/tag/v2.1.0) signed | 2883 | Synapse (full) |
-| [Wire Server](https://github.com/wireapp/wire-server) | Haskell | AGPL-3.0 | [v5.39.0](https://github.com/wireapp/wire-server/releases/tag/v5.39.0) signed | 2786 | Slack (partial), Microsoft Teams (partial) |
-| [Spacebar](https://github.com/spacebarchat/server) | TypeScript | AGPL-3.0 | none | 2229 | Discord (partial) |
-| [MongooseIM](https://github.com/esl/MongooseIM) | Erlang | Other | [6.12.0](https://github.com/esl/MongooseIM/releases/tag/6.12.0) | 1762 | Slack (partial) |
+| [Tuwunel](https://github.com/matrix-construct/tuwunel) | Rust | Apache-2.0 | [v2.1.1](https://github.com/matrix-construct/tuwunel/releases/tag/v2.1.1) signed | 2906 | Synapse (full) |
+| [Wire Server](https://github.com/wireapp/wire-server) | Haskell | AGPL-3.0 | [v5.39.0](https://github.com/wireapp/wire-server/releases/tag/v5.39.0) signed | 2787 | Slack (partial), Microsoft Teams (partial) |
+| [Spacebar](https://github.com/spacebarchat/server) | TypeScript | AGPL-3.0 | none | 2235 | Discord (partial) |
+| [MongooseIM](https://github.com/esl/MongooseIM) | Erlang | Other | [6.13.0](https://github.com/esl/MongooseIM/releases/tag/6.13.0) | 1763 | Slack (partial) |
 | [Dendrite](https://github.com/element-hq/dendrite) | Go | AGPL-3.0 | [v0.15.2](https://github.com/element-hq/dendrite/releases/tag/v0.15.2) | 996 | Synapse (partial) |
-| [Raven](https://github.com/frappe/raven) | TypeScript | AGPL-3.0 | [v3.2.0](https://github.com/frappe/raven/releases/tag/v3.2.0) signed | 879 | Slack (partial) |
+| [Raven](https://github.com/frappe/raven) | TypeScript | AGPL-3.0 | [v3.2.0](https://github.com/frappe/raven/releases/tag/v3.2.0) signed | 886 | Slack (partial) |
 | [Snikket](https://github.com/snikket-im/snikket-server) | Lua | Apache-2.0 | [stable.20260611.1](https://github.com/snikket-im/snikket-server/releases/tag/stable.20260611.1) | 484 | WhatsApp (partial) |
 
 [All categories](../README.md#catalog)

@@ -4,12 +4,12 @@ Documents, spreadsheets and presentations.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Etherpad](https://github.com/ether/etherpad) | TypeScript | Apache-2.0 | [v3.3.26](https://github.com/ether/etherpad/releases/tag/v3.3.26) | 18664 | Google Docs (partial) |
-| [CryptPad](https://github.com/cryptpad/cryptpad) | JavaScript | AGPL-3.0 | [2026.10.2](https://github.com/cryptpad/cryptpad/releases/tag/2026.10.2) signed | 8135 | Google Docs (full), HackMD (partial) |
-| [ONLYOFFICE Docs](https://github.com/ONLYOFFICE/DocumentServer) | Shell | AGPL-3.0 | [v10.0.0](https://github.com/ONLYOFFICE/DocumentServer/releases/tag/v10.0.0) | 7214 | Microsoft 365 (partial), Google Docs (full) |
-| [ONLYOFFICE Desktop Editors](https://github.com/ONLYOFFICE/DesktopEditors) | unknown | AGPL-3.0 | [v10.0.0](https://github.com/ONLYOFFICE/DesktopEditors/releases/tag/v10.0.0) | 5921 | Microsoft 365 (partial) |
-| [LibreOffice](https://github.com/LibreOffice/core) | C++ | GPL-3.0 | [libreoffice-26.8.3.1](https://github.com/LibreOffice/core/releases/tag/libreoffice-26.8.3.1) | 4777 | Microsoft 365 (partial), Google Docs (partial) |
-| [Collabora Online](https://github.com/CollaboraOnline/online) | Shell | Other | [25.04.7-mobile](https://github.com/CollaboraOnline/online/releases/tag/25.04.7-mobile) signed | 3419 | Google Docs (full), Microsoft 365 (partial) |
-| [EtherCalc](https://github.com/audreyt/ethercalc) | TypeScript | Other | [0.20261124.1](https://github.com/audreyt/ethercalc/releases/tag/0.20261124.1) | 3069 | Google Docs (partial) |
+| [Etherpad](https://github.com/ether/etherpad) | TypeScript | Apache-2.0 | [v3.3.30](https://github.com/ether/etherpad/releases/tag/v3.3.30) | 18676 | Google Docs (partial) |
+| [CryptPad](https://github.com/cryptpad/cryptpad) | JavaScript | AGPL-3.0 | [2026.10.2](https://github.com/cryptpad/cryptpad/releases/tag/2026.10.2) signed | 8149 | Google Docs (full), HackMD (partial) |
+| [ONLYOFFICE Docs](https://github.com/ONLYOFFICE/DocumentServer) | Shell | AGPL-3.0 | [v10.0.0](https://github.com/ONLYOFFICE/DocumentServer/releases/tag/v10.0.0) | 7224 | Microsoft 365 (partial), Google Docs (full) |
+| [ONLYOFFICE Desktop Editors](https://github.com/ONLYOFFICE/DesktopEditors) | unknown | AGPL-3.0 | [v10.0.0](https://github.com/ONLYOFFICE/DesktopEditors/releases/tag/v10.0.0) | 5971 | Microsoft 365 (partial) |
+| [LibreOffice](https://github.com/LibreOffice/core) | C++ | GPL-3.0 | [libreoffice-27.2.0.1](https://github.com/LibreOffice/core/releases/tag/libreoffice-27.2.0.1) | 4818 | Microsoft 365 (partial), Google Docs (partial) |
+| [Collabora Online](https://github.com/CollaboraOnline/online) | Shell | Other | [25.04.7-mobile](https://github.com/CollaboraOnline/online/releases/tag/25.04.7-mobile) signed | 3420 | Google Docs (full), Microsoft 365 (partial) |
+| [EtherCalc](https://github.com/audreyt/ethercalc) | TypeScript | Other | [0.20261124.1](https://github.com/audreyt/ethercalc/releases/tag/0.20261124.1) | 3071 | Google Docs (partial) |
 
 [All categories](../README.md#catalog)
