@@ -4,6 +4,138 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.73] - 2026-12-20
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.72] - 2026-12-20
+
+### Bug Fixes
+
+- chore(catalog): refresh plugnmeet
+
+## [0.145.71] - 2026-12-20
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.70] - 2026-12-19
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.69] - 2026-12-18
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.68] - 2026-12-17
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.67] - 2026-12-17
+
+### Bug Fixes
+
+- chore(catalog): refresh kilobat-cli
+
+## [0.145.66] - 2026-12-17
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.65] - 2026-12-14
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.64] - 2026-12-13
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.63] - 2026-12-12
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.62] - 2026-12-12
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.61] - 2026-12-12
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.60] - 2026-12-12
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.145.59] - 2026-12-12
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.58] - 2026-12-12
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.57] - 2026-12-11
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.145.56] - 2026-12-11
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.55] - 2026-12-11
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.145.54] - 2026-12-11
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.53] - 2026-12-10
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.145.52] - 2026-12-10
+
+### Bug Fixes
+
+- chore(catalog): refresh versionary
+
 ## [0.145.51] - 2026-12-10
 
 ### Bug Fixes
