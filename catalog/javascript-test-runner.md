@@ -7,7 +7,7 @@ Run unit and integration tests for JavaScript and TypeScript.
 | [Jest](https://github.com/jestjs/jest) | TypeScript | MIT | [v30.5.2](https://github.com/jestjs/jest/releases/tag/v30.5.2) | 45458 | Mocha (full), Jasmine (full) |
 | [Mocha](https://github.com/mochajs/mocha) | JavaScript | MIT | [v12.0.3](https://github.com/mochajs/mocha/releases/tag/v12.0.3) signed | 22902 | Jasmine (full), AVA (partial) |
 | [AVA](https://github.com/avajs/ava) | JavaScript | MIT | [v8.6.0](https://github.com/avajs/ava/releases/tag/v8.6.0) signed | 20820 | Mocha (full) |
-| [Vitest](https://github.com/vitest-dev/vitest) | TypeScript | MIT | [v5.1.2](https://github.com/vitest-dev/vitest/releases/tag/v5.1.2) signed | 17636 | Jest (full), Mocha (full) |
+| [Vitest](https://github.com/vitest-dev/vitest) | TypeScript | MIT | [v5.1.2](https://github.com/vitest-dev/vitest/releases/tag/v5.1.2) signed | 17639 | Jest (full), Mocha (full) |
 | [Jasmine](https://github.com/jasmine/jasmine) | JavaScript | MIT | [v7.1.0](https://github.com/jasmine/jasmine/releases/tag/v7.1.0) | 15810 | Mocha (full) |
 
 [All categories](../README.md#catalog)
