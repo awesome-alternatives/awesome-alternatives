@@ -4,8 +4,8 @@ Host email for your own domains, archive and search every message for retention,
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0) signed | 19815 | Google Workspace (partial) |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.3.2](https://github.com/stalwartlabs/stalwart/releases/tag/v1.3.2) | 17072 | Google Workspace (partial), Microsoft 365 (partial) |
+| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0) signed | 19816 | Google Workspace (partial) |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.3.2](https://github.com/stalwartlabs/stalwart/releases/tag/v1.3.2) | 17074 | Google Workspace (partial), Microsoft 365 (partial) |
 | [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17046 | SendGrid (full) |
 | [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15494 | Google Workspace (partial) |
 | [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12a](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12a) signed | 13964 | Google Workspace (partial), Microsoft 365 (partial) |
@@ -27,7 +27,7 @@ Host email for your own domains, archive and search every message for retention,
 | [Cyrus IMAP](https://github.com/cyrusimap/cyrus-imapd) | C | Other | [cyrus-imapd-3.12.5](https://github.com/cyrusimap/cyrus-imapd/releases/tag/cyrus-imapd-3.12.5) | 658 | Google Workspace (partial) |
 | [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD) | C | Other | [7.9.0p0](https://github.com/OpenSMTPD/OpenSMTPD/releases/tag/7.9.0p0) | 593 | Google Workspace (partial) |
 | [chatmail relay](https://github.com/chatmail/relay) | Python | MIT | [1.14.0](https://github.com/chatmail/relay/releases/tag/1.14.0) | 503 | none |
-| [piler](https://github.com/jsuto/piler) | PHP | Other | [piler-1.4.9](https://github.com/jsuto/piler/releases/tag/piler-1.4.9) signed | 374 | MailStore (full), Mimecast (partial) |
+| [piler](https://github.com/jsuto/piler) | PHP | Other | [piler-1.4.9](https://github.com/jsuto/piler/releases/tag/piler-1.4.9) signed | 375 | MailStore (full), Mimecast (partial) |
 | [DmarcSrg](https://github.com/liuch/dmarc-srg) | PHP | GPL-3.0 | [v2.3](https://github.com/liuch/dmarc-srg/releases/tag/v2.3) | 304 | dmarcian (partial) |
 
 [All categories](../README.md#catalog)

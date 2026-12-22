@@ -9,7 +9,7 @@ Name a project's commands in one file and run them, as a lighter make.
 | [Invoke](https://github.com/pyinvoke/invoke) | Python | BSD-2-Clause | [3.0.3](https://github.com/pyinvoke/invoke/releases/tag/3.0.3) | 4788 | just (partial) |
 | [Mage](https://github.com/magefile/mage) | Go | Apache-2.0 | [v1.17.2](https://github.com/magefile/mage/releases/tag/v1.17.2) | 4708 | just (partial), Task (partial) |
 | [tox](https://github.com/tox-dev/tox) | Python | MIT | [4.71.1](https://github.com/tox-dev/tox/releases/tag/4.71.1) | 3992 | Nox (partial) |
-| [Runme](https://github.com/runmedev/runme) | Go | Apache-2.0 | [v3.17.8](https://github.com/runmedev/runme/releases/tag/v3.17.8) signed | 2228 | just (partial) |
+| [Runme](https://github.com/runmedev/runme) | Go | Apache-2.0 | [v3.17.8](https://github.com/runmedev/runme/releases/tag/v3.17.8) signed | 2229 | just (partial) |
 | [Nox](https://github.com/wntrblm/nox) | Python | Apache-2.0 | [2026.10.20](https://github.com/wntrblm/nox/releases/tag/2026.10.20) signed | 1574 | tox (partial) |
 
 [All categories](../README.md#catalog)

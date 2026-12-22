@@ -4,9 +4,9 @@ Back up, browse and share photos and videos from your phones.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Immich](https://github.com/immich-app/immich) | TypeScript | AGPL-3.0 | [v4.0.1](https://github.com/immich-app/immich/releases/tag/v4.0.1) | 123471 | Google Photos (full) |
-| [PhotoPrism](https://github.com/photoprism/photoprism) | Go | Other | [261029-963b58c50](https://github.com/photoprism/photoprism/releases/tag/261029-963b58c50) | 40565 | Google Photos (partial) |
-| [Ente Photos](https://github.com/ente/ente) | Dart | AGPL-3.0 | [locker-v1.0.15](https://github.com/ente/ente/releases/tag/locker-v1.0.15) | 31230 | Google Photos (full) |
+| [Immich](https://github.com/immich-app/immich) | TypeScript | AGPL-3.0 | [v4.0.1](https://github.com/immich-app/immich/releases/tag/v4.0.1) | 123491 | Google Photos (full) |
+| [PhotoPrism](https://github.com/photoprism/photoprism) | Go | Other | [261029-963b58c50](https://github.com/photoprism/photoprism/releases/tag/261029-963b58c50) | 40564 | Google Photos (partial) |
+| [Ente Photos](https://github.com/ente/ente) | Dart | AGPL-3.0 | [locker-v1.0.15](https://github.com/ente/ente/releases/tag/locker-v1.0.15) | 31234 | Google Photos (full) |
 | [LibrePhotos](https://github.com/LibrePhotos/librephotos) | TypeScript | MIT | [1.9.0](https://github.com/LibrePhotos/librephotos/releases/tag/1.9.0) signed | 8246 | Google Photos (partial) |
 | [Photoview](https://github.com/photoview/photoview) | Go | AGPL-3.0 | [v2.4.0](https://github.com/photoview/photoview/releases/tag/v2.4.0) signed | 6584 | Google Photos (partial) |
 | [Lychee](https://github.com/LycheeOrg/Lychee) | PHP | MIT | [v7.13.2](https://github.com/LycheeOrg/Lychee/releases/tag/v7.13.2) signed | 4352 | Flickr (partial) |

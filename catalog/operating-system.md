@@ -4,7 +4,7 @@ Kernels and complete operating systems with public source.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Linux](https://github.com/torvalds/linux) | C | Other | [v7.4](https://github.com/torvalds/linux/releases/tag/v7.4) | 257535 | none |
-| [FreeBSD](https://github.com/freebsd/freebsd-src) | C | Other | [release/15.2.0](https://github.com/freebsd/freebsd-src/releases/tag/release/15.2.0) | 9549 | Linux (partial) |
+| [Linux](https://github.com/torvalds/linux) | C | Other | [v7.4](https://github.com/torvalds/linux/releases/tag/v7.4) | 257551 | none |
+| [FreeBSD](https://github.com/freebsd/freebsd-src) | C | Other | [release/15.2.0](https://github.com/freebsd/freebsd-src/releases/tag/release/15.2.0) | 9550 | Linux (partial) |
 
 [All categories](../README.md#catalog)

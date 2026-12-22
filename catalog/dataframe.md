@@ -4,8 +4,8 @@ Load, transform and analyse tabular data in memory.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [pandas](https://github.com/pandas-dev/pandas) | Python | BSD-3-Clause | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) | 50899 | none |
-| [Polars](https://github.com/pola-rs/polars) | Rust | MIT | [py-2.2.0](https://github.com/pola-rs/polars/releases/tag/py-2.2.0) signed | 40846 | pandas (full) |
+| [pandas](https://github.com/pandas-dev/pandas) | Python | BSD-3-Clause | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) | 50910 | none |
+| [Polars](https://github.com/pola-rs/polars) | Rust | MIT | [py-2.2.0](https://github.com/pola-rs/polars/releases/tag/py-2.2.0) signed | 40847 | pandas (full) |
 | [Dask](https://github.com/dask/dask) | Python | BSD-3-Clause | [2026.11.0](https://github.com/dask/dask/releases/tag/2026.11.0) | 13983 | pandas (partial) |
 | [Modin](https://github.com/modin-project/modin) | Python | Apache-2.0 | [0.37.1](https://github.com/modin-project/modin/releases/tag/0.37.1) signed | 10391 | pandas (drop-in) |
 | [cuDF](https://github.com/NVIDIA/cudf) | C++ | Apache-2.0 | [v26.12.00](https://github.com/NVIDIA/cudf/releases/tag/v26.12.00) | 9841 | pandas (drop-in) |

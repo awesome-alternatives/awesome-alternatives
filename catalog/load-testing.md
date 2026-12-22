@@ -4,7 +4,7 @@ Generate traffic to measure how a service holds up.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [k6](https://github.com/grafana/k6) | Go | AGPL-3.0 | [v2.4.0](https://github.com/grafana/k6/releases/tag/v2.4.0) | 32593 | Apache JMeter (full), Gatling (full) |
+| [k6](https://github.com/grafana/k6) | Go | AGPL-3.0 | [v2.4.0](https://github.com/grafana/k6/releases/tag/v2.4.0) | 32594 | Apache JMeter (full), Gatling (full) |
 | [Locust](https://github.com/locustio/locust) | Python | MIT | [2.48.0](https://github.com/locustio/locust/releases/tag/2.48.0) signed | 28369 | Apache JMeter (full), Gatling (full) |
 | [Vegeta](https://github.com/tsenart/vegeta) | Go | MIT | [v12.13.0](https://github.com/tsenart/vegeta/releases/tag/v12.13.0) | 25274 | Apache JMeter (partial) |
 | [oha](https://github.com/hatoo/oha) | Rust | MIT | [v1.17.0](https://github.com/hatoo/oha/releases/tag/v1.17.0) signed | 10825 | Vegeta (partial) |

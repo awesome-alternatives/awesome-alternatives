@@ -4,7 +4,7 @@ Self-hosted and federated social networks, for short public posts, photos and vi
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Mastodon](https://github.com/mastodon/mastodon) | Ruby | AGPL-3.0 | [v5.0.4](https://github.com/mastodon/mastodon/releases/tag/v5.0.4) signed | 50784 | X (Twitter) (full), Threads (full) |
+| [Mastodon](https://github.com/mastodon/mastodon) | Ruby | AGPL-3.0 | [v5.0.4](https://github.com/mastodon/mastodon/releases/tag/v5.0.4) signed | 50793 | X (Twitter) (full), Threads (full) |
 | [diaspora*](https://github.com/diaspora/diaspora) | Ruby | AGPL-3.0 | [v0.10.1](https://github.com/diaspora/diaspora/releases/tag/v0.10.1) signed | 13648 | Facebook (partial) |
 | [Misskey](https://github.com/misskey-dev/misskey) | TypeScript | AGPL-3.0 | [2026.12.0](https://github.com/misskey-dev/misskey/releases/tag/2026.12.0) | 11437 | X (Twitter) (full), Threads (full) |
 | [Pixelfed](https://github.com/pixelfed/pixelfed) | PHP | AGPL-3.0 | [v0.15.2](https://github.com/pixelfed/pixelfed/releases/tag/v0.15.2) signed | 7171 | Instagram (full), TikTok (partial) |

@@ -6,6 +6,6 @@ Search for, grab and organise TV shows, movies and other media for a home librar
 |---|---|---|---|---:|---|
 | [Sonarr](https://github.com/Sonarr/Sonarr) | C# | GPL-3.0 | [v4.0.20.3014](https://github.com/Sonarr/Sonarr/releases/tag/v4.0.20.3014) signed | 18125 | none |
 | [Radarr](https://github.com/Radarr/Radarr) | C# | GPL-3.0 | [v7.1.2.11103](https://github.com/Radarr/Radarr/releases/tag/v7.1.2.11103) | 15050 | none |
-| [Prowlarr](https://github.com/Prowlarr/Prowlarr) | C# | GPL-3.0 | [v3.2.1.5871](https://github.com/Prowlarr/Prowlarr/releases/tag/v3.2.1.5871) | 7813 | none |
+| [Prowlarr](https://github.com/Prowlarr/Prowlarr) | C# | GPL-3.0 | [v3.2.1.5871](https://github.com/Prowlarr/Prowlarr/releases/tag/v3.2.1.5871) | 7814 | none |
 
 [All categories](../README.md#catalog)

@@ -4,7 +4,7 @@ Store and query timestamped measurements at high write rates.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [InfluxDB](https://github.com/influxdata/influxdb) | Rust | Apache-2.0 | [v3.12.4](https://github.com/influxdata/influxdb/releases/tag/v3.12.4) | 31891 | Amazon Timestream (full) |
+| [InfluxDB](https://github.com/influxdata/influxdb) | Rust | Apache-2.0 | [v3.12.4](https://github.com/influxdata/influxdb/releases/tag/v3.12.4) | 31896 | Amazon Timestream (full) |
 | [TDengine](https://github.com/taosdata/TDengine) | C | AGPL-3.0 | [ver-3.4.4.2](https://github.com/taosdata/TDengine/releases/tag/ver-3.4.4.2) | 25228 | InfluxDB (full) |
 | [TimescaleDB](https://github.com/timescale/timescaledb) | C | Other | [2.32.3](https://github.com/timescale/timescaledb/releases/tag/2.32.3) signed | 23995 | InfluxDB (full), Amazon Timestream (full) |
 | [QuestDB](https://github.com/questdb/questdb) | Java | Apache-2.0 | [10.4.0](https://github.com/questdb/questdb/releases/tag/10.4.0) signed | 17610 | InfluxDB (full), Amazon Timestream (full) |

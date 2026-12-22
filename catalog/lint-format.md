@@ -13,7 +13,7 @@ Linters, static checkers and formatters for Go, the JVM, PHP, Ruby, Swift, Lua, 
 | [Hadolint](https://github.com/hadolint/hadolint) | Haskell | GPL-3.0 | [v2.17.0](https://github.com/hadolint/hadolint/releases/tag/v2.17.0) signed | 12598 | none |
 | [SQLFluff](https://github.com/sqlfluff/sqlfluff) | Python | MIT | [4.6.1](https://github.com/sqlfluff/sqlfluff/releases/tag/4.6.1) signed | 10072 | SQL Formatter (partial), sqlfmt (partial) |
 | [Checkstyle](https://github.com/checkstyle/checkstyle) | Java | LGPL-2.1 | [checkstyle-14.5.0](https://github.com/checkstyle/checkstyle/releases/tag/checkstyle-14.5.0) | 9694 | SonarQube Community Build (partial) |
-| [shfmt](https://github.com/mvdan/sh) | Go | BSD-3-Clause | [v3.15.0](https://github.com/mvdan/sh/releases/tag/v3.15.0) signed | 9288 | none |
+| [shfmt](https://github.com/mvdan/sh) | Go | BSD-3-Clause | [v3.15.0](https://github.com/mvdan/sh/releases/tag/v3.15.0) signed | 9289 | none |
 | [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) | Swift | MIT | [0.64.8](https://github.com/nicklockwood/SwiftFormat/releases/tag/0.64.8) | 8977 | none |
 | [detekt](https://github.com/detekt/detekt) | Kotlin | Apache-2.0 | [v1.23.8](https://github.com/detekt/detekt/releases/tag/v1.23.8) signed | 7143 | SonarQube Community Build (partial) |
 | [Staticcheck](https://github.com/dominikh/go-tools) | Go | MIT | [2026.2.2](https://github.com/dominikh/go-tools/releases/tag/2026.2.2) signed | 6952 | golangci-lint (partial) |

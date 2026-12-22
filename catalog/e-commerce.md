@@ -4,7 +4,7 @@ Run an online store, from catalogue to checkout, or ring up in-store sales and p
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Medusa](https://github.com/medusajs/medusa) | TypeScript | Other | [v2.25.1](https://github.com/medusajs/medusa/releases/tag/v2.25.1) signed | 37811 | Shopify (partial) |
+| [Medusa](https://github.com/medusajs/medusa) | TypeScript | Other | [v2.25.1](https://github.com/medusajs/medusa/releases/tag/v2.25.1) signed | 37820 | Shopify (partial) |
 | [Bagisto](https://github.com/bagisto/bagisto) | PHP | MIT | [v2.5.3](https://github.com/bagisto/bagisto/releases/tag/v2.5.3) signed | 28595 | Shopify (full) |
 | [Saleor](https://github.com/saleor/saleor) | Python | BSD-3-Clause | [3.23.56](https://github.com/saleor/saleor/releases/tag/3.23.56) signed | 23674 | Shopify (partial) |
 | [Spree Commerce](https://github.com/spree/spree) | Ruby | BSD-3-Clause | [v6.1.1](https://github.com/spree/spree/releases/tag/v6.1.1) signed | 15900 | Shopify (full) |
@@ -13,7 +13,7 @@ Run an online store, from catalogue to checkout, or ring up in-store sales and p
 | [EverShop](https://github.com/evershopcommerce/evershop) | TypeScript | GPL-3.0 | [v2.4.0](https://github.com/evershopcommerce/evershop/releases/tag/v2.4.0) | 10599 | Shopify (full) |
 | [nopCommerce](https://github.com/nopSolutions/nopCommerce) | C# | Other | [release-5.00.2](https://github.com/nopSolutions/nopCommerce/releases/tag/release-5.00.2) | 10191 | Shopify (full) |
 | [PrestaShop](https://github.com/PrestaShop/PrestaShop) | PHP | Other | [9.2.2](https://github.com/PrestaShop/PrestaShop/releases/tag/9.2.2) signed | 9283 | Shopify (full) |
-| [Aimeos](https://github.com/aimeos/aimeos-laravel) | PHP | MIT | [2026.10.2](https://github.com/aimeos/aimeos-laravel/releases/tag/2026.10.2) | 8713 | Shopify (partial) |
+| [Aimeos](https://github.com/aimeos/aimeos-laravel) | PHP | MIT | [2026.10.2](https://github.com/aimeos/aimeos-laravel/releases/tag/2026.10.2) | 8712 | Shopify (partial) |
 | [Vendure](https://github.com/vendurehq/vendure) | TypeScript | Other | [v3.9.0](https://github.com/vendurehq/vendure/releases/tag/v3.9.0) | 8662 | Shopify (partial) |
 | [Sylius](https://github.com/Sylius/Sylius) | PHP | MIT | [v2.3.6](https://github.com/Sylius/Sylius/releases/tag/v2.3.6) signed | 8585 | Shopify (partial) |
 | [OpenCart](https://github.com/opencart/opencart) | PHP | Other | [4.1.0.4](https://github.com/opencart/opencart/releases/tag/4.1.0.4) signed | 8251 | Shopify (partial) |

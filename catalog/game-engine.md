@@ -4,12 +4,12 @@ Build 2D and 3D games with an engine, an editor or a framework, design their map
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Godot](https://github.com/godotengine/godot) | C++ | MIT | [4.8-stable](https://github.com/godotengine/godot/releases/tag/4.8-stable) signed | 122643 | Unity (full), Construct (partial), GameMaker (partial), Unreal Engine (partial) |
-| [Bevy](https://github.com/bevyengine/bevy) | Rust | Apache-2.0 | [v0.20.1](https://github.com/bevyengine/bevy/releases/tag/v0.20.1) | 50697 | Unity (partial) |
-| [Phaser](https://github.com/phaserjs/phaser) | JavaScript | MIT | [v4.3.0](https://github.com/phaserjs/phaser/releases/tag/v4.3.0) | 41120 | Construct (partial), GameMaker (partial) |
-| [raylib](https://github.com/raysan5/raylib) | C | Zlib | [6.2](https://github.com/raysan5/raylib/releases/tag/6.2) | 36072 | none |
-| [GDevelop](https://github.com/4ian/GDevelop) | JavaScript | Other | [v5.7.290](https://github.com/4ian/GDevelop/releases/tag/v5.7.290) signed | 30371 | Construct (full), GameMaker (partial) |
-| [MonoGame](https://github.com/MonoGame/MonoGame) | C# | Other | [v3.8.6.1](https://github.com/MonoGame/MonoGame/releases/tag/v3.8.6.1) signed | 14744 | Unity (partial) |
+| [Godot](https://github.com/godotengine/godot) | C++ | MIT | [4.8-stable](https://github.com/godotengine/godot/releases/tag/4.8-stable) signed | 122655 | Unity (full), Construct (partial), GameMaker (partial), Unreal Engine (partial) |
+| [Bevy](https://github.com/bevyengine/bevy) | Rust | Apache-2.0 | [v0.20.1](https://github.com/bevyengine/bevy/releases/tag/v0.20.1) | 50704 | Unity (partial) |
+| [Phaser](https://github.com/phaserjs/phaser) | JavaScript | MIT | [v4.3.0](https://github.com/phaserjs/phaser/releases/tag/v4.3.0) | 41121 | Construct (partial), GameMaker (partial) |
+| [raylib](https://github.com/raysan5/raylib) | C | Zlib | [6.2](https://github.com/raysan5/raylib/releases/tag/6.2) | 36073 | none |
+| [GDevelop](https://github.com/4ian/GDevelop) | JavaScript | Other | [v5.7.290](https://github.com/4ian/GDevelop/releases/tag/v5.7.290) signed | 30375 | Construct (full), GameMaker (partial) |
+| [MonoGame](https://github.com/MonoGame/MonoGame) | C# | Other | [v3.8.6.1](https://github.com/MonoGame/MonoGame/releases/tag/v3.8.6.1) signed | 14745 | Unity (partial) |
 | [Ebitengine](https://github.com/hajimehoshi/ebiten) | Go | Apache-2.0 | [v2.10.7](https://github.com/hajimehoshi/ebiten/releases/tag/v2.10.7) | 13726 | none |
 | [Tiled](https://github.com/mapeditor/tiled) | C++ | Other | [v1.12.2](https://github.com/mapeditor/tiled/releases/tag/v1.12.2) signed | 13191 | LDtk (partial) |
 | [Open 3D Engine](https://github.com/o3de/o3de) | C++ | Other | [2610.0](https://github.com/o3de/o3de/releases/tag/2610.0) signed | 10026 | Unreal Engine (partial) |
@@ -26,6 +26,6 @@ Build 2D and 3D games with an engine, an editor or a framework, design their map
 | [Armory](https://github.com/armory3d/armory_legacy) | C++ | Zlib | [26.12](https://github.com/armory3d/armory_legacy/releases/tag/26.12) | 3380 | Unity (partial) |
 | [Solar2D](https://github.com/coronalabs/corona) | C++ | MIT | [3740](https://github.com/coronalabs/corona/releases/tag/3740) signed | 2907 | GameMaker (partial) |
 | [Excalibur](https://github.com/excaliburjs/Excalibur) | TypeScript | BSD-2-Clause | [v1.0.1](https://github.com/excaliburjs/Excalibur/releases/tag/v1.0.1) | 2401 | Construct (partial) |
-| [Castle Game Engine](https://github.com/castle-engine/castle-engine) | Pascal | Other | [snapshot](https://github.com/castle-engine/castle-engine/releases/tag/snapshot) signed | 1279 | Unity (partial) |
+| [Castle Game Engine](https://github.com/castle-engine/castle-engine) | Pascal | Other | [snapshot](https://github.com/castle-engine/castle-engine/releases/tag/snapshot) | 1279 | Unity (partial) |
 
 [All categories](../README.md#catalog)

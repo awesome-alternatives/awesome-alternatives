@@ -4,9 +4,9 @@ Query and transform JSON from the command line.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [jq](https://github.com/jqlang/jq) | C | Other | [jq-1.8.2](https://github.com/jqlang/jq/releases/tag/jq-1.8.2) signed | 36633 | none |
-| [fx](https://github.com/antonmedv/fx) | Go | MIT | [40.0.2](https://github.com/antonmedv/fx/releases/tag/40.0.2) signed | 20751 | jq (partial) |
-| [yq](https://github.com/mikefarah/yq) | Go | MIT | [v4.55.1](https://github.com/mikefarah/yq/releases/tag/v4.55.1) signed | 16503 | jq (partial) |
+| [jq](https://github.com/jqlang/jq) | C | Other | [jq-1.8.2](https://github.com/jqlang/jq/releases/tag/jq-1.8.2) signed | 36637 | none |
+| [fx](https://github.com/antonmedv/fx) | Go | MIT | [40.0.2](https://github.com/antonmedv/fx/releases/tag/40.0.2) signed | 20752 | jq (partial) |
+| [yq](https://github.com/mikefarah/yq) | Go | MIT | [v4.55.1](https://github.com/mikefarah/yq/releases/tag/v4.55.1) signed | 16506 | jq (partial) |
 | [jc](https://github.com/kellyjonbrazil/jc) | Python | MIT | [v1.26.3](https://github.com/kellyjonbrazil/jc/releases/tag/v1.26.3) signed | 8725 | none |
 | [dasel](https://github.com/TomWright/dasel) | Go | MIT | [v3.12.1](https://github.com/TomWright/dasel/releases/tag/v3.12.1) signed | 8188 | jq (partial), yq (partial) |
 | [jnv](https://github.com/ynqa/jnv) | Rust | MIT | [v0.7.1](https://github.com/ynqa/jnv/releases/tag/v0.7.1) signed | 6147 | jq (partial) |

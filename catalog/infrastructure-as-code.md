@@ -4,10 +4,10 @@ Declare cloud infrastructure in files and apply the difference.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Terraform](https://github.com/hashicorp/terraform) | Go | Other | [v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) signed | 50563 | none |
+| [Terraform](https://github.com/hashicorp/terraform) | Go | Other | [v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) signed | 50564 | none |
 | [OpenTofu](https://github.com/opentofu/opentofu) | Go | MPL-2.0 | [v1.13.12](https://github.com/opentofu/opentofu/releases/tag/v1.13.12) | 31316 | Terraform (drop-in), AWS CloudFormation (full) |
 | [SST](https://github.com/anomalyco/sst) | TypeScript | MIT | [v4.17.2](https://github.com/anomalyco/sst/releases/tag/v4.17.2) signed | 26504 | Vercel (partial), AWS CDK (partial) |
-| [Pulumi](https://github.com/pulumi/pulumi) | Go | Apache-2.0 | [v3.282.0](https://github.com/pulumi/pulumi/releases/tag/v3.282.0) signed | 26035 | Terraform (full), AWS CloudFormation (full) |
+| [Pulumi](https://github.com/pulumi/pulumi) | Go | Apache-2.0 | [v3.282.0](https://github.com/pulumi/pulumi/releases/tag/v3.282.0) signed | 26041 | Terraform (full), AWS CloudFormation (full) |
 | [Packer](https://github.com/hashicorp/packer) | Go | Other | [v1.16.3](https://github.com/hashicorp/packer/releases/tag/v1.16.3) signed | 15860 | none |
 | [AWS CDK](https://github.com/aws/aws-cdk) | TypeScript | Apache-2.0 | [v2.279.0](https://github.com/aws/aws-cdk/releases/tag/v2.279.0) signed | 13008 | AWS CloudFormation (partial), Terraform (partial) |
 | [Crossplane](https://github.com/crossplane/crossplane) | Go | Apache-2.0 | [v2.5.0](https://github.com/crossplane/crossplane/releases/tag/v2.5.0) | 12329 | Terraform (partial), AWS CloudFormation (partial) |

@@ -4,8 +4,8 @@ Desktop, mobile and terminal apps that read and send mail over IMAP and SMTP.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Mailspring](https://github.com/Foundry376/Mailspring) | TypeScript | GPL-3.0 | [2.0.2](https://github.com/Foundry376/Mailspring/releases/tag/2.0.2) | 18132 | Microsoft Outlook (partial), Superhuman (partial) |
-| [Thunderbird for Android](https://github.com/thunderbird/thunderbird-android) | Kotlin | Apache-2.0 | [K9MAIL_26_1](https://github.com/thunderbird/thunderbird-android/releases/tag/K9MAIL_26_1) | 14438 | Microsoft Outlook (partial) |
+| [Mailspring](https://github.com/Foundry376/Mailspring) | TypeScript | GPL-3.0 | [2.0.2](https://github.com/Foundry376/Mailspring/releases/tag/2.0.2) | 18133 | Microsoft Outlook (partial), Superhuman (partial) |
+| [Thunderbird for Android](https://github.com/thunderbird/thunderbird-android) | Kotlin | Apache-2.0 | [K9MAIL_26_1](https://github.com/thunderbird/thunderbird-android/releases/tag/K9MAIL_26_1) | 14440 | Microsoft Outlook (partial) |
 | [Inbox Zero](https://github.com/elie222/inbox-zero) | TypeScript | Other | [desktop-v0.1.32](https://github.com/elie222/inbox-zero/releases/tag/desktop-v0.1.32) signed | 13429 | Superhuman (partial) |
 | [Zero](https://github.com/Mail-0/Zero) | TypeScript | MIT | [v0.1](https://github.com/Mail-0/Zero/releases/tag/v0.1) signed | 10937 | Superhuman (partial) |
 | [Himalaya](https://github.com/pimalaya/himalaya) | Rust | Apache-2.0 | [v3.0.0](https://github.com/pimalaya/himalaya/releases/tag/v3.0.0) signed | 7904 | NeoMutt (partial) |

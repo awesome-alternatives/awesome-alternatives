@@ -8,7 +8,7 @@ Request and renew TLS certificates over ACME from Let's Encrypt or another ACME 
 | [Certbot](https://github.com/certbot/certbot) | Python | Other | [v5.12.1](https://github.com/certbot/certbot/releases/tag/v5.12.1) | 33390 | none |
 | [cert-manager](https://github.com/cert-manager/cert-manager) | Go | Apache-2.0 | [v1.22.0](https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0) signed | 14222 | Certbot (partial) |
 | [lego](https://github.com/go-acme/lego) | Go | MIT | [v5.10.3](https://github.com/go-acme/lego/releases/tag/v5.10.3) signed | 10123 | Certbot (full), acme.sh (full) |
-| [Certimate](https://github.com/certimate-go/certimate) | Go | MIT | [v0.4.42](https://github.com/certimate-go/certimate/releases/tag/v0.4.42) signed | 9534 | Certbot (partial) |
+| [Certimate](https://github.com/certimate-go/certimate) | Go | MIT | [v0.4.42](https://github.com/certimate-go/certimate/releases/tag/v0.4.42) signed | 9535 | Certbot (partial) |
 | [win-acme](https://github.com/win-acme/win-acme) | C# | Apache-2.0 | [v2.4.1](https://github.com/win-acme/win-acme/releases/tag/v2.4.1) signed | 5853 | Certbot (partial) |
 
 [All categories](../README.md#catalog)

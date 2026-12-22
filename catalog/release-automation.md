@@ -6,7 +6,7 @@ Version bumps, changelogs, tags and published releases from commit history.
 |---|---|---|---|---:|---|
 | [semantic-release](https://github.com/semantic-release/semantic-release) | JavaScript | MIT | [v26.0.3](https://github.com/semantic-release/semantic-release/releases/tag/v26.0.3) signed | 24242 | none |
 | [GoReleaser](https://github.com/goreleaser/goreleaser) | Go | MIT | [v2.20.6](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.6) signed | 16223 | semantic-release (partial) |
-| [Changesets](https://github.com/changesets/changesets) | TypeScript | MIT | [@changesets/cli@3.2.0](https://github.com/changesets/changesets/releases/tag/%40changesets/cli%403.2.0) signed | 12636 | semantic-release (full), Lerna (partial) |
+| [Changesets](https://github.com/changesets/changesets) | TypeScript | MIT | [@changesets/cli@3.2.0](https://github.com/changesets/changesets/releases/tag/%40changesets/cli%403.2.0) signed | 12637 | semantic-release (full), Lerna (partial) |
 | [release-it](https://github.com/release-it/release-it) | JavaScript | MIT | [21.3.0](https://github.com/release-it/release-it/releases/tag/21.3.0) | 9087 | semantic-release (partial) |
 | [release-please](https://github.com/googleapis/release-please) | TypeScript | Apache-2.0 | [v17.13.1](https://github.com/googleapis/release-please/releases/tag/v17.13.1) signed | 7901 | semantic-release (full) |
 | [Commitizen](https://github.com/commitizen-tools/commitizen) | Python | MIT | [v4.20.6](https://github.com/commitizen-tools/commitizen/releases/tag/v4.20.6) | 3563 | semantic-release (partial) |

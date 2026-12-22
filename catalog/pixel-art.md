@@ -4,9 +4,9 @@ Draw pixel art and animate sprites frame by frame.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Aseprite](https://github.com/aseprite/aseprite) | C++ | none | [v1.3.18.7](https://github.com/aseprite/aseprite/releases/tag/v1.3.18.7) | 41723 | Photoshop (partial) |
-| [Piskel](https://github.com/piskelapp/piskel) | TypeScript | Apache-2.0 | [v0.15.0](https://github.com/piskelapp/piskel/releases/tag/v0.15.0) | 13091 | Aseprite (partial) |
-| [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | GDScript | MIT | [v1.2.4](https://github.com/Orama-Interactive/Pixelorama/releases/tag/v1.2.4) | 11518 | Aseprite (full) |
-| [LibreSprite](https://github.com/LibreSprite/LibreSprite) | C++ | GPL-2.0 | [v1.3](https://github.com/LibreSprite/LibreSprite/releases/tag/v1.3) | 9059 | Aseprite (full) |
+| [Aseprite](https://github.com/aseprite/aseprite) | C++ | none | [v1.3.18.7](https://github.com/aseprite/aseprite/releases/tag/v1.3.18.7) | 41725 | Photoshop (partial) |
+| [Piskel](https://github.com/piskelapp/piskel) | TypeScript | Apache-2.0 | [v0.15.0](https://github.com/piskelapp/piskel/releases/tag/v0.15.0) | 13092 | Aseprite (partial) |
+| [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | GDScript | MIT | [v1.2.4](https://github.com/Orama-Interactive/Pixelorama/releases/tag/v1.2.4) | 11520 | Aseprite (full) |
+| [LibreSprite](https://github.com/LibreSprite/LibreSprite) | C++ | GPL-2.0 | [v1.3](https://github.com/LibreSprite/LibreSprite/releases/tag/v1.3) | 9060 | Aseprite (full) |
 
 [All categories](../README.md#catalog)

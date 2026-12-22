@@ -4,18 +4,18 @@ Serve sites, terminate TLS and route traffic to services.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [frp](https://github.com/fatedier/frp) | Go | Apache-2.0 | [v0.72.1](https://github.com/fatedier/frp/releases/tag/v0.72.1) | 111236 | ngrok (partial), Cloudflare Tunnel (partial) |
-| [Caddy](https://github.com/caddyserver/caddy) | Go | Apache-2.0 | [v2.11.9](https://github.com/caddyserver/caddy/releases/tag/v2.11.9) signed | 80335 | nginx (full) |
-| [Traefik](https://github.com/traefik/traefik) | Go | MIT | [v3.8.3](https://github.com/traefik/traefik/releases/tag/v3.8.3) signed | 66096 | nginx (partial), ingress-nginx (full) |
-| [Nginx Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | JavaScript | MIT | [v2.17.1](https://github.com/NginxProxyManager/nginx-proxy-manager/releases/tag/v2.17.1) signed | 35091 | Traefik (partial), Caddy (partial) |
-| [nginx](https://github.com/nginx/nginx) | C | BSD-2-Clause | [release-1.31.11](https://github.com/nginx/nginx/releases/tag/release-1.31.11) | 34573 | HAProxy (partial) |
-| [Envoy](https://github.com/envoyproxy/envoy) | C++ | Apache-2.0 | [v1.40.2](https://github.com/envoyproxy/envoy/releases/tag/v1.40.2) | 29430 | nginx (partial) |
-| [Pangolin](https://github.com/fosrl/pangolin) | TypeScript | Other | [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3) signed | 24357 | Cloudflare Tunnel (full), ngrok (partial) |
+| [frp](https://github.com/fatedier/frp) | Go | Apache-2.0 | [v0.72.1](https://github.com/fatedier/frp/releases/tag/v0.72.1) | 111238 | ngrok (partial), Cloudflare Tunnel (partial) |
+| [Caddy](https://github.com/caddyserver/caddy) | Go | Apache-2.0 | [v2.11.9](https://github.com/caddyserver/caddy/releases/tag/v2.11.9) signed | 80346 | nginx (full) |
+| [Traefik](https://github.com/traefik/traefik) | Go | MIT | [v3.8.3](https://github.com/traefik/traefik/releases/tag/v3.8.3) signed | 66103 | nginx (partial), ingress-nginx (full) |
+| [Nginx Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | JavaScript | MIT | [v2.17.1](https://github.com/NginxProxyManager/nginx-proxy-manager/releases/tag/v2.17.1) signed | 35090 | Traefik (partial), Caddy (partial) |
+| [nginx](https://github.com/nginx/nginx) | C | BSD-2-Clause | [release-1.31.11](https://github.com/nginx/nginx/releases/tag/release-1.31.11) | 34575 | HAProxy (partial) |
+| [Envoy](https://github.com/envoyproxy/envoy) | C++ | Apache-2.0 | [v1.40.2](https://github.com/envoyproxy/envoy/releases/tag/v1.40.2) | 29433 | nginx (partial) |
+| [Pangolin](https://github.com/fosrl/pangolin) | TypeScript | Other | [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3) signed | 24358 | Cloudflare Tunnel (full), ngrok (partial) |
 | [ingress-nginx](https://github.com/kubernetes/ingress-nginx) archived | Go | Apache-2.0 | [controller-v1.15.1](https://github.com/kubernetes/ingress-nginx/releases/tag/controller-v1.15.1) signed | 19413 | none |
-| [rathole](https://github.com/rathole-org/rathole) | Rust | Apache-2.0 | [v0.5.0](https://github.com/rathole-org/rathole/releases/tag/v0.5.0) signed | 14593 | ngrok (partial), frp (full) |
+| [rathole](https://github.com/rathole-org/rathole) | Rust | Apache-2.0 | [v0.5.0](https://github.com/rathole-org/rathole/releases/tag/v0.5.0) signed | 14594 | ngrok (partial), frp (full) |
 | [OpenResty](https://github.com/openresty/openresty) | C | Other | [v1.31.9.1](https://github.com/openresty/openresty/releases/tag/v1.31.9.1) | 14243 | nginx (drop-in) |
 | [Tengine](https://github.com/alibaba/tengine) | C | BSD-2-Clause | [3.2.1](https://github.com/alibaba/tengine/releases/tag/3.2.1) | 13471 | nginx (drop-in) |
-| [Nginx UI](https://github.com/0xJacky/nginx-ui) | Go | AGPL-3.0 | [v3.2.0](https://github.com/0xJacky/nginx-ui/releases/tag/v3.2.0) | 11974 | Nginx Proxy Manager (partial) |
+| [Nginx UI](https://github.com/0xJacky/nginx-ui) | Go | AGPL-3.0 | [v3.2.0](https://github.com/0xJacky/nginx-ui/releases/tag/v3.2.0) | 11975 | Nginx Proxy Manager (partial) |
 | [FrankenPHP](https://github.com/php/frankenphp) | Go | MIT | [v1.14.2](https://github.com/php/frankenphp/releases/tag/v1.14.2) | 11606 | nginx (partial) |
 | [H2O](https://github.com/h2o/h2o) | C | MIT | [tag-no-more-releases](https://github.com/h2o/h2o/releases/tag/tag-no-more-releases) | 11592 | nginx (partial) |
 | [BunkerWeb](https://github.com/bunkerity/bunkerweb) | Python | AGPL-3.0 | [v1.6.20](https://github.com/bunkerity/bunkerweb/releases/tag/v1.6.20) signed | 11433 | Cloudflare WAF (partial), ModSecurity (partial) |
@@ -30,7 +30,7 @@ Serve sites, terminate TLS and route traffic to services.
 | [Contour](https://github.com/projectcontour/contour) | HTML | Apache-2.0 | [v1.34.0](https://github.com/projectcontour/contour/releases/tag/v1.34.0) | 3976 | ingress-nginx (full) |
 | [Sōzu](https://github.com/sozu-proxy/sozu) | Rust | AGPL-3.0 | [2.3.8](https://github.com/sozu-proxy/sozu/releases/tag/2.3.8) | 3779 | HAProxy (partial) |
 | [Envoy Gateway](https://github.com/envoyproxy/gateway) | Go | Apache-2.0 | [v1.10.1](https://github.com/envoyproxy/gateway/releases/tag/v1.10.1) | 3227 | ingress-nginx (full) |
-| [Squid](https://github.com/squid-cache/squid) | C++ | GPL-2.0 | [SQUID_7_8](https://github.com/squid-cache/squid/releases/tag/SQUID_7_8) | 3193 | Apache Traffic Server (partial) |
+| [Squid](https://github.com/squid-cache/squid) | C++ | GPL-2.0 | [SQUID_7_8](https://github.com/squid-cache/squid/releases/tag/SQUID_7_8) | 3192 | Apache Traffic Server (partial) |
 | [Angie](https://github.com/webserver-llc/angie) | C | BSD-2-Clause | [Angie-1.12.7](https://github.com/webserver-llc/angie/releases/tag/Angie-1.12.7) | 2649 | nginx (drop-in) |
 | [Static Web Server](https://github.com/static-web-server/static-web-server) | Rust | Apache-2.0 | [v2.44.4](https://github.com/static-web-server/static-web-server/releases/tag/v2.44.4) signed | 2458 | nginx (partial) |
 | [Apache Traffic Server](https://github.com/apache/trafficserver) | C++ | Apache-2.0 | [10.2.2](https://github.com/apache/trafficserver/releases/tag/10.2.2) | 2006 | nginx (partial) |

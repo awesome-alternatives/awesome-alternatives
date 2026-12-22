@@ -4,7 +4,7 @@ Libraries that implement TLS and cryptographic primitives for other software.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [OpenSSL](https://github.com/openssl/openssl) | C | Apache-2.0 | [openssl-4.1.1](https://github.com/openssl/openssl/releases/tag/openssl-4.1.1) | 31764 | none |
+| [OpenSSL](https://github.com/openssl/openssl) | C | Apache-2.0 | [openssl-4.1.1](https://github.com/openssl/openssl/releases/tag/openssl-4.1.1) | 31765 | none |
 | [libsodium](https://github.com/jedisct1/libsodium) | C | Other | [1.0.23-RELEASE](https://github.com/jedisct1/libsodium/releases/tag/1.0.23-RELEASE) signed | 14131 | OpenSSL (partial) |
 
 [All categories](../README.md#catalog)

@@ -4,7 +4,7 @@ Model, process, texture and view 3D meshes and assets.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Blender](https://github.com/blender/blender) | C++ | Other | [v5.3.1](https://github.com/blender/blender/releases/tag/v5.3.1) | 24100 | Maya (full) |
+| [Blender](https://github.com/blender/blender) | C++ | Other | [v5.3.1](https://github.com/blender/blender/releases/tag/v5.3.1) | 24115 | Maya (full) |
 | [Material Maker](https://github.com/RodZill4/material-maker) | GDScript | MIT | [1.8](https://github.com/RodZill4/material-maker/releases/tag/1.8) | 6633 | Substance 3D Designer (partial) |
 | [Blockbench](https://github.com/JannisX11/blockbench) | JavaScript | GPL-3.0 | [v5.2.4](https://github.com/JannisX11/blockbench/releases/tag/v5.2.4) | 6396 | Blender (partial) |
 | [MeshLab](https://github.com/cnr-isti-vclab/meshlab) | C++ | GPL-3.0 | [MeshLab-2025.07](https://github.com/cnr-isti-vclab/meshlab/releases/tag/MeshLab-2025.07) | 5982 | Blender (partial) |

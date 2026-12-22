@@ -4,9 +4,9 @@ Databases storing JSON-like documents.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [SurrealDB](https://github.com/surrealdb/surrealdb) | Rust | Other | [v4.0.2](https://github.com/surrealdb/surrealdb/releases/tag/v4.0.2) signed | 33467 | MongoDB (partial) |
-| [MongoDB](https://github.com/mongodb/mongo) | C++ | Other | [r9.0.9](https://github.com/mongodb/mongo/releases/tag/r9.0.9) | 28762 | MongoDB Atlas (full) |
-| [RethinkDB](https://github.com/rethinkdb/rethinkdb) | C++ | Other | [v2.4.4](https://github.com/rethinkdb/rethinkdb/releases/tag/v2.4.4) | 27017 | MongoDB (partial) |
+| [SurrealDB](https://github.com/surrealdb/surrealdb) | Rust | Other | [v4.0.2](https://github.com/surrealdb/surrealdb/releases/tag/v4.0.2) signed | 33469 | MongoDB (partial) |
+| [MongoDB](https://github.com/mongodb/mongo) | C++ | Other | [r9.0.9](https://github.com/mongodb/mongo/releases/tag/r9.0.9) | 28766 | MongoDB Atlas (full) |
+| [RethinkDB](https://github.com/rethinkdb/rethinkdb) | C++ | Other | [v2.4.4](https://github.com/rethinkdb/rethinkdb/releases/tag/v2.4.4) | 27018 | MongoDB (partial) |
 | [RxDB](https://github.com/pubkey/rxdb) | TypeScript | Apache-2.0 | [17.7.2](https://github.com/pubkey/rxdb/releases/tag/17.7.2) | 23468 | Firebase (partial) |
 | [PouchDB](https://github.com/apache/pouchdb) | JavaScript | Apache-2.0 | [9.0.0](https://github.com/apache/pouchdb/releases/tag/9.0.0) | 17634 | Firebase (partial) |
 | [ArangoDB](https://github.com/arangodb/arangodb) | C++ | Other | [v4.0.0](https://github.com/arangodb/arangodb/releases/tag/v4.0.0) | 14317 | MongoDB (partial) |

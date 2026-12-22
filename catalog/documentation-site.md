@@ -4,17 +4,17 @@ Turn Markdown into a searchable documentation site.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Docusaurus](https://github.com/meta/docusaurus) | TypeScript | MIT | [v3.10.2](https://github.com/meta/docusaurus/releases/tag/v3.10.2) | 66978 | GitBook (full), ReadMe (partial) |
+| [Docusaurus](https://github.com/meta/docusaurus) | TypeScript | MIT | [v3.10.2](https://github.com/meta/docusaurus/releases/tag/v3.10.2) | 66981 | GitBook (full), ReadMe (partial) |
 | [docsify](https://github.com/docsifyjs/docsify) | JavaScript | MIT | [v5.1.0](https://github.com/docsifyjs/docsify/releases/tag/v5.1.0) signed | 31626 | GitBook (partial) |
-| [Material for MkDocs](https://github.com/squidfunk/mkdocs-material) | Python | MIT | [9.8.3](https://github.com/squidfunk/mkdocs-material/releases/tag/9.8.3) signed | 27689 | GitBook (full), Docusaurus (full) |
+| [Material for MkDocs](https://github.com/squidfunk/mkdocs-material) | Python | MIT | [9.8.3](https://github.com/squidfunk/mkdocs-material/releases/tag/9.8.3) signed | 27690 | GitBook (full), Docusaurus (full) |
 | [MkDocs](https://github.com/mkdocs/mkdocs) | Python | BSD-2-Clause | [1.6.1](https://github.com/mkdocs/mkdocs/releases/tag/1.6.1) signed | 22617 | GitBook (full) |
 | [mdBook](https://github.com/rust-lang/mdBook) | Rust | MPL-2.0 | [v0.5.4](https://github.com/rust-lang/mdBook/releases/tag/v0.5.4) signed | 22413 | GitBook (full) |
 | [VitePress](https://github.com/vuejs/vitepress) | TypeScript | MIT | [v2.0.0-alpha.21](https://github.com/vuejs/vitepress/releases/tag/v2.0.0-alpha.21) | 18608 | Docusaurus (full), GitBook (full) |
 | [Nextra](https://github.com/shuding/nextra) | TypeScript | MIT | [nextra-theme-docs@4.6.1](https://github.com/shuding/nextra/releases/tag/nextra-theme-docs%404.6.1) | 13957 | GitBook (full), Docusaurus (full) |
 | [Fumadocs](https://github.com/fuma-nama/fumadocs) | TypeScript | MIT | [fumadocs@17.0.3](https://github.com/fuma-nama/fumadocs/releases/tag/fumadocs%4017.0.3) signed | 13871 | GitBook (full), Nextra (full), ReadMe (partial) |
-| [Starlight](https://github.com/withastro/starlight) | TypeScript | MIT | [@astrojs/starlight@0.43.4](https://github.com/withastro/starlight/releases/tag/%40astrojs/starlight%400.43.4) signed | 9776 | Docusaurus (full), GitBook (full) |
+| [Starlight](https://github.com/withastro/starlight) | TypeScript | MIT | [@astrojs/starlight@0.43.4](https://github.com/withastro/starlight/releases/tag/%40astrojs/starlight%400.43.4) signed | 9777 | Docusaurus (full), GitBook (full) |
 | [Sphinx](https://github.com/sphinx-doc/sphinx) | Python | Other | [v9.2.0](https://github.com/sphinx-doc/sphinx/releases/tag/v9.2.0) | 8130 | GitBook (full) |
-| [Zensical](https://github.com/zensical/zensical) | Rust | MIT | [v0.1.7](https://github.com/zensical/zensical/releases/tag/v0.1.7) | 6477 | Material for MkDocs (full) |
+| [Zensical](https://github.com/zensical/zensical) | Rust | MIT | [v0.1.7](https://github.com/zensical/zensical/releases/tag/v0.1.7) | 6478 | Material for MkDocs (full) |
 | [DocFX](https://github.com/dotnet/docfx) | C# | MIT | [v2.82.0](https://github.com/dotnet/docfx/releases/tag/v2.82.0) signed | 4453 | Doxygen (partial), Sphinx (partial) |
 | [Jupyter Book](https://github.com/jupyter-book/jupyter-book) | TypeScript | BSD-3-Clause | [v2.2.0](https://github.com/jupyter-book/jupyter-book/releases/tag/v2.2.0) | 4301 | GitBook (partial) |
 | [dumi](https://github.com/umijs/dumi) | JavaScript | MIT | [v2.4.59](https://github.com/umijs/dumi/releases/tag/v2.4.59) | 3798 | Docusaurus (partial) |

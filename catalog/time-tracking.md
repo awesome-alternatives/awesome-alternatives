@@ -5,7 +5,7 @@ Log time against projects and clients, and turn it into reports or invoices.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [ActivityWatch](https://github.com/ActivityWatch/activitywatch) | Python | MPL-2.0 | [v0.14.5](https://github.com/ActivityWatch/activitywatch/releases/tag/v0.14.5) signed | 20169 | RescueTime (full), WakaTime (partial) |
-| [solidtime](https://github.com/solidtime-io/solidtime) | PHP | AGPL-3.0 | [v0.25.0](https://github.com/solidtime-io/solidtime/releases/tag/v0.25.0) | 9192 | Toggl Track (full), Harvest (partial) |
+| [solidtime](https://github.com/solidtime-io/solidtime) | PHP | AGPL-3.0 | [v0.25.0](https://github.com/solidtime-io/solidtime/releases/tag/v0.25.0) | 9193 | Toggl Track (full), Harvest (partial) |
 | [Kimai](https://github.com/kimai/kimai) | PHP | AGPL-3.0 | [2.77.0](https://github.com/kimai/kimai/releases/tag/2.77.0) signed | 5225 | Toggl Track (full), Harvest (partial) |
 | [Wakapi](https://github.com/muety/wakapi) | Go | MIT | [2.20.0](https://github.com/muety/wakapi/releases/tag/2.20.0) | 4492 | WakaTime (full) |
 | [TimeTagger](https://github.com/almarklein/timetagger) | Python | GPL-3.0 | [v26.1.3](https://github.com/almarklein/timetagger/releases/tag/v26.1.3) | 1823 | Toggl Track (partial) |

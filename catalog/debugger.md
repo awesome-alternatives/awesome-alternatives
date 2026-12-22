@@ -9,6 +9,6 @@ Step through running programs, inspect their state and replay their execution.
 | [rr](https://github.com/rr-debugger/rr) | C++ | Other | [5.10.0](https://github.com/rr-debugger/rr/releases/tag/5.10.0) | 10795 | none |
 | [Seer](https://github.com/epasveer/seer) | C++ | GPL-3.0 | [v2.8](https://github.com/epasveer/seer/releases/tag/v2.8) | 3468 | none |
 | [PuDB](https://github.com/inducer/pudb) | Python | Other | [v2026.1](https://github.com/inducer/pudb/releases/tag/v2026.1) signed | 3257 | none |
-| [strace](https://github.com/strace/strace) | C | Other | [v7.3](https://github.com/strace/strace/releases/tag/v7.3) signed | 2744 | none |
+| [strace](https://github.com/strace/strace) | C | Other | [v7.3](https://github.com/strace/strace/releases/tag/v7.3) signed | 2745 | none |
 
 [All categories](../README.md#catalog)

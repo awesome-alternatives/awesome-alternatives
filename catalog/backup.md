@@ -4,10 +4,10 @@ Take deduplicated, encrypted snapshots of files and restore them from local or c
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [restic](https://github.com/restic/restic) | Go | BSD-2-Clause | [v0.20.0](https://github.com/restic/restic/releases/tag/v0.20.0) signed | 38059 | none |
+| [restic](https://github.com/restic/restic) | Go | BSD-2-Clause | [v0.20.0](https://github.com/restic/restic/releases/tag/v0.20.0) signed | 38060 | none |
 | [Duplicati](https://github.com/duplicati/duplicati) | C# | Other | [v2.4.1.2_stable_2026-11-30](https://github.com/duplicati/duplicati/releases/tag/v2.4.1.2_stable_2026-11-30) | 15364 | CrashPlan (partial), Backblaze Personal Backup (partial) |
-| [Kopia](https://github.com/kopia/kopia) | Go | Apache-2.0 | [v0.23.1](https://github.com/kopia/kopia/releases/tag/v0.23.1) | 15147 | restic (full), BorgBackup (full), CrashPlan (partial) |
-| [BorgBackup](https://github.com/borgbackup/borg) | Python | Other | [1.4.5](https://github.com/borgbackup/borg/releases/tag/1.4.5) signed | 14073 | restic (full) |
+| [Kopia](https://github.com/kopia/kopia) | Go | Apache-2.0 | [v0.23.1](https://github.com/kopia/kopia/releases/tag/v0.23.1) | 15148 | restic (full), BorgBackup (full), CrashPlan (partial) |
+| [BorgBackup](https://github.com/borgbackup/borg) | Python | Other | [1.4.5](https://github.com/borgbackup/borg/releases/tag/1.4.5) signed | 14074 | restic (full) |
 | [Backrest](https://github.com/garethgeorge/backrest) | Go | GPL-3.0 | [v1.15.1](https://github.com/garethgeorge/backrest/releases/tag/v1.15.1) signed | 8233 | Backblaze Personal Backup (partial) |
 | [Duplicacy](https://github.com/gilbertchen/duplicacy) | Go | Other | [v3.3.1](https://github.com/gilbertchen/duplicacy/releases/tag/v3.3.1) | 5710 | CrashPlan (partial) |
 | [Timeshift](https://github.com/linuxmint/timeshift) | Vala | none | [master.mint27](https://github.com/linuxmint/timeshift/releases/tag/master.mint27) | 4385 | Time Machine (partial) |

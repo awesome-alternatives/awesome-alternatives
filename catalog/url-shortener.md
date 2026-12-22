@@ -5,7 +5,7 @@ Short links on your own domain, with click statistics.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Dub](https://github.com/dubinc/dub.link) | TypeScript | Other | none | 25343 | Bitly (full) |
-| [YOURLS](https://github.com/YOURLS/YOURLS) | PHP | MIT | [1.10.6](https://github.com/YOURLS/YOURLS/releases/tag/1.10.6) signed | 12328 | Bitly (full) |
+| [YOURLS](https://github.com/YOURLS/YOURLS) | PHP | MIT | [1.10.6](https://github.com/YOURLS/YOURLS/releases/tag/1.10.6) signed | 12329 | Bitly (full) |
 | [Kutt](https://github.com/thedevs-network/kutt) | JavaScript | MIT | [v3.2.7](https://github.com/thedevs-network/kutt/releases/tag/v3.2.7) | 11249 | Bitly (full) |
 | [Sink](https://github.com/miantiao-me/Sink) | TypeScript | AGPL-3.0 | [v0.4.0](https://github.com/miantiao-me/Sink/releases/tag/v0.4.0) | 7350 | Bitly (full) |
 | [Shlink](https://github.com/getshlink/shlink) | PHP | MIT | [v5.2.1](https://github.com/getshlink/shlink/releases/tag/v5.2.1) | 5490 | Bitly (full) |

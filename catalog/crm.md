@@ -4,11 +4,11 @@ Track contacts, companies and deals.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Twenty](https://github.com/twentyhq/twenty) | TypeScript | Other | [sdk/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.74.0) signed | 62545 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
-| [Monica](https://github.com/monicahq/monica) | PHP | AGPL-3.0 | [v4.1.2](https://github.com/monicahq/monica/releases/tag/v4.1.2) signed | 26127 | none |
-| [Krayin CRM](https://github.com/krayin/laravel-crm) | PHP | MIT | [v2.2.8](https://github.com/krayin/laravel-crm/releases/tag/v2.2.8) signed | 24395 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
+| [Twenty](https://github.com/twentyhq/twenty) | TypeScript | Other | [sdk/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.74.0) signed | 62556 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
+| [Monica](https://github.com/monicahq/monica) | PHP | AGPL-3.0 | [v4.1.2](https://github.com/monicahq/monica/releases/tag/v4.1.2) signed | 26128 | none |
+| [Krayin CRM](https://github.com/krayin/laravel-crm) | PHP | MIT | [v2.2.8](https://github.com/krayin/laravel-crm/releases/tag/v2.2.8) signed | 24396 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
 | [IDURAR](https://github.com/idurar/idurar-erp-crm) | TypeScript | AGPL-3.0 | [5.1.0](https://github.com/idurar/idurar-erp-crm/releases/tag/5.1.0) signed | 9011 | QuickBooks (partial) |
-| [SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | PHP | AGPL-3.0 | [v7.15.3](https://github.com/SuiteCRM/SuiteCRM/releases/tag/v7.15.3) | 5930 | Salesforce (full) |
+| [SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | PHP | AGPL-3.0 | [v7.15.3](https://github.com/SuiteCRM/SuiteCRM/releases/tag/v7.15.3) | 5931 | Salesforce (full) |
 | [Frappe CRM](https://github.com/frappe/crm) | JavaScript | AGPL-3.0 | [v15.1.3](https://github.com/frappe/crm/releases/tag/v15.1.3) | 4168 | Pipedrive (full), Salesforce (partial) |
 | [EspoCRM](https://github.com/espocrm/espocrm) | PHP | AGPL-3.0 | [10.1.8](https://github.com/espocrm/espocrm/releases/tag/10.1.8) | 3744 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
 | [Fat Free CRM](https://github.com/fatfreecrm/fat_free_crm) | Ruby | Other | [v0.28.0](https://github.com/fatfreecrm/fat_free_crm/releases/tag/v0.28.0) signed | 3633 | Salesforce (partial) |
