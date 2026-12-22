@@ -4,8 +4,8 @@ Write HTML emails from components or markup and compile them to code that render
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [React Email](https://github.com/resend/react-email) | TypeScript | MIT | [react-email@6.11.21](https://github.com/resend/react-email/releases/tag/react-email%406.11.21) signed | 20079 | MJML (full) |
-| [MJML](https://github.com/mjmlio/mjml) | JavaScript | MIT | [v5.4.1](https://github.com/mjmlio/mjml/releases/tag/v5.4.1) | 18328 | none |
-| [Maizzle](https://github.com/maizzle/framework) | TypeScript | MIT | [v6.4.4](https://github.com/maizzle/framework/releases/tag/v6.4.4) | 1625 | MJML (full) |
+| [React Email](https://github.com/resend/react-email) | TypeScript | MIT | [react-email@6.11.21](https://github.com/resend/react-email/releases/tag/react-email%406.11.21) signed | 20085 | MJML (full) |
+| [MJML](https://github.com/mjmlio/mjml) | JavaScript | MIT | [v5.4.1](https://github.com/mjmlio/mjml/releases/tag/v5.4.1) | 18329 | none |
+| [Maizzle](https://github.com/maizzle/framework) | TypeScript | MIT | [v6.4.4](https://github.com/maizzle/framework/releases/tag/v6.4.4) | 1626 | MJML (full) |
 
 [All categories](../README.md#catalog)

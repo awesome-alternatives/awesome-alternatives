@@ -4,13 +4,13 @@ Accounting, inventory, sales and operations in one system.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Odoo](https://github.com/odoo/odoo) | Python | Other | [5.0.0-2-addons](https://github.com/odoo/odoo/releases/tag/5.0.0-2-addons) | 56606 | NetSuite (full), Sortly (partial), Square Point of Sale (partial) |
-| [ERPNext](https://github.com/frappe/erpnext) | Python | GPL-3.0 | [v15.129.3](https://github.com/frappe/erpnext/releases/tag/v15.129.3) | 42322 | NetSuite (full), Odoo (full), Sortly (partial), Square Point of Sale (partial) |
-| [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) | PHP | Other | [v5.14.1](https://github.com/invoiceninja/invoiceninja/releases/tag/v5.14.1) signed | 10762 | QuickBooks (partial) |
-| [Akaunting](https://github.com/akaunting/akaunting) | PHP | Other | [3.3.3](https://github.com/akaunting/akaunting/releases/tag/3.3.3) | 10398 | QuickBooks (full), Xero (full) |
-| [Ever Gauzy](https://github.com/ever-co/gauzy) | TypeScript | AGPL-3.0 | [v111.332.2](https://github.com/ever-co/gauzy/releases/tag/v111.332.2) signed | 8969 | NetSuite (partial), Harvest (full) |
-| [Dolibarr](https://github.com/Dolibarr/dolibarr) | PHP | GPL-3.0 | [24.0.4](https://github.com/Dolibarr/dolibarr/releases/tag/24.0.4) | 7997 | NetSuite (partial) |
-| [Bigcapital](https://github.com/bigcapitalhq/bigcapital) | TypeScript | AGPL-3.0 | [v0.25.58](https://github.com/bigcapitalhq/bigcapital/releases/tag/v0.25.58) signed | 4344 | QuickBooks (full), Xero (full) |
+| [Odoo](https://github.com/odoo/odoo) | Python | Other | [5.0.0-2-addons](https://github.com/odoo/odoo/releases/tag/5.0.0-2-addons) | 56625 | NetSuite (full), Sortly (partial), Square Point of Sale (partial) |
+| [ERPNext](https://github.com/frappe/erpnext) | Python | GPL-3.0 | [v15.129.3](https://github.com/frappe/erpnext/releases/tag/v15.129.3) | 42351 | NetSuite (full), Odoo (full), Sortly (partial), Square Point of Sale (partial) |
+| [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) | PHP | Other | [v5.14.1](https://github.com/invoiceninja/invoiceninja/releases/tag/v5.14.1) signed | 10768 | QuickBooks (partial) |
+| [Akaunting](https://github.com/akaunting/akaunting) | PHP | Other | [3.3.3](https://github.com/akaunting/akaunting/releases/tag/3.3.3) | 10404 | QuickBooks (full), Xero (full) |
+| [Ever Gauzy](https://github.com/ever-co/gauzy) | TypeScript | AGPL-3.0 | [v111.348.2](https://github.com/ever-co/gauzy/releases/tag/v111.348.2) signed | 8972 | NetSuite (partial), Harvest (full) |
+| [Dolibarr](https://github.com/Dolibarr/dolibarr) | PHP | GPL-3.0 | [24.0.4](https://github.com/Dolibarr/dolibarr/releases/tag/24.0.4) | 7999 | NetSuite (partial) |
+| [Bigcapital](https://github.com/bigcapitalhq/bigcapital) | TypeScript | AGPL-3.0 | [v0.25.58](https://github.com/bigcapitalhq/bigcapital/releases/tag/v0.25.58) signed | 4346 | QuickBooks (full), Xero (full) |
 | [metasfresh](https://github.com/metasfresh/metasfresh) | Java | none | [5.175](https://github.com/metasfresh/metasfresh/releases/tag/5.175) | 2483 | NetSuite (partial) |
 | [Apache OFBiz](https://github.com/apache/ofbiz-framework) | Java | Apache-2.0 | [release24.09.09](https://github.com/apache/ofbiz-framework/releases/tag/release24.09.09) | 1187 | NetSuite (partial) |
 | [Axelor Open Suite](https://github.com/axelor/axelor-open-suite) | Java | Other | [v9.1.15](https://github.com/axelor/axelor-open-suite/releases/tag/v9.1.15) | 997 | NetSuite (partial) |

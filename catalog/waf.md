@@ -4,13 +4,13 @@ Inspect HTTP traffic and block attacks, bots and abuse before they reach an appl
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Anubis](https://github.com/TecharoHQ/anubis) | Go | MIT | [v1.29.1](https://github.com/TecharoHQ/anubis/releases/tag/v1.29.1) signed | 25031 | Cloudflare WAF (partial), hCaptcha (partial), reCAPTCHA (partial) |
-| [SafeLine](https://github.com/chaitin/SafeLine) | Go | GPL-3.0 | [v9.4.7](https://github.com/chaitin/SafeLine/releases/tag/v9.4.7) signed | 23674 | Cloudflare WAF (full) |
-| [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) | C++ | Apache-2.0 | [v3.0.18](https://github.com/owasp-modsecurity/ModSecurity/releases/tag/v3.0.18) signed | 9924 | Cloudflare WAF (partial) |
-| [Cap](https://github.com/tiagozip/cap) | JavaScript | Apache-2.0 | [capd@4.1.5](https://github.com/tiagozip/cap/releases/tag/capd%404.1.5) signed | 8774 | reCAPTCHA (full), hCaptcha (full) |
-| [Coraza](https://github.com/corazawaf/coraza) | Go | Apache-2.0 | [v3.8.2](https://github.com/corazawaf/coraza/releases/tag/v3.8.2) signed | 4128 | Cloudflare WAF (partial) |
-| [OWASP CRS](https://github.com/coreruleset/coreruleset) | Python | Apache-2.0 | [v4.31.0](https://github.com/coreruleset/coreruleset/releases/tag/v4.31.0) signed | 3418 | Cloudflare WAF (partial) |
-| [ALTCHA](https://github.com/altcha-org/altcha) | TypeScript | MIT | [v3.9.1](https://github.com/altcha-org/altcha/releases/tag/v3.9.1) | 2984 | reCAPTCHA (full), hCaptcha (full) |
+| [Anubis](https://github.com/TecharoHQ/anubis) | Go | MIT | [v1.29.1](https://github.com/TecharoHQ/anubis/releases/tag/v1.29.1) signed | 25051 | Cloudflare WAF (partial), hCaptcha (partial), reCAPTCHA (partial) |
+| [SafeLine](https://github.com/chaitin/SafeLine) | Go | GPL-3.0 | [v9.4.7](https://github.com/chaitin/SafeLine/releases/tag/v9.4.7) signed | 23684 | Cloudflare WAF (full) |
+| [ModSecurity](https://github.com/owasp-modsecurity/ModSecurity) | C++ | Apache-2.0 | [v3.0.19](https://github.com/owasp-modsecurity/ModSecurity/releases/tag/v3.0.19) signed | 9926 | Cloudflare WAF (partial) |
+| [Cap](https://github.com/tiagozip/cap) | JavaScript | Apache-2.0 | [capd@4.1.5](https://github.com/tiagozip/cap/releases/tag/capd%404.1.5) signed | 8781 | reCAPTCHA (full), hCaptcha (full) |
+| [Coraza](https://github.com/corazawaf/coraza) | Go | Apache-2.0 | [v3.9.0](https://github.com/corazawaf/coraza/releases/tag/v3.9.0) signed | 4130 | Cloudflare WAF (partial) |
+| [OWASP CRS](https://github.com/coreruleset/coreruleset) | Python | Apache-2.0 | [v4.31.0](https://github.com/coreruleset/coreruleset/releases/tag/v4.31.0) signed | 3420 | Cloudflare WAF (partial) |
+| [ALTCHA](https://github.com/altcha-org/altcha) | TypeScript | MIT | [v3.9.1](https://github.com/altcha-org/altcha/releases/tag/v3.9.1) | 2985 | reCAPTCHA (full), hCaptcha (full) |
 | [open-appsec](https://github.com/openappsec/openappsec) | C++ | Apache-2.0 | [1.1.38](https://github.com/openappsec/openappsec/releases/tag/1.1.38) signed | 1768 | Cloudflare WAF (partial) |
 
 [All categories](../README.md#catalog)

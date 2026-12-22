@@ -4,11 +4,11 @@ Community forums, link aggregators and question and answer sites.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Discourse](https://github.com/discourse/discourse) | Ruby | GPL-2.0 | [v2026.11.0](https://github.com/discourse/discourse/releases/tag/v2026.11.0) | 48212 | Circle (full), Reddit (partial), Stack Internal (partial) |
-| [Apache Answer](https://github.com/apache/answer) | Go | Apache-2.0 | [v2.0.4](https://github.com/apache/answer/releases/tag/v2.0.4) | 15728 | Stack Internal (full) |
+| [Discourse](https://github.com/discourse/discourse) | Ruby | GPL-2.0 | [v2026.11.0](https://github.com/discourse/discourse/releases/tag/v2026.11.0) | 48214 | Circle (full), Reddit (partial), Stack Internal (partial) |
+| [Apache Answer](https://github.com/apache/answer) | Go | Apache-2.0 | [v2.0.4](https://github.com/apache/answer/releases/tag/v2.0.4) | 15729 | Stack Internal (full) |
 | [NodeBB](https://github.com/NodeBB/NodeBB) | JavaScript | GPL-3.0 | [v4.17.1](https://github.com/NodeBB/NodeBB/releases/tag/v4.17.1) | 15268 | Circle (partial), Reddit (partial) |
-| [Lemmy](https://github.com/LemmyNet/lemmy) | Rust | AGPL-3.0 | [0.19.22](https://github.com/LemmyNet/lemmy/releases/tag/0.19.22) | 14719 | Reddit (full) |
-| [Flarum](https://github.com/flarum/framework) | PHP | MIT | [v2.1.0](https://github.com/flarum/framework/releases/tag/v2.1.0) signed | 6775 | Circle (partial), Reddit (partial) |
+| [Lemmy](https://github.com/LemmyNet/lemmy) | Rust | AGPL-3.0 | [0.19.22](https://github.com/LemmyNet/lemmy/releases/tag/0.19.22) | 14718 | Reddit (full) |
+| [Flarum](https://github.com/flarum/framework) | PHP | MIT | [v2.1.0](https://github.com/flarum/framework/releases/tag/v2.1.0) signed | 6774 | Circle (partial), Reddit (partial) |
 | [Lobsters](https://github.com/lobsters/lobsters) | Ruby | Other | none | 4874 | Reddit (partial) |
 | [Misago](https://github.com/rafalp/Misago) | Python | GPL-2.0 | [0.39.6](https://github.com/rafalp/Misago/releases/tag/0.39.6) | 2780 | Discourse (partial), vBulletin (full) |
 | [phpBB](https://github.com/phpbb/phpbb) | PHP | GPL-2.0 | [release-3.3.20](https://github.com/phpbb/phpbb/releases/tag/release-3.3.20) | 2116 | vBulletin (full), Invision Community (partial) |

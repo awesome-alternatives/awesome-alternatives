@@ -4,26 +4,26 @@ Host email for your own domains, archive and search every message for retention,
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0) signed | 19813 | Google Workspace (partial) |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.3.1](https://github.com/stalwartlabs/stalwart/releases/tag/v1.3.1) | 17048 | Google Workspace (partial), Microsoft 365 (partial) |
-| [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17045 | SendGrid (full) |
-| [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15493 | Google Workspace (partial) |
-| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12a](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12a) signed | 13957 | Google Workspace (partial), Microsoft 365 (partial) |
-| [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.82](https://github.com/Mailu/Mailu/releases/tag/2024.06.82) signed | 7696 | Google Workspace (partial) |
-| [Maddy](https://github.com/foxcpp/maddy) | Go | GPL-3.0 | [v0.9.8](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) signed | 6147 | Google Workspace (partial) |
-| [Mox](https://github.com/mjl-/mox) | Go | MIT | [v0.0.17](https://github.com/mjl-/mox/releases/tag/v0.0.17) | 6013 | Google Workspace (partial) |
-| [Haraka](https://github.com/haraka/Haraka) | JavaScript | MIT | [v3.5.4](https://github.com/haraka/Haraka/releases/tag/v3.5.4) signed | 5658 | SendGrid (partial) |
+| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v17.0.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v17.0.0) signed | 19815 | Google Workspace (partial) |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.3.2](https://github.com/stalwartlabs/stalwart/releases/tag/v1.3.2) | 17072 | Google Workspace (partial), Microsoft 365 (partial) |
+| [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17046 | SendGrid (full) |
+| [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15494 | Google Workspace (partial) |
+| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12a](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12a) signed | 13964 | Google Workspace (partial), Microsoft 365 (partial) |
+| [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.82](https://github.com/Mailu/Mailu/releases/tag/2024.06.82) signed | 7698 | Google Workspace (partial) |
+| [Maddy](https://github.com/foxcpp/maddy) | Go | GPL-3.0 | [v0.9.8](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) signed | 6149 | Google Workspace (partial) |
+| [Mox](https://github.com/mjl-/mox) | Go | MIT | [v0.0.17](https://github.com/mjl-/mox/releases/tag/v0.0.17) | 6015 | Google Workspace (partial) |
+| [Haraka](https://github.com/haraka/Haraka) | JavaScript | MIT | [v3.5.4](https://github.com/haraka/Haraka/releases/tag/v3.5.4) signed | 5657 | SendGrid (partial) |
 | [Modoboa](https://github.com/modoboa/modoboa) | Python | ISC | [2.14.1](https://github.com/modoboa/modoboa/releases/tag/2.14.1) signed | 3548 | Google Workspace (partial) |
-| [Rspamd](https://github.com/rspamd/rspamd) | C | Other | [4.3.4](https://github.com/rspamd/rspamd/releases/tag/4.3.4) signed | 2586 | Proofpoint (partial) |
+| [Rspamd](https://github.com/rspamd/rspamd) | C | Other | [4.3.4](https://github.com/rspamd/rspamd/releases/tag/4.3.4) signed | 2587 | Proofpoint (partial) |
 | [Open Archiver](https://github.com/LogicLabs-OU/OpenArchiver) | TypeScript | AGPL-3.0 | [v0.7.0](https://github.com/LogicLabs-OU/OpenArchiver/releases/tag/v0.7.0) signed | 2530 | MailStore (partial), Mimecast (partial) |
 | [WildDuck](https://github.com/zone-eu/wildduck) | JavaScript | EUPL-1.2 | [v1.56.1](https://github.com/zone-eu/wildduck/releases/tag/v1.56.1) signed | 2114 | Google Workspace (partial) |
 | [iRedMail](https://github.com/iredmail/iRedMail) | Shell | GPL-3.0 | [1.8.11](https://github.com/iredmail/iRedMail/releases/tag/1.8.11) | 1864 | Google Workspace (partial) |
-| [parsedmarc](https://github.com/domainaware/parsedmarc) | Python | Apache-2.0 | [11.3.0](https://github.com/domainaware/parsedmarc/releases/tag/11.3.0) | 1327 | dmarcian (partial) |
-| [Dovecot](https://github.com/dovecot/core) | C | Other | [2.4.5](https://github.com/dovecot/core/releases/tag/2.4.5) | 1312 | Google Workspace (partial) |
+| [parsedmarc](https://github.com/domainaware/parsedmarc) | Python | Apache-2.0 | [11.3.0](https://github.com/domainaware/parsedmarc/releases/tag/11.3.0) | 1328 | dmarcian (partial) |
+| [Dovecot](https://github.com/dovecot/core) | C | Other | [2.4.5](https://github.com/dovecot/core/releases/tag/2.4.5) | 1313 | Google Workspace (partial) |
 | [PostfixAdmin](https://github.com/postfixadmin/postfixadmin) | PHP | Other | [v4.0.7](https://github.com/postfixadmin/postfixadmin/releases/tag/v4.0.7) signed | 1277 | Google Workspace (partial) |
 | [Apache James](https://github.com/apache/james-project) | Java | Apache-2.0 | [james-project-3.9.1](https://github.com/apache/james-project/releases/tag/james-project-3.9.1) | 1056 | Google Workspace (partial) |
 | [chasquid](https://github.com/albertito/chasquid) | Go | Other | [v1.19.0](https://github.com/albertito/chasquid/releases/tag/v1.19.0) signed | 981 | Google Workspace (partial) |
-| [Hyvor Relay](https://github.com/hyvor/relay) | PHP | AGPL-3.0 | [1.0.8](https://github.com/hyvor/relay/releases/tag/1.0.8) signed | 935 | SendGrid (partial) |
+| [Hyvor Relay](https://github.com/hyvor/relay) | PHP | AGPL-3.0 | [1.0.9](https://github.com/hyvor/relay/releases/tag/1.0.9) signed | 934 | SendGrid (partial) |
 | [Cyrus IMAP](https://github.com/cyrusimap/cyrus-imapd) | C | Other | [cyrus-imapd-3.12.5](https://github.com/cyrusimap/cyrus-imapd/releases/tag/cyrus-imapd-3.12.5) | 658 | Google Workspace (partial) |
 | [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD) | C | Other | [7.9.0p0](https://github.com/OpenSMTPD/OpenSMTPD/releases/tag/7.9.0p0) | 593 | Google Workspace (partial) |
 | [chatmail relay](https://github.com/chatmail/relay) | Python | MIT | [1.14.0](https://github.com/chatmail/relay/releases/tag/1.14.0) | 503 | none |

@@ -4,8 +4,8 @@ Employee records, leave, recruitment and payroll.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Frappe HR](https://github.com/frappe/hrms) | Python | GPL-3.0 | [v15.64.13](https://github.com/frappe/hrms/releases/tag/v15.64.13) | 9314 | BambooHR (full) |
-| [Horilla](https://github.com/horilla/horilla-hr) | Python | LGPL-2.1 | [2.6.2](https://github.com/horilla/horilla-hr/releases/tag/2.6.2) | 1572 | BambooHR (full) |
+| [Frappe HR](https://github.com/frappe/hrms) | Python | GPL-3.0 | [v15.64.13](https://github.com/frappe/hrms/releases/tag/v15.64.13) | 9320 | BambooHR (full) |
+| [Horilla](https://github.com/horilla/horilla-hr) | Python | LGPL-2.1 | [2.6.3](https://github.com/horilla/horilla-hr/releases/tag/2.6.3) | 1573 | BambooHR (full) |
 | [OrangeHRM](https://github.com/orangehrm/orangehrm) | PHP | GPL-3.0 | [v5.9.1](https://github.com/orangehrm/orangehrm/releases/tag/v5.9.1) signed | 1169 | BambooHR (partial) |
 | [OpenCATS](https://github.com/opencats/OpenCATS) | PHP | Other | [v0.13.1](https://github.com/opencats/OpenCATS/releases/tag/v0.13.1) | 800 | Greenhouse (partial) |
 | [IceHrm](https://github.com/gamonoid/icehrm) | JavaScript | Other | [v36.1.1](https://github.com/gamonoid/icehrm/releases/tag/v36.1.1) | 743 | BambooHR (partial) |

@@ -4,12 +4,12 @@ Typed database access and migrations for TypeScript.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Prisma ORM](https://github.com/prisma/orm) | TypeScript | Apache-2.0 | [7.10.1](https://github.com/prisma/orm/releases/tag/7.10.1) | 47830 | TypeORM (full), Sequelize (full) |
-| [TypeORM](https://github.com/typeorm/typeorm) | TypeScript | MIT | [1.1.4](https://github.com/typeorm/typeorm/releases/tag/1.1.4) signed | 36704 | none |
-| [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) | TypeScript | Apache-2.0 | [0.45.4](https://github.com/drizzle-team/drizzle-orm/releases/tag/0.45.4) signed | 36623 | Prisma ORM (full), TypeORM (full), Sequelize (full) |
-| [Sequelize](https://github.com/sequelize/sequelize) | TypeScript | MIT | [v6.37.8](https://github.com/sequelize/sequelize/releases/tag/v6.37.8) | 30358 | none |
-| [Knex](https://github.com/knex/knex) | JavaScript | MIT | [3.3.0](https://github.com/knex/knex/releases/tag/3.3.0) | 20327 | Sequelize (partial), TypeORM (partial) |
-| [Kysely](https://github.com/kysely-org/kysely) | TypeScript | MIT | [v0.29.10](https://github.com/kysely-org/kysely/releases/tag/v0.29.10) | 14444 | TypeORM (partial), Sequelize (partial), Prisma ORM (partial) |
-| [MikroORM](https://github.com/mikro-orm/mikro-orm) | TypeScript | MIT | [v7.2.16](https://github.com/mikro-orm/mikro-orm/releases/tag/v7.2.16) | 9290 | TypeORM (full), Sequelize (full) |
+| [Prisma ORM](https://github.com/prisma/orm) | TypeScript | Apache-2.0 | [7.10.1](https://github.com/prisma/orm/releases/tag/7.10.1) | 47827 | TypeORM (full), Sequelize (full) |
+| [TypeORM](https://github.com/typeorm/typeorm) | TypeScript | MIT | [1.1.4](https://github.com/typeorm/typeorm/releases/tag/1.1.4) signed | 36715 | none |
+| [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) | TypeScript | Apache-2.0 | [0.45.4](https://github.com/drizzle-team/drizzle-orm/releases/tag/0.45.4) signed | 36646 | Prisma ORM (full), TypeORM (full), Sequelize (full) |
+| [Sequelize](https://github.com/sequelize/sequelize) | TypeScript | MIT | [v6.37.8](https://github.com/sequelize/sequelize/releases/tag/v6.37.8) | 30366 | none |
+| [Knex](https://github.com/knex/knex) | JavaScript | MIT | [3.3.0](https://github.com/knex/knex/releases/tag/3.3.0) | 20325 | Sequelize (partial), TypeORM (partial) |
+| [Kysely](https://github.com/kysely-org/kysely) | TypeScript | MIT | [v0.29.10](https://github.com/kysely-org/kysely/releases/tag/v0.29.10) | 14445 | TypeORM (partial), Sequelize (partial), Prisma ORM (partial) |
+| [MikroORM](https://github.com/mikro-orm/mikro-orm) | TypeScript | MIT | [v7.2.16](https://github.com/mikro-orm/mikro-orm/releases/tag/v7.2.16) | 9292 | TypeORM (full), Sequelize (full) |
 
 [All categories](../README.md#catalog)

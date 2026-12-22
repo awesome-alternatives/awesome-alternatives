@@ -4,10 +4,10 @@ Browser extensions that block ads, trackers and other unwanted content on web pa
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [uBlock Origin](https://github.com/gorhill/uBlock) | JavaScript | GPL-3.0 | [1.78.0](https://github.com/gorhill/uBlock/releases/tag/1.78.0) signed | 70402 | Adblock Plus (full) |
-| [AdGuard Browser Extension](https://github.com/AdguardTeam/AdguardBrowserExtension) | TypeScript | GPL-3.0 | [v5.6.3](https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.3) signed | 4628 | Adblock Plus (full) |
-| [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home) | JavaScript | GPL-3.0 | [2026.1218.1630](https://github.com/uBlockOrigin/uBOL-home/releases/tag/2026.1218.1630) | 4189 | Adblock Plus (full), uBlock Origin (partial) |
-| [Privacy Badger](https://github.com/EFForg/privacybadger) | JavaScript | Other | [release-2026.9.15](https://github.com/EFForg/privacybadger/releases/tag/release-2026.9.15) signed | 3917 | Adblock Plus (partial) |
-| [Ghostery](https://github.com/ghostery/ghostery-extension) | JavaScript | GPL-3.0 | [v10.6.18](https://github.com/ghostery/ghostery-extension/releases/tag/v10.6.18) signed | 1782 | Adblock Plus (partial), Privacy Badger (partial) |
+| [uBlock Origin](https://github.com/gorhill/uBlock) | JavaScript | GPL-3.0 | [1.78.0](https://github.com/gorhill/uBlock/releases/tag/1.78.0) signed | 70435 | Adblock Plus (full) |
+| [AdGuard Browser Extension](https://github.com/AdguardTeam/AdguardBrowserExtension) | TypeScript | GPL-3.0 | [v5.6.3](https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.3) signed | 4631 | Adblock Plus (full) |
+| [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home) | JavaScript | GPL-3.0 | [2026.1218.1630](https://github.com/uBlockOrigin/uBOL-home/releases/tag/2026.1218.1630) | 4199 | Adblock Plus (full), uBlock Origin (partial) |
+| [Privacy Badger](https://github.com/EFForg/privacybadger) | JavaScript | Other | [release-2026.9.15](https://github.com/EFForg/privacybadger/releases/tag/release-2026.9.15) signed | 3918 | Adblock Plus (partial) |
+| [Ghostery](https://github.com/ghostery/ghostery-extension) | JavaScript | GPL-3.0 | [v10.6.18](https://github.com/ghostery/ghostery-extension/releases/tag/v10.6.18) signed | 1784 | Adblock Plus (partial), Privacy Badger (partial) |
 
 [All categories](../README.md#catalog)

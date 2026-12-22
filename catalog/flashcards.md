@@ -4,8 +4,8 @@ Learn with spaced repetition flashcards.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Anki](https://github.com/ankitects/anki) | Rust | Other | [26.11](https://github.com/ankitects/anki/releases/tag/26.11) | 33624 | Quizlet (partial) |
-| [AnkiDroid](https://github.com/ankidroid/Anki-Android) | Kotlin | GPL-3.0 | [v2.25.3](https://github.com/ankidroid/Anki-Android/releases/tag/v2.25.3) | 12514 | Quizlet (partial) |
-| [Scholarsome](https://github.com/hwgilbert16/scholarsome) | TypeScript | AGPL-3.0 | [v1.2.0](https://github.com/hwgilbert16/scholarsome/releases/tag/v1.2.0) | 799 | Quizlet (partial) |
+| [Anki](https://github.com/ankitects/anki) | Rust | Other | [26.11](https://github.com/ankitects/anki/releases/tag/26.11) | 33650 | Quizlet (partial) |
+| [AnkiDroid](https://github.com/ankidroid/Anki-Android) | Kotlin | GPL-3.0 | [v2.25.3](https://github.com/ankidroid/Anki-Android/releases/tag/v2.25.3) | 12520 | Quizlet (partial) |
+| [Scholarsome](https://github.com/hwgilbert16/scholarsome) | TypeScript | AGPL-3.0 | [v1.2.0](https://github.com/hwgilbert16/scholarsome/releases/tag/v1.2.0) | 800 | Quizlet (partial) |
 
 [All categories](../README.md#catalog)
