@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.76] - 2026-12-22
+
+### Bug Fixes
+
+- chore(catalog): refresh vertov
+
 ## [0.145.75] - 2026-12-22
 
 ### Bug Fixes
