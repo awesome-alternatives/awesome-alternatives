@@ -1,6 +1,6 @@
 {
   "stats": {
-    "tools": 2764,
+    "tools": 2765,
     "categories": 344,
     "targets": 925,
     "verified": 6
@@ -19750,6 +19750,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "ankurmans": {
+      "login": "ankurmans",
+      "kind": "user",
+      "name": "ankur-shrestha",
+      "bio": "Building pepys.co, vertov.app, caldrin.co, and then some.",
+      "website": "https://ankur.works/",
+      "url": "https://github.com/ankurmans"
     }
   },
   "tools": [
@@ -316875,6 +316883,69 @@
       "releases": [],
       "contributors": {
         "count": 4,
+        "capped": false
+      },
+      "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [
+        "no-release"
+      ],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
+    },
+    {
+      "slug": "vertov",
+      "name": "Vertov",
+      "repository": "https://github.com/ankurmans/vertov-screen-recorder",
+      "category": "screen-recording",
+      "replaces": [
+        {
+          "tool": "loom",
+          "fit": "partial",
+          "note": "Records the screen or camera, edits by transcript and shares a link, self-hosted on your own Cloudflare account. AI summaries, Loom import and password-protected links are hosted-only."
+        }
+      ],
+      "affiliation": null,
+      "path": null,
+      "addedAt": "2026-12-22T07:29:41.000Z",
+      "editedAt": "2026-12-22T07:29:41.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "ankurmans/vertov-screen-recorder",
+        "description": "Open-source screen recorder and video messaging for Show-First Work.",
+        "homepage": "https://vertov.app",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "stars": 588,
+        "forks": 9,
+        "topics": [
+          "ai-agents",
+          "cloudflare-workers",
+          "loom-alternative",
+          "mcp",
+          "screen-recorder",
+          "self-hosted",
+          "video-messaging"
+        ],
+        "databaseId": 1466566347,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-11-21T13:22:12Z",
+        "pushedAt": "2026-12-13T15:51:33Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-22",
+        "stars": [588]
+      },
+      "release": null,
+      "releases": [],
+      "contributors": {
+        "count": 1,
         "capped": false
       },
       "platforms": [],

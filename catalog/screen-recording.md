@@ -20,5 +20,6 @@ Record the screen, the camera or a terminal session and share it as a video, a G
 | [vokoscreenNG](https://github.com/vkohaupt/vokoscreenNG) | C++ | GPL-2.0 | [4.11.0](https://github.com/vkohaupt/vokoscreenNG/releases/tag/4.11.0) | 1535 | OBS Studio (partial) |
 | [wf-recorder](https://github.com/ammen99/wf-recorder) | C++ | MIT | [v0.6.0](https://github.com/ammen99/wf-recorder/releases/tag/v0.6.0) | 1340 | OBS Studio (partial) |
 | [Shutter](https://github.com/shutter-project/shutter) | Perl | GPL-3.0 | [v0.99.7](https://github.com/shutter-project/shutter/releases/tag/v0.99.7) signed | 647 | Snagit (partial) |
+| [Vertov](https://github.com/ankurmans/vertov-screen-recorder) | TypeScript | AGPL-3.0 | none | 588 | Loom (partial) |
 
 [All categories](../README.md#catalog)

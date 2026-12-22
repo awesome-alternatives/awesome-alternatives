@@ -12242,5 +12242,6 @@
   {"type":"released","slug":"windmill","at":"2026-12-22T05:17:53.078Z","commit":null,"from":"v1.917.0","to":"v1.918.0"},
   {"type":"released","slug":"workout-tracker","at":"2026-12-22T05:17:53.078Z","commit":null,"from":"v3.0.1","to":"v3.0.3"},
   {"type":"released","slug":"xwiki","at":"2026-12-22T05:17:53.078Z","commit":null,"from":"xwiki-platform-17.10.16","to":"xwiki-platform-16.10.21"},
-  {"type":"released","slug":"zustand","at":"2026-12-22T05:17:53.078Z","commit":null,"from":"v5.1.0","to":"v5.1.1"}
+  {"type":"released","slug":"zustand","at":"2026-12-22T05:17:53.078Z","commit":null,"from":"v5.1.0","to":"v5.1.1"},
+  {"type":"added","slug":"vertov","at":"2026-12-22T07:31:03.017Z","commit":null}
 ]
