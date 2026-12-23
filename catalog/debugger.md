@@ -6,9 +6,9 @@ Step through running programs, inspect their state and replay their execution.
 |---|---|---|---|---:|---|
 | [Delve](https://github.com/go-delve/delve) | Go | MIT | [v1.28.0](https://github.com/go-delve/delve/releases/tag/v1.28.0) signed | 24993 | none |
 | [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard) | Python | MIT | [v0.17.5](https://github.com/cyrus-and/gdb-dashboard/releases/tag/v0.17.5) | 12303 | none |
-| [rr](https://github.com/rr-debugger/rr) | C++ | Other | [5.10.0](https://github.com/rr-debugger/rr/releases/tag/5.10.0) | 10795 | none |
+| [rr](https://github.com/rr-debugger/rr) | C++ | Other | [5.10.0](https://github.com/rr-debugger/rr/releases/tag/5.10.0) | 10800 | none |
 | [Seer](https://github.com/epasveer/seer) | C++ | GPL-3.0 | [v2.8](https://github.com/epasveer/seer/releases/tag/v2.8) | 3468 | none |
-| [PuDB](https://github.com/inducer/pudb) | Python | Other | [v2026.1](https://github.com/inducer/pudb/releases/tag/v2026.1) signed | 3257 | none |
-| [strace](https://github.com/strace/strace) | C | Other | [v7.3](https://github.com/strace/strace/releases/tag/v7.3) signed | 2745 | none |
+| [PuDB](https://github.com/inducer/pudb) | Python | Other | [v2026.1](https://github.com/inducer/pudb/releases/tag/v2026.1) signed | 3258 | none |
+| [strace](https://github.com/strace/strace) | C | Other | [v7.4](https://github.com/strace/strace/releases/tag/v7.4) signed | 2745 | none |
 
 [All categories](../README.md#catalog)

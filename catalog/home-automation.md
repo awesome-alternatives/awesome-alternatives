@@ -4,18 +4,18 @@ Control and automate smart home devices locally.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Home Assistant](https://github.com/home-assistant/core) | Python | Apache-2.0 | [2026.12.3](https://github.com/home-assistant/core/releases/tag/2026.12.3) signed | 93089 | SmartThings (full), Homey (full) |
-| [Homebridge](https://github.com/homebridge/homebridge) | TypeScript | Apache-2.0 | [v2.6.0](https://github.com/homebridge/homebridge/releases/tag/v2.6.0) | 25595 | none |
-| [Tasmota](https://github.com/arendst/Tasmota) | C | GPL-3.0 | [v16.1.0](https://github.com/arendst/Tasmota/releases/tag/v16.1.0) | 25103 | none |
-| [WLED](https://github.com/wled/WLED) | C++ | EUPL-1.2 | [v16.0.1](https://github.com/wled/WLED/releases/tag/v16.0.1) | 19292 | none |
-| [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) | TypeScript | GPL-3.0 | [2.14.4](https://github.com/Koenkk/zigbee2mqtt/releases/tag/2.14.4) signed | 15953 | SmartThings (partial) |
-| [ESPHome](https://github.com/esphome/esphome) | C++ | Other | [2026.12.2](https://github.com/esphome/esphome/releases/tag/2026.12.2) signed | 12335 | none |
-| [evcc](https://github.com/evcc-io/evcc) | Go | MIT | [0.321.1](https://github.com/evcc-io/evcc/releases/tag/0.321.1) signed | 7762 | none |
+| [Home Assistant](https://github.com/home-assistant/core) | Python | Apache-2.0 | [2026.12.3](https://github.com/home-assistant/core/releases/tag/2026.12.3) signed | 93127 | SmartThings (full), Homey (full) |
+| [Homebridge](https://github.com/homebridge/homebridge) | TypeScript | Apache-2.0 | [v2.6.0](https://github.com/homebridge/homebridge/releases/tag/v2.6.0) | 25594 | none |
+| [Tasmota](https://github.com/arendst/Tasmota) | C | GPL-3.0 | [v16.1.0](https://github.com/arendst/Tasmota/releases/tag/v16.1.0) | 25108 | none |
+| [WLED](https://github.com/wled/WLED) | C++ | EUPL-1.2 | [v16.0.1](https://github.com/wled/WLED/releases/tag/v16.0.1) | 19299 | none |
+| [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) | TypeScript | GPL-3.0 | [2.14.4](https://github.com/Koenkk/zigbee2mqtt/releases/tag/2.14.4) signed | 15955 | SmartThings (partial) |
+| [ESPHome](https://github.com/esphome/esphome) | C++ | Other | [2026.12.2](https://github.com/esphome/esphome/releases/tag/2026.12.2) signed | 12342 | none |
+| [evcc](https://github.com/evcc-io/evcc) | Go | MIT | [0.321.1](https://github.com/evcc-io/evcc/releases/tag/0.321.1) signed | 7766 | none |
 | [OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) | C++ | GPL-3.0 | [v1.9.1](https://github.com/1technophile/OpenMQTTGateway/releases/tag/v1.9.1) signed | 4140 | none |
 | [Domoticz](https://github.com/domoticz/domoticz) | C++ | GPL-3.0 | [2026.4](https://github.com/domoticz/domoticz/releases/tag/2026.4) signed | 3859 | SmartThings (partial), Homey (partial) |
 | [Gladys Assistant](https://github.com/GladysAssistant/Gladys) | JavaScript | Apache-2.0 | [v5.3.8](https://github.com/GladysAssistant/Gladys/releases/tag/v5.3.8) | 3299 | SmartThings (full), Homey (partial) |
 | [Z-Wave JS UI](https://github.com/zwave-js/zwave-js-ui) | TypeScript | MIT | [v11.28.1](https://github.com/zwave-js/zwave-js-ui/releases/tag/v11.28.1) | 1272 | SmartThings (partial) |
-| [openHAB](https://github.com/openhab/openhab-core) | Java | EPL-2.0 | [5.2.5](https://github.com/openhab/openhab-core/releases/tag/5.2.5) | 1172 | SmartThings (full), Home Assistant (full), Homey (full) |
+| [openHAB](https://github.com/openhab/openhab-core) | Java | EPL-2.0 | [5.3.0](https://github.com/openhab/openhab-core/releases/tag/5.3.0) | 1173 | SmartThings (full), Home Assistant (full), Homey (full) |
 | [Jeedom](https://github.com/jeedom/core) | PHP | GPL-2.0 | [4.6.1](https://github.com/jeedom/core/releases/tag/4.6.1) | 414 | SmartThings (partial) |
 | [ioBroker](https://github.com/ioBroker/ioBroker.js-controller) | TypeScript | MIT | [v8.0.2](https://github.com/ioBroker/ioBroker.js-controller/releases/tag/v8.0.2) signed | 291 | SmartThings (partial) |
 

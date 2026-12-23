@@ -4,9 +4,9 @@ Route audio and video between WebRTC peers through an SFU, or relay it through a
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [LiveKit](https://github.com/livekit/livekit) | Go | Apache-2.0 | [v1.14.1](https://github.com/livekit/livekit/releases/tag/v1.14.1) signed | 22804 | Agora (full) |
-| [coturn](https://github.com/coturn/coturn) | C | Other | [docker/4.19.2-r0](https://github.com/coturn/coturn/releases/tag/docker/4.19.2-r0) signed | 14644 | Twilio (partial) |
-| [Janus](https://github.com/meetecho/janus-gateway) | C | GPL-3.0 | [v1.4.7](https://github.com/meetecho/janus-gateway/releases/tag/v1.4.7) | 9219 | Agora (partial) |
+| [LiveKit](https://github.com/livekit/livekit) | Go | Apache-2.0 | [v1.14.1](https://github.com/livekit/livekit/releases/tag/v1.14.1) signed | 22815 | Agora (full) |
+| [coturn](https://github.com/coturn/coturn) | C | Other | [docker/4.19.2-r0](https://github.com/coturn/coturn/releases/tag/docker/4.19.2-r0) signed | 14643 | Twilio (partial) |
+| [Janus](https://github.com/meetecho/janus-gateway) | C | GPL-3.0 | [v1.4.7](https://github.com/meetecho/janus-gateway/releases/tag/v1.4.7) | 9220 | Agora (partial) |
 | [mediasoup](https://github.com/versatica/mediasoup) | C++ | ISC | [rust-0.36.0](https://github.com/versatica/mediasoup/releases/tag/rust-0.36.0) | 7440 | Agora (partial) |
 | [Jitsi Videobridge](https://github.com/jitsi/jitsi-videobridge) | Kotlin | Apache-2.0 | [stable/jitsi-meet_11653](https://github.com/jitsi/jitsi-videobridge/releases/tag/stable/jitsi-meet_11653) | 3118 | Agora (partial), mediasoup (full) |
 | [OpenVidu](https://github.com/OpenVidu/openvidu) | TypeScript | Apache-2.0 | [v3.10.0](https://github.com/OpenVidu/openvidu/releases/tag/v3.10.0) | 2155 | Agora (full) |
