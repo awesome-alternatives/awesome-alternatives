@@ -1,5 +1,5 @@
 name: smtp4dev
-repository: https://github.com/rnwood/smtp4dev
+repository: https://github.com/smtp4dev/smtp4dev
 category: mail-testing
 replaces:
   - tool: mailtrap
