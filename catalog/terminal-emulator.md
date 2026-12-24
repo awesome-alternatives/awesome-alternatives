@@ -4,21 +4,21 @@ Desktop terminal applications.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Windows Terminal](https://github.com/microsoft/terminal) | C++ | MIT | [v1.25.3551.0](https://github.com/microsoft/terminal/releases/tag/v1.25.3551.0) | 105747 | Warp (partial) |
-| [Tabby](https://github.com/Eugeny/tabby) | TypeScript | MIT | [v1.0.238](https://github.com/Eugeny/tabby/releases/tag/v1.0.238) | 75946 | iTerm2 (full), Warp (partial), Termius (partial) |
-| [Termux](https://github.com/termux/termux-app) | Java | Other | [v0.118.3](https://github.com/termux/termux-app/releases/tag/v0.118.3) signed | 67676 | none |
-| [Alacritty](https://github.com/alacritty/alacritty) | Rust | Apache-2.0 | [v0.17.0](https://github.com/alacritty/alacritty/releases/tag/v0.17.0) signed | 66618 | iTerm2 (partial), Warp (partial) |
-| [Ghostty](https://github.com/ghostty-org/ghostty) | Zig | MIT | [v1.4.0](https://github.com/ghostty-org/ghostty/releases/tag/v1.4.0) signed | 65406 | iTerm2 (full), Warp (partial) |
-| [Hyper](https://github.com/vercel/hyper) archived | TypeScript | MIT | [v3.4.1](https://github.com/vercel/hyper/releases/tag/v3.4.1) | 44715 | iTerm2 (full), Warp (partial) |
-| [kitty](https://github.com/kovidgoyal/kitty) | Python | GPL-3.0 | [v0.51.1](https://github.com/kovidgoyal/kitty/releases/tag/v0.51.1) signed | 36217 | iTerm2 (full), Warp (partial) |
-| [WezTerm](https://github.com/wezterm/wezterm) | Rust | Other | [20240203-110809-5046fc22](https://github.com/wezterm/wezterm/releases/tag/20240203-110809-5046fc22) signed | 30045 | iTerm2 (full), Warp (partial), tmux (partial) |
-| [Wave Terminal](https://github.com/wavetermdev/waveterm) | Go | Apache-2.0 | [v0.14.5](https://github.com/wavetermdev/waveterm/releases/tag/v0.14.5) signed | 22864 | Warp (full), iTerm2 (full) |
-| [iTerm2](https://github.com/gnachman/iTerm2) | Swift | GPL-2.0 | [v3.7.10](https://github.com/gnachman/iTerm2/releases/tag/v3.7.10) | 18399 | Terminal (full) |
-| [Termix](https://github.com/Termix-SSH/Termix) | TypeScript | Apache-2.0 | [v26.12.2](https://github.com/Termix-SSH/Termix/releases/tag/v26.12.2) signed | 16315 | Termius (full) |
-| [electerm](https://github.com/electerm/electerm) | JavaScript | MIT | [v6.8.6](https://github.com/electerm/electerm/releases/tag/v6.8.6) | 15919 | Termius (partial) |
-| [XPipe](https://github.com/xpipe-io/xpipe) | Java | Apache-2.0 | [25.4](https://github.com/xpipe-io/xpipe/releases/tag/25.4) signed | 14705 | Termius (partial) |
-| [Rio](https://github.com/raphamorim/rio) | Rust | MIT | [v0.5.32](https://github.com/raphamorim/rio/releases/tag/v0.5.32) signed | 7839 | iTerm2 (partial), Warp (partial) |
+| [Windows Terminal](https://github.com/microsoft/terminal) | C++ | MIT | [v1.25.3551.0](https://github.com/microsoft/terminal/releases/tag/v1.25.3551.0) | 105764 | Warp (partial) |
+| [Tabby](https://github.com/Eugeny/tabby) | TypeScript | MIT | [v1.0.238](https://github.com/Eugeny/tabby/releases/tag/v1.0.238) | 75962 | iTerm2 (full), Warp (partial), Termius (partial) |
+| [Termux](https://github.com/termux/termux-app) | Java | Other | [v0.118.3](https://github.com/termux/termux-app/releases/tag/v0.118.3) signed | 67744 | none |
+| [Alacritty](https://github.com/alacritty/alacritty) | Rust | Apache-2.0 | [v0.17.0](https://github.com/alacritty/alacritty/releases/tag/v0.17.0) signed | 66641 | iTerm2 (partial), Warp (partial) |
+| [Ghostty](https://github.com/ghostty-org/ghostty) | Zig | MIT | [v1.4.0](https://github.com/ghostty-org/ghostty/releases/tag/v1.4.0) signed | 65436 | iTerm2 (full), Warp (partial) |
+| [Hyper](https://github.com/vercel/hyper) archived | TypeScript | MIT | [v3.4.1](https://github.com/vercel/hyper/releases/tag/v3.4.1) | 44714 | iTerm2 (full), Warp (partial) |
+| [kitty](https://github.com/kovidgoyal/kitty) | Go | GPL-3.0 | [v0.51.1](https://github.com/kovidgoyal/kitty/releases/tag/v0.51.1) signed | 36224 | iTerm2 (full), Warp (partial) |
+| [WezTerm](https://github.com/wezterm/wezterm) | Rust | Other | [20240203-110809-5046fc22](https://github.com/wezterm/wezterm/releases/tag/20240203-110809-5046fc22) signed | 30066 | iTerm2 (full), Warp (partial), tmux (partial) |
+| [Wave Terminal](https://github.com/wavetermdev/waveterm) | Go | Apache-2.0 | [v0.14.5](https://github.com/wavetermdev/waveterm/releases/tag/v0.14.5) signed | 22870 | Warp (full), iTerm2 (full) |
+| [iTerm2](https://github.com/gnachman/iTerm2) | Swift | GPL-2.0 | [v3.7.10](https://github.com/gnachman/iTerm2/releases/tag/v3.7.10) | 18402 | Terminal (full) |
+| [Termix](https://github.com/Termix-SSH/Termix) | TypeScript | Apache-2.0 | [v26.12.2](https://github.com/Termix-SSH/Termix/releases/tag/v26.12.2) signed | 16328 | Termius (full) |
+| [electerm](https://github.com/electerm/electerm) | JavaScript | MIT | [v6.8.6](https://github.com/electerm/electerm/releases/tag/v6.8.6) | 15929 | Termius (partial) |
+| [XPipe](https://github.com/xpipe-io/xpipe) | Java | Apache-2.0 | [25.4](https://github.com/xpipe-io/xpipe/releases/tag/25.4) signed | 14709 | Termius (partial) |
+| [Rio](https://github.com/raphamorim/rio) | Rust | MIT | [v0.5.32](https://github.com/raphamorim/rio/releases/tag/v0.5.32) signed | 7843 | iTerm2 (partial), Warp (partial) |
 | [Contour](https://github.com/contour-terminal/contour) | C++ | Apache-2.0 | [v0.8.0.9335](https://github.com/contour-terminal/contour/releases/tag/v0.8.0.9335) signed | 3128 | iTerm2 (partial) |
-| [Terminator](https://github.com/gnome-terminator/terminator) | Python | GPL-2.0 | [v2.1.6](https://github.com/gnome-terminator/terminator/releases/tag/v2.1.6) signed | 2709 | iTerm2 (partial) |
+| [Terminator](https://github.com/gnome-terminator/terminator) | Python | GPL-2.0 | [v2.1.6](https://github.com/gnome-terminator/terminator/releases/tag/v2.1.6) signed | 2708 | iTerm2 (partial) |
 
 [All categories](../README.md#catalog)

@@ -4,8 +4,8 @@ Spreadsheet-like databases with views, forms and an API, built without code.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [NocoDB](https://github.com/nocodb/nocodb) | TypeScript | Other | [2026.12.0](https://github.com/nocodb/nocodb/releases/tag/2026.12.0) signed | 65811 | Airtable (full) |
-| [Teable](https://github.com/teableio/teable) | TypeScript | Other | [release.2026-12-19T13-35-10Z.4428](https://github.com/teableio/teable/releases/tag/release.2026-12-19T13-35-10Z.4428) signed | 22125 | Airtable (full) |
-| [Grist](https://github.com/gristlabs/grist-core) | TypeScript | Apache-2.0 | [v1.7.23](https://github.com/gristlabs/grist-core/releases/tag/v1.7.23) signed | 12236 | Airtable (full) |
+| [NocoDB](https://github.com/nocodb/nocodb) | TypeScript | Other | [2026.12.0](https://github.com/nocodb/nocodb/releases/tag/2026.12.0) signed | 65813 | Airtable (full) |
+| [Teable](https://github.com/teableio/teable) | TypeScript | Other | [release.2026-12-23T13-42-39Z.4470](https://github.com/teableio/teable/releases/tag/release.2026-12-23T13-42-39Z.4470) signed | 22127 | Airtable (full) |
+| [Grist](https://github.com/gristlabs/grist-core) | TypeScript | Apache-2.0 | [v1.7.23](https://github.com/gristlabs/grist-core/releases/tag/v1.7.23) signed | 12241 | Airtable (full) |
 
 [All categories](../README.md#catalog)

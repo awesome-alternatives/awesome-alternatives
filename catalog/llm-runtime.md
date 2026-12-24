@@ -4,23 +4,23 @@ Run open-weight language models on your own hardware, behind a local API.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Ollama](https://github.com/ollama/ollama) | Go | MIT | [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) signed | 191106 | ChatGPT (partial), Claude (partial) |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | C++ | MIT | [v1.2.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) | 140297 | ChatGPT (partial), Claude (partial) |
-| [vLLM](https://github.com/vllm-project/vllm) | Python | Apache-2.0 | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | 99369 | ChatGPT (partial), Claude (partial) |
-| [LocalAI](https://github.com/mudler/LocalAI) | Go | MIT | [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0) | 51092 | ChatGPT (partial), Claude (partial) |
-| [exo](https://github.com/exo-explore/exo) | Python | Apache-2.0 | [v1.0.71](https://github.com/exo-explore/exo/releases/tag/v1.0.71) signed | 48925 | Ollama (partial) |
-| [SGLang](https://github.com/sgl-project/sglang) | Python | Apache-2.0 | [v1.0.1](https://github.com/sgl-project/sglang/releases/tag/v1.0.1) | 40122 | vLLM (full), ChatGPT (partial), Claude (partial) |
-| [llamafile](https://github.com/mozilla-ai/llamafile) | C++ | Other | [0.10.7](https://github.com/mozilla-ai/llamafile/releases/tag/0.10.7) signed | 26957 | Ollama (partial) |
-| [MLC LLM](https://github.com/mlc-ai/mlc-llm) | Python | Apache-2.0 | [v0.20.0](https://github.com/mlc-ai/mlc-llm/releases/tag/v0.20.0) | 23561 | Ollama (partial) |
-| [KTransformers](https://github.com/kvcache-ai/ktransformers) | Python | Apache-2.0 | [v0.7.3](https://github.com/kvcache-ai/ktransformers/releases/tag/v0.7.3) signed | 19809 | llama.cpp (partial) |
-| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | Python | Other | [v1.3.0](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0) signed | 15345 | ChatGPT (partial) |
-| [Xinference](https://github.com/xorbitsai/inference) | Python | Apache-2.0 | [v5.1.0](https://github.com/xorbitsai/inference/releases/tag/v5.1.0) signed | 9746 | ChatGPT (partial) |
-| [LMDeploy](https://github.com/InternLM/lmdeploy) | Python | Apache-2.0 | [v0.18.0](https://github.com/InternLM/lmdeploy/releases/tag/v0.18.0) signed | 8179 | ChatGPT (partial) |
-| [mistral.rs](https://github.com/EricLBuehler/mistral.rs) | Rust | MIT | [v0.9.5](https://github.com/EricLBuehler/mistral.rs/releases/tag/v0.9.5) signed | 7969 | LM Studio (partial) |
-| [llama-swap](https://github.com/mostlygeek/llama-swap) | Go | MIT | [v286](https://github.com/mostlygeek/llama-swap/releases/tag/v286) | 6583 | Ollama (partial) |
-| [Lemonade](https://github.com/lemonade-sdk/lemonade) | C++ | Apache-2.0 | [v2026.51.5](https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.51.5) | 6511 | LM Studio (partial) |
-| [GPUStack](https://github.com/gpustack/gpustack) | Python | Apache-2.0 | [v2.3.1](https://github.com/gpustack/gpustack/releases/tag/v2.3.1) | 6280 | ChatGPT (partial) |
-| [RamaLama](https://github.com/containers/ramalama) | Python | MIT | [v0.26.0](https://github.com/containers/ramalama/releases/tag/v0.26.0) signed | 3142 | LM Studio (partial) |
-| [TabbyAPI](https://github.com/theroyallab/tabbyAPI) | Python | AGPL-3.0 | none | 1575 | Ollama (partial) |
+| [Ollama](https://github.com/ollama/ollama) | Go | MIT | [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) signed | 191228 | ChatGPT (partial), Claude (partial) |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | C++ | MIT | [v1.2.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0) | 140452 | ChatGPT (partial), Claude (partial) |
+| [vLLM](https://github.com/vllm-project/vllm) | Python | Apache-2.0 | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) | 99453 | ChatGPT (partial), Claude (partial) |
+| [LocalAI](https://github.com/mudler/LocalAI) | Go | MIT | [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0) | 51111 | ChatGPT (partial), Claude (partial) |
+| [exo](https://github.com/exo-explore/exo) | Python | Apache-2.0 | [v1.0.71](https://github.com/exo-explore/exo/releases/tag/v1.0.71) signed | 48944 | Ollama (partial) |
+| [SGLang](https://github.com/sgl-project/sglang) | Python | Apache-2.0 | [v1.0.1](https://github.com/sgl-project/sglang/releases/tag/v1.0.1) | 40149 | vLLM (full), ChatGPT (partial), Claude (partial) |
+| [llamafile](https://github.com/mozilla-ai/llamafile) | C++ | Other | [0.10.7](https://github.com/mozilla-ai/llamafile/releases/tag/0.10.7) signed | 26972 | Ollama (partial) |
+| [MLC LLM](https://github.com/mlc-ai/mlc-llm) | Python | Apache-2.0 | [v0.20.0](https://github.com/mlc-ai/mlc-llm/releases/tag/v0.20.0) | 23588 | Ollama (partial) |
+| [KTransformers](https://github.com/kvcache-ai/ktransformers) | Python | Apache-2.0 | [v0.7.3](https://github.com/kvcache-ai/ktransformers/releases/tag/v0.7.3) signed | 19812 | llama.cpp (partial) |
+| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | Python | Other | [v1.3.0](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0) signed | 15356 | ChatGPT (partial) |
+| [Xinference](https://github.com/xorbitsai/inference) | Python | Apache-2.0 | [v5.1.0](https://github.com/xorbitsai/inference/releases/tag/v5.1.0) signed | 9747 | ChatGPT (partial) |
+| [LMDeploy](https://github.com/InternLM/lmdeploy) | Python | Apache-2.0 | [v0.18.0](https://github.com/InternLM/lmdeploy/releases/tag/v0.18.0) signed | 8178 | ChatGPT (partial) |
+| [mistral.rs](https://github.com/EricLBuehler/mistral.rs) | Rust | MIT | [v0.9.5](https://github.com/EricLBuehler/mistral.rs/releases/tag/v0.9.5) signed | 7972 | LM Studio (partial) |
+| [llama-swap](https://github.com/mostlygeek/llama-swap) | Go | MIT | [v286](https://github.com/mostlygeek/llama-swap/releases/tag/v286) | 6590 | Ollama (partial) |
+| [Lemonade](https://github.com/lemonade-sdk/lemonade) | C++ | Apache-2.0 | [v2026.52.0](https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.52.0) | 6511 | LM Studio (partial) |
+| [GPUStack](https://github.com/gpustack/gpustack) | Python | Apache-2.0 | [v2.3.1](https://github.com/gpustack/gpustack/releases/tag/v2.3.1) | 6284 | ChatGPT (partial) |
+| [RamaLama](https://github.com/containers/ramalama) | Python | MIT | [v0.26.0](https://github.com/containers/ramalama/releases/tag/v0.26.0) signed | 3144 | LM Studio (partial) |
+| [TabbyAPI](https://github.com/theroyallab/tabbyAPI) | Python | AGPL-3.0 | none | 1578 | Ollama (partial) |
 
 [All categories](../README.md#catalog)

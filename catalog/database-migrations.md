@@ -4,20 +4,20 @@ Version and apply database schema changes.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [migrate](https://github.com/golang-migrate/migrate) | Go | Other | [v4.20.1](https://github.com/golang-migrate/migrate/releases/tag/v4.20.1) signed | 19179 | Flyway (partial) |
-| [Bytebase](https://github.com/bytebase/bytebase) | TypeScript | Other | [3.26.0](https://github.com/bytebase/bytebase/releases/tag/3.26.0) signed | 14810 | Flyway (partial) |
-| [gh-ost](https://github.com/github/gh-ost) | Go | MIT | [v1.1.11](https://github.com/github/gh-ost/releases/tag/v1.1.11) signed | 13690 | none |
-| [goose](https://github.com/pressly/goose) | Go | Other | [v3.30.2](https://github.com/pressly/goose/releases/tag/v3.30.2) signed | 11891 | migrate (full) |
-| [Flyway](https://github.com/flyway/flyway) | Java | Apache-2.0 | [flyway-13.15.0](https://github.com/flyway/flyway/releases/tag/flyway-13.15.0) | 10263 | Liquibase (full) |
+| [migrate](https://github.com/golang-migrate/migrate) | Go | Other | [v4.20.1](https://github.com/golang-migrate/migrate/releases/tag/v4.20.1) signed | 19181 | Flyway (partial) |
+| [Bytebase](https://github.com/bytebase/bytebase) | TypeScript | Other | [3.26.0](https://github.com/bytebase/bytebase/releases/tag/3.26.0) signed | 14811 | Flyway (partial) |
+| [gh-ost](https://github.com/github/gh-ost) | Go | MIT | [v1.1.11](https://github.com/github/gh-ost/releases/tag/v1.1.11) signed | 13689 | none |
+| [goose](https://github.com/pressly/goose) | Go | Other | [v3.30.2](https://github.com/pressly/goose/releases/tag/v3.30.2) signed | 11893 | migrate (full) |
+| [Flyway](https://github.com/flyway/flyway) | Java | Apache-2.0 | [flyway-13.15.0](https://github.com/flyway/flyway/releases/tag/flyway-13.15.0) | 10261 | Liquibase (full) |
 | [Atlas](https://github.com/ariga/atlas) | Go | Apache-2.0 | [v1.4.0](https://github.com/ariga/atlas/releases/tag/v1.4.0) signed | 8883 | Liquibase (full), Flyway (full) |
-| [dbmate](https://github.com/amacneil/dbmate) | Go | MIT | [v2.39.0](https://github.com/amacneil/dbmate/releases/tag/v2.39.0) signed | 7604 | Flyway (full), Liquibase (partial) |
-| [Archery](https://github.com/hhyo/Archery) | Python | Apache-2.0 | [v1.14.0](https://github.com/hhyo/Archery/releases/tag/v1.14.0) | 7124 | Bytebase (partial) |
+| [dbmate](https://github.com/amacneil/dbmate) | Go | MIT | [v2.39.0](https://github.com/amacneil/dbmate/releases/tag/v2.39.0) signed | 7606 | Flyway (full), Liquibase (partial) |
+| [Archery](https://github.com/hhyo/Archery) | Python | Apache-2.0 | [v1.14.0](https://github.com/hhyo/Archery/releases/tag/v1.14.0) | 7125 | Bytebase (partial) |
 | [pgroll](https://github.com/xataio/pgroll) | Go | Apache-2.0 | [v0.16.3](https://github.com/xataio/pgroll/releases/tag/v0.16.3) | 6650 | Flyway (partial) |
-| [Liquibase](https://github.com/liquibase/liquibase) | Java | Other | [v5.0.5](https://github.com/liquibase/liquibase/releases/tag/v5.0.5) signed | 5664 | Flyway (full) |
+| [Liquibase](https://github.com/liquibase/liquibase) | Java | Other | [v5.0.5](https://github.com/liquibase/liquibase/releases/tag/v5.0.5) signed | 5666 | Flyway (full) |
 | [Alembic](https://github.com/sqlalchemy/alembic) | Python | MIT | [rel_1_20_1](https://github.com/sqlalchemy/alembic/releases/tag/rel_1_20_1) | 4516 | Flyway (partial) |
-| [sqldef](https://github.com/sqldef/sqldef) | Go | Other | [v3.11.31](https://github.com/sqldef/sqldef/releases/tag/v3.11.31) signed | 3207 | Atlas (partial) |
+| [sqldef](https://github.com/sqldef/sqldef) | Go | Other | [v3.11.32](https://github.com/sqldef/sqldef/releases/tag/v3.11.32) signed | 3207 | Atlas (partial) |
 | [Sqitch](https://github.com/sqitchers/sqitch) | Perl | MIT | [v1.6.1](https://github.com/sqitchers/sqitch/releases/tag/v1.6.1) signed | 3180 | Liquibase (full) |
-| [Refinery](https://github.com/rust-db/refinery) | Rust | MIT | [v0.10.0](https://github.com/rust-db/refinery/releases/tag/v0.10.0) | 1726 | Flyway (partial) |
+| [Refinery](https://github.com/rust-db/refinery) | Rust | MIT | [v0.10.0](https://github.com/rust-db/refinery/releases/tag/v0.10.0) | 1727 | Flyway (partial) |
 | [Skeema](https://github.com/skeema/skeema) | Go | Apache-2.0 | [v1.14.2](https://github.com/skeema/skeema/releases/tag/v1.14.2) | 1385 | Atlas (partial) |
 
 [All categories](../README.md#catalog)

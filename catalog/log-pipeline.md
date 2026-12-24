@@ -4,14 +4,14 @@ Collect, transform and ship logs and events.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Vector](https://github.com/vectordotdev/vector) | Rust | MPL-2.0 | [v0.64.0](https://github.com/vectordotdev/vector/releases/tag/v0.64.0) signed | 23193 | Logstash (full), Fluentd (full) |
+| [Vector](https://github.com/vectordotdev/vector) | Rust | MPL-2.0 | [v0.64.0](https://github.com/vectordotdev/vector/releases/tag/v0.64.0) signed | 23203 | Logstash (full), Fluentd (full) |
 | [Logstash](https://github.com/elastic/logstash) | Java | Other | [v9.6.0](https://github.com/elastic/logstash/releases/tag/v9.6.0) signed | 14994 | none |
-| [Fluentd](https://github.com/fluent/fluentd) | Ruby | Apache-2.0 | [v1.20.1](https://github.com/fluent/fluentd/releases/tag/v1.20.1) | 13654 | Logstash (full) |
+| [Fluentd](https://github.com/fluent/fluentd) | Ruby | Apache-2.0 | [v1.20.1](https://github.com/fluent/fluentd/releases/tag/v1.20.1) | 13652 | Logstash (full) |
 | [Beats](https://github.com/elastic/beats) | Go | Other | [v9.6.0](https://github.com/elastic/beats/releases/tag/v9.6.0) signed | 12661 | Logstash (partial) |
-| [Fluent Bit](https://github.com/fluent/fluent-bit) | C | Apache-2.0 | [v5.2.2](https://github.com/fluent/fluent-bit/releases/tag/v5.2.2) | 8258 | Logstash (full), Fluentd (full) |
-| [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) | Go | Apache-2.0 | [v0.167.0](https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0) signed | 7917 | Logstash (partial), Fluentd (partial) |
-| [Grafana Alloy](https://github.com/grafana/alloy) | Go | Apache-2.0 | [v1.23.0](https://github.com/grafana/alloy/releases/tag/v1.23.0) signed | 3796 | OpenTelemetry Collector (full) |
-| [syslog-ng](https://github.com/syslog-ng/syslog-ng) | C | Other | [syslog-ng-4.13.1](https://github.com/syslog-ng/syslog-ng/releases/tag/syslog-ng-4.13.1) signed | 2387 | rsyslog (full) |
-| [rsyslog](https://github.com/rsyslog/rsyslog) | C | LGPL-3.0 | [v8.2612.1](https://github.com/rsyslog/rsyslog/releases/tag/v8.2612.1) signed | 2359 | syslog-ng (full) |
+| [Fluent Bit](https://github.com/fluent/fluent-bit) | C | Apache-2.0 | [v5.2.2](https://github.com/fluent/fluent-bit/releases/tag/v5.2.2) | 8261 | Logstash (full), Fluentd (full) |
+| [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) | Go | Apache-2.0 | [v0.167.0](https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0) signed | 7924 | Logstash (partial), Fluentd (partial) |
+| [Grafana Alloy](https://github.com/grafana/alloy) | Go | Apache-2.0 | [v1.23.0](https://github.com/grafana/alloy/releases/tag/v1.23.0) signed | 3798 | OpenTelemetry Collector (full) |
+| [syslog-ng](https://github.com/syslog-ng/syslog-ng) | C | Other | [syslog-ng-4.13.1](https://github.com/syslog-ng/syslog-ng/releases/tag/syslog-ng-4.13.1) signed | 2386 | rsyslog (full) |
+| [rsyslog](https://github.com/rsyslog/rsyslog) | C | LGPL-3.0 | [v8.2612.1](https://github.com/rsyslog/rsyslog/releases/tag/v8.2612.1) signed | 2360 | syslog-ng (full) |
 
 [All categories](../README.md#catalog)

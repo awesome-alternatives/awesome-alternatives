@@ -4,17 +4,17 @@ Install several versions of a language runtime and switch between them per proje
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [nvm](https://github.com/nvm-sh/nvm) | Shell | MIT | [v0.42.0](https://github.com/nvm-sh/nvm/releases/tag/v0.42.0) signed | 96538 | none |
-| [NVM for Windows](https://github.com/nvm-windows/nvm) | Inno Setup | MIT | [v2.1.0](https://github.com/nvm-windows/nvm/releases/tag/v2.1.0) signed | 48360 | nvm (partial) |
-| [mise](https://github.com/jdx/mise) | Rust | MIT | [v2026.12.15](https://github.com/jdx/mise/releases/tag/v2026.12.15) signed | 37313 | asdf (full), nvm (full), Volta (full), pyenv (full) |
-| [fnm](https://github.com/Schniz/fnm) | Rust | GPL-3.0 | [v1.39.0](https://github.com/Schniz/fnm/releases/tag/v1.39.0) signed | 27683 | nvm (full) |
-| [asdf](https://github.com/asdf-vm/asdf) | Go | MIT | [v0.20.2](https://github.com/asdf-vm/asdf/releases/tag/v0.20.2) signed | 25678 | nvm (full), rbenv (full), SDKMAN! (partial) |
-| [n](https://github.com/tj/n) | Shell | MIT | [v12.0.0](https://github.com/tj/n/releases/tag/v12.0.0) | 19519 | nvm (full) |
+| [nvm](https://github.com/nvm-sh/nvm) | Shell | MIT | [v0.42.0](https://github.com/nvm-sh/nvm/releases/tag/v0.42.0) signed | 96598 | none |
+| [NVM for Windows](https://github.com/nvm-windows/nvm) | Inno Setup | MIT | [v2.1.0](https://github.com/nvm-windows/nvm/releases/tag/v2.1.0) signed | 48367 | nvm (partial) |
+| [mise](https://github.com/jdx/mise) | Rust | MIT | [v2026.12.16](https://github.com/jdx/mise/releases/tag/v2026.12.16) signed | 37352 | asdf (full), nvm (full), Volta (full), pyenv (full) |
+| [fnm](https://github.com/Schniz/fnm) | Rust | GPL-3.0 | [v1.39.0](https://github.com/Schniz/fnm/releases/tag/v1.39.0) signed | 27691 | nvm (full) |
+| [asdf](https://github.com/asdf-vm/asdf) | Go | MIT | [v0.20.2](https://github.com/asdf-vm/asdf/releases/tag/v0.20.2) signed | 25691 | nvm (full), rbenv (full), SDKMAN! (partial) |
+| [n](https://github.com/tj/n) | Shell | MIT | [v12.0.0](https://github.com/tj/n/releases/tag/v12.0.0) | 19518 | nvm (full) |
 | [rbenv](https://github.com/rbenv/rbenv) | Shell | MIT | [v1.3.2](https://github.com/rbenv/rbenv/releases/tag/v1.3.2) signed | 16757 | none |
-| [Volta](https://github.com/volta-cli/volta) | Rust | Other | [v2.0.2](https://github.com/volta-cli/volta/releases/tag/v2.0.2) signed | 13049 | nvm (full) |
-| [rustup](https://github.com/rust-lang/rustup) | Rust | Apache-2.0 | [1.29.4](https://github.com/rust-lang/rustup/releases/tag/1.29.4) signed | 7185 | none |
+| [Volta](https://github.com/volta-cli/volta) | Rust | Other | [v2.0.2](https://github.com/volta-cli/volta/releases/tag/v2.0.2) signed | 13047 | nvm (full) |
+| [rustup](https://github.com/rust-lang/rustup) | Rust | Apache-2.0 | [1.29.4](https://github.com/rust-lang/rustup/releases/tag/1.29.4) signed | 7187 | none |
 | [SDKMAN!](https://github.com/sdkman/sdkman-cli) | Shell | Apache-2.0 | [5.24.1](https://github.com/sdkman/sdkman-cli/releases/tag/5.24.1) | 6902 | none |
-| [vfox](https://github.com/version-fox/vfox) | Go | Apache-2.0 | [v1.1.1](https://github.com/version-fox/vfox/releases/tag/v1.1.1) | 4026 | asdf (partial) |
+| [vfox](https://github.com/version-fox/vfox) | Go | Apache-2.0 | [v1.1.1](https://github.com/version-fox/vfox/releases/tag/v1.1.1) | 4027 | asdf (partial) |
 | [proto](https://github.com/moonrepo/proto) | Rust | MIT | [v0.65.2](https://github.com/moonrepo/proto/releases/tag/v0.65.2) | 1474 | Volta (full), nvm (full) |
 
 [All categories](../README.md#catalog)
