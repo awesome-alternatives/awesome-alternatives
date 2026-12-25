@@ -4,11 +4,11 @@ Component frameworks for building browser user interfaces.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [React](https://github.com/react/react) | JavaScript | MIT | [v19.3.1](https://github.com/react/react/releases/tag/v19.3.1) signed | 251494 | none |
-| [Next.js](https://github.com/vercel/next.js) | JavaScript | MIT | [v16.5.3](https://github.com/vercel/next.js/releases/tag/v16.5.3) signed | 144002 | none |
-| [Angular](https://github.com/angular/angular) | TypeScript | MIT | [v22.3.4](https://github.com/angular/angular/releases/tag/v22.3.4) | 101529 | React (partial) |
-| [Svelte](https://github.com/sveltejs/svelte) | JavaScript | MIT | [svelte@5.63.0](https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0) signed | 90270 | React (partial) |
-| [Nuxt](https://github.com/nuxt/nuxt) | TypeScript | MIT | [v4.7.1](https://github.com/nuxt/nuxt/releases/tag/v4.7.1) signed | 61174 | Next.js (partial) |
-| [Vue](https://github.com/vuejs/core) | TypeScript | MIT | [v3.5.48](https://github.com/vuejs/core/releases/tag/v3.5.48) | 55384 | React (partial) |
+| [React](https://github.com/react/react) | JavaScript | MIT | [v19.3.1](https://github.com/react/react/releases/tag/v19.3.1) signed | 251563 | none |
+| [Next.js](https://github.com/vercel/next.js) | JavaScript | MIT | [v16.5.3](https://github.com/vercel/next.js/releases/tag/v16.5.3) signed | 144024 | none |
+| [Angular](https://github.com/angular/angular) | TypeScript | MIT | [v22.3.4](https://github.com/angular/angular/releases/tag/v22.3.4) | 101573 | React (partial) |
+| [Svelte](https://github.com/sveltejs/svelte) | JavaScript | MIT | [svelte@5.63.0](https://github.com/sveltejs/svelte/releases/tag/svelte%405.63.0) signed | 90364 | React (partial) |
+| [Nuxt](https://github.com/nuxt/nuxt) | TypeScript | MIT | [v4.7.1](https://github.com/nuxt/nuxt/releases/tag/v4.7.1) signed | 61182 | Next.js (partial) |
+| [Vue](https://github.com/vuejs/core) | TypeScript | MIT | [v3.5.48](https://github.com/vuejs/core/releases/tag/v3.5.48) | 55446 | React (partial) |
 
 [All categories](../README.md#catalog)

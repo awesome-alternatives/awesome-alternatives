@@ -4,27 +4,27 @@ Issues, tasks and boards for planning team work.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Plane](https://github.com/makeplane/plane) | TypeScript | AGPL-3.0 | [v1.5.3](https://github.com/makeplane/plane/releases/tag/v1.5.3) signed | 64622 | Jira (full), Linear (full), ClickUp (partial), monday.com (partial) |
-| [Huly](https://github.com/hcengineering/platform) | TypeScript | EPL-2.0 | [v0.7.426](https://github.com/hcengineering/platform/releases/tag/v0.7.426) | 28384 | Jira (partial), Linear (full), ClickUp (partial) |
-| [Focalboard](https://github.com/mattermost-community/focalboard) | TypeScript | Other | [v8.0.0](https://github.com/mattermost-community/focalboard/releases/tag/v8.0.0) signed | 26588 | Trello (full), Asana (partial), Notion (partial) |
-| [Super Productivity](https://github.com/super-productivity/super-productivity) | TypeScript | MIT | [v20.4.0](https://github.com/super-productivity/super-productivity/releases/tag/v20.4.0) | 24890 | Todoist (partial) |
-| [WeKan](https://github.com/wekan/wekan) | JavaScript | MIT | [v13.83](https://github.com/wekan/wekan/releases/tag/v13.83) | 21200 | Trello (full) |
-| [OpenProject](https://github.com/opf/openproject) | Ruby | GPL-3.0 | [v18.0.3](https://github.com/opf/openproject/releases/tag/v18.0.3) | 18554 | Jira (full), Asana (partial), ClickUp (partial), monday.com (partial), Microsoft Project (partial) |
-| [PLANKA](https://github.com/plankanban/planka) | JavaScript | Other | [v2.3.1](https://github.com/plankanban/planka/releases/tag/v2.3.1) | 12760 | Trello (full) |
-| [Leantime](https://github.com/Leantime/leantime) | PHP | AGPL-3.0 | [v3.18.0](https://github.com/Leantime/leantime/releases/tag/v3.18.0) signed | 12252 | Asana (full), Microsoft Project (partial) |
-| [Kaneo](https://github.com/usekaneo/kaneo) | TypeScript | MIT | [v2.53.0](https://github.com/usekaneo/kaneo/releases/tag/v2.53.0) | 10159 | Trello (full), Asana (partial), Linear (partial) |
-| [Kanboard](https://github.com/kanboard/kanboard) | PHP | MIT | [v1.2.60](https://github.com/kanboard/kanboard/releases/tag/v1.2.60) | 10025 | Trello (full) |
-| [Vikunja](https://github.com/go-vikunja/vikunja) | Go | AGPL-3.0 | [v2.9.1](https://github.com/go-vikunja/vikunja/releases/tag/v2.9.1) signed | 6456 | Trello (full), Asana (partial), Todoist (full) |
-| [Taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior) | C++ | MIT | [v3.6.0](https://github.com/GothenburgBitFactory/taskwarrior/releases/tag/v3.6.0) signed | 6216 | Todoist (partial) |
-| [Kan](https://github.com/kanbn/kan) | TypeScript | AGPL-3.0 | [v0.9.0](https://github.com/kanbn/kan/releases/tag/v0.9.0) signed | 6166 | Trello (full) |
-| [Redmine](https://github.com/redmine/redmine) | Ruby | Other | [7.0.4](https://github.com/redmine/redmine/releases/tag/7.0.4) | 6121 | Jira (partial) |
-| [Tasks.org](https://github.com/tasks/tasks) | Kotlin | GPL-3.0 | [15.15](https://github.com/tasks/tasks/releases/tag/15.15) | 5902 | Todoist (partial) |
-| [Planify](https://github.com/alainm23/planify) | Vala | GPL-3.0 | [v4.22.0](https://github.com/alainm23/planify/releases/tag/v4.22.0) signed | 5867 | Todoist (partial) |
-| [tududi](https://github.com/chrisvel/tududi) | JavaScript | MIT | [v2.1.8](https://github.com/chrisvel/tududi/releases/tag/v2.1.8) | 3623 | Todoist (partial) |
-| [Worklenz](https://github.com/Worklenz/worklenz) | TypeScript | AGPL-3.0 | [v3.4.6](https://github.com/Worklenz/worklenz/releases/tag/v3.4.6) signed | 3334 | monday.com (partial), ClickUp (partial) |
-| [Donetick](https://github.com/donetick/donetick) | Go | AGPL-3.0 | [v0.1.91](https://github.com/donetick/donetick/releases/tag/v0.1.91) signed | 2845 | Todoist (partial) |
-| [ZenTao](https://github.com/easysoft/zentaopms) | PHP | Other | [zentaopms_23.0_20261214](https://github.com/easysoft/zentaopms/releases/tag/zentaopms_23.0_20261214) | 1740 | Jira (full) |
-| [Nextcloud Deck](https://github.com/nextcloud/deck) | JavaScript | AGPL-3.0 | [v1.19.4](https://github.com/nextcloud/deck/releases/tag/v1.19.4) signed | 1442 | Trello (full) |
+| [Plane](https://github.com/makeplane/plane) | TypeScript | AGPL-3.0 | [v1.5.3](https://github.com/makeplane/plane/releases/tag/v1.5.3) signed | 64665 | Jira (full), Linear (full), ClickUp (partial), monday.com (partial) |
+| [Huly](https://github.com/hcengineering/platform) | TypeScript | EPL-2.0 | [v0.7.426](https://github.com/hcengineering/platform/releases/tag/v0.7.426) | 28386 | Jira (partial), Linear (full), ClickUp (partial) |
+| [Focalboard](https://github.com/mattermost-community/focalboard) | TypeScript | Other | [v8.0.0](https://github.com/mattermost-community/focalboard/releases/tag/v8.0.0) signed | 26586 | Trello (full), Asana (partial), Notion (partial) |
+| [Super Productivity](https://github.com/super-productivity/super-productivity) | TypeScript | MIT | [v20.4.0](https://github.com/super-productivity/super-productivity/releases/tag/v20.4.0) | 24918 | Todoist (partial) |
+| [WeKan](https://github.com/wekan/wekan) | JavaScript | MIT | [v13.90](https://github.com/wekan/wekan/releases/tag/v13.90) | 21201 | Trello (full) |
+| [OpenProject](https://github.com/opf/openproject) | Ruby | GPL-3.0 | [v18.0.3](https://github.com/opf/openproject/releases/tag/v18.0.3) | 18567 | Jira (full), Asana (partial), ClickUp (partial), monday.com (partial), Microsoft Project (partial) |
+| [PLANKA](https://github.com/plankanban/planka) | JavaScript | Other | [v2.3.1](https://github.com/plankanban/planka/releases/tag/v2.3.1) | 12762 | Trello (full) |
+| [Leantime](https://github.com/Leantime/leantime) | PHP | AGPL-3.0 | [v3.19.0](https://github.com/Leantime/leantime/releases/tag/v3.19.0) signed | 12258 | Asana (full), Microsoft Project (partial) |
+| [Kaneo](https://github.com/usekaneo/kaneo) | TypeScript | MIT | [v2.53.0](https://github.com/usekaneo/kaneo/releases/tag/v2.53.0) | 10177 | Trello (full), Asana (partial), Linear (partial) |
+| [Kanboard](https://github.com/kanboard/kanboard) | PHP | MIT | [v1.2.60](https://github.com/kanboard/kanboard/releases/tag/v1.2.60) | 10026 | Trello (full) |
+| [Vikunja](https://github.com/go-vikunja/vikunja) | Go | AGPL-3.0 | [v2.9.1](https://github.com/go-vikunja/vikunja/releases/tag/v2.9.1) signed | 6468 | Trello (full), Asana (partial), Todoist (full) |
+| [Taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior) | C++ | MIT | [v3.6.0](https://github.com/GothenburgBitFactory/taskwarrior/releases/tag/v3.6.0) signed | 6218 | Todoist (partial) |
+| [Kan](https://github.com/kanbn/kan) | TypeScript | AGPL-3.0 | [v0.9.0](https://github.com/kanbn/kan/releases/tag/v0.9.0) signed | 6165 | Trello (full) |
+| [Redmine](https://github.com/redmine/redmine) | Ruby | Other | [7.0.4](https://github.com/redmine/redmine/releases/tag/7.0.4) | 6122 | Jira (partial) |
+| [Tasks.org](https://github.com/tasks/tasks) | Kotlin | GPL-3.0 | [15.15](https://github.com/tasks/tasks/releases/tag/15.15) | 5905 | Todoist (partial) |
+| [Planify](https://github.com/alainm23/planify) | Vala | GPL-3.0 | [v4.22.0](https://github.com/alainm23/planify/releases/tag/v4.22.0) signed | 5869 | Todoist (partial) |
+| [tududi](https://github.com/chrisvel/tududi) | JavaScript | MIT | [v2.1.8](https://github.com/chrisvel/tududi/releases/tag/v2.1.8) | 3627 | Todoist (partial) |
+| [Worklenz](https://github.com/Worklenz/worklenz) | TypeScript | AGPL-3.0 | [v3.5.0](https://github.com/Worklenz/worklenz/releases/tag/v3.5.0) signed | 3334 | monday.com (partial), ClickUp (partial) |
+| [Donetick](https://github.com/donetick/donetick) | Go | AGPL-3.0 | [v0.1.91](https://github.com/donetick/donetick/releases/tag/v0.1.91) signed | 2846 | Todoist (partial) |
+| [ZenTao](https://github.com/easysoft/zentaopms) | PHP | Other | [zentaopms_23.0_20261214](https://github.com/easysoft/zentaopms/releases/tag/zentaopms_23.0_20261214) | 1742 | Jira (full) |
+| [Nextcloud Deck](https://github.com/nextcloud/deck) | JavaScript | AGPL-3.0 | [v1.19.4](https://github.com/nextcloud/deck/releases/tag/v1.19.4) signed | 1443 | Trello (full) |
 | [GanttProject](https://github.com/bardsoftware/ganttproject) | Java | GPL-3.0 | [ganttproject-3.4.3400](https://github.com/bardsoftware/ganttproject/releases/tag/ganttproject-3.4.3400) | 1138 | Microsoft Project (full) |
 | [Taiga](https://github.com/taigaio/taiga-back) | Python | MPL-2.0 | [6.10.2](https://github.com/taigaio/taiga-back/releases/tag/6.10.2) | 860 | Jira (full), Trello (partial) |
 | [4ga Boards](https://github.com/RARgames/4gaBoards) | JavaScript | MIT | [v3.3.17](https://github.com/RARgames/4gaBoards/releases/tag/v3.3.17) | 748 | Trello (full) |
