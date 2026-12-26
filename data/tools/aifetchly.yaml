@@ -1,0 +1,9 @@
+name: aiFetchly
+repository: https://github.com/robertzengcn/aiFetchly
+website: https://www.aifetchly.com
+category: autonomous-agent
+replaces:
+  - tool: activepieces
+    fit: partial
+    note: Desktop AI agent with scheduled tasks and browser automation, not a hosted integration platform.
+deploy: [binary]
