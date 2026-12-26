@@ -49,6 +49,13 @@ docker build -f site/Dockerfile -t awesome-alternatives-site .
 docker run -p 8080:8080 awesome-alternatives-site
 ```
 
+A release builds with `--build-arg PREVIOUS_IMAGE=ghcr.io/<owner>/site:latest`, and
+`scripts/carry-assets.sh` adds the `/_astro/` files of that image to the new one, until a week after
+the last release that built them. During a rollout, and for a tab left open, a page from one version
+can then load its hashed assets from a pod running another. `/_astro/` is served as immutable and
+everything else with `Cache-Control: no-cache`, so a browser revalidates a page before reusing it.
+Without the build argument the image holds only its own assets.
+
 nginx serves it on port 8080, with `/healthz` for probes. A page URL without its trailing slash
 answers 301 to the slashed one, so every page lives at a single URL.
 

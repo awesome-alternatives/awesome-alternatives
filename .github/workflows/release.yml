@@ -75,13 +75,14 @@ jobs:
           name="${TAG%%-v*}"
           version="${TAG#*-v}"
           image="ghcr.io/${OWNER}/${name}"
+          args=()
           case "$name" in
             api) context=api; file=api/Dockerfile ;;
-            site) context=.; file=site/Dockerfile ;;
+            site) context=.; file=site/Dockerfile; args=(--build-arg "PREVIOUS_IMAGE=$image:latest") ;;
             refresh) context=.; file=scripts/runner/Dockerfile ;;
           esac
           echo "$TOKEN" | docker login ghcr.io -u "$ACTOR" --password-stdin
-          docker build -f "$file" \
+          docker build -f "$file" "${args[@]}" \
             --label "org.opencontainers.image.source=$SOURCE" \
             --label "org.opencontainers.image.version=$version" \
             -t "$image:$version" -t "$image:latest" "$context"

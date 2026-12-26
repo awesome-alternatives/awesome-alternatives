@@ -46,3 +46,8 @@ jobs:
           docker run -d --name site -p 8080:8080 site:ci
           for _ in $(seq 1 30); do curl -sf localhost:8080/healthz && break; sleep 1; done
           scripts/smoke-image.sh http://localhost:8080
+      - name: Check an asset of the previous image is carried over
+        run: |
+          printf 'FROM site:ci\nUSER root\nRUN echo stale > /usr/share/nginx/html/_astro/stale.css\n' | docker build -t site:previous -
+          docker build -f Dockerfile --build-arg PREVIOUS_IMAGE=site:previous -t site:next ..
+          docker run --rm site:next test -s /usr/share/nginx/html/_astro/stale.css

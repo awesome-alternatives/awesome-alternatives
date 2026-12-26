@@ -1,3 +1,6 @@
+ARG PREVIOUS_IMAGE=scratch
+FROM ${PREVIOUS_IMAGE} AS previous
+
 FROM node:24-slim@sha256:0e0ff40c39bc087845bfb27465a0df4ea419520094bc35842ff83dd8cbe6f9b6 AS build
 RUN corepack enable
 WORKDIR /repo
@@ -19,11 +22,14 @@ RUN pnpm build \
       -o -name '*.webmanifest' \) \
       -exec gzip -9 {} + \
  && find dist -type f -name '*.gz' -exec sh -c 'for gz; do touch -r "$gz" "${gz%.gz}"; done' sh {} +
+RUN --mount=type=bind,from=previous,target=/previous \
+    sh scripts/carry-assets.sh /previous/usr/share/nginx dist shipped-assets.txt
 
 FROM nginxinc/nginx-unprivileged:1-alpine@sha256:6a23acdfca2b9cfbcec61419e3f1426bcbedb91362f2f19306a8567423bb4612
 COPY site/nginx.conf /etc/nginx/conf.d/default.conf
 COPY site/security-headers.conf /etc/nginx/snippets/security-headers.conf
 COPY --from=build /repo/site/generated/redirects.conf /etc/nginx/conf.d/00-redirects.conf
 COPY --from=build /repo/site/dist /usr/share/nginx/html
+COPY --from=build /repo/site/shipped-assets.txt /usr/share/nginx/
 RUN nginx -t
 EXPOSE 8080
