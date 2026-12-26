@@ -283869,27 +283869,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-26T11:17:07Z",
+        "pushedAt": "2026-12-26T14:47:08Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 1,
         "exact": true,
-        "since": "2026-11-26T11:50:14.928Z"
+        "since": "2026-11-26T14:48:00.788Z"
       },
       "starHistory": {
         "from": "2026-11-25",
         "stars": [1,1,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2]
       },
       "release": {
-        "tag": "v0.63.2",
-        "publishedAt": "2026-12-12T09:56:46Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.2",
+        "tag": "v0.64.0",
+        "publishedAt": "2026-12-26T14:47:10Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.0",
         "source": "release",
         "signed": false,
-        "tagOid": "160a58e96db438fd31ea00fbe36e536d81a2b4b7"
+        "tagOid": "fe2f2961dfbe9e375c6acf8ec659f099fef0ab55"
       },
       "releases": [
+        {
+          "tag": "v0.64.0",
+          "name": "feat: open the language choices from a translate icon (#682)",
+          "publishedAt": "2026-12-26T14:47:10Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.0",
+          "prerelease": false
+        },
         {
           "tag": "v0.63.2",
           "name": "fix(sonar): drop the committed test key and the backtracking locale regexes (#655)",
@@ -283917,33 +283924,13 @@
           "publishedAt": "2026-12-08T10:13:17Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.15",
           "prerelease": false
-        },
-        {
-          "tag": "v0.62.14",
-          "name": "fix(web): style the provider sign-in, zip download and retry buttons like the rest of the app (#613)",
-          "publishedAt": "2026-12-08T09:41:34Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.14",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": false
       },
-      "platforms": [
-        {
-          "os": "linux",
-          "architectures": [
-            "x86_64"
-          ]
-        },
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],

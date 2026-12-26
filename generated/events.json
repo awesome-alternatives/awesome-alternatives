@@ -9101,7 +9101,6 @@
   {"type":"released","slug":"zigbee2mqtt","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"2.14.3","to":"2.14.4"},
   {"type":"released","slug":"zitadel","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"v4.20.7","to":"v4.21.0"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-02T05:17:45.376Z","commit":"d71463567690cbde3b9c1081f7abe3aff096be27","from":"v1.5.7","to":"kcl-0.2.199"},
-  {"type":"released","slug":"stashden","at":"2026-12-02T21:35:27.674Z","commit":"8ac03acc7869a780990dcefe1c474b96e668285d","from":"v0.62.8","to":"v0.62.9"},
   {"type":"released","slug":"ackee","at":"2026-12-03T05:17:46.534Z","commit":"0ea8c5d562dec6d9bdef1b180b5acdf9f1444233","from":"v3.7.1","to":"v3.7.2"},
   {"type":"released","slug":"adguard-home","at":"2026-12-03T05:17:46.534Z","commit":"0ea8c5d562dec6d9bdef1b180b5acdf9f1444233","from":"v1.0.0","to":"v1.0.1"},
   {"type":"released","slug":"agent-qa","at":"2026-12-03T05:17:46.534Z","commit":"0ea8c5d562dec6d9bdef1b180b5acdf9f1444233","from":"v0.3.12","to":"v0.3.13"},
@@ -12522,5 +12521,6 @@
   {"type":"released","slug":"typebot","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v3.21.0","to":"v3.21.1"},
   {"type":"released","slug":"wekan","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v13.92","to":"v13.94"},
   {"type":"released","slug":"windmill","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v1.921.1","to":"v1.921.2"},
-  {"type":"released","slug":"lfsx","at":"2026-12-26T14:18:37.985Z","commit":null,"from":"site@2026.12.23","to":"site@2026.12.24"}
+  {"type":"released","slug":"lfsx","at":"2026-12-26T14:18:37.985Z","commit":null,"from":"site@2026.12.23","to":"site@2026.12.24"},
+  {"type":"released","slug":"stashden","at":"2026-12-26T14:48:43.958Z","commit":null,"from":"v0.63.2","to":"v0.64.0"}
 ]
