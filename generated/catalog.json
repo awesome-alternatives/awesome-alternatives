@@ -275390,7 +275390,7 @@
     {
       "slug": "smtp4dev",
       "name": "smtp4dev",
-      "repository": "https://github.com/rnwood/smtp4dev",
+      "repository": "https://github.com/smtp4dev/smtp4dev",
       "category": "mail-testing",
       "replaces": [
         {
@@ -275402,7 +275402,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-02T15:46:56.000Z",
-      "editedAt": "2026-10-02T15:46:56.000Z",
+      "editedAt": "2026-12-26T11:28:02.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "smtp4dev/smtp4dev",
@@ -275424,13 +275424,13 @@
         "fork": false,
         "private": false,
         "createdAt": "2012-01-13T14:52:22Z",
-        "pushedAt": "2026-12-26T01:12:52Z",
+        "pushedAt": "2026-12-26T11:16:52Z",
         "defaultBranch": "master"
       },
       "trend": {
         "stars": 23,
         "exact": true,
-        "since": "2026-11-26T05:17:55.397Z"
+        "since": "2026-11-26T11:28:43.364Z"
       },
       "starHistory": {
         "from": "2026-11-25",
@@ -275504,9 +275504,7 @@
       ],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": []
