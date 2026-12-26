@@ -66,6 +66,15 @@ fetch slashless "${compare%/}"
 expect_status slashless 301
 [ "$(header slashless Location)" = "$compare" ] || fail "slashless: Location $(header slashless Location), expected $compare"
 
+[ "$(header home-plain Cache-Control)" = no-cache ] || fail "home: Cache-Control $(header home-plain Cache-Control), expected no-cache"
+[ "$(header not-found-plain Cache-Control)" = no-cache ] || fail "not-found: Cache-Control $(header not-found-plain Cache-Control), expected no-cache"
+
+asset=$(grep -o '/_astro/[^"]*\.css' "$work/home-plain.body" | head -1)
+fetch asset "$asset"
+expect_status asset 200
+[ "$(header asset Cache-Control)" = "public, max-age=31536000, immutable" ] || fail "asset: Cache-Control $(header asset Cache-Control), expected immutable"
+[ "$(header asset X-Content-Type-Options)" = nosniff ] || fail "asset: missing security headers"
+
 fetch healthz /healthz
 expect_status healthz 200
 
