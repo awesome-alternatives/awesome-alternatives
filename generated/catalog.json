@@ -35674,7 +35674,7 @@
     {
       "slug": "audiobookshelf",
       "name": "Audiobookshelf",
-      "repository": "https://github.com/advplyr/audiobookshelf",
+      "repository": "https://github.com/audiobookshelf/audiobookshelf",
       "category": "media-server",
       "replaces": [
         {
@@ -35686,7 +35686,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-09-25T07:12:24.000Z",
-      "editedAt": "2026-10-07T06:17:46.000Z",
+      "editedAt": "2026-12-26T11:28:14.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "audiobookshelf/audiobookshelf",
@@ -35694,8 +35694,8 @@
         "homepage": "https://audiobookshelf.org",
         "language": "JavaScript",
         "license": "GPL-3.0",
-        "stars": 15457,
-        "forks": 1362,
+        "stars": 15461,
+        "forks": 1363,
         "topics": [
           "audiobook-manager",
           "audiobooks",
@@ -35708,17 +35708,17 @@
         "fork": false,
         "private": false,
         "createdAt": "2021-08-17T22:00:40Z",
-        "pushedAt": "2026-12-25T19:53:09Z",
+        "pushedAt": "2026-12-26T06:24:00Z",
         "defaultBranch": "master"
       },
       "trend": {
-        "stars": 344,
+        "stars": 348,
         "exact": true,
-        "since": "2026-11-26T05:17:55.397Z"
+        "since": "2026-11-26T11:28:58.146Z"
       },
       "starHistory": {
         "from": "2026-11-25",
-        "stars": [15113,15123,15129,15147,15157,15171,15181,15190,15191,15198,15206,15211,15230,15250,15265,15284,15292,15299,15309,15324,15333,15342,15352,15362,15371,15385,15393,15408,15428,15441,15450,15457]
+        "stars": [15113,15123,15129,15147,15157,15171,15181,15190,15191,15198,15206,15211,15230,15250,15265,15284,15292,15299,15309,15324,15333,15342,15352,15362,15371,15385,15393,15408,15428,15441,15450,15461]
       },
       "release": {
         "tag": "v3.0.1",
@@ -35772,9 +35772,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": [

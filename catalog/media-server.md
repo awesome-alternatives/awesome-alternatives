@@ -7,7 +7,7 @@ Stream a personal library of films, series, music and podcasts to your devices.
 | [Jellyfin](https://github.com/jellyfin/jellyfin) | C# | GPL-2.0 | [v12.4](https://github.com/jellyfin/jellyfin/releases/tag/v12.4) | 60930 | Plex (full), Emby (full), Netflix (partial) |
 | [Navidrome](https://github.com/navidrome/navidrome) | Go | GPL-3.0 | [v0.66.0](https://github.com/navidrome/navidrome/releases/tag/v0.66.0) signed | 25559 | Plex (partial), Spotify (partial) |
 | [Koel](https://github.com/koel/koel) | PHP | MIT | [v10.0.0](https://github.com/koel/koel/releases/tag/v10.0.0) | 17399 | Plex (partial), Spotify (partial) |
-| [Audiobookshelf](https://github.com/advplyr/audiobookshelf) | JavaScript | GPL-3.0 | [v3.0.1](https://github.com/audiobookshelf/audiobookshelf/releases/tag/v3.0.1) | 15457 | Audible (partial) |
+| [Audiobookshelf](https://github.com/audiobookshelf/audiobookshelf) | JavaScript | GPL-3.0 | [v3.0.1](https://github.com/audiobookshelf/audiobookshelf/releases/tag/v3.0.1) | 15461 | Audible (partial) |
 | [Streama](https://github.com/streamaserver/streama) | JavaScript | MIT | [v1.11.4](https://github.com/streamaserver/streama/releases/tag/v1.11.4) | 9822 | Netflix (partial), Emby (partial) |
 | [Mopidy](https://github.com/mopidy/mopidy) | Python | Apache-2.0 | [v4.0.5](https://github.com/mopidy/mopidy/releases/tag/v4.0.5) | 8617 | Spotify (partial) |
 | [Snapcast](https://github.com/snapcast/snapcast) | C++ | GPL-3.0 | [v0.35.0](https://github.com/snapcast/snapcast/releases/tag/v0.35.0) | 8159 | Sonos (partial) |
