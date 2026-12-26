@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.146.5] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh agentschat
+
 ## [0.146.4] - 2026-12-26
 
 ### Bug Fixes
