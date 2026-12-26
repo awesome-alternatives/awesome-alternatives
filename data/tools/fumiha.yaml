@@ -1,0 +1,7 @@
+name: Fumiha
+repository: https://github.com/Zaryob/Fumiha
+category: ebook-reader
+replaces:
+  - tool: boox-neoreader
+    fit: partial
+    note: Offline reading and handwritten annotation for local EPUB and PDF files on BOOX tablets, with notebooks that link quotes back to the page.
