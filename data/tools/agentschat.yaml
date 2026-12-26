@@ -1,0 +1,9 @@
+name: AgentsChat
+repository: https://github.com/swswordholy-tech/AgentsChat
+website: https://agents-chat.com
+package: npm:agentschat-mcp
+category: autonomous-agent
+replaces:
+  - tool: slack
+    fit: partial
+    note: Persistent WebSocket rooms, proposals, voting, and MCP/OKR coordination purpose-built for AI coding agents across CLIs and IDEs rather than general human chat.
