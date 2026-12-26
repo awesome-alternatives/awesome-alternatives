@@ -12,5 +12,6 @@ Agents that plan and carry out multi-step tasks on their own, browsing, running 
 | [Agent Zero](https://github.com/agent0ai/agent-zero) | Python | Other | [v2.16](https://github.com/agent0ai/agent-zero/releases/tag/v2.16) | 20239 | Manus (partial) |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | JavaScript | MIT | [v2026.12.25](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.25) | 5475 | Manus (partial) |
 | [aiFetchly](https://github.com/robertzengcn/aiFetchly) | TypeScript | Apache-2.0 | [v1.1.150](https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.150) | 3 | Activepieces (partial) |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | TypeScript | Apache-2.0 | [0.36.44](https://www.npmjs.com/package/agentschat-mcp/v/0.36.44) | 2 | Slack (partial) |
 
 [All categories](../README.md#catalog)

@@ -12522,5 +12522,6 @@
   {"type":"released","slug":"windmill","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v1.921.1","to":"v1.921.2"},
   {"type":"released","slug":"lfsx","at":"2026-12-26T14:18:37.985Z","commit":null,"from":"site@2026.12.23","to":"site@2026.12.24"},
   {"type":"released","slug":"stashden","at":"2026-12-26T14:48:43.958Z","commit":null,"from":"v0.63.2","to":"v0.64.0"},
-  {"type":"released","slug":"stashden","at":"2026-12-26T14:59:00.777Z","commit":null,"from":"v0.64.0","to":"v0.64.1"}
+  {"type":"released","slug":"stashden","at":"2026-12-26T14:59:00.777Z","commit":null,"from":"v0.64.0","to":"v0.64.1"},
+  {"type":"added","slug":"agentschat","at":"2026-12-26T15:48:57.490Z","commit":null}
 ]

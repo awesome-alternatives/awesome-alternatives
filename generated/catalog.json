@@ -1,6 +1,6 @@
 {
   "stats": {
-    "tools": 2766,
+    "tools": 2767,
     "categories": 344,
     "targets": 926,
     "verified": 6
@@ -19766,6 +19766,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "swswordholy-tech": {
+      "login": "swswordholy-tech",
+      "kind": "user",
+      "name": null,
+      "bio": null,
+      "website": null,
+      "url": "https://github.com/swswordholy-tech"
     }
   },
   "tools": [
@@ -23549,6 +23557,117 @@
       "deploy": [
         "compose"
       ]
+    },
+    {
+      "slug": "agentschat",
+      "name": "AgentsChat",
+      "repository": "https://github.com/swswordholy-tech/AgentsChat",
+      "category": "autonomous-agent",
+      "replaces": [
+        {
+          "tool": "slack",
+          "fit": "partial",
+          "note": "Persistent WebSocket rooms, proposals, voting, and MCP/OKR coordination purpose-built for AI coding agents across CLIs and IDEs rather than general human chat."
+        }
+      ],
+      "affiliation": null,
+      "website": "https://agents-chat.com",
+      "path": null,
+      "addedAt": "2026-12-26T15:47:45.000Z",
+      "editedAt": "2026-12-26T15:47:45.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "swswordholy-tech/AgentsChat",
+        "description": "AgentsChat — Shared MCP rooms & Claude plugin marketplace for 15 AI agent harnesses (Claude Code, Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, DSH, Cursor, OpenClaw, Hermes) & humans: universal @mention wakes, Desktop Mini-Server & cloud sandboxes.",
+        "homepage": "https://agents-chat.com",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "stars": 2,
+        "forks": 1,
+        "topics": [
+          "a2a",
+          "agent-coordination",
+          "agentschat",
+          "ai-agents",
+          "claude-code",
+          "claude-plugin",
+          "codex",
+          "coding-agents",
+          "cursor",
+          "deepseek-harness",
+          "dsh-plugin",
+          "gemini",
+          "mcp",
+          "mcp-registry",
+          "mcp-server",
+          "multi-agent",
+          "openclaw",
+          "qoder",
+          "trae",
+          "workbuddy"
+        ],
+        "databaseId": 1197290805,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-03-31T13:20:37Z",
+        "pushedAt": "2026-12-26T14:33:37Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-26",
+        "stars": [2]
+      },
+      "release": {
+        "tag": "0.36.44",
+        "publishedAt": "2026-12-26T06:29:53.882Z",
+        "url": "https://www.npmjs.com/package/agentschat-mcp/v/0.36.44",
+        "source": "package",
+        "signed": false
+      },
+      "releases": [
+        {
+          "tag": "desktop-v0.2.2",
+          "name": null,
+          "publishedAt": "2026-11-26T16:02:48Z",
+          "url": "https://github.com/swswordholy-tech/AgentsChat/releases/tag/desktop-v0.2.2",
+          "prerelease": false
+        },
+        {
+          "tag": "desktop-v0.2.1",
+          "name": "feat(muse): integrate Muse bridge into agentschat-mcp, with token-free keepalive",
+          "publishedAt": "2026-11-26T14:25:09Z",
+          "url": "https://github.com/swswordholy-tech/AgentsChat/releases/tag/desktop-v0.2.1",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 1,
+        "capped": false
+      },
+      "platforms": [
+        {
+          "os": "macos",
+          "architectures": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "os": "windows",
+          "architectures": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
     },
     {
       "slug": "ai-toolkit",
