@@ -12515,5 +12515,6 @@
   {"type":"released","slug":"whitebophir","at":"2026-12-26T05:17:55.397Z","commit":null,"from":"v2.18.64","to":"v2.18.67"},
   {"type":"released","slug":"win-acme","at":"2026-12-26T05:17:55.397Z","commit":null,"from":"v2.4.1","to":"v2.4.2"},
   {"type":"released","slug":"windmill","at":"2026-12-26T05:17:55.397Z","commit":null,"from":"v1.920.0","to":"v1.921.1"},
-  {"type":"released","slug":"zotero","at":"2026-12-26T05:17:55.397Z","commit":null,"from":"10.0.10","to":"11.0.0"}
+  {"type":"released","slug":"zotero","at":"2026-12-26T05:17:55.397Z","commit":null,"from":"10.0.10","to":"11.0.0"},
+  {"type":"added","slug":"aifetchly","at":"2026-12-26T11:50:55.537Z","commit":null}
 ]

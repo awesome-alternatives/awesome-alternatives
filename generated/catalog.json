@@ -1,8 +1,8 @@
 {
   "stats": {
-    "tools": 2765,
+    "tools": 2766,
     "categories": 344,
-    "targets": 925,
+    "targets": 926,
     "verified": 6
   },
   "checkedAt": "2026-12-26T05:17:55.397Z",
@@ -19758,6 +19758,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "robertzengcn": {
+      "login": "robertzengcn",
+      "kind": "user",
+      "name": null,
+      "bio": null,
+      "website": null,
+      "url": "https://github.com/robertzengcn"
     }
   },
   "tools": [
@@ -23818,6 +23826,136 @@
       "terms": "open",
       "capabilities": {},
       "deploy": []
+    },
+    {
+      "slug": "aifetchly",
+      "name": "aiFetchly",
+      "repository": "https://github.com/robertzengcn/aiFetchly",
+      "category": "autonomous-agent",
+      "replaces": [
+        {
+          "tool": "activepieces",
+          "fit": "partial",
+          "note": "Desktop AI agent with scheduled tasks and browser automation, not a hosted integration platform."
+        }
+      ],
+      "affiliation": null,
+      "website": "https://www.aifetchly.com",
+      "path": null,
+      "addedAt": "2026-12-26T11:49:31.000Z",
+      "editedAt": "2026-12-26T11:49:31.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "robertzengcn/aiFetchly",
+        "description": "aiFetchly is an Desktop AI Agent for Business Automation, include function of local knowledge, browser automation, installable skills, scheduled tasks, plugins",
+        "homepage": "https://www.aifetchly.com",
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "stars": 3,
+        "forks": 0,
+        "topics": [
+          "ai-agent",
+          "ai-agents",
+          "ai-agents-automation",
+          "browser-automation",
+          "business-automation",
+          "desktop-ai-agent",
+          "email-automation",
+          "email-automation-software",
+          "email-automation-tool",
+          "lead-generation",
+          "lead-generation-ai",
+          "lead-generation-automation",
+          "lead-generation-for-small-business",
+          "lead-generation-tool",
+          "lead-generation-tools",
+          "local-rag",
+          "mcp-client",
+          "multi-agent",
+          "rag",
+          "workflow-automation"
+        ],
+        "databaseId": 1023444538,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2025-07-21T07:13:06Z",
+        "pushedAt": "2026-12-26T08:06:04Z",
+        "defaultBranch": "master"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-26",
+        "stars": [3]
+      },
+      "release": {
+        "tag": "v1.1.150",
+        "publishedAt": "2026-12-04T06:19:23Z",
+        "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.150",
+        "source": "release",
+        "signed": false
+      },
+      "releases": [
+        {
+          "tag": "v1.1.150",
+          "name": "AiFetchly 1.1.150",
+          "publishedAt": "2026-12-04T06:19:23Z",
+          "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.150",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.1.145",
+          "name": "AiFetchly 1.1.145",
+          "publishedAt": "2026-11-30T09:49:46Z",
+          "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.145",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.1.141",
+          "name": "AiFetchly 1.1.141",
+          "publishedAt": "2026-11-22T22:43:15Z",
+          "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.141",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.1.138",
+          "name": "AiFetchly 1.1.138",
+          "publishedAt": "2026-11-17T08:05:37Z",
+          "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.138",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.1.118",
+          "name": "AiFetchly 1.1.118",
+          "publishedAt": "2026-10-22T04:13:37Z",
+          "url": "https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.118",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 3,
+        "capped": true
+      },
+      "platforms": [
+        {
+          "os": "macos",
+          "architectures": [
+            "arm64"
+          ]
+        },
+        {
+          "os": "windows",
+          "architectures": []
+        }
+      ],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": [
+        "binary"
+      ]
     },
     {
       "slug": "aim",

@@ -11,5 +11,6 @@ Agents that plan and carry out multi-step tasks on their own, browsing, running 
 | [Suna](https://github.com/kortix-ai/CompanyOS) | TypeScript | Other | [v0.18.29](https://github.com/kortix-ai/CompanyOS/releases/tag/v0.18.29) signed | 20973 | Manus (partial) |
 | [Agent Zero](https://github.com/agent0ai/agent-zero) | Python | Other | [v2.16](https://github.com/agent0ai/agent-zero/releases/tag/v2.16) | 20237 | Manus (partial) |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | JavaScript | MIT | [v2026.12.25](https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.25) | 5471 | Manus (partial) |
+| [aiFetchly](https://github.com/robertzengcn/aiFetchly) | TypeScript | Apache-2.0 | [v1.1.150](https://github.com/robertzengcn/aiFetchly/releases/tag/v1.1.150) | 3 | Activepieces (partial) |
 
 [All categories](../README.md#catalog)
