@@ -10019,7 +10019,6 @@
   {"type":"released","slug":"openproject","at":"2026-12-09T08:55:59.135Z","commit":"2d7bdf194ea01d33c9d341fcb0e3a5e739388740","from":"v18.0.1","to":"v18.0.2"},
   {"type":"released","slug":"vertx","at":"2026-12-09T08:55:59.135Z","commit":"2d7bdf194ea01d33c9d341fcb0e3a5e739388740","from":"5.2.3","to":"5.2.4"},
   {"type":"released","slug":"yylo","at":"2026-12-09T08:55:59.135Z","commit":"2d7bdf194ea01d33c9d341fcb0e3a5e739388740","from":"v0.2.16","to":"v0.2.17"},
-  {"type":"released","slug":"lfsx","at":"2026-12-09T10:41:47.325Z","commit":"89fd9951894051a995049c6c9062a609aee8513b","from":"site@2026.12.14","to":"site@2026.12.15"},
   {"type":"released","slug":"lfsx","at":"2026-12-09T14:34:06.142Z","commit":"25866ac98bbc6ec59aef31645b35b98dfe4df87a","from":"site@2026.12.15","to":"site@2026.12.16"},
   {"type":"released","slug":"stashden","at":"2026-12-09T22:07:50.396Z","commit":"6252bbe11c4809a4a29488d4ca318f9c62062d3f","from":"v0.62.15","to":"v0.63.0"},
   {"type":"released","slug":"lfsx","at":"2026-12-09T23:32:03.949Z","commit":"276777f5c42e5b2007d63a53daad7b182ab4fd03","from":"site@2026.12.16","to":"site@2026.12.17"},
@@ -12534,5 +12533,6 @@
   {"type":"released","slug":"surge-xt","at":"2026-12-26T15:48:13.236Z","commit":null,"from":"v1.4.0","to":"v1.4.1"},
   {"type":"released","slug":"vale","at":"2026-12-26T15:48:13.236Z","commit":null,"from":"v3.33.1","to":"v3.33.2"},
   {"type":"released","slug":"voidauth","at":"2026-12-26T15:48:13.236Z","commit":null,"from":"v1.19.5","to":"v1.19.6"},
-  {"type":"released","slug":"wekan","at":"2026-12-26T15:48:13.236Z","commit":null,"from":"v13.94","to":"v13.95"}
+  {"type":"released","slug":"wekan","at":"2026-12-26T15:48:13.236Z","commit":null,"from":"v13.94","to":"v13.95"},
+  {"type":"released","slug":"lfsx","at":"2026-12-26T16:59:45.378Z","commit":null,"from":"site@2026.12.24","to":"site@2026.12.25"}
 ]
