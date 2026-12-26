@@ -1,5 +1,5 @@
 name: Audiobookshelf
-repository: https://github.com/advplyr/audiobookshelf
+repository: https://github.com/audiobookshelf/audiobookshelf
 category: media-server
 replaces:
   - tool: audible
