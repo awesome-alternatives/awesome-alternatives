@@ -283869,27 +283869,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-26T14:47:08Z",
+        "pushedAt": "2026-12-26T14:57:16Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 1,
         "exact": true,
-        "since": "2026-11-26T14:48:00.788Z"
+        "since": "2026-11-26T14:58:10.961Z"
       },
       "starHistory": {
         "from": "2026-11-25",
         "stars": [1,1,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2]
       },
       "release": {
-        "tag": "v0.64.0",
-        "publishedAt": "2026-12-26T14:47:10Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.0",
+        "tag": "v0.64.1",
+        "publishedAt": "2026-12-26T14:57:18Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.1",
         "source": "release",
         "signed": false,
-        "tagOid": "fe2f2961dfbe9e375c6acf8ec659f099fef0ab55"
+        "tagOid": "fd2ea88083efe7d5c19e5ed5dc6bd012577ca00f"
       },
       "releases": [
+        {
+          "tag": "v0.64.1",
+          "name": "fix(deps): update dependency @ferrlabs/archtest to ^0.1.1 (#683)",
+          "publishedAt": "2026-12-26T14:57:18Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.1",
+          "prerelease": false
+        },
         {
           "tag": "v0.64.0",
           "name": "feat: open the language choices from a translate icon (#682)",
@@ -283916,13 +283923,6 @@
           "name": "feat(site): publish the marketing site as a container image (#647)",
           "publishedAt": "2026-12-09T22:06:39Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.0",
-          "prerelease": false
-        },
-        {
-          "tag": "v0.62.15",
-          "name": "fix(desktop): ship the AppImage AppRun with mode 0755 so appimagetool accepts it (#640)",
-          "publishedAt": "2026-12-08T10:13:17Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.62.15",
           "prerelease": false
         }
       ],

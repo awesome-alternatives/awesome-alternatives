@@ -9383,7 +9383,6 @@
   {"type":"released","slug":"xz","at":"2026-12-04T05:17:43.538Z","commit":"11ce994399a90a0814f6dd8e32d701713ccdb84c","from":"v5.8.4","to":"v5.8.5"},
   {"type":"released","slug":"zoxide","at":"2026-12-04T05:17:43.538Z","commit":"11ce994399a90a0814f6dd8e32d701713ccdb84c","from":"v0.10.0","to":"v0.11.0"},
   {"type":"released","slug":"ferrflow","at":"2026-12-04T09:32:21.104Z","commit":"02b8af0285c1a518aa81cfdd1b20a98d178a6bf9","from":"v7.37.6","to":"v7.37.7"},
-  {"type":"released","slug":"stashden","at":"2026-12-05T04:21:32.101Z","commit":"520c35234c595cc013949b89c58cc5a204248b79","from":"v0.62.9","to":"v0.62.10"},
   {"type":"released","slug":"adminer","at":"2026-12-05T05:17:46.200Z","commit":"8729f4938d0b4b8e760ee883e3a22a93630d55b6","from":"v6.3.1","to":"v6.3.2"},
   {"type":"released","slug":"anytype","at":"2026-12-05T05:17:46.200Z","commit":"8729f4938d0b4b8e760ee883e3a22a93630d55b6","from":"v0.57.11-alpha","to":"v0.57.12-alpha"},
   {"type":"released","slug":"axelor-open-suite","at":"2026-12-05T05:17:46.200Z","commit":"8729f4938d0b4b8e760ee883e3a22a93630d55b6","from":"v9.2.2","to":"v9.2.3"},
@@ -12522,5 +12521,6 @@
   {"type":"released","slug":"wekan","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v13.92","to":"v13.94"},
   {"type":"released","slug":"windmill","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v1.921.1","to":"v1.921.2"},
   {"type":"released","slug":"lfsx","at":"2026-12-26T14:18:37.985Z","commit":null,"from":"site@2026.12.23","to":"site@2026.12.24"},
-  {"type":"released","slug":"stashden","at":"2026-12-26T14:48:43.958Z","commit":null,"from":"v0.63.2","to":"v0.64.0"}
+  {"type":"released","slug":"stashden","at":"2026-12-26T14:48:43.958Z","commit":null,"from":"v0.63.2","to":"v0.64.0"},
+  {"type":"released","slug":"stashden","at":"2026-12-26T14:59:00.777Z","commit":null,"from":"v0.64.0","to":"v0.64.1"}
 ]
