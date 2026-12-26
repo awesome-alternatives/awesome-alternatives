@@ -205,7 +205,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Document management](catalog/document-management.md) | 7 | Scan, OCR, tag and search paper and PDF documents. |
 | [Interface design tools](catalog/design-tool.md) | 11 | Design and prototype user interfaces on a shared canvas. |
 | [Diagrams and whiteboards](catalog/diagramming.md) | 19 | Draw diagrams and sketch on a shared canvas. |
-| [Screen and terminal recording](catalog/screen-recording.md) | 16 | Record the screen, the camera or a terminal session and share it as a video, a GIF or a replayable cast. |
+| [Screen and terminal recording](catalog/screen-recording.md) | 17 | Record the screen, the camera or a terminal session and share it as a video, a GIF or a replayable cast. |
 | [Authenticator apps](catalog/authenticator-app.md) | 6 | Generate one-time codes for two-factor authentication. |
 | [Writing assistants](catalog/writing-assistant.md) | 5 | Check grammar, spelling and style as you type. |
 | [Machine translation](catalog/machine-translation.md) | 7 | Translate text between languages, through an API or a web UI. |

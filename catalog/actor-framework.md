@@ -4,8 +4,8 @@ Actor-model runtimes for building concurrent and distributed JVM applications.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Vert.x](https://github.com/eclipse-vertx/vert.x) | Java | Other | [5.2.5](https://github.com/eclipse-vertx/vert.x/releases/tag/5.2.5) | 14691 | Akka (partial) |
-| [Akka](https://github.com/akka/akka-core) | Scala | Other | [v2.11.2](https://github.com/akka/akka-core/releases/tag/v2.11.2) signed | 13297 | none |
-| [Apache Pekko](https://github.com/apache/pekko) | Scala | Apache-2.0 | [v2.0.0](https://github.com/apache/pekko/releases/tag/v2.0.0) signed | 1686 | Akka (full) |
+| [Vert.x](https://github.com/eclipse-vertx/vert.x) | Java | Other | [5.2.5](https://github.com/eclipse-vertx/vert.x/releases/tag/5.2.5) | 14689 | Akka (partial) |
+| [Akka](https://github.com/akka/akka-core) | Scala | Other | [v2.11.2](https://github.com/akka/akka-core/releases/tag/v2.11.2) signed | 13296 | none |
+| [Apache Pekko](https://github.com/apache/pekko) | Scala | Apache-2.0 | [v2.1.0](https://github.com/apache/pekko/releases/tag/v2.1.0) signed | 1689 | Akka (full) |
 
 [All categories](../README.md#catalog)
