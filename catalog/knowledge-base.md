@@ -4,18 +4,18 @@ Shared pages and documentation for teams, edited in the browser.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [AFFiNE](https://github.com/toeverything/AFFiNE) | TypeScript | Other | [v0.27.4](https://github.com/toeverything/AFFiNE/releases/tag/v0.27.4) | 83284 | Notion (full), Miro (partial), OneNote (partial) |
-| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Dart | AGPL-3.0 | [0.16.0](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) signed | 80880 | Notion (full) |
-| [Outline](https://github.com/outline/outline) | TypeScript | Other | [v1.14.1](https://github.com/outline/outline/releases/tag/v1.14.1) signed | 41679 | Notion (partial), Confluence (full), HackMD (partial) |
-| [Wiki.js](https://github.com/requarks/wiki) | TypeScript | AGPL-3.0 | [3.12.0](https://github.com/requarks/wiki/releases/tag/3.12.0) signed | 29536 | Confluence (full) |
-| [Docmost](https://github.com/docmost/docmost) | TypeScript | AGPL-3.0 | [v0.98.2](https://github.com/docmost/docmost/releases/tag/v0.98.2) | 22739 | Confluence (full), Notion (partial) |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | TypeScript | Other | [v0.27.4](https://github.com/toeverything/AFFiNE/releases/tag/v0.27.4) | 83320 | Notion (full), Miro (partial), OneNote (partial) |
+| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Dart | AGPL-3.0 | [0.16.0](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) signed | 80918 | Notion (full) |
+| [Outline](https://github.com/outline/outline) | TypeScript | Other | [v1.14.1](https://github.com/outline/outline/releases/tag/v1.14.1) signed | 41688 | Notion (partial), Confluence (full), HackMD (partial) |
+| [Wiki.js](https://github.com/requarks/wiki) | TypeScript | AGPL-3.0 | [3.12.0](https://github.com/requarks/wiki/releases/tag/3.12.0) signed | 29538 | Confluence (full) |
+| [Docmost](https://github.com/docmost/docmost) | TypeScript | AGPL-3.0 | [v0.98.2](https://github.com/docmost/docmost/releases/tag/v0.98.2) | 22743 | Confluence (full), Notion (partial) |
 | [BookStack](https://github.com/BookStackApp/BookStack) | PHP | MIT | [v26.12.1](https://github.com/BookStackApp/BookStack/releases/tag/v26.12.1) signed | 19186 | Confluence (full), Notion (partial) |
-| [La Suite Docs](https://github.com/suitenumerique/docs) | TypeScript | MIT | [v6.2.0](https://github.com/suitenumerique/docs/releases/tag/v6.2.0) signed | 17052 | Notion (partial), Confluence (partial) |
+| [La Suite Docs](https://github.com/suitenumerique/docs) | TypeScript | MIT | [v6.2.0](https://github.com/suitenumerique/docs/releases/tag/v6.2.0) signed | 17057 | Notion (partial), Confluence (partial) |
 | [TiddlyWiki](https://github.com/TiddlyWiki/TiddlyWiki5) | JavaScript | Other | [v5.4.1](https://github.com/TiddlyWiki/TiddlyWiki5/releases/tag/v5.4.1) | 8722 | Notion (partial) |
 | [HedgeDoc](https://github.com/hedgedoc/hedgedoc) | TypeScript | AGPL-3.0 | [1.12.3](https://github.com/hedgedoc/hedgedoc/releases/tag/1.12.3) signed | 7633 | HackMD (full) |
-| [SilverBullet](https://github.com/silverbulletmd/silverbullet) | TypeScript | MIT | [3.0.1](https://github.com/silverbulletmd/silverbullet/releases/tag/3.0.1) | 6890 | Notion (partial), Obsidian (partial) |
+| [SilverBullet](https://github.com/silverbulletmd/silverbullet) | TypeScript | MIT | [3.0.1](https://github.com/silverbulletmd/silverbullet/releases/tag/3.0.1) | 6898 | Notion (partial), Obsidian (partial) |
 | [MediaWiki](https://github.com/wikimedia/mediawiki) | PHP | Other | [1.47.2](https://github.com/wikimedia/mediawiki/releases/tag/1.47.2) signed | 5272 | Confluence (partial) |
-| [DokuWiki](https://github.com/dokuwiki/dokuwiki) | PHP | GPL-2.0 | [release-2026-07-14d](https://github.com/dokuwiki/dokuwiki/releases/tag/release-2026-07-14d) | 4775 | Confluence (partial) |
+| [DokuWiki](https://github.com/dokuwiki/dokuwiki) | PHP | GPL-2.0 | [release-2026-07-14d](https://github.com/dokuwiki/dokuwiki/releases/tag/release-2026-07-14d) | 4777 | Confluence (partial) |
 | [Documize](https://github.com/documize/community) | JavaScript | AGPL-3.0 | [v5.14.0](https://github.com/documize/community/releases/tag/v5.14.0) | 2420 | Confluence (full) |
 | [Perlite](https://github.com/secure-77/Perlite) | CSS | MIT | [1.6.5](https://github.com/secure-77/Perlite/releases/tag/1.6.5) signed | 2007 | Obsidian Publish (partial) |
 | [An Otter Wiki](https://github.com/redimp/otterwiki) | Python | MIT | [v2.28.2](https://github.com/redimp/otterwiki/releases/tag/v2.28.2) | 1605 | Confluence (partial) |

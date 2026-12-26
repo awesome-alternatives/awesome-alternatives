@@ -4,11 +4,11 @@ Language implementations with their compiler, interpreter and standard library, 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Go](https://github.com/golang/go) | Go | BSD-3-Clause | [go1.27.5](https://github.com/golang/go/releases/tag/go1.27.5) | 138527 | none |
-| [Rust](https://github.com/rust-lang/rust) | Rust | Apache-2.0 | [1.101.0](https://github.com/rust-lang/rust/releases/tag/1.101.0) | 122039 | none |
-| [TypeScript](https://github.com/microsoft/TypeScript) | Go | Apache-2.0 | [v7.1.2](https://github.com/microsoft/TypeScript/releases/tag/v7.1.2) signed | 112173 | none |
-| [CPython](https://github.com/python/cpython) | Python | Other | [v3.15.3](https://github.com/python/cpython/releases/tag/v3.15.3) | 76857 | none |
-| [LLVM](https://github.com/llvm/llvm-project) | LLVM | Other | [llvmorg-23.1.8](https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.8) signed | 41966 | GCC (full) |
-| [GCC](https://github.com/gcc-mirror/gcc) | C++ | GPL-2.0 | [releases/gcc-16.2.0](https://github.com/gcc-mirror/gcc/releases/tag/releases/gcc-16.2.0) | 11437 | none |
+| [Go](https://github.com/golang/go) | Go | BSD-3-Clause | [go1.27.5](https://github.com/golang/go/releases/tag/go1.27.5) | 138568 | none |
+| [Rust](https://github.com/rust-lang/rust) | Rust | Apache-2.0 | [1.101.0](https://github.com/rust-lang/rust/releases/tag/1.101.0) | 122118 | none |
+| [TypeScript](https://github.com/microsoft/TypeScript) | Go | Apache-2.0 | [v7.1.2](https://github.com/microsoft/TypeScript/releases/tag/v7.1.2) signed | 112197 | none |
+| [CPython](https://github.com/python/cpython) | Python | Other | [v3.15.3](https://github.com/python/cpython/releases/tag/v3.15.3) | 76886 | none |
+| [LLVM](https://github.com/llvm/llvm-project) | LLVM | Other | [llvmorg-23.1.8](https://github.com/llvm/llvm-project/releases/tag/llvmorg-23.1.8) signed | 41989 | GCC (full) |
+| [GCC](https://github.com/gcc-mirror/gcc) | C++ | GPL-2.0 | [releases/gcc-16.2.0](https://github.com/gcc-mirror/gcc/releases/tag/releases/gcc-16.2.0) | 11441 | none |
 
 [All categories](../README.md#catalog)

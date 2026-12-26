@@ -5,11 +5,11 @@ Databases storing nodes and the relationships between them, queried by traversin
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Dgraph](https://github.com/dgraph-io/dgraph) | Go | Apache-2.0 | [v25.5.2](https://github.com/dgraph-io/dgraph/releases/tag/v25.5.2) | 21870 | Amazon Neptune (partial) |
-| [Neo4j](https://github.com/neo4j/neo4j) | Java | GPL-3.0 | [3.2.0-alpha08](https://github.com/neo4j/neo4j/releases/tag/3.2.0-alpha08) | 17622 | Amazon Neptune (partial), TigerGraph (partial) |
+| [Neo4j](https://github.com/neo4j/neo4j) | Java | GPL-3.0 | [3.2.0-alpha08](https://github.com/neo4j/neo4j/releases/tag/3.2.0-alpha08) | 17624 | Amazon Neptune (partial), TigerGraph (partial) |
 | [NebulaGraph](https://github.com/vesoft-inc/nebula) | C++ | Apache-2.0 | [v3.8.0](https://github.com/vesoft-inc/nebula/releases/tag/v3.8.0) signed | 12508 | TigerGraph (partial), Neo4j (partial) |
 | [FalkorDB](https://github.com/FalkorDB/FalkorDB) | Rust | Other | [v6.4.0](https://github.com/FalkorDB/FalkorDB/releases/tag/v6.4.0) signed | 10591 | Neo4j (partial) |
 | [JanusGraph](https://github.com/JanusGraph/janusgraph) | Java | Other | [v1.2.0](https://github.com/JanusGraph/janusgraph/releases/tag/v1.2.0) | 5877 | Azure Cosmos DB for Apache Gremlin (full), Amazon Neptune (partial) |
-| [OrientDB](https://github.com/orientechnologies/orientdb) | Java | Apache-2.0 | [3.2.59](https://github.com/orientechnologies/orientdb/releases/tag/3.2.59) | 5008 | Neo4j (partial) |
+| [OrientDB](https://github.com/orientechnologies/orientdb) | Java | Apache-2.0 | [3.2.59](https://github.com/orientechnologies/orientdb/releases/tag/3.2.59) | 5006 | Neo4j (partial) |
 | [Apache AGE](https://github.com/apache/age) | C | Apache-2.0 | [PG18/v1.8.0-rc0](https://github.com/apache/age/releases/tag/PG18/v1.8.0-rc0) signed | 4986 | Neo4j (partial) |
 | [Memgraph](https://github.com/memgraph/memgraph) | C++ | Other | [v3.14.0](https://github.com/memgraph/memgraph/releases/tag/v3.14.0) | 4714 | Neo4j (partial) |
 | [TypeDB](https://github.com/typedb/typedb) | Rust | MPL-2.0 | [3.15.0](https://github.com/typedb/typedb/releases/tag/3.15.0) signed | 4560 | Neo4j (partial) |

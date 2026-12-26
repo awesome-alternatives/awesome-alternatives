@@ -6,6 +6,6 @@ Actor-model runtimes for building concurrent and distributed JVM applications.
 |---|---|---|---|---:|---|
 | [Vert.x](https://github.com/eclipse-vertx/vert.x) | Java | Other | [5.2.5](https://github.com/eclipse-vertx/vert.x/releases/tag/5.2.5) | 14689 | Akka (partial) |
 | [Akka](https://github.com/akka/akka-core) | Scala | Other | [v2.11.2](https://github.com/akka/akka-core/releases/tag/v2.11.2) signed | 13296 | none |
-| [Apache Pekko](https://github.com/apache/pekko) | Scala | Apache-2.0 | [v2.1.0](https://github.com/apache/pekko/releases/tag/v2.1.0) signed | 1688 | Akka (full) |
+| [Apache Pekko](https://github.com/apache/pekko) | Scala | Apache-2.0 | [v2.1.0](https://github.com/apache/pekko/releases/tag/v2.1.0) signed | 1689 | Akka (full) |
 
 [All categories](../README.md#catalog)

@@ -4,25 +4,25 @@ Run an online store, from catalogue to checkout, or ring up in-store sales and p
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Medusa](https://github.com/medusajs/medusa) | TypeScript | Other | [v2.25.4](https://github.com/medusajs/medusa/releases/tag/v2.25.4) signed | 37883 | Shopify (partial) |
-| [Bagisto](https://github.com/bagisto/bagisto) | PHP | MIT | [v2.5.3](https://github.com/bagisto/bagisto/releases/tag/v2.5.3) signed | 28628 | Shopify (full) |
-| [Saleor](https://github.com/saleor/saleor) | Python | BSD-3-Clause | [3.23.56](https://github.com/saleor/saleor/releases/tag/3.23.56) signed | 23678 | Shopify (partial) |
-| [Spree Commerce](https://github.com/spree/spree) | Ruby | BSD-3-Clause | [v6.1.1](https://github.com/spree/spree/releases/tag/v6.1.1) signed | 15903 | Shopify (full) |
-| [Magento Open Source](https://github.com/magento/magento2) | PHP | OSL-3.0 | [2.4.10-alpha1](https://github.com/magento/magento2/releases/tag/2.4.10-alpha1) | 12250 | Shopify (full) |
-| [WooCommerce](https://github.com/woocommerce/woocommerce) | PHP | GPL-2.0 | [11.4.1](https://github.com/woocommerce/woocommerce/releases/tag/11.4.1) signed | 10643 | Shopify (full) |
-| [EverShop](https://github.com/evershopcommerce/evershop) | TypeScript | GPL-3.0 | [v2.4.0](https://github.com/evershopcommerce/evershop/releases/tag/v2.4.0) | 10601 | Shopify (full) |
+| [Medusa](https://github.com/medusajs/medusa) | TypeScript | Other | [v2.25.5](https://github.com/medusajs/medusa/releases/tag/v2.25.5) signed | 37896 | Shopify (partial) |
+| [Bagisto](https://github.com/bagisto/bagisto) | PHP | MIT | [v2.5.3](https://github.com/bagisto/bagisto/releases/tag/v2.5.3) signed | 28650 | Shopify (full) |
+| [Saleor](https://github.com/saleor/saleor) | Python | BSD-3-Clause | [3.23.56](https://github.com/saleor/saleor/releases/tag/3.23.56) signed | 23680 | Shopify (partial) |
+| [Spree Commerce](https://github.com/spree/spree) | Ruby | BSD-3-Clause | [v6.1.1](https://github.com/spree/spree/releases/tag/v6.1.1) signed | 15904 | Shopify (full) |
+| [Magento Open Source](https://github.com/magento/magento2) | PHP | OSL-3.0 | [2.4.10-alpha1](https://github.com/magento/magento2/releases/tag/2.4.10-alpha1) | 12251 | Shopify (full) |
+| [WooCommerce](https://github.com/woocommerce/woocommerce) | PHP | GPL-2.0 | [11.4.1](https://github.com/woocommerce/woocommerce/releases/tag/11.4.1) signed | 10646 | Shopify (full) |
+| [EverShop](https://github.com/evershopcommerce/evershop) | TypeScript | GPL-3.0 | [v2.4.0](https://github.com/evershopcommerce/evershop/releases/tag/v2.4.0) | 10603 | Shopify (full) |
 | [nopCommerce](https://github.com/nopSolutions/nopCommerce) | C# | Other | [release-5.00.2](https://github.com/nopSolutions/nopCommerce/releases/tag/release-5.00.2) | 10192 | Shopify (full) |
-| [PrestaShop](https://github.com/PrestaShop/PrestaShop) | PHP | Other | [9.2.2](https://github.com/PrestaShop/PrestaShop/releases/tag/9.2.2) signed | 9292 | Shopify (full) |
+| [PrestaShop](https://github.com/PrestaShop/PrestaShop) | PHP | Other | [9.2.2](https://github.com/PrestaShop/PrestaShop/releases/tag/9.2.2) signed | 9303 | Shopify (full) |
 | [Aimeos](https://github.com/aimeos/aimeos-laravel) | PHP | MIT | [2026.10.2](https://github.com/aimeos/aimeos-laravel/releases/tag/2026.10.2) | 8712 | Shopify (partial) |
-| [Vendure](https://github.com/vendurehq/vendure) | TypeScript | Other | [v3.9.0](https://github.com/vendurehq/vendure/releases/tag/v3.9.0) | 8666 | Shopify (partial) |
+| [Vendure](https://github.com/vendurehq/vendure) | TypeScript | Other | [v3.9.0](https://github.com/vendurehq/vendure/releases/tag/v3.9.0) | 8668 | Shopify (partial) |
 | [Sylius](https://github.com/Sylius/Sylius) | PHP | MIT | [v2.3.6](https://github.com/Sylius/Sylius/releases/tag/v2.3.6) signed | 8587 | Shopify (partial) |
-| [OpenCart](https://github.com/opencart/opencart) | PHP | Other | [4.1.0.4](https://github.com/opencart/opencart/releases/tag/4.1.0.4) signed | 8254 | Shopify (partial) |
+| [OpenCart](https://github.com/opencart/opencart) | PHP | Other | [4.1.0.4](https://github.com/opencart/opencart/releases/tag/4.1.0.4) signed | 8255 | Shopify (partial) |
 | [Django Oscar](https://github.com/django-oscar/django-oscar) | Python | BSD-3-Clause | [4.2.1](https://github.com/django-oscar/django-oscar/releases/tag/4.2.1) signed | 6636 | Shopify (partial) |
-| [Solidus](https://github.com/solidusio/solidus) | Ruby | BSD-3-Clause | [v4.8.3](https://github.com/solidusio/solidus/releases/tag/v4.8.3) signed | 5352 | Shopify (partial) |
+| [Solidus](https://github.com/solidusio/solidus) | Ruby | BSD-3-Clause | [v4.8.3](https://github.com/solidusio/solidus/releases/tag/v4.8.3) signed | 5353 | Shopify (partial) |
 | [Open Source Point of Sale](https://github.com/opensourcepos/opensourcepos) | PHP | Other | [3.4.4](https://github.com/opensourcepos/opensourcepos/releases/tag/3.4.4) | 4568 | Square Point of Sale (partial) |
-| [TastyIgniter](https://github.com/tastyigniter/TastyIgniter) | PHP | MIT | [v4.6.5](https://github.com/tastyigniter/TastyIgniter/releases/tag/v4.6.5) signed | 3959 | Square Point of Sale (partial) |
+| [TastyIgniter](https://github.com/tastyigniter/TastyIgniter) | PHP | MIT | [v4.6.5](https://github.com/tastyigniter/TastyIgniter/releases/tag/v4.6.5) signed | 3974 | Square Point of Sale (partial) |
 | [Lunar](https://github.com/lunarphp/lunar) | PHP | MIT | [1.5.1](https://github.com/lunarphp/lunar/releases/tag/1.5.1) signed | 3792 | Shopify (partial) |
-| [Shopware](https://github.com/shopware/shopware) | PHP | MIT | [v6.7.17.1](https://github.com/shopware/shopware/releases/tag/v6.7.17.1) signed | 3493 | Shopify (full) |
+| [Shopware](https://github.com/shopware/shopware) | PHP | MIT | [v6.7.17.1](https://github.com/shopware/shopware/releases/tag/v6.7.17.1) signed | 3495 | Shopify (full) |
 | [NexoPOS](https://github.com/Blair2004/NexoPOS) | PHP | GPL-3.0 | [v6.3.0](https://github.com/Blair2004/NexoPOS/releases/tag/v6.3.0) signed | 1324 | Square Point of Sale (partial) |
 | [Shopper](https://github.com/shopperlabs/shopper) | PHP | MIT | [v2.12.4](https://github.com/shopperlabs/shopper/releases/tag/v2.12.4) signed | 1285 | Shopify (partial) |
 | [Thelia](https://github.com/thelia/thelia) | PHP | GPL-3.0 | [3.4.6](https://github.com/thelia/thelia/releases/tag/3.4.6) | 884 | Shopify (partial) |

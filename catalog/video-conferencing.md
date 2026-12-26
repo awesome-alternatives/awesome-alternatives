@@ -4,11 +4,11 @@ Video meetings in the browser or an app.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Jitsi Meet](https://github.com/jitsi/jitsi-meet) | TypeScript | Apache-2.0 | [stable/jitsi-meet_11653](https://github.com/jitsi/jitsi-meet/releases/tag/stable/jitsi-meet_11653) | 30497 | Zoom (full), Microsoft Teams (partial) |
+| [Jitsi Meet](https://github.com/jitsi/jitsi-meet) | TypeScript | Apache-2.0 | [stable/jitsi-meet_11653](https://github.com/jitsi/jitsi-meet/releases/tag/stable/jitsi-meet_11653) | 30509 | Zoom (full), Microsoft Teams (partial) |
 | [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) | TypeScript | LGPL-3.0 | [v4.0.8](https://github.com/bigbluebutton/bigbluebutton/releases/tag/v4.0.8) signed | 9309 | Zoom (partial) |
-| [MiroTalk P2P](https://github.com/miroslavpejic85/mirotalk) | JavaScript | Other | none | 5009 | Zoom (partial) |
+| [MiroTalk P2P](https://github.com/miroslavpejic85/mirotalk) | JavaScript | Other | none | 5011 | Zoom (partial) |
 | [MiroTalk SFU](https://github.com/miroslavpejic85/mirotalksfu) | JavaScript | Other | none | 3191 | Zoom (partial) |
-| [La Suite Meet](https://github.com/suitenumerique/meet) | Python | MIT | [v1.42.0](https://github.com/suitenumerique/meet/releases/tag/v1.42.0) signed | 2547 | Zoom (full) |
+| [La Suite Meet](https://github.com/suitenumerique/meet) | Python | MIT | [v1.42.0](https://github.com/suitenumerique/meet/releases/tag/v1.42.0) signed | 2548 | Zoom (full) |
 | [Nextcloud Talk](https://github.com/nextcloud/spreed) | JavaScript | AGPL-3.0 | [v24.0.11](https://github.com/nextcloud/spreed/releases/tag/v24.0.11) signed | 2250 | Zoom (partial), Microsoft Teams (partial) |
 | [Galene](https://github.com/jech/galene) | Go | MIT | [galene-1.2.2](https://github.com/jech/galene/releases/tag/galene-1.2.2) | 1478 | Zoom (partial) |
 | [edumeet](https://github.com/edumeet/edumeet) | Shell | MIT | [4.2-20261216-stable](https://github.com/edumeet/edumeet/releases/tag/4.2-20261216-stable) | 1353 | Zoom (partial) |
