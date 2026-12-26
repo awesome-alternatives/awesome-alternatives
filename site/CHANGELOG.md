@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.146.0] - 2026-12-26
+
+### Features
+
+- feat(site): show the language select as a translate icon (#585)
+
 ## [0.145.84] - 2026-12-26
 
 ### Bug Fixes
