@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.146.4] - 2026-12-26
+
+### Bug Fixes
+
+- fix(site): keep serving the assets of earlier releases (#586)
+
 ## [0.146.3] - 2026-12-26
 
 ### Bug Fixes
