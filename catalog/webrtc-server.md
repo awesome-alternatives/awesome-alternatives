@@ -4,8 +4,8 @@ Route audio and video between WebRTC peers through an SFU, or relay it through a
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [LiveKit](https://github.com/livekit/livekit) | Go | Apache-2.0 | [v1.14.1](https://github.com/livekit/livekit/releases/tag/v1.14.1) signed | 22875 | Agora (full) |
-| [coturn](https://github.com/coturn/coturn) | C | Other | [docker/4.19.2-r0](https://github.com/coturn/coturn/releases/tag/docker/4.19.2-r0) signed | 14646 | Twilio (partial) |
+| [LiveKit](https://github.com/livekit/livekit) | Go | Apache-2.0 | [v1.14.1](https://github.com/livekit/livekit/releases/tag/v1.14.1) signed | 22877 | Agora (full) |
+| [coturn](https://github.com/coturn/coturn) | C | Other | [docker/4.19.2-r0](https://github.com/coturn/coturn/releases/tag/docker/4.19.2-r0) signed | 14647 | Twilio (partial) |
 | [Janus](https://github.com/meetecho/janus-gateway) | C | GPL-3.0 | [v1.4.7](https://github.com/meetecho/janus-gateway/releases/tag/v1.4.7) | 9220 | Agora (partial) |
 | [mediasoup](https://github.com/versatica/mediasoup) | C++ | ISC | [rust-1.0.0](https://github.com/versatica/mediasoup/releases/tag/rust-1.0.0) | 7444 | Agora (partial) |
 | [Jitsi Videobridge](https://github.com/jitsi/jitsi-videobridge) | Kotlin | Apache-2.0 | [stable/jitsi-meet_11653](https://github.com/jitsi/jitsi-videobridge/releases/tag/stable/jitsi-meet_11653) | 3118 | Agora (partial), mediasoup (full) |

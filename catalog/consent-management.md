@@ -4,7 +4,7 @@ Show a consent banner and hold back tracking scripts until visitors agree.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [CookieConsent](https://github.com/orestbida/cookieconsent) | JavaScript | MIT | [v3.3.1](https://github.com/orestbida/cookieconsent/releases/tag/v3.3.1) | 5827 | Cookiebot (partial) |
+| [CookieConsent](https://github.com/orestbida/cookieconsent) | JavaScript | MIT | [v3.3.1](https://github.com/orestbida/cookieconsent/releases/tag/v3.3.1) | 5828 | Cookiebot (partial) |
 | [c15t](https://github.com/c15t/c15t) | TypeScript | Apache-2.0 | [@c15t/core@3.4.0](https://github.com/c15t/c15t/releases/tag/%40c15t/core%403.4.0) signed | 2086 | Cookiebot (partial) |
 | [tarteaucitron.js](https://github.com/AmauriC/tarteaucitron.js) | JavaScript | MIT | [v1.40.0](https://github.com/AmauriC/tarteaucitron.js/releases/tag/v1.40.0) | 1066 | Cookiebot (partial) |
 

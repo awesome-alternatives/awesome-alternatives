@@ -4,9 +4,9 @@ Drive real browsers for end-to-end tests.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Playwright](https://github.com/microsoft/playwright) | TypeScript | Apache-2.0 | [v1.66.1](https://github.com/microsoft/playwright/releases/tag/v1.66.1) | 103458 | Selenium (full), Puppeteer (full), Cypress (full) |
-| [Puppeteer](https://github.com/puppeteer/puppeteer) | TypeScript | Apache-2.0 | [puppeteer-core-v26.3.0](https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.3.0) signed | 96005 | Selenium (partial) |
-| [Cypress](https://github.com/cypress-io/cypress) | TypeScript | MIT | [v16.7.0](https://github.com/cypress-io/cypress/releases/tag/v16.7.0) | 51110 | Selenium (partial) |
+| [Playwright](https://github.com/microsoft/playwright) | TypeScript | Apache-2.0 | [v1.66.1](https://github.com/microsoft/playwright/releases/tag/v1.66.1) | 103481 | Selenium (full), Puppeteer (full), Cypress (full) |
+| [Puppeteer](https://github.com/puppeteer/puppeteer) | TypeScript | Apache-2.0 | [puppeteer-core-v26.3.0](https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.3.0) signed | 96006 | Selenium (partial) |
+| [Cypress](https://github.com/cypress-io/cypress) | TypeScript | MIT | [v16.7.0](https://github.com/cypress-io/cypress/releases/tag/v16.7.0) | 51111 | Selenium (partial) |
 | [Selenium](https://github.com/SeleniumHQ/selenium) | Java | Apache-2.0 | [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) signed | 34679 | none |
 | [chromedp](https://github.com/chromedp/chromedp) | Go | MIT | [v0.25.0](https://github.com/chromedp/chromedp/releases/tag/v0.25.0) | 13425 | Puppeteer (partial) |
 | [Nightwatch](https://github.com/nightwatchjs/nightwatch) | JavaScript | MIT | [v3.16.0](https://github.com/nightwatchjs/nightwatch/releases/tag/v3.16.0) | 11953 | Cypress (full) |

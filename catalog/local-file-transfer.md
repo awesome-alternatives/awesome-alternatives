@@ -4,9 +4,9 @@ Send files straight from one device to another, nearby or through a relay, witho
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [LocalSend](https://github.com/localsend/localsend) | Dart | Apache-2.0 | [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1) signed | 106336 | AirDrop (full) |
-| [croc](https://github.com/schollz/croc) | Go | MIT | [v11.7.5](https://github.com/schollz/croc/releases/tag/v11.7.5) | 41269 | WeTransfer (partial), AirDrop (partial) |
+| [LocalSend](https://github.com/localsend/localsend) | Dart | Apache-2.0 | [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1) signed | 106410 | AirDrop (full) |
+| [croc](https://github.com/schollz/croc) | Go | MIT | [v11.7.5](https://github.com/schollz/croc/releases/tag/v11.7.5) | 41272 | WeTransfer (partial), AirDrop (partial) |
 | [Magic Wormhole](https://github.com/magic-wormhole/magic-wormhole) | Python | MIT | [0.25.0](https://github.com/magic-wormhole/magic-wormhole/releases/tag/0.25.0) signed | 23180 | WeTransfer (partial) |
-| [PairDrop](https://github.com/schlagmichdoch/PairDrop) | JavaScript | GPL-3.0 | [v1.11.5](https://github.com/schlagmichdoch/PairDrop/releases/tag/v1.11.5) | 12104 | AirDrop (partial) |
+| [PairDrop](https://github.com/schlagmichdoch/PairDrop) | JavaScript | GPL-3.0 | [v1.11.5](https://github.com/schlagmichdoch/PairDrop/releases/tag/v1.11.5) | 12106 | AirDrop (partial) |
 
 [All categories](../README.md#catalog)

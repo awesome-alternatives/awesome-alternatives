@@ -9,7 +9,7 @@ Apps to read and post on Mastodon, Lemmy, Bluesky and Nostr.
 | [Elk](https://github.com/elk-zone/elk) | Vue | MIT | [v1.0.1](https://github.com/elk-zone/elk/releases/tag/v1.0.1) | 6045 | X (Twitter) (partial) |
 | [Mastodon for iOS](https://github.com/mastodon/mastodon-ios) | Swift | GPL-3.0 | [2026.08](https://github.com/mastodon/mastodon-ios/releases/tag/2026.08) signed | 2288 | X (Twitter) (partial) |
 | [Damus](https://github.com/damus-io/damus) | Swift | GPL-3.0 | [v1.17](https://github.com/damus-io/damus/releases/tag/v1.17) | 2148 | X (Twitter) (partial) |
-| [Mastodon for Android](https://github.com/mastodon/mastodon-android) | Java | GPL-3.0 | [v2.13.7](https://github.com/mastodon/mastodon-android/releases/tag/v2.13.7) | 2102 | X (Twitter) (partial) |
+| [Mastodon for Android](https://github.com/mastodon/mastodon-android) | Java | GPL-3.0 | [v2.13.7](https://github.com/mastodon/mastodon-android/releases/tag/v2.13.7) | 2101 | X (Twitter) (partial) |
 | [Voyager](https://github.com/aeharding/voyager) | TypeScript | AGPL-3.0 | [2.49.1](https://github.com/aeharding/voyager/releases/tag/2.49.1) signed | 1852 | Reddit (partial) |
 | [Amethyst](https://github.com/vitorpamplona/amethyst) | Kotlin | MIT | [v1.22.2](https://github.com/vitorpamplona/amethyst/releases/tag/v1.22.2) | 1640 | X (Twitter) (partial) |
 | [Phanpy](https://github.com/cheeaun/phanpy) | JavaScript | MIT | [2026.11.30.d173716](https://github.com/cheeaun/phanpy/releases/tag/2026.11.30.d173716) signed | 1534 | X (Twitter) (partial) |

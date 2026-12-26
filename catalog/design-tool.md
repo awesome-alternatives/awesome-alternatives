@@ -4,12 +4,12 @@ Design and prototype user interfaces on a shared canvas.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Penpot](https://github.com/penpot/penpot) | Clojure | MPL-2.0 | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) | 63775 | Figma (full), Canva (partial), Axure RP (partial), Balsamiq (partial) |
-| [Onlook](https://github.com/onlook-dev/onlook) | TypeScript | Apache-2.0 | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) signed | 28683 | Figma (partial) |
-| [GrapesJS](https://github.com/GrapesJS/grapesjs) | TypeScript | Other | [v0.23.9](https://github.com/GrapesJS/grapesjs/releases/tag/v0.23.9) signed | 26545 | Webflow (partial) |
-| [Puck](https://github.com/puckeditor/puck) | TypeScript | MIT | [v0.24.3](https://github.com/puckeditor/puck/releases/tag/v0.24.3) | 13904 | Webflow (partial), Plasmic (partial) |
-| [OpenPencil](https://github.com/open-pencil/open-pencil) | TypeScript | MIT | [v0.19.0](https://github.com/open-pencil/open-pencil/releases/tag/v0.19.0) signed | 11097 | Figma (partial) |
-| [Pencil](https://github.com/evolus/pencil) | JavaScript | GPL-2.0 | [4.1.0](https://github.com/evolus/pencil/releases/tag/4.1.0) | 9956 | Balsamiq (full), Axure RP (partial) |
+| [Penpot](https://github.com/penpot/penpot) | Clojure | MPL-2.0 | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) | 63781 | Figma (full), Canva (partial), Axure RP (partial), Balsamiq (partial) |
+| [Onlook](https://github.com/onlook-dev/onlook) | TypeScript | Apache-2.0 | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) signed | 28694 | Figma (partial) |
+| [GrapesJS](https://github.com/GrapesJS/grapesjs) | TypeScript | Other | [v0.23.9](https://github.com/GrapesJS/grapesjs/releases/tag/v0.23.9) signed | 26546 | Webflow (partial) |
+| [Puck](https://github.com/puckeditor/puck) | TypeScript | MIT | [v0.24.3](https://github.com/puckeditor/puck/releases/tag/v0.24.3) | 13905 | Webflow (partial), Plasmic (partial) |
+| [OpenPencil](https://github.com/open-pencil/open-pencil) | TypeScript | MIT | [v0.19.0](https://github.com/open-pencil/open-pencil/releases/tag/v0.19.0) signed | 11103 | Figma (partial) |
+| [Pencil](https://github.com/evolus/pencil) | JavaScript | GPL-2.0 | [4.1.0](https://github.com/evolus/pencil/releases/tag/4.1.0) | 9957 | Balsamiq (full), Axure RP (partial) |
 | [Webstudio](https://github.com/webstudio-is/webstudio) | TypeScript | AGPL-3.0 | [0.317.0](https://github.com/webstudio-is/webstudio/releases/tag/0.317.0) | 9259 | Webflow (full), Wix (partial), Squarespace (partial) |
 | [Plasmic](https://github.com/plasmicapp/plasmic) | TypeScript | MIT | [2.0.34](https://www.npmjs.com/package/@plasmicapp/loader-react/v/2.0.34) | 7211 | Webflow (partial) |
 | [Silex](https://github.com/silexlabs/Silex) | TypeScript | AGPL-3.0 | [v3.10.1](https://github.com/silexlabs/Silex/releases/tag/v3.10.1) signed | 3069 | Webflow (partial), Wix (partial), Squarespace (partial) |

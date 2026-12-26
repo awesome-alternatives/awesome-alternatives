@@ -4,9 +4,9 @@ Watch network traffic or hosts for attacks, and report or block what matches.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Fail2ban](https://github.com/fail2ban/fail2ban) | Python | Other | [1.1.1](https://github.com/fail2ban/fail2ban/releases/tag/1.1.1) signed | 19364 | none |
-| [CrowdSec](https://github.com/crowdsecurity/crowdsec) | Go | MIT | [v1.8.3](https://github.com/crowdsecurity/crowdsec/releases/tag/v1.8.3) signed | 16330 | Fail2ban (full) |
-| [Maltrail](https://github.com/stamparm/maltrail) | Python | MIT | [3.7](https://github.com/stamparm/maltrail/releases/tag/3.7) signed | 8706 | none |
+| [Fail2ban](https://github.com/fail2ban/fail2ban) | Python | Other | [1.1.1](https://github.com/fail2ban/fail2ban/releases/tag/1.1.1) signed | 19368 | none |
+| [CrowdSec](https://github.com/crowdsecurity/crowdsec) | Go | MIT | [v1.8.3](https://github.com/crowdsecurity/crowdsec/releases/tag/v1.8.3) signed | 16332 | Fail2ban (full) |
+| [Maltrail](https://github.com/stamparm/maltrail) | Python | MIT | [3.7](https://github.com/stamparm/maltrail/releases/tag/3.7) signed | 8707 | none |
 | [Zeek](https://github.com/zeek/zeek) | C++ | Other | [v9.0.2](https://github.com/zeek/zeek/releases/tag/v9.0.2) | 8405 | none |
 | [Arkime](https://github.com/arkime/arkime) | C | Apache-2.0 | [v6.9.3](https://github.com/arkime/arkime/releases/tag/v6.9.3) signed | 7623 | none |
 | [Suricata](https://github.com/OISF/suricata) | C | GPL-2.0 | [suricata-8.0.9](https://github.com/OISF/suricata/releases/tag/suricata-8.0.9) | 7086 | Snort 3 (full) |
