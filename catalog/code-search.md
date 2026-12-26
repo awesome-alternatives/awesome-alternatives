@@ -4,13 +4,13 @@ Search file contents recursively, or find files by name, type, size or date, fro
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ripgrep](https://github.com/BurntSushi/ripgrep) | Rust | Unlicense | [16.0.0](https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0) signed | 71160 | The Silver Searcher (full), ack (full) |
-| [fd](https://github.com/sharkdp/fd) | Rust | Apache-2.0 | [v10.5.2](https://github.com/sharkdp/fd/releases/tag/v10.5.2) | 45460 | none |
-| [The Silver Searcher](https://github.com/ggreer/the_silver_searcher) | C | Apache-2.0 | [2.2.0](https://github.com/ggreer/the_silver_searcher/releases/tag/2.2.0) | 27132 | ack (full) |
-| [ast-grep](https://github.com/ast-grep/ast-grep) | Rust | MIT | [0.51.4](https://github.com/ast-grep/ast-grep/releases/tag/0.51.4) signed | 17147 | ripgrep (partial) |
-| [ripgrep-all](https://github.com/phiresky/ripgrep-all) | Rust | Other | [v0.10.10](https://github.com/phiresky/ripgrep-all/releases/tag/v0.10.10) | 9970 | none |
-| [ugrep](https://github.com/Genivia/ugrep) | C++ | BSD-3-Clause | [v7.8.5](https://github.com/Genivia/ugrep/releases/tag/v7.8.5) | 3352 | The Silver Searcher (full), ack (full) |
-| [bfs](https://github.com/tavianator/bfs) | C | 0BSD | [4.1.7](https://github.com/tavianator/bfs/releases/tag/4.1.7) signed | 1289 | none |
-| [ack](https://github.com/beyondgrep/ack3) | Perl | Other | [v3.10.0](https://github.com/beyondgrep/ack3/releases/tag/v3.10.0) | 838 | none |
+| [ripgrep](https://github.com/BurntSushi/ripgrep) | Rust | Unlicense | [16.0.0](https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0) signed | 71259 | The Silver Searcher (full), ack (full) |
+| [fd](https://github.com/sharkdp/fd) | Rust | Apache-2.0 | [v10.5.2](https://github.com/sharkdp/fd/releases/tag/v10.5.2) | 45595 | none |
+| [The Silver Searcher](https://github.com/ggreer/the_silver_searcher) | C | Apache-2.0 | [2.2.0](https://github.com/ggreer/the_silver_searcher/releases/tag/2.2.0) | 27139 | ack (full) |
+| [ast-grep](https://github.com/ast-grep/ast-grep) | Rust | MIT | [0.51.4](https://github.com/ast-grep/ast-grep/releases/tag/0.51.4) signed | 17220 | ripgrep (partial) |
+| [ripgrep-all](https://github.com/phiresky/ripgrep-all) | Rust | Other | [v0.10.10](https://github.com/phiresky/ripgrep-all/releases/tag/v0.10.10) | 9979 | none |
+| [ugrep](https://github.com/Genivia/ugrep) | C++ | BSD-3-Clause | [v7.8.5](https://github.com/Genivia/ugrep/releases/tag/v7.8.5) | 3354 | The Silver Searcher (full), ack (full) |
+| [bfs](https://github.com/tavianator/bfs) | C | 0BSD | [4.1.7](https://github.com/tavianator/bfs/releases/tag/4.1.7) signed | 1290 | none |
+| [ack](https://github.com/beyondgrep/ack3) | Perl | Other | [v3.10.0](https://github.com/beyondgrep/ack3/releases/tag/v3.10.0) | 837 | none |
 
 [All categories](../README.md#catalog)

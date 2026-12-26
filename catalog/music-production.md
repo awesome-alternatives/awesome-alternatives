@@ -4,23 +4,23 @@ Record, edit and mix audio, and compose with DAWs, trackers, sequencers and soft
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Audacity](https://github.com/audacity/audacity) | C++ | Other | [Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) | 19390 | Adobe Audition (partial) |
-| [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi) | C++ | Other | [v5.0.0](https://github.com/sonic-pi-net/sonic-pi/releases/tag/v5.0.0) | 12350 | none |
-| [LMMS](https://github.com/LMMS/lmms) | C++ | GPL-2.0 | [v1.2.2](https://github.com/LMMS/lmms/releases/tag/v1.2.2) signed | 10860 | FL Studio (partial), Ableton Live (partial) |
-| [Mixxx](https://github.com/mixxxdj/mixxx) | C++ | Other | [2.5.7](https://github.com/mixxxdj/mixxx/releases/tag/2.5.7) | 7557 | Traktor Pro (full), Serato DJ (full) |
-| [Ardour](https://github.com/Ardour/ardour) | C++ | Other | [9.11](https://github.com/Ardour/ardour/releases/tag/9.11) | 5539 | none |
-| [Bespoke Synth](https://github.com/BespokeSynth/BespokeSynth) | C++ | GPL-3.0 | [v1.3.0](https://github.com/BespokeSynth/BespokeSynth/releases/tag/v1.3.0) signed | 4805 | Max/MSP (partial) |
-| [Surge XT](https://github.com/surge-synthesizer/surge) | C | GPL-3.0 | [Nightly](https://github.com/surge-synthesizer/surge/releases/tag/Nightly) signed | 4245 | Serum (full) |
-| [Furnace](https://github.com/tildearrow/furnace) | C++ | Other | [v0.6.8.3](https://github.com/tildearrow/furnace/releases/tag/v0.6.8.3) | 3999 | DefleMask (full) |
-| [Dexed](https://github.com/asb2m10/dexed) | C++ | GPL-3.0 | [v1.1.1](https://github.com/asb2m10/dexed/releases/tag/v1.1.1) | 3721 | FM8 (partial) |
-| [Helio](https://github.com/helio-fm/helio-sequencer) | C++ | GPL-3.0 | [3.18](https://github.com/helio-fm/helio-sequencer/releases/tag/3.18) | 3611 | FL Studio (partial) |
-| [Cardinal](https://github.com/DISTRHO/Cardinal) | C++ | GPL-3.0 | [26.02](https://github.com/DISTRHO/Cardinal/releases/tag/26.02) signed | 3314 | none |
-| [openDAW](https://github.com/andremichelle/openDAW) | TypeScript | AGPL-3.0 | [yjs-server@1.0.37](https://github.com/andremichelle/openDAW/releases/tag/yjs-server%401.0.37) | 2578 | Ableton Live (partial), FL Studio (partial) |
-| [Carla](https://github.com/falkTX/Carla) | C++ | none | [v2.5.10](https://github.com/falkTX/Carla/releases/tag/v2.5.10) signed | 2226 | none |
-| [MilkyTracker](https://github.com/milkytracker/MilkyTracker) | C++ | Other | [v1.05.01](https://github.com/milkytracker/MilkyTracker/releases/tag/v1.05.01) | 2159 | Renoise (partial) |
-| [ossia score](https://github.com/ossia/score) | C++ | Other | [v3.9.0](https://github.com/ossia/score/releases/tag/v3.9.0) | 2125 | QLab (partial) |
+| [Audacity](https://github.com/audacity/audacity) | C++ | Other | [Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) | 19463 | Adobe Audition (partial) |
+| [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi) | C++ | Other | [desktop-v5.1.0](https://github.com/sonic-pi-net/sonic-pi/releases/tag/desktop-v5.1.0) | 12357 | none |
+| [LMMS](https://github.com/LMMS/lmms) | C++ | GPL-2.0 | [v1.2.2](https://github.com/LMMS/lmms/releases/tag/v1.2.2) signed | 10883 | FL Studio (partial), Ableton Live (partial) |
+| [Mixxx](https://github.com/mixxxdj/mixxx) | C++ | Other | [2.6.1](https://github.com/mixxxdj/mixxx/releases/tag/2.6.1) signed | 7606 | Traktor Pro (full), Serato DJ (full) |
+| [Ardour](https://github.com/Ardour/ardour) | C++ | Other | [9.12](https://github.com/Ardour/ardour/releases/tag/9.12) | 5561 | none |
+| [Bespoke Synth](https://github.com/BespokeSynth/BespokeSynth) | C++ | GPL-3.0 | [v1.3.0](https://github.com/BespokeSynth/BespokeSynth/releases/tag/v1.3.0) signed | 4807 | Max/MSP (partial) |
+| [Surge XT](https://github.com/surge-synthesizer/surge) | C | GPL-3.0 | [v1.4.0](https://github.com/surge-synthesizer/surge/releases/tag/v1.4.0) signed | 4273 | Serum (full) |
+| [Furnace](https://github.com/tildearrow/furnace) | C++ | Other | [v0.6.8.3](https://github.com/tildearrow/furnace/releases/tag/v0.6.8.3) | 4015 | DefleMask (full) |
+| [Dexed](https://github.com/asb2m10/dexed) | C++ | GPL-3.0 | [v1.1.1](https://github.com/asb2m10/dexed/releases/tag/v1.1.1) | 3739 | FM8 (partial) |
+| [Helio](https://github.com/helio-fm/helio-sequencer) | C++ | GPL-3.0 | [3.18](https://github.com/helio-fm/helio-sequencer/releases/tag/3.18) | 3613 | FL Studio (partial) |
+| [Cardinal](https://github.com/DISTRHO/Cardinal) | C++ | GPL-3.0 | [26.02](https://github.com/DISTRHO/Cardinal/releases/tag/26.02) signed | 3321 | none |
+| [openDAW](https://github.com/andremichelle/openDAW) | TypeScript | AGPL-3.0 | [@opendaw/studio-adapters@0.7.6](https://github.com/andremichelle/openDAW/releases/tag/%40opendaw/studio-adapters%400.7.6) | 2595 | Ableton Live (partial), FL Studio (partial) |
+| [Carla](https://github.com/falkTX/Carla) | C++ | none | [v2.5.10](https://github.com/falkTX/Carla/releases/tag/v2.5.10) signed | 2227 | none |
+| [MilkyTracker](https://github.com/milkytracker/MilkyTracker) | C++ | Other | [v1.05.01](https://github.com/milkytracker/MilkyTracker/releases/tag/v1.05.01) | 2160 | Renoise (partial) |
+| [ossia score](https://github.com/ossia/score) | C++ | Other | [v3.9.1](https://github.com/ossia/score/releases/tag/v3.9.1) | 2130 | QLab (partial) |
 | [Schism Tracker](https://github.com/schismtracker/schismtracker) | C | GPL-2.0 | [20261217](https://github.com/schismtracker/schismtracker/releases/tag/20261217) | 1589 | Renoise (partial) |
-| [Hydrogen](https://github.com/hydrogen-music/hydrogen) | C++ | GPL-2.0 | [1.2.7](https://github.com/hydrogen-music/hydrogen/releases/tag/1.2.7) | 1386 | none |
-| [ZynAddSubFX](https://github.com/zynaddsubfx/zynaddsubfx) | C++ | GPL-2.0 | [2.5.3-osx](https://github.com/zynaddsubfx/zynaddsubfx/releases/tag/2.5.3-osx) | 1192 | none |
+| [Hydrogen](https://github.com/hydrogen-music/hydrogen) | C++ | GPL-2.0 | [1.2.7](https://github.com/hydrogen-music/hydrogen/releases/tag/1.2.7) | 1390 | none |
+| [ZynAddSubFX](https://github.com/zynaddsubfx/zynaddsubfx) | C++ | GPL-2.0 | [2.5.3-osx](https://github.com/zynaddsubfx/zynaddsubfx/releases/tag/2.5.3-osx) | 1194 | none |
 
 [All categories](../README.md#catalog)

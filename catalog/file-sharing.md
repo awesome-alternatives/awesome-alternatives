@@ -4,9 +4,9 @@ Send large files to someone through a link that expires.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Gokapi](https://github.com/Forceu/Gokapi) | Go | AGPL-3.0 | [v2.2.4](https://github.com/Forceu/Gokapi/releases/tag/v2.2.4) signed | 3080 | WeTransfer (full) |
+| [Gokapi](https://github.com/Forceu/Gokapi) | Go | AGPL-3.0 | [v2.2.4](https://github.com/Forceu/Gokapi/releases/tag/v2.2.4) signed | 3096 | WeTransfer (full) |
 | [PicoShare](https://github.com/mtlynch/picoshare) archived | Go | Other | [v1.5.5](https://github.com/mtlynch/picoshare/releases/tag/v1.5.5) signed | 3062 | WeTransfer (full) |
-| [PsiTransfer](https://github.com/psi-4ward/psitransfer) | JavaScript | BSD-2-Clause | [v2.4.6](https://github.com/psi-4ward/psitransfer/releases/tag/v2.4.6) | 1994 | WeTransfer (full) |
-| [Erugo](https://github.com/ErugoOSS/Erugo) | PHP | MIT | [v0.5.0](https://github.com/ErugoOSS/Erugo/releases/tag/v0.5.0) | 1220 | WeTransfer (full) |
+| [PsiTransfer](https://github.com/psi-4ward/psitransfer) | JavaScript | BSD-2-Clause | [v2.4.8](https://github.com/psi-4ward/psitransfer/releases/tag/v2.4.8) | 1995 | WeTransfer (full) |
+| [Erugo](https://github.com/ErugoOSS/Erugo) | PHP | MIT | [v0.5.2](https://github.com/ErugoOSS/Erugo/releases/tag/v0.5.2) | 1229 | WeTransfer (full) |
 
 [All categories](../README.md#catalog)

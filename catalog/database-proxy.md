@@ -4,9 +4,9 @@ Pool, route and multiplex client connections in front of a database server.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ProxySQL](https://github.com/sysown/proxysql) | C++ | GPL-3.0 | [v3.1.14](https://github.com/sysown/proxysql/releases/tag/v3.1.14) signed | 6983 | Amazon RDS Proxy (partial) |
-| [PgBouncer](https://github.com/pgbouncer/pgbouncer) | C | Other | [pgbouncer_1_26_2](https://github.com/pgbouncer/pgbouncer/releases/tag/pgbouncer_1_26_2) | 4489 | Amazon RDS Proxy (partial) |
-| [Odyssey](https://github.com/yandex/odyssey) | C | BSD-3-Clause | [v1.5.5](https://github.com/yandex/odyssey/releases/tag/v1.5.5) | 3648 | Amazon RDS Proxy (partial) |
-| [Supavisor](https://github.com/supabase/supavisor) | Elixir | Apache-2.0 | [v2.10.6](https://github.com/supabase/supavisor/releases/tag/v2.10.6) signed | 2300 | Amazon RDS Proxy (partial) |
+| [ProxySQL](https://github.com/sysown/proxysql) | C++ | GPL-3.0 | [v3.1.14](https://github.com/sysown/proxysql/releases/tag/v3.1.14) signed | 6987 | Amazon RDS Proxy (partial) |
+| [PgBouncer](https://github.com/pgbouncer/pgbouncer) | C | Other | [pgbouncer_1_26_2](https://github.com/pgbouncer/pgbouncer/releases/tag/pgbouncer_1_26_2) | 4498 | Amazon RDS Proxy (partial) |
+| [Odyssey](https://github.com/yandex/odyssey) | C | BSD-3-Clause | [v1.5.6](https://github.com/yandex/odyssey/releases/tag/v1.5.6) | 3650 | Amazon RDS Proxy (partial) |
+| [Supavisor](https://github.com/supabase/supavisor) | Elixir | Apache-2.0 | [v2.10.6](https://github.com/supabase/supavisor/releases/tag/v2.10.6) signed | 2304 | Amazon RDS Proxy (partial) |
 
 [All categories](../README.md#catalog)

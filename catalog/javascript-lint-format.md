@@ -4,11 +4,11 @@ Linters and formatters for JavaScript and TypeScript.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Prettier](https://github.com/prettier/prettier) | JavaScript | MIT | [3.10.3](https://github.com/prettier/prettier/releases/tag/3.10.3) | 52823 | none |
-| [ESLint](https://github.com/eslint/eslint) | JavaScript | MIT | [v10.17.0](https://github.com/eslint/eslint/releases/tag/v10.17.0) | 27711 | TSLint (full) |
-| [Biome](https://github.com/biomejs/biome) | Rust | Apache-2.0 | [@biomejs/biome@2.6.11](https://github.com/biomejs/biome/releases/tag/%40biomejs/biome%402.6.11) signed | 26420 | ESLint (partial), Prettier (full) |
-| [Oxc](https://github.com/oxc-project/oxc) | Rust | MIT | [oxlint_v1.98.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.98.0) signed | 23930 | ESLint (partial) |
-| [TSLint](https://github.com/palantir/tslint) archived | TypeScript | Apache-2.0 | [6.1.3](https://github.com/palantir/tslint/releases/tag/6.1.3) signed | 5884 | none |
-| [dprint](https://github.com/dprint/dprint) | Rust | MIT | [0.67.1](https://github.com/dprint/dprint/releases/tag/0.67.1) | 4168 | Prettier (full) |
+| [Prettier](https://github.com/prettier/prettier) | JavaScript | MIT | [3.10.3](https://github.com/prettier/prettier/releases/tag/3.10.3) | 52856 | none |
+| [ESLint](https://github.com/eslint/eslint) | JavaScript | MIT | [v10.17.0](https://github.com/eslint/eslint/releases/tag/v10.17.0) | 27816 | TSLint (full) |
+| [Biome](https://github.com/biomejs/biome) | Rust | Apache-2.0 | [@biomejs/biome@2.6.12](https://github.com/biomejs/biome/releases/tag/%40biomejs/biome%402.6.12) signed | 26548 | ESLint (partial), Prettier (full) |
+| [Oxc](https://github.com/oxc-project/oxc) | Rust | MIT | [oxlint_v1.99.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.99.0) signed | 24037 | ESLint (partial) |
+| [TSLint](https://github.com/palantir/tslint) archived | TypeScript | Apache-2.0 | [6.1.3](https://github.com/palantir/tslint/releases/tag/6.1.3) signed | 5885 | none |
+| [dprint](https://github.com/dprint/dprint) | Rust | MIT | [0.67.2](https://github.com/dprint/dprint/releases/tag/0.67.2) signed | 4177 | Prettier (full) |
 
 [All categories](../README.md#catalog)
