@@ -9856,7 +9856,6 @@
   {"type":"released","slug":"vite","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"v8.4.1","to":"v8.4.2"},
   {"type":"released","slug":"wapiti","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"3.3.5","to":"3.3.6"},
   {"type":"released","slug":"stashden","at":"2026-12-08T10:14:25.500Z","commit":"0600dcb0b51dc3c7a1d8874acebdcc71daf411d4","from":"v0.62.14","to":"v0.62.15"},
-  {"type":"released","slug":"lfsx","at":"2026-12-08T14:08:55.902Z","commit":"750870fc7ee464d98231d3c4594114812376dc7d","from":"site@2026.12.13","to":"site@2026.12.14"},
   {"type":"added","slug":"knovum","at":"2026-12-08T17:06:03.469Z","commit":"4ccfd9e783c6ae199a4cabdcaecea0818064bf5b"},
   {"type":"renamed","slug":"armory","at":"2026-12-08T17:15:58.774Z","commit":"1c33075e7541e8b02e34fb246c848f0bb273f1b0","from":"armory3d/armory","to":"armory3d/armory_legacy"},
   {"type":"license-changed","slug":"armory","at":"2026-12-08T17:15:58.774Z","commit":"1c33075e7541e8b02e34fb246c848f0bb273f1b0","from":"Other","to":"Zlib"},
@@ -12522,5 +12521,6 @@
   {"type":"released","slug":"tududi","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v2.1.8","to":"v2.1.9"},
   {"type":"released","slug":"typebot","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v3.21.0","to":"v3.21.1"},
   {"type":"released","slug":"wekan","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v13.92","to":"v13.94"},
-  {"type":"released","slug":"windmill","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v1.921.1","to":"v1.921.2"}
+  {"type":"released","slug":"windmill","at":"2026-12-26T11:50:14.928Z","commit":null,"from":"v1.921.1","to":"v1.921.2"},
+  {"type":"released","slug":"lfsx","at":"2026-12-26T14:18:37.985Z","commit":null,"from":"site@2026.12.23","to":"site@2026.12.24"}
 ]
