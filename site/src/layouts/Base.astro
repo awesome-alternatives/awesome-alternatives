@@ -155,8 +155,27 @@ const link = (path: string) => pathFor(locale, path);
         <a href={link("/contribute/")}>{m.chrome.nav.contribute}</a>
       </nav>
       <div class="header-end">
-        <div class="locales">
+        <div class="locales" title={m.chrome.languageLabel}>
           <label for="locale-switch" class="visually-hidden">{m.chrome.languageLabel}</label>
+          <svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="m5 8 6 6" />
+            <path d="m4 14 6-6 2-3" />
+            <path d="M2 5h12" />
+            <path d="M7 2h1" />
+            <path d="m22 22-5-10-5 10" />
+            <path d="M14 18h6" />
+          </svg>
           <select id="locale-switch" data-locale-switch>
             {
               alternates.map((alternate) => (
