@@ -6,6 +6,6 @@ Write HTML emails from components or markup and compile them to code that render
 |---|---|---|---|---:|---|
 | [React Email](https://github.com/resend/react-email) | TypeScript | MIT | [react-email@6.11.23](https://github.com/resend/react-email/releases/tag/react-email%406.11.23) signed | 20098 | MJML (full) |
 | [MJML](https://github.com/mjmlio/mjml) | JavaScript | MIT | [v5.4.1](https://github.com/mjmlio/mjml/releases/tag/v5.4.1) | 18331 | none |
-| [Maizzle](https://github.com/maizzle/framework) | TypeScript | MIT | [v6.4.5](https://github.com/maizzle/framework/releases/tag/v6.4.5) | 1628 | MJML (full) |
+| [Maizzle](https://github.com/maizzle/framework) | TypeScript | MIT | [v6.4.5](https://github.com/maizzle/framework/releases/tag/v6.4.5) | 1629 | MJML (full) |
 
 [All categories](../README.md#catalog)

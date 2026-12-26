@@ -6,6 +6,6 @@ Resize, crop and convert images on the fly from URL parameters.
 |---|---|---|---|---:|---|
 | [imgproxy](https://github.com/imgproxy/imgproxy) | Go | Apache-2.0 | [v4.0.28](https://github.com/imgproxy/imgproxy/releases/tag/v4.0.28) | 11268 | imgix (full) |
 | [Thumbor](https://github.com/thumbor/thumbor) | Python | MIT | [7.8.0](https://github.com/thumbor/thumbor/releases/tag/7.8.0) | 10539 | imgix (full) |
-| [picfit](https://github.com/thoas/picfit) | Go | MIT | [0.22.0](https://github.com/thoas/picfit/releases/tag/0.22.0) signed | 2342 | imgix (partial) |
+| [picfit](https://github.com/thoas/picfit) | Go | MIT | [0.23.0](https://github.com/thoas/picfit/releases/tag/0.23.0) signed | 2342 | imgix (partial) |
 
 [All categories](../README.md#catalog)

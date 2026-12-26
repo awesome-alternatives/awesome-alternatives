@@ -4,7 +4,7 @@ Step through running programs, inspect their state and replay their execution.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Delve](https://github.com/go-delve/delve) | Go | MIT | [v1.28.0](https://github.com/go-delve/delve/releases/tag/v1.28.0) signed | 24996 | none |
+| [Delve](https://github.com/go-delve/delve) | Go | MIT | [v1.28.0](https://github.com/go-delve/delve/releases/tag/v1.28.0) signed | 24997 | none |
 | [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard) | Python | MIT | [v0.17.5](https://github.com/cyrus-and/gdb-dashboard/releases/tag/v0.17.5) | 12306 | none |
 | [rr](https://github.com/rr-debugger/rr) | C++ | Other | [5.10.0](https://github.com/rr-debugger/rr/releases/tag/5.10.0) | 10804 | none |
 | [Seer](https://github.com/epasveer/seer) | C++ | GPL-3.0 | [v2.8](https://github.com/epasveer/seer/releases/tag/v2.8) | 3472 | none |

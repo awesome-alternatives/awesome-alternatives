@@ -4,9 +4,9 @@ Keep recipes, plan meals and build shopping lists from them.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Mealie](https://github.com/mealie-recipes/mealie) | Python | AGPL-3.0 | [v3.33.0](https://github.com/mealie-recipes/mealie/releases/tag/v3.33.0) | 14286 | Paprika Recipe Manager (full), Plan to Eat (full), AnyList (partial) |
+| [Mealie](https://github.com/mealie-recipes/mealie) | Python | AGPL-3.0 | [v3.33.0](https://github.com/mealie-recipes/mealie/releases/tag/v3.33.0) | 14288 | Paprika Recipe Manager (full), Plan to Eat (full), AnyList (partial) |
 | [Grocy](https://github.com/grocy/grocy) | JavaScript | MIT | [v4.8.1](https://github.com/grocy/grocy/releases/tag/v4.8.1) signed | 9810 | AnyList (partial) |
-| [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) | HTML | Other | [2.7.12](https://github.com/TandoorRecipes/recipes/releases/tag/2.7.12) | 8794 | Paprika Recipe Manager (full), Plan to Eat (full) |
+| [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) | HTML | Other | [2.7.12](https://github.com/TandoorRecipes/recipes/releases/tag/2.7.12) | 8795 | Paprika Recipe Manager (full), Plan to Eat (full) |
 | [KitchenOwl](https://github.com/TomBursch/kitchenowl) | Dart | AGPL-3.0 | [v0.9.1](https://github.com/TomBursch/kitchenowl/releases/tag/v0.9.1) signed | 3963 | AnyList (full) |
 | [Norish](https://github.com/norish-recipes/norish) | TypeScript | AGPL-3.0 | [v0.28.0-beta](https://github.com/norish-recipes/norish/releases/tag/v0.28.0-beta) signed | 1682 | Paprika Recipe Manager (full) |
 | [CookCLI](https://github.com/cooklang/cookcli) | Rust | MIT | [v0.43.1](https://github.com/cooklang/cookcli/releases/tag/v0.43.1) signed | 1479 | Paprika Recipe Manager (partial) |

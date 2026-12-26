@@ -4,12 +4,12 @@ Test prompts, models and agents against datasets, assertions and red-team probes
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [promptfoo](https://github.com/promptfoo/promptfoo) | TypeScript | MIT | [0.128.0](https://github.com/promptfoo/promptfoo/releases/tag/0.128.0) signed | 28889 | Braintrust (partial) |
-| [DeepEval](https://github.com/confident-ai/deepeval) | Python | Apache-2.0 | [python-v4.2.4](https://github.com/confident-ai/deepeval/releases/tag/python-v4.2.4) | 20492 | Braintrust (partial) |
-| [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) | Python | MIT | [v0.4.13](https://github.com/EleutherAI/lm-evaluation-harness/releases/tag/v0.4.13) signed | 14755 | none |
-| [garak](https://github.com/NVIDIA/garak) | Python | Apache-2.0 | [v0.18.0](https://github.com/NVIDIA/garak/releases/tag/v0.18.0) signed | 13299 | promptfoo (partial) |
-| [OpenCompass](https://github.com/open-compass/opencompass) | Python | Apache-2.0 | [0.5.5](https://github.com/open-compass/opencompass/releases/tag/0.5.5) signed | 7721 | LM Evaluation Harness (full) |
+| [promptfoo](https://github.com/promptfoo/promptfoo) | TypeScript | MIT | [0.128.0](https://github.com/promptfoo/promptfoo/releases/tag/0.128.0) signed | 28891 | Braintrust (partial) |
+| [DeepEval](https://github.com/confident-ai/deepeval) | Python | Apache-2.0 | [python-v4.2.4](https://github.com/confident-ai/deepeval/releases/tag/python-v4.2.4) | 20495 | Braintrust (partial) |
+| [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) | Python | MIT | [v0.4.13](https://github.com/EleutherAI/lm-evaluation-harness/releases/tag/v0.4.13) signed | 14757 | none |
+| [garak](https://github.com/NVIDIA/garak) | Python | Apache-2.0 | [v0.18.0](https://github.com/NVIDIA/garak/releases/tag/v0.18.0) signed | 13314 | promptfoo (partial) |
+| [OpenCompass](https://github.com/open-compass/opencompass) | Python | Apache-2.0 | [0.5.5](https://github.com/open-compass/opencompass/releases/tag/0.5.5) signed | 7722 | LM Evaluation Harness (full) |
 | [Giskard](https://github.com/Giskard-AI/giskard-oss) | Python | Apache-2.0 | [giskard-scan/v1.1.0](https://github.com/Giskard-AI/giskard-oss/releases/tag/giskard-scan/v1.1.0) | 6029 | Braintrust (partial) |
-| [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) | Python | MIT | [0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298) signed | 3666 | Braintrust (partial), LM Evaluation Harness (partial) |
+| [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai) | Python | MIT | [0.3.298](https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298) signed | 3672 | Braintrust (partial), LM Evaluation Harness (partial) |
 
 [All categories](../README.md#catalog)

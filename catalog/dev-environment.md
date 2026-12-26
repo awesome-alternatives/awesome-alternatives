@@ -4,8 +4,8 @@ Declare a project's tools and services in a file and get the same shell on every
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [direnv](https://github.com/direnv/direnv) | Go | MIT | [v2.38.2](https://github.com/direnv/direnv/releases/tag/v2.38.2) signed | 15697 | none |
-| [Devbox](https://github.com/jetify-com/devbox) | Go | Apache-2.0 | [0.23.2](https://github.com/jetify-com/devbox/releases/tag/0.23.2) | 12548 | Vagrant (partial), GitHub Codespaces (partial) |
+| [direnv](https://github.com/direnv/direnv) | Go | MIT | [v2.38.2](https://github.com/direnv/direnv/releases/tag/v2.38.2) signed | 15699 | none |
+| [Devbox](https://github.com/jetify-com/devbox) | Go | Apache-2.0 | [0.23.2](https://github.com/jetify-com/devbox/releases/tag/0.23.2) | 12549 | Vagrant (partial), GitHub Codespaces (partial) |
 | [devenv](https://github.com/cachix/devenv) | Rust | Apache-2.0 | [v2.4.0](https://github.com/cachix/devenv/releases/tag/v2.4.0) | 7912 | Vagrant (partial) |
 | [Flox](https://github.com/flox/flox) | Rust | GPL-2.0 | [v1.21.1](https://github.com/flox/flox/releases/tag/v1.21.1) | 4234 | Homebrew (partial), asdf (partial) |
 | [Dev Container CLI](https://github.com/devcontainers/cli) | TypeScript | MIT | [v0.93.0](https://github.com/devcontainers/cli/releases/tag/v0.93.0) signed | 3076 | GitHub Codespaces (partial) |

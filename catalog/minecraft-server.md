@@ -4,8 +4,8 @@ Server software for Minecraft: Java Edition, from forks of the Bukkit line to im
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) | Rust | GPL-3.0 | [0.3.1+26.4.1-26.70](https://github.com/Pumpkin-MC/Pumpkin/releases/tag/0.3.1%2B26.4.1-26.70) signed | 13396 | Paper (partial) |
-| [Paper](https://github.com/PaperMC/Paper) | Java | Other | [26.3](https://github.com/PaperMC/Paper/releases/tag/26.3) signed | 12915 | none |
+| [Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) | Rust | GPL-3.0 | [0.3.1+26.4.1-26.70](https://github.com/Pumpkin-MC/Pumpkin/releases/tag/0.3.1%2B26.4.1-26.70) signed | 13398 | Paper (partial) |
+| [Paper](https://github.com/PaperMC/Paper) | Java | Other | [26.3](https://github.com/PaperMC/Paper/releases/tag/26.3) signed | 12916 | none |
 | [Cuberite](https://github.com/cuberite/cuberite) | C++ | Other | [1.7EOL](https://github.com/cuberite/cuberite/releases/tag/1.7EOL) | 5467 | Paper (partial) |
 | [Folia](https://github.com/PaperMC/Folia) | Shell | GPL-3.0 | none | 4846 | Paper (partial) |
 | [Minestom](https://github.com/Minestom/Minestom) | Java | Apache-2.0 | [2026.12.17a-26.4.1](https://github.com/Minestom/Minestom/releases/tag/2026.12.17a-26.4.1) signed | 3346 | Paper (partial) |

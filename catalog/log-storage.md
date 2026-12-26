@@ -9,6 +9,6 @@ Store logs at volume and search them, the back end behind log dashboards.
 | [Quickwit](https://github.com/quickwit-oss/quickwit) | Rust | Apache-2.0 | [v0.9.3](https://github.com/quickwit-oss/quickwit/releases/tag/v0.9.3) signed | 11894 | Elasticsearch (partial), Splunk (partial) |
 | [Graylog](https://github.com/Graylog2/graylog2-server) | Java | Other | [7.2.3](https://github.com/Graylog2/graylog2-server/releases/tag/7.2.3) | 8201 | Splunk (full) |
 | [VictoriaLogs](https://github.com/VictoriaMetrics/VictoriaLogs) | Go | Apache-2.0 | [v1.57.0](https://github.com/VictoriaMetrics/VictoriaLogs/releases/tag/v1.57.0) signed | 2683 | Elasticsearch (partial), Loki (full), Splunk (partial) |
-| [Parseable](https://github.com/parseablehq/parseable) | Rust | AGPL-3.0 | [v3.2.10](https://github.com/parseablehq/parseable/releases/tag/v3.2.10) signed | 2607 | Splunk (partial) |
+| [Parseable](https://github.com/parseablehq/parseable) | Rust | AGPL-3.0 | [v3.2.10](https://github.com/parseablehq/parseable/releases/tag/v3.2.10) signed | 2608 | Splunk (partial) |
 
 [All categories](../README.md#catalog)

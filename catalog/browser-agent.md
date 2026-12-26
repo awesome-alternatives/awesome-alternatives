@@ -4,8 +4,8 @@ Let a language model drive a web browser to navigate sites, fill forms and extra
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Browser Use](https://github.com/browser-use/browser-use) | Python | MIT | [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) signed | 124386 | Manus (partial) |
-| [Lightpanda](https://github.com/lightpanda-io/browser) | Zig | AGPL-3.0 | [1.0.11](https://github.com/lightpanda-io/browser/releases/tag/1.0.11) signed | 43874 | Browserbase (partial) |
+| [Browser Use](https://github.com/browser-use/browser-use) | Python | MIT | [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) signed | 124409 | Manus (partial) |
+| [Lightpanda](https://github.com/lightpanda-io/browser) | Zig | AGPL-3.0 | [1.0.11](https://github.com/lightpanda-io/browser/releases/tag/1.0.11) signed | 43877 | Browserbase (partial) |
 | [Skyvern](https://github.com/Skyvern-AI/skyvern) | Python | AGPL-3.0 | [v1.0.59](https://github.com/Skyvern-AI/skyvern/releases/tag/v1.0.59) signed | 23759 | UiPath (partial) |
 | [Browser Use Web UI](https://github.com/browser-use/web-ui) | Python | MIT | [v3.0.0](https://github.com/browser-use/web-ui/releases/tag/v3.0.0) signed | 16706 | Manus (partial) |
 | [Nanobrowser](https://github.com/nanobrowser/nanobrowser) | TypeScript | Apache-2.0 | [v0.3.0](https://github.com/nanobrowser/nanobrowser/releases/tag/v0.3.0) | 14665 | ChatGPT (partial) |

@@ -4,8 +4,8 @@ Apps that keep passwords and other secrets in an encrypted vault on your own dev
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [KeePassXC](https://github.com/keepassxreboot/keepassxc) | C++ | Other | [2.8.0](https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0) signed | 30870 | 1Password (partial), LastPass (partial) |
-| [KeePassDX](https://github.com/Kunzisoft/KeePassDX) | Kotlin | GPL-3.0 | [4.6.3](https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.3) signed | 7986 | LastPass (partial), 1Password (partial) |
+| [KeePassXC](https://github.com/keepassxreboot/keepassxc) | C++ | Other | [2.8.0](https://github.com/keepassxreboot/keepassxc/releases/tag/2.8.0) signed | 30875 | 1Password (partial), LastPass (partial) |
+| [KeePassDX](https://github.com/Kunzisoft/KeePassDX) | Kotlin | GPL-3.0 | [4.6.3](https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.3) signed | 7988 | LastPass (partial), 1Password (partial) |
 | [gopass](https://github.com/gopasspw/gopass) | Go | MIT | [v1.18.3](https://github.com/gopasspw/gopass/releases/tag/v1.18.3) signed | 7393 | 1Password (partial), LastPass (partial) |
 | [Strongbox](https://github.com/strongbox-password-safe/Strongbox) | Objective-C | AGPL-3.0 | none | 1480 | 1Password (partial), LastPass (partial) |
 

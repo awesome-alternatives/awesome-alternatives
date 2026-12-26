@@ -4,15 +4,15 @@ Version and apply database schema changes.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [migrate](https://github.com/golang-migrate/migrate) | Go | Other | [v4.20.1](https://github.com/golang-migrate/migrate/releases/tag/v4.20.1) signed | 19187 | Flyway (partial) |
-| [Bytebase](https://github.com/bytebase/bytebase) | TypeScript | Other | [3.26.0](https://github.com/bytebase/bytebase/releases/tag/3.26.0) signed | 14815 | Flyway (partial) |
-| [gh-ost](https://github.com/github/gh-ost) | Go | MIT | [v1.1.11](https://github.com/github/gh-ost/releases/tag/v1.1.11) signed | 13689 | none |
+| [migrate](https://github.com/golang-migrate/migrate) | Go | Other | [v4.20.1](https://github.com/golang-migrate/migrate/releases/tag/v4.20.1) signed | 19188 | Flyway (partial) |
+| [Bytebase](https://github.com/bytebase/bytebase) | TypeScript | Other | [3.26.0](https://github.com/bytebase/bytebase/releases/tag/3.26.0) signed | 14816 | Flyway (partial) |
+| [gh-ost](https://github.com/github/gh-ost) | Go | MIT | [v1.1.11](https://github.com/github/gh-ost/releases/tag/v1.1.11) signed | 13690 | none |
 | [goose](https://github.com/pressly/goose) | Go | Other | [v3.30.2](https://github.com/pressly/goose/releases/tag/v3.30.2) signed | 11903 | migrate (full) |
 | [Flyway](https://github.com/flyway/flyway) | Java | Apache-2.0 | [flyway-13.15.0](https://github.com/flyway/flyway/releases/tag/flyway-13.15.0) | 10265 | Liquibase (full) |
 | [Atlas](https://github.com/ariga/atlas) | Go | Apache-2.0 | [v1.4.0](https://github.com/ariga/atlas/releases/tag/v1.4.0) signed | 8886 | Liquibase (full), Flyway (full) |
 | [dbmate](https://github.com/amacneil/dbmate) | Go | MIT | [v2.39.0](https://github.com/amacneil/dbmate/releases/tag/v2.39.0) signed | 7611 | Flyway (full), Liquibase (partial) |
 | [Archery](https://github.com/hhyo/Archery) | Python | Apache-2.0 | [v1.14.0](https://github.com/hhyo/Archery/releases/tag/v1.14.0) | 7128 | Bytebase (partial) |
-| [pgroll](https://github.com/xataio/pgroll) | Go | Apache-2.0 | [v0.16.3](https://github.com/xataio/pgroll/releases/tag/v0.16.3) | 6650 | Flyway (partial) |
+| [pgroll](https://github.com/xataio/pgroll) | Go | Apache-2.0 | [v0.16.3](https://github.com/xataio/pgroll/releases/tag/v0.16.3) | 6651 | Flyway (partial) |
 | [Liquibase](https://github.com/liquibase/liquibase) | Java | Other | [v5.0.5](https://github.com/liquibase/liquibase/releases/tag/v5.0.5) signed | 5667 | Flyway (full) |
 | [Alembic](https://github.com/sqlalchemy/alembic) | Python | MIT | [rel_1_20_1](https://github.com/sqlalchemy/alembic/releases/tag/rel_1_20_1) | 4515 | Flyway (partial) |
 | [sqldef](https://github.com/sqldef/sqldef) | Go | Other | [v3.12.0](https://github.com/sqldef/sqldef/releases/tag/v3.12.0) signed | 3208 | Atlas (partial) |

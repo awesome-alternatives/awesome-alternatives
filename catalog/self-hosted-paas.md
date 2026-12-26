@@ -4,7 +4,7 @@ Deploy apps and databases to your own servers from a git push or a dashboard.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Coolify](https://github.com/coollabsio/coolify) | PHP | Apache-2.0 | [v4.7.13](https://github.com/coollabsio/coolify/releases/tag/v4.7.13) | 68686 | Heroku (full), Render (full), Railway (full), Vercel (partial), Netlify (partial) |
+| [Coolify](https://github.com/coollabsio/coolify) | PHP | Apache-2.0 | [v4.7.13](https://github.com/coollabsio/coolify/releases/tag/v4.7.13) | 68689 | Heroku (full), Render (full), Railway (full), Vercel (partial), Netlify (partial) |
 | [Dokploy](https://github.com/Dokploy/dokploy) | TypeScript | Other | [v0.32.0](https://github.com/Dokploy/dokploy/releases/tag/v0.32.0) signed | 39207 | Heroku (full), Render (full), Railway (full), Vercel (partial), Netlify (partial) |
 | [Dokku](https://github.com/dokku/dokku) | Go | MIT | [v0.38.34](https://github.com/dokku/dokku/releases/tag/v0.38.34) | 32285 | Heroku (full) |
 | [Sealos](https://github.com/labring/sealos) | Go | Other | [v5.2.0](https://github.com/labring/sealos/releases/tag/v5.2.0) signed | 18440 | Heroku (partial) |

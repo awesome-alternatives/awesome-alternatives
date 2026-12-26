@@ -4,11 +4,11 @@ Host email for your own domains, archive and search every message for retention,
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v18.1.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.0) signed | 19828 | Google Workspace (partial) |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.3.2](https://github.com/stalwartlabs/stalwart/releases/tag/v1.3.2) | 17256 | Google Workspace (partial), Microsoft 365 (partial) |
-| [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17043 | SendGrid (full) |
+| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v18.1.0](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.0) signed | 19830 | Google Workspace (partial) |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.3.2](https://github.com/stalwartlabs/stalwart/releases/tag/v1.3.2) | 17268 | Google Workspace (partial), Microsoft 365 (partial) |
+| [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17044 | SendGrid (full) |
 | [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15494 | Google Workspace (partial) |
-| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12a](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12a) signed | 13985 | Google Workspace (partial), Microsoft 365 (partial) |
+| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12a](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12a) signed | 13987 | Google Workspace (partial), Microsoft 365 (partial) |
 | [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.82](https://github.com/Mailu/Mailu/releases/tag/2024.06.82) signed | 7703 | Google Workspace (partial) |
 | [Maddy](https://github.com/foxcpp/maddy) | Go | GPL-3.0 | [v0.9.8](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) signed | 6152 | Google Workspace (partial) |
 | [Mox](https://github.com/mjl-/mox) | Go | MIT | [v0.0.18](https://github.com/mjl-/mox/releases/tag/v0.0.18) signed | 6024 | Google Workspace (partial) |
@@ -23,7 +23,7 @@ Host email for your own domains, archive and search every message for retention,
 | [PostfixAdmin](https://github.com/postfixadmin/postfixadmin) | PHP | Other | [v4.0.7](https://github.com/postfixadmin/postfixadmin/releases/tag/v4.0.7) signed | 1279 | Google Workspace (partial) |
 | [Apache James](https://github.com/apache/james-project) | Java | Apache-2.0 | [james-project-3.9.1](https://github.com/apache/james-project/releases/tag/james-project-3.9.1) | 1058 | Google Workspace (partial) |
 | [chasquid](https://github.com/albertito/chasquid) | Go | Other | [v1.19.0](https://github.com/albertito/chasquid/releases/tag/v1.19.0) signed | 981 | Google Workspace (partial) |
-| [Hyvor Relay](https://github.com/hyvor/relay) | PHP | AGPL-3.0 | [1.0.9](https://github.com/hyvor/relay/releases/tag/1.0.9) signed | 936 | SendGrid (partial) |
+| [Hyvor Relay](https://github.com/hyvor/relay) | PHP | AGPL-3.0 | [1.0.9](https://github.com/hyvor/relay/releases/tag/1.0.9) signed | 937 | SendGrid (partial) |
 | [Cyrus IMAP](https://github.com/cyrusimap/cyrus-imapd) | C | Other | [cyrus-imapd-3.12.5](https://github.com/cyrusimap/cyrus-imapd/releases/tag/cyrus-imapd-3.12.5) | 658 | Google Workspace (partial) |
 | [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD) | C | Other | [7.9.0p0](https://github.com/OpenSMTPD/OpenSMTPD/releases/tag/7.9.0p0) | 593 | Google Workspace (partial) |
 | [chatmail relay](https://github.com/chatmail/relay) | Python | MIT | [1.14.0](https://github.com/chatmail/relay/releases/tag/1.14.0) | 504 | none |

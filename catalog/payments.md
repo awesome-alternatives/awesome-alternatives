@@ -4,7 +4,7 @@ Accept and route online payments from servers you run.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Hyperswitch](https://github.com/juspay/hyperswitch) | Rust | Apache-2.0 | [v1.132.1](https://github.com/juspay/hyperswitch/releases/tag/v1.132.1) | 47088 | Stripe Payments (partial) |
+| [Hyperswitch](https://github.com/juspay/hyperswitch) | Rust | Apache-2.0 | [v1.132.1](https://github.com/juspay/hyperswitch/releases/tag/v1.132.1) | 47090 | Stripe Payments (partial) |
 | [BTCPay Server](https://github.com/btcpayserver/btcpayserver) | C# | MIT | [v2.5.1](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.5.1) | 7991 | BitPay (full), Stripe Payments (partial) |
 | [LNbits](https://github.com/lnbits/lnbits) | Python | MIT | [v1.7.1](https://github.com/lnbits/lnbits/releases/tag/v1.7.1) | 1253 | BitPay (partial) |
 | [BitCart](https://github.com/bitcart/bitcart) | Python | MIT | [0.11.2.0](https://github.com/bitcart/bitcart/releases/tag/0.11.2.0) signed | 1030 | BitPay (full) |

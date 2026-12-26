@@ -4,9 +4,9 @@ Build, deploy and debug code against a Kubernetes cluster from a developer machi
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Skaffold](https://github.com/GoogleContainerTools/skaffold) | Go | Apache-2.0 | [v2.26.0](https://github.com/GoogleContainerTools/skaffold/releases/tag/v2.26.0) | 15937 | Tilt (partial) |
+| [Skaffold](https://github.com/GoogleContainerTools/skaffold) | Go | Apache-2.0 | [v2.26.0](https://github.com/GoogleContainerTools/skaffold/releases/tag/v2.26.0) | 15938 | Tilt (partial) |
 | [Tilt](https://github.com/tilt-dev/tilt) | Go | Apache-2.0 | [v0.38.0](https://github.com/tilt-dev/tilt/releases/tag/v0.38.0) signed | 10175 | Skaffold (full) |
-| [Telepresence](https://github.com/telepresenceio/telepresence) | Go | Apache-2.0 | [v2.35.1](https://github.com/telepresenceio/telepresence/releases/tag/v2.35.1) | 7343 | mirrord (partial) |
+| [Telepresence](https://github.com/telepresenceio/telepresence) | Go | Apache-2.0 | [v2.35.1](https://github.com/telepresenceio/telepresence/releases/tag/v2.35.1) | 7344 | mirrord (partial) |
 | [mirrord](https://github.com/metalbear-co/mirrord) | Rust | MIT | [3.300.1](https://github.com/metalbear-co/mirrord/releases/tag/3.300.1) | 5476 | Telepresence (full) |
 | [DevSpace](https://github.com/devspace-sh/devspace) | Go | Apache-2.0 | [v6.3.21](https://github.com/devspace-sh/devspace/releases/tag/v6.3.21) signed | 5258 | Skaffold (full) |
 | [Garden](https://github.com/garden-io/garden) | TypeScript | MPL-2.0 | [0.14.20](https://github.com/garden-io/garden/releases/tag/0.14.20) | 3625 | Skaffold (partial) |

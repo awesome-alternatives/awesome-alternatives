@@ -5,7 +5,7 @@ Run voice calls, SIP trunks and SMS sending on your own servers behind an API.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Fonoster](https://github.com/fonoster/fonoster) | TypeScript | MIT | [v0.72.0](https://github.com/fonoster/fonoster/releases/tag/v0.72.0) | 8196 | Twilio (partial) |
-| [SMS Gateway for Android](https://github.com/capcom6/android-sms-gateway) | Kotlin | Apache-2.0 | [v1.80.3](https://github.com/capcom6/android-sms-gateway/releases/tag/v1.80.3) | 6289 | Twilio (partial) |
+| [SMS Gateway for Android](https://github.com/capcom6/android-sms-gateway) | Kotlin | Apache-2.0 | [v1.80.3](https://github.com/capcom6/android-sms-gateway/releases/tag/v1.80.3) | 6290 | Twilio (partial) |
 | [FreeSWITCH](https://github.com/signalwire/freeswitch) | C | Other | [v1.11.5](https://github.com/signalwire/freeswitch/releases/tag/v1.11.5) | 5400 | Twilio (partial) |
 | [Asterisk](https://github.com/asterisk/asterisk) | C | Other | [certified-22.8-cert6](https://github.com/asterisk/asterisk/releases/tag/certified-22.8-cert6) | 3786 | Twilio (partial) |
 | [textbee](https://github.com/textbee/textbee) | TypeScript | AGPL-3.0 | [v2.12.0](https://github.com/textbee/textbee/releases/tag/v2.12.0) signed | 3473 | Twilio (partial) |

@@ -4,10 +4,10 @@ Handle customer requests from email, chat and other channels as tickets.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Chatwoot](https://github.com/chatwoot/chatwoot) | Ruby | Other | [v4.21.0](https://github.com/chatwoot/chatwoot/releases/tag/v4.21.0) | 41950 | Intercom (full), Zendesk (partial) |
-| [UVdesk](https://github.com/uvdesk/community-skeleton) | CSS | OSL-3.0 | [v1.1.8](https://github.com/uvdesk/community-skeleton/releases/tag/v1.1.8) signed | 19795 | Zendesk (partial), Freshdesk (partial) |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) | Ruby | Other | [v4.21.0](https://github.com/chatwoot/chatwoot/releases/tag/v4.21.0) | 41953 | Intercom (full), Zendesk (partial) |
+| [UVdesk](https://github.com/uvdesk/community-skeleton) | CSS | OSL-3.0 | [v1.1.8](https://github.com/uvdesk/community-skeleton/releases/tag/v1.1.8) signed | 19796 | Zendesk (partial), Freshdesk (partial) |
 | [GLPI](https://github.com/glpi-project/glpi) | PHP | GPL-3.0 | [12.0.3](https://github.com/glpi-project/glpi/releases/tag/12.0.3) | 6782 | ServiceNow (partial) |
-| [Zammad](https://github.com/zammad/zammad) | Ruby | AGPL-3.0 | [7.3.1](https://github.com/zammad/zammad/releases/tag/7.3.1) signed | 6233 | Zendesk (full), Freshdesk (full) |
+| [Zammad](https://github.com/zammad/zammad) | Ruby | AGPL-3.0 | [7.3.1](https://github.com/zammad/zammad/releases/tag/7.3.1) signed | 6234 | Zendesk (full), Freshdesk (full) |
 | [Libredesk](https://github.com/abhinavxd/libredesk) | Go | AGPL-3.0 | [v2.10.0](https://github.com/abhinavxd/libredesk/releases/tag/v2.10.0) signed | 5749 | Zendesk (partial), Freshdesk (partial), Intercom (partial) |
 | [FreeScout](https://github.com/freescout-help-desk/freescout) | PHP | AGPL-3.0 | [1.8.257](https://github.com/freescout-help-desk/freescout/releases/tag/1.8.257) | 4744 | Zendesk (partial) |
 | [osTicket](https://github.com/osTicket/osTicket) | PHP | GPL-2.0 | [v1.18.5](https://github.com/osTicket/osTicket/releases/tag/v1.18.5) | 4037 | Zendesk (partial), Freshdesk (partial) |

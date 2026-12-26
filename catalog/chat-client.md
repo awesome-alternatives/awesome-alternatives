@@ -6,14 +6,14 @@ Desktop, mobile and web apps for Matrix, XMPP and IRC.
 |---|---|---|---|---:|---|
 | [Element Web](https://github.com/element-hq/element-web) | TypeScript | AGPL-3.0 | [v1.12.38](https://github.com/element-hq/element-web/releases/tag/v1.12.38) signed | 13727 | Slack (partial), Discord (partial) |
 | [The Lounge](https://github.com/thelounge/thelounge) | TypeScript | MIT | [v4.5.2](https://github.com/thelounge/thelounge/releases/tag/v4.5.2) | 6391 | IRCCloud (full) |
-| [Ferdium](https://github.com/ferdium/ferdium-app) | TypeScript | Apache-2.0 | [v7.2.3](https://github.com/ferdium/ferdium-app/releases/tag/v7.2.3) | 4891 | Rambox (full) |
+| [Ferdium](https://github.com/ferdium/ferdium-app) | TypeScript | Apache-2.0 | [v7.2.3](https://github.com/ferdium/ferdium-app/releases/tag/v7.2.3) | 4890 | Rambox (full) |
 | [Halloy](https://github.com/squidowl/halloy) | Rust | GPL-3.0 | [2026.10.1](https://github.com/squidowl/halloy/releases/tag/2026.10.1) | 4706 | none |
-| [Cinny](https://github.com/cinnyapp/cinny) | TypeScript | AGPL-3.0 | [v5.0.3](https://github.com/cinnyapp/cinny/releases/tag/v5.0.3) signed | 4034 | Slack (partial), Discord (partial) |
+| [Cinny](https://github.com/cinnyapp/cinny) | TypeScript | AGPL-3.0 | [v5.0.3](https://github.com/cinnyapp/cinny/releases/tag/v5.0.3) signed | 4035 | Slack (partial), Discord (partial) |
 | [WeeChat](https://github.com/weechat/weechat) | C | GPL-3.0 | [v4.10.6](https://github.com/weechat/weechat/releases/tag/v4.10.6) | 3434 | Irssi (full) |
-| [FluffyChat](https://github.com/krille-chan/fluffychat) | Dart | AGPL-3.0 | [v2.12.0](https://github.com/krille-chan/fluffychat/releases/tag/v2.12.0) signed | 3387 | WhatsApp (partial) |
+| [FluffyChat](https://github.com/krille-chan/fluffychat) | Dart | AGPL-3.0 | [v2.12.0](https://github.com/krille-chan/fluffychat/releases/tag/v2.12.0) signed | 3388 | WhatsApp (partial) |
 | [Converse.js](https://github.com/conversejs/converse.js) | JavaScript | MPL-2.0 | [v14.0.1](https://github.com/conversejs/converse.js/releases/tag/v14.0.1) signed | 3312 | none |
 | [Irssi](https://github.com/irssi/irssi) | C | Other | [1.4.5](https://github.com/irssi/irssi/releases/tag/1.4.5) | 3179 | none |
-| [Element X Android](https://github.com/element-hq/element-x-android) | Kotlin | AGPL-3.0 | [v26.12.3](https://github.com/element-hq/element-x-android/releases/tag/v26.12.3) | 2594 | WhatsApp (partial), Slack (partial) |
+| [Element X Android](https://github.com/element-hq/element-x-android) | Kotlin | AGPL-3.0 | [v26.12.3](https://github.com/element-hq/element-x-android/releases/tag/v26.12.3) | 2595 | WhatsApp (partial), Slack (partial) |
 | [Nheko](https://github.com/Nheko-Reborn/nheko) | C++ | GPL-3.0 | [v0.12.1](https://github.com/Nheko-Reborn/nheko/releases/tag/v0.12.1) signed | 2544 | Slack (partial) |
 | [Dino](https://github.com/dino/dino) | Vala | GPL-3.0 | [v0.5.1](https://github.com/dino/dino/releases/tag/v0.5.1) | 2512 | WhatsApp (partial) |
 | [Movim](https://github.com/movim/movim) | PHP | AGPL-3.0 | [v0.35.5](https://github.com/movim/movim/releases/tag/v0.35.5) | 2087 | none |
