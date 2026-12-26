@@ -4,6 +4,13 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.145.82] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh audiobookshelf
+- chore(catalog): refresh smtp4dev
+
 ## [0.145.81] - 2026-12-26
 
 ### Bug Fixes
