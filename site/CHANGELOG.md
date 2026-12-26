@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.146.2] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
 ## [0.146.1] - 2026-12-26
 
 ### Bug Fixes
