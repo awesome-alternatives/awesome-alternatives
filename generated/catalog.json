@@ -98859,27 +98859,48 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-03-24T12:17:15Z",
-        "pushedAt": "2026-12-27T00:22:59Z",
+        "pushedAt": "2026-12-27T08:58:22Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 1,
         "exact": true,
-        "since": "2026-11-27T05:17:55.413Z"
+        "since": "2026-11-27T09:12:37.045Z"
       },
       "starHistory": {
         "from": "2026-11-26",
         "stars": [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7]
       },
       "release": {
-        "tag": "v7.37.8",
-        "publishedAt": "2026-12-08T18:25:23Z",
-        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.8",
+        "tag": "v7.37.9",
+        "publishedAt": "2026-12-27T09:11:45Z",
+        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.9",
         "source": "release",
         "signed": true,
-        "tagOid": "44ea3929c32e04898b294eb8fddf52cf61334c0a"
+        "tagOid": "e3cb034d74dfb30ae1694ce8c043247b8e8225e1"
       },
       "releases": [
+        {
+          "tag": "v7.37.9",
+          "name": "fix(deps): bump yanked ecdsa to 0.17.1 (#1642)",
+          "publishedAt": "2026-12-27T09:11:45Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.9",
+          "prerelease": false
+        },
+        {
+          "tag": "site@v2026.12.55",
+          "name": "Dependency update: ferrflow",
+          "publishedAt": "2026-12-27T09:01:55Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.55",
+          "prerelease": false
+        },
+        {
+          "tag": "site@v2026.12.54",
+          "name": null,
+          "publishedAt": "2026-12-27T08:20:17Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.54",
+          "prerelease": false
+        },
         {
           "tag": "site@v2026.12.53",
           "name": null,
@@ -98892,27 +98913,6 @@
           "name": null,
           "publishedAt": "2026-12-26T22:40:30Z",
           "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.52",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.51",
-          "name": null,
-          "publishedAt": "2026-12-26T21:00:09Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.51",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.50",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.4.0 (#1644)",
-          "publishedAt": "2026-12-26T19:43:32Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.50",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.49",
-          "name": null,
-          "publishedAt": "2026-12-26T19:30:20Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.49",
           "prerelease": false
         }
       ],

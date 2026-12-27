@@ -7738,7 +7738,6 @@
   {"type":"released","slug":"rapidoc","at":"2026-11-20T08:00:02.414Z","commit":"bdb270e9a66ff926033e6bc69d5ee51638ce5c1a","from":"@rapidoc/cli@0.2.4","to":"@rapidoc/cli@0.2.5"},
   {"type":"released","slug":"undici","at":"2026-11-20T08:00:02.414Z","commit":"bdb270e9a66ff926033e6bc69d5ee51638ce5c1a","from":"v8.12.4","to":"v8.13.0"},
   {"type":"released","slug":"ydb","at":"2026-11-20T08:00:02.414Z","commit":"bdb270e9a66ff926033e6bc69d5ee51638ce5c1a","from":"26.2.1.14","to":"26.2.1.16"},
-  {"type":"released","slug":"ferrflow","at":"2026-11-20T13:02:08.637Z","commit":"c37683e32b19cc20e12fe46052cbe4214b2770cc","from":"v7.36.8","to":"v7.36.9"},
   {"type":"released","slug":"ferrflow","at":"2026-11-20T16:34:38.950Z","commit":"e6127768befa6ea30642a9400e8e4eba237cb5e2","from":"v7.36.9","to":"v7.36.10"},
   {"type":"released","slug":"ferrflow","at":"2026-11-20T18:00:39.652Z","commit":"6ce3a0f326011dd01b2c86a0e28ab5245500455f","from":"v7.36.10","to":"v7.37.0"},
   {"type":"released","slug":"2fauth","at":"2026-11-21T05:17:28.205Z","commit":"c97c391c17cace8b05d9f15e7613ea401691b32d","from":"v9.0.1","to":"v9.0.2"},
@@ -12561,5 +12560,6 @@
   {"type":"released","slug":"typebot","at":"2026-12-27T05:17:55.413Z","commit":null,"from":"v3.21.1","to":"v3.21.2"},
   {"type":"released","slug":"versionary","at":"2026-12-27T05:17:55.413Z","commit":null,"from":"v1.13.0","to":"v1.14.0"},
   {"type":"released","slug":"webtrees","at":"2026-12-27T05:17:55.413Z","commit":null,"from":"2.2.7","to":"2.2.8"},
-  {"type":"released","slug":"wekan","at":"2026-12-27T05:17:55.413Z","commit":null,"from":"v13.95","to":"v13.99"}
+  {"type":"released","slug":"wekan","at":"2026-12-27T05:17:55.413Z","commit":null,"from":"v13.95","to":"v13.99"},
+  {"type":"released","slug":"ferrflow","at":"2026-12-27T09:13:06.039Z","commit":null,"from":"v7.37.8","to":"v7.37.9"}
 ]
