@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.146.9] - 2026-12-27
+
+### Bug Fixes
+
+- chore(catalog): refresh ferrflow
+
 ## [0.146.8] - 2026-12-27
 
 ### Bug Fixes
