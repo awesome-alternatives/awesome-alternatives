@@ -4,6 +4,13 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.146.17] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh myxterm
+- chore(catalog): refresh aisix
+
 ## [0.146.16] - 2026-12-28
 
 ### Bug Fixes
