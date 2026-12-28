@@ -284243,27 +284243,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-28T10:43:33Z",
+        "pushedAt": "2026-12-28T13:28:22Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-11-28T12:22:13.427Z"
+        "since": "2026-11-28T13:29:20.834Z"
       },
       "starHistory": {
         "from": "2026-11-27",
         "stars": [2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2]
       },
       "release": {
-        "tag": "v0.64.1",
-        "publishedAt": "2026-12-26T14:57:18Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.1",
+        "tag": "v0.64.2",
+        "publishedAt": "2026-12-28T13:28:24Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.2",
         "source": "release",
         "signed": false,
-        "tagOid": "fd2ea88083efe7d5c19e5ed5dc6bd012577ca00f"
+        "tagOid": "7270fa27ace71817ed45c20625ca49696750f59b"
       },
       "releases": [
+        {
+          "tag": "v0.64.2",
+          "name": "fix(deps): update dependency @ferrlabs/archtest to ^0.1.2 (#690)",
+          "publishedAt": "2026-12-28T13:28:24Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.2",
+          "prerelease": false
+        },
         {
           "tag": "v0.64.1",
           "name": "fix(deps): update dependency @ferrlabs/archtest to ^0.1.1 (#683)",
@@ -284291,33 +284298,13 @@
           "publishedAt": "2026-12-11T22:31:45Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.1",
           "prerelease": false
-        },
-        {
-          "tag": "v0.63.0",
-          "name": "feat(site): publish the marketing site as a container image (#647)",
-          "publishedAt": "2026-12-09T22:06:39Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.0",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": false
       },
-      "platforms": [
-        {
-          "os": "linux",
-          "architectures": [
-            "x86_64"
-          ]
-        },
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],
