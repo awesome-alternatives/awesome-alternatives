@@ -290887,13 +290887,13 @@
     {
       "slug": "swiftformat",
       "name": "SwiftFormat",
-      "repository": "https://github.com/nicklockwood/SwiftFormat",
+      "repository": "https://github.com/swiftformat/SwiftFormat",
       "category": "lint-format",
       "replaces": [],
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-06T13:28:07.000Z",
-      "editedAt": "2026-10-10T16:32:08.000Z",
+      "editedAt": "2026-12-28T09:04:41.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "swiftformat/SwiftFormat",
@@ -290915,7 +290915,7 @@
       "trend": {
         "stars": 19,
         "exact": true,
-        "since": "2026-11-28T05:17:58.164Z"
+        "since": "2026-11-28T09:05:19.165Z"
       },
       "starHistory": {
         "from": "2026-11-27",
@@ -290986,9 +290986,7 @@
       ],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": []
