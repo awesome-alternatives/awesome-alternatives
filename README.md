@@ -308,7 +308,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Database proxies and connection poolers](catalog/database-proxy.md) | 4 | Pool, route and multiplex client connections in front of a database server. |
 | [Database backup](catalog/database-backup.md) | 3 | Physical backups, WAL archiving and point-in-time recovery for database servers. |
 | [Database high availability](catalog/database-high-availability.md) | 2 | Manage replication and automatic failover for a cluster of database servers. |
-| [LLM gateways](catalog/llm-gateway.md) | 4 | One OpenAI-compatible API in front of many model providers, with keys, budgets, fallbacks and usage logs. |
+| [LLM gateways](catalog/llm-gateway.md) | 5 | One OpenAI-compatible API in front of many model providers, with keys, budgets, fallbacks and usage logs. |
 | [LLM evaluation](catalog/llm-evaluation.md) | 7 | Test prompts, models and agents against datasets, assertions and red-team probes, locally or in CI. |
 | [LLM command-line tools](catalog/llm-cli.md) | 5 | Prompt language models from a terminal and pipe their answers into other commands. |
 | [LLM app builders](catalog/llm-app-builder.md) | 8 | Build chatbots, agents and RAG workflows in a visual editor and serve them behind an API. |

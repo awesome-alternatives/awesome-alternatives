@@ -1,8 +1,8 @@
 {
   "stats": {
-    "tools": 2768,
+    "tools": 2769,
     "categories": 344,
-    "targets": 926,
+    "targets": 927,
     "verified": 6
   },
   "checkedAt": "2026-12-28T11:33:25.138Z",
@@ -19782,6 +19782,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "api7": {
+      "login": "api7",
+      "kind": "organization",
+      "name": "API7.ai",
+      "bio": "API7.ai is an open source software startup company delivering the most performance, security and scalable platform for APIs and microservices.",
+      "website": "https://www.api7.ai/",
+      "url": "https://github.com/api7"
     }
   },
   "tools": [
@@ -24824,6 +24832,126 @@
       "terms": "open",
       "capabilities": {},
       "deploy": []
+    },
+    {
+      "slug": "aisix",
+      "name": "AISIX",
+      "repository": "https://github.com/api7/aisix",
+      "category": "llm-gateway",
+      "replaces": [
+        {
+          "tool": "litellm",
+          "fit": "partial",
+          "note": "A Rust gateway routing OpenAI-compatible requests with failover, with its own configuration. Spend budgets need Enterprise or Cloud."
+        }
+      ],
+      "affiliation": null,
+      "website": "https://api7.ai/ai-gateway",
+      "path": null,
+      "addedAt": "2026-12-28T12:00:46.000Z",
+      "editedAt": "2026-12-28T12:00:46.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "api7/aisix",
+        "description": "Open-source AI gateway for LLMs & AI agents, built in Rust. One OpenAI-compatible API for OpenAI, Anthropic, Gemini, Bedrock & more — routing, guardrails, caching, rate limits, observability.",
+        "homepage": "https://api7.ai/ai-gateway",
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "stars": 256,
+        "forks": 56,
+        "topics": [
+          "ai-agents",
+          "ai-gateway",
+          "ai-gateway-rust",
+          "aisix",
+          "anthropic",
+          "bedrock",
+          "gateway",
+          "gemini",
+          "guardrails",
+          "inference-gateway",
+          "llm",
+          "llm-gateway",
+          "llm-proxy",
+          "llm-router",
+          "llmops",
+          "observability",
+          "openai",
+          "openai-compatible",
+          "rust",
+          "self-hosted"
+        ],
+        "databaseId": 1213107705,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-04-17T03:44:47Z",
+        "pushedAt": "2026-12-28T09:50:06Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-28",
+        "stars": [256]
+      },
+      "release": {
+        "tag": "v1.15.0",
+        "publishedAt": "2026-12-25T14:32:44Z",
+        "url": "https://github.com/api7/aisix/releases/tag/v1.15.0",
+        "source": "release",
+        "signed": true
+      },
+      "releases": [
+        {
+          "tag": "v1.15.0",
+          "name": "v1.15.0 — FIPS 140-3 images, guarded streams window by window, and token counting for every target",
+          "publishedAt": "2026-12-25T14:32:44Z",
+          "url": "https://github.com/api7/aisix/releases/tag/v1.15.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.14.0",
+          "name": "v1.14.0 — Chat through the Responses API, reasoning continuity, and object ownership",
+          "publishedAt": "2026-12-16T09:18:49Z",
+          "url": "https://github.com/api7/aisix/releases/tag/v1.14.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.13.0",
+          "name": "v1.13.0 — Cohere retrieval, Headroom compression, and SSE diagnostics",
+          "publishedAt": "2026-12-04T07:16:55Z",
+          "url": "https://github.com/api7/aisix/releases/tag/v1.13.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.12.1",
+          "name": "New to AISIX? Get the gateway running and route your first LLM request in minutes:",
+          "publishedAt": "2026-11-27T09:06:10Z",
+          "url": "https://github.com/api7/aisix/releases/tag/v1.12.1",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.12.0",
+          "name": "v1.12.0 — Gemini generation, Gemini Decision routing, and Fun-ASR",
+          "publishedAt": "2026-11-26T06:08:59Z",
+          "url": "https://github.com/api7/aisix/releases/tag/v1.12.0",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 7,
+        "capped": false
+      },
+      "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": [
+        "container",
+        "helm"
+      ]
     },
     {
       "slug": "ajv",
