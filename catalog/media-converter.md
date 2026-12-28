@@ -4,18 +4,18 @@ Convert, compress and transcode video, audio and image files between formats.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | C | Other | [n9.1](https://github.com/FFmpeg/FFmpeg/releases/tag/n9.1) signed | 70673 | Adobe Media Encoder (partial) |
-| [Pandoc](https://github.com/jgm/pandoc) | Haskell | GPL-2.0 | [3.15](https://github.com/jgm/pandoc/releases/tag/3.15) | 47401 | none |
-| [Squoosh](https://github.com/GoogleChromeLabs/squoosh) | TypeScript | Apache-2.0 | [v1.12.0](https://github.com/GoogleChromeLabs/squoosh/releases/tag/v1.12.0) | 26336 | TinyPNG (partial) |
-| [HandBrake](https://github.com/HandBrake/HandBrake) | C | Other | [1.12.0](https://github.com/HandBrake/HandBrake/releases/tag/1.12.0) signed | 25584 | Adobe Media Encoder (partial), CloudConvert (partial) |
-| [ConvertX](https://github.com/C4illin/ConvertX) | TypeScript | AGPL-3.0 | [v0.20.0](https://github.com/C4illin/ConvertX/releases/tag/v0.20.0) signed | 19932 | CloudConvert (full), Adobe Media Encoder (partial) |
-| [ImageMagick](https://github.com/ImageMagick/ImageMagick) | C | Other | [7.1.2-39](https://github.com/ImageMagick/ImageMagick/releases/tag/7.1.2-39) | 18164 | TinyPNG (partial), CloudConvert (partial) |
-| [VERT](https://github.com/VERT-sh/VERT) | TypeScript | AGPL-3.0 | none | 16474 | CloudConvert (partial) |
-| [Caesium](https://github.com/Lymphatus/caesium-image-compressor) | C++ | GPL-3.0 | [v2.8.5](https://github.com/Lymphatus/caesium-image-compressor/releases/tag/v2.8.5) | 6593 | TinyPNG (full) |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | C | Other | [n9.1](https://github.com/FFmpeg/FFmpeg/releases/tag/n9.1) signed | 70842 | Adobe Media Encoder (partial) |
+| [Pandoc](https://github.com/jgm/pandoc) | Haskell | GPL-2.0 | [3.15](https://github.com/jgm/pandoc/releases/tag/3.15) | 47417 | none |
+| [Squoosh](https://github.com/GoogleChromeLabs/squoosh) | TypeScript | Apache-2.0 | [v1.12.0](https://github.com/GoogleChromeLabs/squoosh/releases/tag/v1.12.0) | 26343 | TinyPNG (partial) |
+| [HandBrake](https://github.com/HandBrake/HandBrake) | C | Other | [1.12.0](https://github.com/HandBrake/HandBrake/releases/tag/1.12.0) signed | 25609 | Adobe Media Encoder (partial), CloudConvert (partial) |
+| [ConvertX](https://github.com/C4illin/ConvertX) | TypeScript | AGPL-3.0 | [v0.20.0](https://github.com/C4illin/ConvertX/releases/tag/v0.20.0) signed | 19939 | CloudConvert (full), Adobe Media Encoder (partial) |
+| [ImageMagick](https://github.com/ImageMagick/ImageMagick) | C | Other | [7.1.2-39](https://github.com/ImageMagick/ImageMagick/releases/tag/7.1.2-39) | 18168 | TinyPNG (partial), CloudConvert (partial) |
+| [VERT](https://github.com/VERT-sh/VERT) | TypeScript | AGPL-3.0 | none | 16478 | CloudConvert (partial) |
+| [Caesium](https://github.com/Lymphatus/caesium-image-compressor) | C++ | GPL-3.0 | [v2.8.5](https://github.com/Lymphatus/caesium-image-compressor/releases/tag/v2.8.5) | 6598 | TinyPNG (full) |
 | [pngquant](https://github.com/kornelski/pngquant) | C | Other | [3.0.3](https://github.com/kornelski/pngquant/releases/tag/3.0.3) | 5799 | TinyPNG (full) |
-| [oxipng](https://github.com/oxipng/oxipng) | Rust | MIT | [v10.2.1](https://github.com/oxipng/oxipng/releases/tag/v10.2.1) signed | 4406 | TinyPNG (partial) |
-| [Shutter Encoder](https://github.com/paulpacifico/shutter-encoder) | Java | GPL-3.0 | [20.6](https://github.com/paulpacifico/shutter-encoder/releases/tag/20.6) signed | 3023 | Adobe Media Encoder (full) |
-| [fre:ac](https://github.com/enzo1982/freac) | C++ | GPL-2.0 | [v1.1.7](https://github.com/enzo1982/freac/releases/tag/v1.1.7) | 2053 | dBpoweramp (full) |
-| [Converseen](https://github.com/Faster3ck/Converseen) | C++ | GPL-3.0 | [v0.15.2.9](https://github.com/Faster3ck/Converseen/releases/tag/v0.15.2.9) | 1218 | IrfanView (partial) |
+| [oxipng](https://github.com/oxipng/oxipng) | Rust | MIT | [v10.2.1](https://github.com/oxipng/oxipng/releases/tag/v10.2.1) signed | 4409 | TinyPNG (partial) |
+| [Shutter Encoder](https://github.com/paulpacifico/shutter-encoder) | Java | GPL-3.0 | [20.6](https://github.com/paulpacifico/shutter-encoder/releases/tag/20.6) signed | 3025 | Adobe Media Encoder (full) |
+| [fre:ac](https://github.com/enzo1982/freac) | C++ | GPL-2.0 | [v1.1.7](https://github.com/enzo1982/freac/releases/tag/v1.1.7) | 2055 | dBpoweramp (full) |
+| [Converseen](https://github.com/Faster3ck/Converseen) | C++ | GPL-3.0 | [v0.15.2.9](https://github.com/Faster3ck/Converseen/releases/tag/v0.15.2.9) | 1219 | IrfanView (partial) |
 
 [All categories](../README.md#catalog)
