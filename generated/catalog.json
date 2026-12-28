@@ -284243,27 +284243,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-28T13:28:22Z",
+        "pushedAt": "2026-12-28T14:57:05Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-11-28T13:29:20.834Z"
+        "since": "2026-11-28T14:58:06.891Z"
       },
       "starHistory": {
         "from": "2026-11-27",
         "stars": [2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2]
       },
       "release": {
-        "tag": "v0.64.2",
-        "publishedAt": "2026-12-28T13:28:24Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.2",
+        "tag": "v0.64.3",
+        "publishedAt": "2026-12-28T14:57:07Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.3",
         "source": "release",
         "signed": false,
-        "tagOid": "7270fa27ace71817ed45c20625ca49696750f59b"
+        "tagOid": "83005cd1523218e9a77df9a69e423c55e7c3155b"
       },
       "releases": [
+        {
+          "tag": "v0.64.3",
+          "name": "fix(deps): update rust crate quick-xml to 0.43 (#676)",
+          "publishedAt": "2026-12-28T14:57:07Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.3",
+          "prerelease": false
+        },
         {
           "tag": "v0.64.2",
           "name": "fix(deps): update dependency @ferrlabs/archtest to ^0.1.2 (#690)",
@@ -284290,13 +284297,6 @@
           "name": "fix(sonar): drop the committed test key and the backtracking locale regexes (#655)",
           "publishedAt": "2026-12-12T09:56:46Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.2",
-          "prerelease": false
-        },
-        {
-          "tag": "v0.63.1",
-          "name": "fix(deps): update dependency @ferrlabs/telemetry to ^0.6.5 (#656)",
-          "publishedAt": "2026-12-11T22:31:45Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.1",
           "prerelease": false
         }
       ],
