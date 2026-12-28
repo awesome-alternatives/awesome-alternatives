@@ -1,8 +1,8 @@
 {
   "stats": {
-    "tools": 2769,
+    "tools": 2770,
     "categories": 344,
-    "targets": 927,
+    "targets": 928,
     "verified": 6
   },
   "checkedAt": "2026-12-28T11:33:25.138Z",
@@ -19790,6 +19790,14 @@
       "bio": "API7.ai is an open source software startup company delivering the most performance, security and scalable platform for APIs and microservices.",
       "website": "https://www.api7.ai/",
       "url": "https://github.com/api7"
+    },
+    "adramelech": {
+      "login": "adramelech",
+      "kind": "user",
+      "name": null,
+      "bio": null,
+      "website": null,
+      "url": "https://github.com/adramelech"
     }
   },
   "tools": [
@@ -194397,6 +194405,150 @@
       "deploy": []
     },
     {
+      "slug": "myxterm",
+      "name": "MyXterm",
+      "repository": "https://github.com/adramelech/MyXterm",
+      "category": "terminal-emulator",
+      "replaces": [
+        {
+          "tool": "termius",
+          "fit": "full",
+          "note": "SSH, SFTP, RDP and VNC session manager with no account; encrypted sync through a folder you choose; desktop only, no phone app."
+        },
+        {
+          "tool": "mobaxterm",
+          "fit": "full",
+          "note": "Session tree, SFTP, RDP and VNC tabs, tunnels and serial on macOS, Windows and Linux; imports MobaXterm sessions and saved passwords; its own X server is experimental and Windows only."
+        }
+      ],
+      "affiliation": null,
+      "website": "https://myxterm.org",
+      "path": null,
+      "addedAt": "2026-12-28T12:21:33.000Z",
+      "editedAt": "2026-12-28T12:21:33.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "adramelech/MyXterm",
+        "description": "Free, open-source SSH client and connection manager for macOS, Windows and Linux: SSH, SFTP, FTP, S3, RDP (also through a gateway and on several monitors), VNC, Telnet and serial in tabs, with tunnels, host monitor, containers and imports from MobaXterm, PuTTY and SecureCRT. No account, no telemetry. MyXterm 1.0 is the stable release.",
+        "homepage": "https://myxterm.org",
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "stars": 415,
+        "forks": 18,
+        "topics": [
+          "devops",
+          "kubernetes",
+          "mobaxterm-alternative",
+          "network-engineering",
+          "open-source",
+          "putty-alternative",
+          "rdp-client",
+          "rust",
+          "serial-console",
+          "sftp",
+          "sftp-client",
+          "ssh",
+          "ssh-client",
+          "ssh-tunnel",
+          "sysadmin",
+          "telnet",
+          "terminal",
+          "terminal-emulator",
+          "termius-alternative",
+          "vnc-client"
+        ],
+        "databaseId": 1474103113,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-11-27T07:14:18Z",
+        "pushedAt": "2026-12-28T12:13:28Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-28",
+        "stars": [415]
+      },
+      "release": {
+        "tag": "v1.0.1",
+        "publishedAt": "2026-12-27T13:57:18Z",
+        "url": "https://github.com/adramelech/MyXterm/releases/tag/v1.0.1",
+        "source": "release",
+        "signed": false,
+        "tagOid": "1e7497aaeba019ac8c442a1cded88f16d1708f73"
+      },
+      "releases": [
+        {
+          "tag": "preview-d3c77a9",
+          "name": "Preview d3c77a9 (2026-12-28, test build; macOS signed and notarized)",
+          "publishedAt": "2026-12-28T04:24:33Z",
+          "url": "https://github.com/adramelech/MyXterm/releases/tag/preview-d3c77a9",
+          "prerelease": true
+        },
+        {
+          "tag": "v1.0.1",
+          "name": "MyXterm v1.0.1 (release; macOS signed and notarized)",
+          "publishedAt": "2026-12-27T13:57:18Z",
+          "url": "https://github.com/adramelech/MyXterm/releases/tag/v1.0.1",
+          "prerelease": false
+        },
+        {
+          "tag": "preview-43810fd",
+          "name": "Preview 43810fd (2026-12-27, test build; macOS signed and notarized)",
+          "publishedAt": "2026-12-27T08:54:43Z",
+          "url": "https://github.com/adramelech/MyXterm/releases/tag/preview-43810fd",
+          "prerelease": true
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "MyXterm v1.0.0 (release; macOS signed and notarized)",
+          "publishedAt": "2026-12-27T07:02:02Z",
+          "url": "https://github.com/adramelech/MyXterm/releases/tag/v1.0.0",
+          "prerelease": false
+        },
+        {
+          "tag": "preview-0cb4180",
+          "name": "Preview 0cb4180 (2026-12-24, test build; macOS signed and notarized)",
+          "publishedAt": "2026-12-24T20:31:03Z",
+          "url": "https://github.com/adramelech/MyXterm/releases/tag/preview-0cb4180",
+          "prerelease": true
+        }
+      ],
+      "contributors": {
+        "count": 2,
+        "capped": true
+      },
+      "platforms": [
+        {
+          "os": "linux",
+          "architectures": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "os": "macos",
+          "architectures": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "os": "windows",
+          "architectures": [
+            "x86_64"
+          ]
+        }
+      ],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
+    },
+    {
       "slug": "n",
       "name": "n",
       "repository": "https://github.com/tj/n",
@@ -340812,6 +340964,14 @@
       "category": "web-analytics",
       "description": "Hosted event-based product analytics.",
       "slug": "mixpanel"
+    },
+    {
+      "name": "MobaXterm",
+      "homepage": "https://mobaxterm.mobatek.net",
+      "vendor": "Mobatek",
+      "category": "terminal-emulator",
+      "description": "Windows toolbox for remote computing with a tabbed SSH client, X server, SFTP browser and RDP and VNC sessions.",
+      "slug": "mobaxterm"
     },
     {
       "name": "Momentum",

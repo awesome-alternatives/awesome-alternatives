@@ -12630,5 +12630,6 @@
   {"type":"added","slug":"truedraft-cad","at":"2026-12-28T11:33:25.138Z","commit":null},
   {"type":"released","slug":"twikoo","at":"2026-12-28T11:33:25.138Z","commit":null,"from":"2.0.22","to":"2.0.23"},
   {"type":"released","slug":"verdaccio","at":"2026-12-28T11:33:25.138Z","commit":null,"from":"v6.11.6","to":"v7.2.1"},
-  {"type":"added","slug":"aisix","at":"2026-12-28T12:02:23.260Z","commit":null}
+  {"type":"added","slug":"aisix","at":"2026-12-28T12:02:23.260Z","commit":null},
+  {"type":"added","slug":"myxterm","at":"2026-12-28T12:22:46.000Z","commit":null}
 ]

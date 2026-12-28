@@ -130,7 +130,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Uptime monitoring](catalog/uptime-monitoring.md) | 14 | Check that services answer, alert when they do not, and publish a status page. |
 | [Log pipelines](catalog/log-pipeline.md) | 9 | Collect, transform and ship logs and events. |
 | [Team chat](catalog/team-chat.md) | 18 | Self-hosted messaging for teams. |
-| [Terminal emulators](catalog/terminal-emulator.md) | 16 | Desktop terminal applications. |
+| [Terminal emulators](catalog/terminal-emulator.md) | 17 | Desktop terminal applications. |
 | [Code editors](catalog/text-editor.md) | 28 | Editors for writing code. |
 | [File listing](catalog/file-listing.md) | 5 | Replacements for ls with colours, icons and git status. |
 | [Git diff pagers](catalog/git-diff-pager.md) | 6 | Make git diff output readable in a terminal. |

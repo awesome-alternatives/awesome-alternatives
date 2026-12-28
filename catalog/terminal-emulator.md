@@ -20,5 +20,6 @@ Desktop terminal applications.
 | [Rio](https://github.com/raphamorim/rio) | Rust | MIT | [v0.6.0](https://github.com/raphamorim/rio/releases/tag/v0.6.0) | 7861 | iTerm2 (partial), Warp (partial) |
 | [Contour](https://github.com/contour-terminal/contour) | C++ | Apache-2.0 | [v0.8.0.9335](https://github.com/contour-terminal/contour/releases/tag/v0.8.0.9335) signed | 3131 | iTerm2 (partial) |
 | [Terminator](https://github.com/gnome-terminator/terminator) | Python | GPL-2.0 | [v2.1.6](https://github.com/gnome-terminator/terminator/releases/tag/v2.1.6) signed | 2708 | iTerm2 (partial) |
+| [MyXterm](https://github.com/adramelech/MyXterm) | Rust | Apache-2.0 | [v1.0.1](https://github.com/adramelech/MyXterm/releases/tag/v1.0.1) | 415 | Termius (full), MobaXterm (full) |
 
 [All categories](../README.md#catalog)
