@@ -1,0 +1,9 @@
+name: AISIX
+repository: https://github.com/api7/aisix
+website: https://api7.ai/ai-gateway
+category: llm-gateway
+replaces:
+  - tool: litellm
+    fit: partial
+    note: A Rust gateway routing OpenAI-compatible requests with failover, with its own configuration. Spend budgets need Enterprise or Cloud.
+deploy: [container, helm]
