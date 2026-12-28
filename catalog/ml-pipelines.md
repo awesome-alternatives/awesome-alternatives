@@ -8,6 +8,6 @@ Define, run and track machine learning pipelines from data preparation to deploy
 | [Metaflow](https://github.com/Netflix/metaflow) | Python | Apache-2.0 | [2.19.41](https://github.com/Netflix/metaflow/releases/tag/2.19.41) signed | 10431 | Amazon SageMaker (partial) |
 | [ZenML](https://github.com/zenml-io/zenml) | Python | Apache-2.0 | [0.100.0](https://github.com/zenml-io/zenml/releases/tag/0.100.0) signed | 5675 | Amazon SageMaker (partial), Vertex AI (partial) |
 | [Kubeflow Pipelines](https://github.com/kubeflow/pipelines) | Go | Apache-2.0 | [2.18.3](https://github.com/kubeflow/pipelines/releases/tag/2.18.3) | 4303 | Vertex AI (partial), Amazon SageMaker (partial) |
-| [MLRun](https://github.com/mlrun/mlrun) | Python | Apache-2.0 | [v1.13.2](https://github.com/mlrun/mlrun/releases/tag/v1.13.2) | 1713 | Amazon SageMaker (partial), Vertex AI (partial) |
+| [MLRun](https://github.com/mlrun/mlrun) | Python | Apache-2.0 | [v1.13.2](https://github.com/mlrun/mlrun/releases/tag/v1.13.2) | 1714 | Amazon SageMaker (partial), Vertex AI (partial) |
 
 [All categories](../README.md#catalog)

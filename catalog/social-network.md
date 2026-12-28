@@ -13,7 +13,7 @@ Self-hosted and federated social networks, for short public posts, photos and vi
 | [Elgg](https://github.com/Elgg/Elgg) | PHP | Other | [7.2.0](https://github.com/Elgg/Elgg/releases/tag/7.2.0) signed | 1683 | Facebook (partial) |
 | [Bonfire](https://github.com/bonfire-networks/bonfire-app) | Elixir | none | [v1.1.2](https://github.com/bonfire-networks/bonfire-app/releases/tag/v1.1.2) | 958 | Facebook (partial) |
 | [nostream](https://github.com/cameri/nostream) | TypeScript | MIT | [nostream@3.19.0](https://github.com/cameri/nostream/releases/tag/nostream%403.19.0) | 844 | X (Twitter) (partial) |
-| [strfry](https://github.com/hoytech/strfry) | C++ | GPL-3.0 | [1.1.4](https://github.com/hoytech/strfry/releases/tag/1.1.4) | 745 | X (Twitter) (partial) |
+| [strfry](https://github.com/hoytech/strfry) | C++ | GPL-3.0 | [1.1.4](https://github.com/hoytech/strfry/releases/tag/1.1.4) | 746 | X (Twitter) (partial) |
 | [nostr-rs-relay](https://github.com/scsibug/nostr-rs-relay) | Rust | MIT | [0.10.0](https://github.com/scsibug/nostr-rs-relay/releases/tag/0.10.0) | 728 | X (Twitter) (partial) |
 | [Hollo](https://github.com/fedify-dev/hollo) | TypeScript | AGPL-3.0 | [0.9.27](https://github.com/fedify-dev/hollo/releases/tag/0.9.27) signed | 500 | X (Twitter) (partial), Threads (partial) |
 | [Loops](https://github.com/joinloops/loops-server) | PHP | AGPL-3.0 | [v1.0.0-beta.15](https://github.com/joinloops/loops-server/releases/tag/v1.0.0-beta.15) signed | 476 | TikTok (partial) |

@@ -4,11 +4,11 @@ Record the screen, the camera or a terminal session and share it as a video, a G
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [OBS Studio](https://github.com/obsproject/obs-studio) | C | GPL-2.0 | [33.0.3](https://github.com/obsproject/obs-studio/releases/tag/33.0.3) | 81872 | Loom (partial) |
-| [ShareX](https://github.com/ShareX/ShareX) | C# | GPL-3.0 | [v22.5.0](https://github.com/ShareX/ShareX/releases/tag/v22.5.0) | 42768 | Snagit (full), Loom (partial) |
+| [OBS Studio](https://github.com/obsproject/obs-studio) | C | GPL-2.0 | [33.0.3](https://github.com/obsproject/obs-studio/releases/tag/33.0.3) | 81879 | Loom (partial) |
+| [ShareX](https://github.com/ShareX/ShareX) | C# | GPL-3.0 | [v22.5.0](https://github.com/ShareX/ShareX/releases/tag/v22.5.0) | 42774 | Snagit (full), Loom (partial) |
 | [Flameshot](https://github.com/flameshot-org/flameshot) | C++ | GPL-3.0 | [v15.0.0](https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0) signed | 32033 | Snagit (partial) |
 | [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) | C# | MS-PL | [2.43.2](https://github.com/NickeManarin/ScreenToGif/releases/tag/2.43.2) | 28137 | Snagit (partial) |
-| [Cap](https://github.com/CapSoftware/Cap) | Rust | Other | [cap-v0.7.1](https://github.com/CapSoftware/Cap/releases/tag/cap-v0.7.1) signed | 27205 | Loom (full) |
+| [Cap](https://github.com/CapSoftware/Cap) | Rust | Other | [cap-v0.7.1](https://github.com/CapSoftware/Cap/releases/tag/cap-v0.7.1) signed | 27209 | Loom (full) |
 | [VHS](https://github.com/charmbracelet/vhs) | Go | MIT | [v2.0.1](https://github.com/charmbracelet/vhs/releases/tag/v2.0.1) signed | 21687 | asciinema (partial) |
 | [Screenity](https://github.com/alyssaxuu/screenity) | JavaScript | GPL-3.0 | [v4.8.4](https://github.com/alyssaxuu/screenity/releases/tag/v4.8.4) | 19127 | Loom (partial) |
 | [asciinema](https://github.com/asciinema/asciinema) | Rust | GPL-3.0 | [v3.2.1](https://github.com/asciinema/asciinema/releases/tag/v3.2.1) | 18054 | none |

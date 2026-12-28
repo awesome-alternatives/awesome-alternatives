@@ -5,10 +5,10 @@ Run containers and a Kubernetes cluster on a laptop or in CI, with the engine ma
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [lazydocker](https://github.com/jesseduffield/lazydocker) | Go | MIT | [v0.25.2](https://github.com/jesseduffield/lazydocker/releases/tag/v0.25.2) signed | 53675 | Docker Desktop (partial), Portainer (partial) |
-| [container](https://github.com/apple/container) | Swift | Apache-2.0 | [1.8.0](https://github.com/apple/container/releases/tag/1.8.0) signed | 52833 | Docker Desktop (partial), OrbStack (partial) |
-| [K3s](https://github.com/k3s-io/k3s) | Go | Apache-2.0 | [v1.37.4+k3s1](https://github.com/k3s-io/k3s/releases/tag/v1.37.4%2Bk3s1) | 34847 | minikube (full) |
+| [container](https://github.com/apple/container) | Swift | Apache-2.0 | [1.8.0](https://github.com/apple/container/releases/tag/1.8.0) signed | 52834 | Docker Desktop (partial), OrbStack (partial) |
+| [K3s](https://github.com/k3s-io/k3s) | Go | Apache-2.0 | [v1.37.4+k3s1](https://github.com/k3s-io/k3s/releases/tag/v1.37.4%2Bk3s1) | 34851 | minikube (full) |
 | [minikube](https://github.com/kubernetes/minikube) | Go | Apache-2.0 | [v1.39.0](https://github.com/kubernetes/minikube/releases/tag/v1.39.0) | 32321 | Docker Desktop (partial), Rancher Desktop (partial) |
-| [Colima](https://github.com/abiosoft/colima) | Go | MIT | [v0.10.3](https://github.com/abiosoft/colima/releases/tag/v0.10.3) signed | 32171 | Docker Desktop (partial), OrbStack (partial) |
+| [Colima](https://github.com/abiosoft/colima) | Go | MIT | [v0.10.3](https://github.com/abiosoft/colima/releases/tag/v0.10.3) signed | 32175 | Docker Desktop (partial), OrbStack (partial) |
 | [Lima](https://github.com/lima-vm/lima) | Go | Apache-2.0 | [v2.3.2](https://github.com/lima-vm/lima/releases/tag/v2.3.2) signed | 22754 | Docker Desktop (partial), OrbStack (partial) |
 | [kind](https://github.com/kubernetes-sigs/kind) | Go | Apache-2.0 | [v0.33.0](https://github.com/kubernetes-sigs/kind/releases/tag/v0.33.0) signed | 15716 | minikube (full) |
 | [MicroK8s](https://github.com/canonical/microk8s) | Python | Apache-2.0 | [v1.37](https://github.com/canonical/microk8s/releases/tag/v1.37) signed | 9396 | minikube (full) |

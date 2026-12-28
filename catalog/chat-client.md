@@ -4,7 +4,7 @@ Desktop, mobile and web apps for Matrix, XMPP and IRC.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Element Web](https://github.com/element-hq/element-web) | TypeScript | AGPL-3.0 | [v1.12.38](https://github.com/element-hq/element-web/releases/tag/v1.12.38) signed | 13736 | Slack (partial), Discord (partial) |
+| [Element Web](https://github.com/element-hq/element-web) | TypeScript | AGPL-3.0 | [v1.12.38](https://github.com/element-hq/element-web/releases/tag/v1.12.38) signed | 13737 | Slack (partial), Discord (partial) |
 | [The Lounge](https://github.com/thelounge/thelounge) | TypeScript | MIT | [v4.5.2](https://github.com/thelounge/thelounge/releases/tag/v4.5.2) | 6392 | IRCCloud (full) |
 | [Ferdium](https://github.com/ferdium/ferdium-app) | TypeScript | Apache-2.0 | [v7.2.3](https://github.com/ferdium/ferdium-app/releases/tag/v7.2.3) | 4894 | Rambox (full) |
 | [Halloy](https://github.com/squidowl/halloy) | Rust | GPL-3.0 | [2026.10.1](https://github.com/squidowl/halloy/releases/tag/2026.10.1) | 4710 | none |

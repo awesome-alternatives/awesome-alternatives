@@ -4,7 +4,7 @@ Record, edit and mix audio, and compose with DAWs, trackers, sequencers and soft
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Audacity](https://github.com/audacity/audacity) | C++ | Other | [Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) | 19489 | Adobe Audition (partial) |
+| [Audacity](https://github.com/audacity/audacity) | C++ | Other | [Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) | 19490 | Adobe Audition (partial) |
 | [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi) | C++ | Other | [desktop-v5.1.0](https://github.com/sonic-pi-net/sonic-pi/releases/tag/desktop-v5.1.0) | 12360 | none |
 | [LMMS](https://github.com/LMMS/lmms) | C++ | GPL-2.0 | [v1.2.2](https://github.com/LMMS/lmms/releases/tag/v1.2.2) signed | 10902 | FL Studio (partial), Ableton Live (partial) |
 | [Mixxx](https://github.com/mixxxdj/mixxx) | C++ | Other | [2.6.1](https://github.com/mixxxdj/mixxx/releases/tag/2.6.1) signed | 7618 | Traktor Pro (full), Serato DJ (full) |
@@ -12,7 +12,7 @@ Record, edit and mix audio, and compose with DAWs, trackers, sequencers and soft
 | [Bespoke Synth](https://github.com/BespokeSynth/BespokeSynth) | C++ | GPL-3.0 | [v1.3.0](https://github.com/BespokeSynth/BespokeSynth/releases/tag/v1.3.0) signed | 4814 | Max/MSP (partial) |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | C | GPL-3.0 | [v1.4.1](https://github.com/surge-synthesizer/surge/releases/tag/v1.4.1) signed | 4285 | Serum (full) |
 | [Furnace](https://github.com/tildearrow/furnace) | C++ | Other | [v0.6.8.3](https://github.com/tildearrow/furnace/releases/tag/v0.6.8.3) | 4017 | DefleMask (full) |
-| [Dexed](https://github.com/asb2m10/dexed) | C++ | GPL-3.0 | [v1.1.1](https://github.com/asb2m10/dexed/releases/tag/v1.1.1) | 3741 | FM8 (partial) |
+| [Dexed](https://github.com/asb2m10/dexed) | C++ | GPL-3.0 | [v1.1.1](https://github.com/asb2m10/dexed/releases/tag/v1.1.1) | 3742 | FM8 (partial) |
 | [Helio](https://github.com/helio-fm/helio-sequencer) | C++ | GPL-3.0 | [3.18](https://github.com/helio-fm/helio-sequencer/releases/tag/3.18) | 3617 | FL Studio (partial) |
 | [Cardinal](https://github.com/DISTRHO/Cardinal) | C++ | GPL-3.0 | [26.02](https://github.com/DISTRHO/Cardinal/releases/tag/26.02) signed | 3323 | none |
 | [openDAW](https://github.com/andremichelle/openDAW) | TypeScript | AGPL-3.0 | [@opendaw/studio-adapters@0.7.6](https://github.com/andremichelle/openDAW/releases/tag/%40opendaw/studio-adapters%400.7.6) | 2605 | Ableton Live (partial), FL Studio (partial) |

@@ -4,12 +4,12 @@ Host email for your own domains, archive and search every message for retention,
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2) signed | 19831 | Google Workspace (partial) |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.3.2](https://github.com/stalwartlabs/stalwart/releases/tag/v1.3.2) | 17313 | Google Workspace (partial), Microsoft 365 (partial) |
+| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2) signed | 19835 | Google Workspace (partial) |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.4.0](https://github.com/stalwartlabs/stalwart/releases/tag/v1.4.0) | 17317 | Google Workspace (partial), Microsoft 365 (partial) |
 | [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17047 | SendGrid (full) |
 | [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15495 | Google Workspace (partial) |
-| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12a](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12a) signed | 13992 | Google Workspace (partial), Microsoft 365 (partial) |
-| [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.82](https://github.com/Mailu/Mailu/releases/tag/2024.06.82) signed | 7706 | Google Workspace (partial) |
+| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12a](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12a) signed | 13993 | Google Workspace (partial), Microsoft 365 (partial) |
+| [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.82](https://github.com/Mailu/Mailu/releases/tag/2024.06.82) signed | 7707 | Google Workspace (partial) |
 | [Maddy](https://github.com/foxcpp/maddy) | Go | GPL-3.0 | [v0.9.8](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) signed | 6152 | Google Workspace (partial) |
 | [Mox](https://github.com/mjl-/mox) | Go | MIT | [v0.0.18](https://github.com/mjl-/mox/releases/tag/v0.0.18) signed | 6023 | Google Workspace (partial) |
 | [Haraka](https://github.com/haraka/Haraka) | JavaScript | MIT | [v3.6.0](https://github.com/haraka/Haraka/releases/tag/v3.6.0) signed | 5663 | SendGrid (partial) |

@@ -4,8 +4,8 @@ Probe running web applications and APIs for vulnerabilities from the outside.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [sqlmap](https://github.com/sqlmapproject/sqlmap) | Python | Other | [1.10](https://github.com/sqlmapproject/sqlmap/releases/tag/1.10) | 39357 | Burp Suite (partial) |
-| [Nuclei](https://github.com/projectdiscovery/nuclei) | Go | MIT | [v3.11.1](https://github.com/projectdiscovery/nuclei/releases/tag/v3.11.1) signed | 34072 | Burp Suite (partial), Nessus (partial) |
+| [sqlmap](https://github.com/sqlmapproject/sqlmap) | Python | Other | [1.10](https://github.com/sqlmapproject/sqlmap/releases/tag/1.10) | 39359 | Burp Suite (partial) |
+| [Nuclei](https://github.com/projectdiscovery/nuclei) | Go | MIT | [v3.11.1](https://github.com/projectdiscovery/nuclei/releases/tag/v3.11.1) signed | 34075 | Burp Suite (partial), Nessus (partial) |
 | [ffuf](https://github.com/ffuf/ffuf) | Go | MIT | [v2.3.0](https://github.com/ffuf/ffuf/releases/tag/v2.3.0) | 17284 | Burp Suite (partial) |
 | [ZAP](https://github.com/zaproxy/zaproxy) | Java | Apache-2.0 | [v2.17.1](https://github.com/zaproxy/zaproxy/releases/tag/v2.17.1) | 16588 | Burp Suite (full) |
 | [Nikto](https://github.com/sullo/nikto) | Perl | Other | [2.6.1](https://github.com/sullo/nikto/releases/tag/2.6.1) | 10940 | Burp Suite (partial) |

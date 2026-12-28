@@ -4,7 +4,7 @@ Request and renew TLS certificates over ACME from Let's Encrypt or another ACME 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [acme.sh](https://github.com/acmesh-official/acme.sh) | Shell | GPL-3.0 | [3.1.8](https://github.com/acmesh-official/acme.sh/releases/tag/3.1.8) signed | 48101 | Certbot (full) |
+| [acme.sh](https://github.com/acmesh-official/acme.sh) | Shell | GPL-3.0 | [3.1.8](https://github.com/acmesh-official/acme.sh/releases/tag/3.1.8) signed | 48102 | Certbot (full) |
 | [Certbot](https://github.com/certbot/certbot) | Python | Other | [v5.12.1](https://github.com/certbot/certbot/releases/tag/v5.12.1) | 33395 | none |
 | [cert-manager](https://github.com/cert-manager/cert-manager) | Go | Apache-2.0 | [v1.22.0](https://github.com/cert-manager/cert-manager/releases/tag/v1.22.0) signed | 14229 | Certbot (partial) |
 | [lego](https://github.com/go-acme/lego) | Go | MIT | [v5.10.3](https://github.com/go-acme/lego/releases/tag/v5.10.3) signed | 10138 | Certbot (full), acme.sh (full) |

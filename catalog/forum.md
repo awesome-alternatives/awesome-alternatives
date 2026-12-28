@@ -8,7 +8,7 @@ Community forums, link aggregators and question and answer sites.
 | [Apache Answer](https://github.com/apache/answer) | Go | Apache-2.0 | [v2.0.4](https://github.com/apache/answer/releases/tag/v2.0.4) | 15736 | Stack Internal (full) |
 | [NodeBB](https://github.com/NodeBB/NodeBB) | JavaScript | GPL-3.0 | [v4.17.3](https://github.com/NodeBB/NodeBB/releases/tag/v4.17.3) | 15265 | Circle (partial), Reddit (partial) |
 | [Lemmy](https://github.com/LemmyNet/lemmy) | Rust | AGPL-3.0 | [0.19.22](https://github.com/LemmyNet/lemmy/releases/tag/0.19.22) | 14738 | Reddit (full) |
-| [Flarum](https://github.com/flarum/framework) | PHP | MIT | [v2.1.0](https://github.com/flarum/framework/releases/tag/v2.1.0) signed | 6775 | Circle (partial), Reddit (partial) |
+| [Flarum](https://github.com/flarum/framework) | PHP | MIT | [v2.1.1](https://github.com/flarum/framework/releases/tag/v2.1.1) signed | 6775 | Circle (partial), Reddit (partial) |
 | [Lobsters](https://github.com/lobsters/lobsters) | Ruby | Other | none | 4885 | Reddit (partial) |
 | [Misago](https://github.com/rafalp/Misago) | Python | GPL-2.0 | [0.39.6](https://github.com/rafalp/Misago/releases/tag/0.39.6) | 2779 | Discourse (partial), vBulletin (full) |
 | [phpBB](https://github.com/phpbb/phpbb) | PHP | GPL-2.0 | [release-3.3.20](https://github.com/phpbb/phpbb/releases/tag/release-3.3.20) | 2117 | vBulletin (full), Invision Community (partial) |

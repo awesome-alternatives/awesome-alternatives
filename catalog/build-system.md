@@ -6,7 +6,7 @@ Compile, test and package projects from a declared build, for C, C++, the JVM an
 |---|---|---|---|---:|---|
 | [Gradle](https://github.com/gradle/gradle) | Groovy | Apache-2.0 | [v9.9.4](https://github.com/gradle/gradle/releases/tag/v9.9.4) signed | 18993 | Apache Maven (full) |
 | [Ninja](https://github.com/ninja-build/ninja) | C++ | Apache-2.0 | [v1.13.2](https://github.com/ninja-build/ninja/releases/tag/v1.13.2) | 13451 | none |
-| [Xmake](https://github.com/xmake-io/xmake) | Lua | Apache-2.0 | [v3.1.3](https://github.com/xmake-io/xmake/releases/tag/v3.1.3) | 12411 | Meson (full) |
+| [Xmake](https://github.com/xmake-io/xmake) | Lua | Apache-2.0 | [v3.1.3](https://github.com/xmake-io/xmake/releases/tag/v3.1.3) | 12412 | Meson (full) |
 | [sccache](https://github.com/mozilla/sccache) | Rust | Apache-2.0 | [v0.23.0](https://github.com/mozilla/sccache/releases/tag/v0.23.0) | 8205 | ccache (full) |
 | [CMake](https://github.com/Kitware/CMake) | C | BSD-3-Clause | [v4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) signed | 8204 | none |
 | [Meson](https://github.com/mesonbuild/meson) | Python | Apache-2.0 | [1.13.1](https://github.com/mesonbuild/meson/releases/tag/1.13.1) signed | 6705 | CMake (full) |

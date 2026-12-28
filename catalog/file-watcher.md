@@ -8,6 +8,6 @@ Run a command again whenever the files it depends on change.
 | [Air](https://github.com/air-verse/air) | Go | GPL-3.0 | [v1.68.0](https://github.com/air-verse/air/releases/tag/v1.68.0) signed | 24217 | nodemon (partial) |
 | [Watchman](https://github.com/meta/watchman) | C++ | MIT | [v2026.12.14.00](https://github.com/meta/watchman/releases/tag/v2026.12.14.00) | 13793 | none |
 | [watchexec](https://github.com/watchexec/watchexec) | Rust | Apache-2.0 | [v2.10.0](https://github.com/watchexec/watchexec/releases/tag/v2.10.0) | 7438 | entr (full) |
-| [entr](https://github.com/eradman/entr) | C | Other | [5.9](https://github.com/eradman/entr/releases/tag/5.9) | 5754 | nodemon (partial) |
+| [entr](https://github.com/eradman/entr) | C | Other | [5.9](https://github.com/eradman/entr/releases/tag/5.9) | 5755 | nodemon (partial) |
 
 [All categories](../README.md#catalog)

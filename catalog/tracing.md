@@ -4,7 +4,7 @@ Collect and search traces of requests as they cross services, and CPU and memory
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [SigNoz](https://github.com/SigNoz/signoz) | TypeScript | Other | [v0.157.2](https://github.com/SigNoz/signoz/releases/tag/v0.157.2) signed | 32912 | Datadog (full), New Relic (full), Honeycomb (full) |
+| [SigNoz](https://github.com/SigNoz/signoz) | TypeScript | Other | [v0.157.2](https://github.com/SigNoz/signoz/releases/tag/v0.157.2) signed | 32911 | Datadog (full), New Relic (full), Honeycomb (full) |
 | [Apache SkyWalking](https://github.com/apache/skywalking) | Java | Apache-2.0 | [v11.1.0](https://github.com/apache/skywalking/releases/tag/v11.1.0) | 25052 | New Relic (partial) |
 | [Jaeger](https://github.com/jaegertracing/jaeger) | Go | Apache-2.0 | [v2.23.0](https://github.com/jaegertracing/jaeger/releases/tag/v2.23.0) signed | 23595 | Zipkin (full), Honeycomb (partial) |
 | [Zipkin](https://github.com/openzipkin/zipkin) | Java | Apache-2.0 | [3.6.1](https://github.com/openzipkin/zipkin/releases/tag/3.6.1) | 17477 | Datadog (partial), Honeycomb (partial) |

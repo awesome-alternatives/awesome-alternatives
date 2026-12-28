@@ -4,13 +4,13 @@ Describe the state of servers in code and converge them to it.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Ansible](https://github.com/ansible/ansible) | Python | GPL-3.0 | [v2.22.1](https://github.com/ansible/ansible/releases/tag/v2.22.1) signed | 72178 | Puppet (full), Chef (full), Salt (full) |
+| [Ansible](https://github.com/ansible/ansible) | Python | GPL-3.0 | [v2.22.1](https://github.com/ansible/ansible/releases/tag/v2.22.1) signed | 72181 | Puppet (full), Chef (full), Salt (full) |
 | [Salt](https://github.com/saltstack/salt) | Python | Apache-2.0 | [v3008.7](https://github.com/saltstack/salt/releases/tag/v3008.7) signed | 15817 | Puppet (full), Chef (full), Ansible (full) |
 | [AWX](https://github.com/ansible/awx) | Python | Other | [24.6.1](https://github.com/ansible/awx/releases/tag/24.6.1) signed | 15698 | Red Hat Ansible Automation Platform (full) |
 | [Semaphore UI](https://github.com/semaphoreui/semaphore) | Go | MIT | [v2.20.26](https://github.com/semaphoreui/semaphore/releases/tag/v2.20.26) signed | 14659 | Red Hat Ansible Automation Platform (partial) |
 | [Capistrano](https://github.com/capistrano/capistrano) | Ruby | MIT | [v3.20.1](https://github.com/capistrano/capistrano/releases/tag/v3.20.1) | 13010 | Deployer (full) |
 | [Deployer](https://github.com/deployphp/deployer) | PHP | MIT | [v8.0.5](https://github.com/deployphp/deployer/releases/tag/v8.0.5) signed | 11141 | Capistrano (full) |
-| [Chef](https://github.com/chef/chef) | Ruby | Apache-2.0 | [v15.8.23](https://github.com/chef/chef/releases/tag/v15.8.23) | 8289 | Puppet (full), Ansible (full) |
+| [Chef](https://github.com/chef/chef) | Ruby | Apache-2.0 | [v15.8.23](https://github.com/chef/chef/releases/tag/v15.8.23) | 8290 | Puppet (full), Ansible (full) |
 | [Puppet](https://github.com/puppetlabs/puppet) | Ruby | Apache-2.0 | [7.34.0](https://github.com/puppetlabs/puppet/releases/tag/7.34.0) | 7994 | Chef (full), Ansible (full), Salt (full) |
 | [pyinfra](https://github.com/pyinfra-dev/pyinfra) | Python | MIT | [v3.12.0](https://github.com/pyinfra-dev/pyinfra/releases/tag/v3.12.0) | 6187 | Ansible (full) |
 | [mgmt](https://github.com/purpleidea/mgmt) | Go | GPL-3.0 | [1.1.0](https://github.com/purpleidea/mgmt/releases/tag/1.1.0) signed | 4372 | Puppet (partial), Ansible (partial) |

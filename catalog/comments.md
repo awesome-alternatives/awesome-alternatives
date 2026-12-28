@@ -9,6 +9,6 @@ Embed a comment thread under the pages of a static or dynamic site.
 | [Isso](https://github.com/isso-comments/isso) | Python | MIT | [0.14.0](https://github.com/isso-comments/isso/releases/tag/0.14.0) | 5315 | Disqus (full) |
 | [Waline](https://github.com/walinejs/waline) | TypeScript | GPL-2.0 | [@waline/vercel@1.45.0](https://github.com/walinejs/waline/releases/tag/%40waline/vercel%401.45.0) signed | 3178 | Disqus (full) |
 | [Artalk](https://github.com/ArtalkJS/Artalk) | Go | MIT | [v2.11.0](https://github.com/ArtalkJS/Artalk/releases/tag/v2.11.0) | 2396 | Disqus (full) |
-| [Twikoo](https://github.com/twikoojs/twikoo) | TypeScript | MIT | [2.0.22](https://github.com/twikoojs/twikoo/releases/tag/2.0.22) signed | 2321 | Disqus (partial) |
+| [Twikoo](https://github.com/twikoojs/twikoo) | TypeScript | MIT | [2.0.23](https://github.com/twikoojs/twikoo/releases/tag/2.0.23) signed | 2321 | Disqus (partial) |
 
 [All categories](../README.md#catalog)
