@@ -1,6 +1,6 @@
 {
   "stats": {
-    "tools": 2767,
+    "tools": 2768,
     "categories": 344,
     "targets": 926,
     "verified": 6
@@ -19774,6 +19774,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "truedraftcad": {
+      "login": "truedraftcad",
+      "kind": "user",
+      "name": null,
+      "bio": null,
+      "website": null,
+      "url": "https://github.com/truedraftcad"
     }
   },
   "tools": [
@@ -307119,6 +307127,124 @@
         "container",
         "compose"
       ]
+    },
+    {
+      "slug": "truedraft-cad",
+      "name": "TrueDraft CAD",
+      "repository": "https://github.com/truedraftcad/truedraft-cad",
+      "category": "cad",
+      "replaces": [
+        {
+          "tool": "autocad",
+          "fit": "partial",
+          "note": "Browser-based 2D and 3D architectural floor plan drafting with true-scale PDF blueprints, layered DXF R12 import/export, 3D OBJ, and watertight 3D-print STL."
+        }
+      ],
+      "affiliation": null,
+      "website": "https://www.truedraftcad.com",
+      "path": null,
+      "addedAt": "2026-12-28T11:32:49.000Z",
+      "editedAt": "2026-12-28T11:32:49.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "truedraftcad/truedraft-cad",
+        "description": "Open-source browser 2D/3D multi-story floor plan CAD, AutoCAD DXF importer, sketch-to-CAD tracer, and scaled Blueprint PDF + DXF + OBJ + 3D-print STL studio (AGPL-3.0).",
+        "homepage": "https://www.truedraftcad.com",
+        "language": "Svelte",
+        "license": "AGPL-3.0",
+        "stars": 17,
+        "forks": 13,
+        "topics": [
+          "3d",
+          "3d-printing",
+          "agpl-3-0",
+          "architectural-model",
+          "architecture",
+          "autocad",
+          "blueprint",
+          "cad",
+          "dxf",
+          "floor-plan",
+          "home-design",
+          "interior-design",
+          "open-source",
+          "pdf-generator",
+          "sketchup-alternative",
+          "stl",
+          "sveltekit",
+          "threejs",
+          "typescript",
+          "webgl"
+        ],
+        "databaseId": 1473695101,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-11-26T21:36:17Z",
+        "pushedAt": "2026-12-28T05:49:01Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-28",
+        "stars": [17]
+      },
+      "release": {
+        "tag": "v1.5.1",
+        "publishedAt": "2026-12-14T13:27:09Z",
+        "url": "https://github.com/truedraftcad/truedraft-cad/releases/tag/v1.5.1",
+        "source": "release",
+        "signed": false,
+        "tagOid": "5964720cd411a788eb5d9a07fba59fd6f4fb95da"
+      },
+      "releases": [
+        {
+          "tag": "v1.5.1",
+          "name": "TrueDraft CAD v1.5.1 — Metadata, Entity & Documentation Refresh",
+          "publishedAt": "2026-12-14T13:27:09Z",
+          "url": "https://github.com/truedraftcad/truedraft-cad/releases/tag/v1.5.1",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.5.0",
+          "name": "TrueDraft CAD v1.5.0 — Room Unit Moves, Inline Dimensions, Wall Constraints, Wall Types & Drag-Select",
+          "publishedAt": "2026-12-13T14:28:36Z",
+          "url": "https://github.com/truedraftcad/truedraft-cad/releases/tag/v1.5.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.4.25",
+          "name": "TrueDraft CAD v1.4.25 — Open-Source 2D/3D Floor Plan CAD + 10-Plan Starter Pack",
+          "publishedAt": "2026-12-12T15:36:31Z",
+          "url": "https://github.com/truedraftcad/truedraft-cad/releases/tag/v1.4.25",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.4.24",
+          "name": "TrueDraft CAD v1.4.24",
+          "publishedAt": "2026-12-11T18:46:11Z",
+          "url": "https://github.com/truedraftcad/truedraft-cad/releases/tag/v1.4.24",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.4.23",
+          "name": "TrueDraft CAD v1.4.23 — Partner Promo Support & Post-Export 3D Render Workflow",
+          "publishedAt": "2026-12-11T18:22:27Z",
+          "url": "https://github.com/truedraftcad/truedraft-cad/releases/tag/v1.4.23",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 4,
+        "capped": false
+      },
+      "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
     },
     {
       "slug": "trufflehog",

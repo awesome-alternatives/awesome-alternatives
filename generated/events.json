@@ -12618,5 +12618,6 @@
   {"type":"released","slug":"wakapi","at":"2026-12-28T09:05:05.766Z","commit":null,"from":"2.20.0","to":"2.20.1"},
   {"type":"released","slug":"watchexec","at":"2026-12-28T09:05:05.766Z","commit":null,"from":"v2.9.1","to":"v2.10.0"},
   {"type":"released","slug":"ferrflow","at":"2026-12-28T09:40:09.499Z","commit":null,"from":"v7.37.9","to":"v7.37.10"},
-  {"type":"released","slug":"ferrflow","at":"2026-12-28T11:05:21.150Z","commit":null,"from":"v7.37.10","to":"v7.37.11"}
+  {"type":"released","slug":"ferrflow","at":"2026-12-28T11:05:21.150Z","commit":null,"from":"v7.37.10","to":"v7.37.11"},
+  {"type":"added","slug":"truedraft-cad","at":"2026-12-28T11:34:12.922Z","commit":null}
 ]

@@ -395,7 +395,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Ebook readers](catalog/ebook-reader.md) | 8 | Read EPUB, PDF and comic files on a desktop, phone or e-ink device. |
 | [Font editors](catalog/font-editor.md) | 3 | Draw glyphs, set spacing and kerning, and export fonts. |
 | [3D printing](catalog/3d-printing.md) | 8 | Slice models into G-code and control 3D printers. |
-| [CAD and PCB design](catalog/cad.md) | 13 | Draft 2D drawings, model parametric 3D parts and lay out printed circuit boards for engineering and fabrication. |
+| [CAD and PCB design](catalog/cad.md) | 14 | Draft 2D drawings, model parametric 3D parts and lay out printed circuit boards for engineering and fabrication. |
 | [3D modelling](catalog/3d-modeling.md) | 10 | Model, process, texture and view 3D meshes and assets. |
 | [Game engines](catalog/game-engine.md) | 23 | Build 2D and 3D games with an engine, an editor or a framework, design their maps and levels, and export them to desktop, mobile and the web. |
 | [Continuous delivery](catalog/continuous-delivery.md) | 4 | Promote builds through environments with canary, blue-green and progressive rollouts, and roll back on failing metrics. |

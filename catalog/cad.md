@@ -17,5 +17,6 @@ Draft 2D drawings, model parametric 3D parts and lay out printed circuit boards 
 | [Dune 3D](https://github.com/dune3d/dune3d) | C | GPL-3.0 | [v1.4.0](https://github.com/dune3d/dune3d/releases/tag/v1.4.0) | 2164 | SolidWorks (partial) |
 | [QCAD](https://github.com/qcad/qcad) | C++ | Other | [v27.1.0.0](https://github.com/qcad/qcad/releases/tag/v27.1.0.0) | 1966 | AutoCAD (partial) |
 | [Zoo Modeling App](https://github.com/KittyCAD/modeling-app) | TypeScript | MIT | [v2.0.0](https://github.com/KittyCAD/modeling-app/releases/tag/v2.0.0) | 1390 | Onshape (partial), SolidWorks (partial) |
+| [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) | Svelte | AGPL-3.0 | [v1.5.1](https://github.com/truedraftcad/truedraft-cad/releases/tag/v1.5.1) | 17 | AutoCAD (partial) |
 
 [All categories](../README.md#catalog)
