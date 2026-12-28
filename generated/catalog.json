@@ -284243,27 +284243,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-28T14:57:05Z",
+        "pushedAt": "2026-12-28T19:27:32Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-11-28T14:58:06.891Z"
+        "since": "2026-11-28T19:28:35.270Z"
       },
       "starHistory": {
         "from": "2026-11-27",
         "stars": [2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2]
       },
       "release": {
-        "tag": "v0.64.3",
-        "publishedAt": "2026-12-28T14:57:07Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.3",
+        "tag": "v0.64.4",
+        "publishedAt": "2026-12-28T19:27:34Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.4",
         "source": "release",
         "signed": false,
-        "tagOid": "83005cd1523218e9a77df9a69e423c55e7c3155b"
+        "tagOid": "43aa9b72f9c2857acf4a808abd93d5681eeb16eb"
       },
       "releases": [
+        {
+          "tag": "v0.64.4",
+          "name": "fix(deps): update dependency @fontsource-variable/fraunces to v6 (#697)",
+          "publishedAt": "2026-12-28T19:27:34Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.4",
+          "prerelease": false
+        },
         {
           "tag": "v0.64.3",
           "name": "fix(deps): update rust crate quick-xml to 0.43 (#676)",
@@ -284290,13 +284297,6 @@
           "name": "feat: open the language choices from a translate icon (#682)",
           "publishedAt": "2026-12-26T14:47:10Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.0",
-          "prerelease": false
-        },
-        {
-          "tag": "v0.63.2",
-          "name": "fix(sonar): drop the committed test key and the backtracking locale regexes (#655)",
-          "publishedAt": "2026-12-12T09:56:46Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.63.2",
           "prerelease": false
         }
       ],
