@@ -9929,7 +9929,6 @@
   {"type":"released","slug":"openproject","at":"2026-12-09T08:55:59.135Z","commit":"2d7bdf194ea01d33c9d341fcb0e3a5e739388740","from":"v18.0.1","to":"v18.0.2"},
   {"type":"released","slug":"vertx","at":"2026-12-09T08:55:59.135Z","commit":"2d7bdf194ea01d33c9d341fcb0e3a5e739388740","from":"5.2.3","to":"5.2.4"},
   {"type":"released","slug":"yylo","at":"2026-12-09T08:55:59.135Z","commit":"2d7bdf194ea01d33c9d341fcb0e3a5e739388740","from":"v0.2.16","to":"v0.2.17"},
-  {"type":"released","slug":"lfsx","at":"2026-12-09T14:34:06.142Z","commit":"25866ac98bbc6ec59aef31645b35b98dfe4df87a","from":"site@2026.12.15","to":"site@2026.12.16"},
   {"type":"released","slug":"stashden","at":"2026-12-09T22:07:50.396Z","commit":"6252bbe11c4809a4a29488d4ca318f9c62062d3f","from":"v0.62.15","to":"v0.63.0"},
   {"type":"released","slug":"lfsx","at":"2026-12-09T23:32:03.949Z","commit":"276777f5c42e5b2007d63a53daad7b182ab4fd03","from":"site@2026.12.16","to":"site@2026.12.17"},
   {"type":"released","slug":"acme-sh","at":"2026-12-10T05:17:46.274Z","commit":"95962f6402d3de9d0722a72cf565dfa6e8c91294","from":"3.1.7","to":"3.1.8"},
@@ -12634,5 +12633,6 @@
   {"type":"added","slug":"myxterm","at":"2026-12-28T12:22:13.427Z","commit":null},
   {"type":"released","slug":"poetry","at":"2026-12-28T12:22:13.427Z","commit":null,"from":"2.5.3","to":"2.5.4"},
   {"type":"released","slug":"stashden","at":"2026-12-28T13:29:52.980Z","commit":null,"from":"v0.64.1","to":"v0.64.2"},
-  {"type":"released","slug":"stashden","at":"2026-12-28T14:58:37.546Z","commit":null,"from":"v0.64.2","to":"v0.64.3"}
+  {"type":"released","slug":"stashden","at":"2026-12-28T14:58:37.546Z","commit":null,"from":"v0.64.2","to":"v0.64.3"},
+  {"type":"released","slug":"lfsx","at":"2026-12-28T19:14:48.774Z","commit":null,"from":"site@2026.12.25","to":"site@2026.12.26"}
 ]
