@@ -98828,27 +98828,41 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-03-24T12:17:15Z",
-        "pushedAt": "2026-12-28T09:28:04Z",
+        "pushedAt": "2026-12-28T10:50:55Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 1,
         "exact": true,
-        "since": "2026-11-28T09:39:38.183Z"
+        "since": "2026-11-28T11:04:54.440Z"
       },
       "starHistory": {
         "from": "2026-11-27",
         "stars": [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7]
       },
       "release": {
-        "tag": "v7.37.10",
-        "publishedAt": "2026-12-28T09:38:41Z",
-        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.10",
+        "tag": "v7.37.11",
+        "publishedAt": "2026-12-28T11:03:59Z",
+        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.11",
         "source": "release",
         "signed": true,
-        "tagOid": "67e1f7156bc889561ca393e91b4540f8dfa62837"
+        "tagOid": "4e2b16f351c5c7d804bc4b211641c6a36f81607c"
       },
       "releases": [
+        {
+          "tag": "v7.37.11",
+          "name": "fix(ci): get the Sonar quality gate green on main (#1657)",
+          "publishedAt": "2026-12-28T11:03:59Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.11",
+          "prerelease": false
+        },
+        {
+          "tag": "site@v2026.12.59",
+          "name": "fix(ci): get the Sonar quality gate green on main (#1657)",
+          "publishedAt": "2026-12-28T10:54:10Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.59",
+          "prerelease": false
+        },
         {
           "tag": "v7.37.10",
           "name": "refactor: split the CLI into cli/ and core/ (#1645)",
@@ -98868,20 +98882,6 @@
           "name": "refactor: split the CLI into cli/ and core/ (#1645)",
           "publishedAt": "2026-12-28T09:31:20Z",
           "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.58",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.57",
-          "name": null,
-          "publishedAt": "2026-12-28T04:24:46Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.57",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.56",
-          "name": null,
-          "publishedAt": "2026-12-27T16:21:21Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.56",
           "prerelease": false
         }
       ],
