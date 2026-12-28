@@ -4,18 +4,18 @@ Linters, static checkers and formatters for Go, the JVM, PHP, Ruby, Swift, Lua, 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ShellCheck](https://github.com/koalaman/shellcheck) | Haskell | GPL-3.0 | [v0.12.0](https://github.com/koalaman/shellcheck/releases/tag/v0.12.0) | 40614 | none |
-| [SwiftLint](https://github.com/realm/SwiftLint) | Swift | MIT | [0.65.1](https://github.com/realm/SwiftLint/releases/tag/0.65.1) | 19831 | none |
-| [golangci-lint](https://github.com/golangci/golangci-lint) | Go | GPL-3.0 | [v2.16.0](https://github.com/golangci/golangci-lint/releases/tag/v2.16.0) signed | 19617 | Staticcheck (full), revive (full) |
+| [ShellCheck](https://github.com/koalaman/shellcheck) | Haskell | GPL-3.0 | [v0.12.0](https://github.com/koalaman/shellcheck/releases/tag/v0.12.0) | 40617 | none |
+| [SwiftLint](https://github.com/realm/SwiftLint) | Swift | MIT | [0.65.1](https://github.com/realm/SwiftLint/releases/tag/0.65.1) | 19832 | none |
+| [golangci-lint](https://github.com/golangci/golangci-lint) | Go | GPL-3.0 | [v2.16.0](https://github.com/golangci/golangci-lint/releases/tag/v2.16.0) signed | 19618 | Staticcheck (full), revive (full) |
 | [PHPStan](https://github.com/phpstan/phpstan) | PHP | MIT | [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) | 14189 | Psalm (full) |
 | [PHP CS Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) | PHP | MIT | [v3.95.33](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33) signed | 13584 | PHP_CodeSniffer (partial) |
 | [RuboCop](https://github.com/rubocop/rubocop) | Ruby | MIT | [v1.93.0](https://github.com/rubocop/rubocop/releases/tag/v1.93.0) | 12935 | none |
 | [Hadolint](https://github.com/hadolint/hadolint) | Haskell | GPL-3.0 | [v2.18.0](https://github.com/hadolint/hadolint/releases/tag/v2.18.0) signed | 12610 | none |
 | [SQLFluff](https://github.com/sqlfluff/sqlfluff) | Python | MIT | [4.6.1](https://github.com/sqlfluff/sqlfluff/releases/tag/4.6.1) signed | 10084 | SQL Formatter (partial), sqlfmt (partial) |
-| [Checkstyle](https://github.com/checkstyle/checkstyle) | Java | LGPL-2.1 | [checkstyle-14.6.0](https://github.com/checkstyle/checkstyle/releases/tag/checkstyle-14.6.0) | 9699 | SonarQube Community Build (partial) |
-| [shfmt](https://github.com/mvdan/sh) | Go | BSD-3-Clause | [v3.15.0](https://github.com/mvdan/sh/releases/tag/v3.15.0) signed | 9304 | none |
+| [Checkstyle](https://github.com/checkstyle/checkstyle) | Java | LGPL-2.1 | [checkstyle-14.6.0](https://github.com/checkstyle/checkstyle/releases/tag/checkstyle-14.6.0) | 9700 | SonarQube Community Build (partial) |
+| [shfmt](https://github.com/mvdan/sh) | Go | BSD-3-Clause | [v3.15.0](https://github.com/mvdan/sh/releases/tag/v3.15.0) signed | 9305 | none |
 | [SwiftFormat](https://github.com/swiftformat/SwiftFormat) | Swift | MIT | [0.64.8](https://github.com/swiftformat/SwiftFormat/releases/tag/0.64.8) | 8980 | none |
-| [detekt](https://github.com/detekt/detekt) | Kotlin | Apache-2.0 | [v1.23.8](https://github.com/detekt/detekt/releases/tag/v1.23.8) signed | 7150 | SonarQube Community Build (partial) |
+| [detekt](https://github.com/detekt/detekt) | Kotlin | Apache-2.0 | [v1.23.8](https://github.com/detekt/detekt/releases/tag/v1.23.8) signed | 7152 | SonarQube Community Build (partial) |
 | [Staticcheck](https://github.com/dominikh/go-tools) | Go | MIT | [2026.2.2](https://github.com/dominikh/go-tools/releases/tag/2026.2.2) signed | 6951 | golangci-lint (partial) |
 | [ktlint](https://github.com/ktlint/ktlint) | Kotlin | MIT | [2.0.0](https://github.com/ktlint/ktlint/releases/tag/2.0.0) | 6810 | none |
 | [markdownlint](https://github.com/DavidAnson/markdownlint) | JavaScript | MIT | [v0.42.2](https://github.com/DavidAnson/markdownlint/releases/tag/v0.42.2) | 6487 | none |

@@ -4,13 +4,13 @@ Run virtual machines and system containers across a cluster of hosts.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Firecracker](https://github.com/firecracker-microvm/firecracker) | Rust | Apache-2.0 | [v1.19.0](https://github.com/firecracker-microvm/firecracker/releases/tag/v1.19.0) | 38757 | Cloud Hypervisor (partial) |
+| [Firecracker](https://github.com/firecracker-microvm/firecracker) | Rust | Apache-2.0 | [v1.19.0](https://github.com/firecracker-microvm/firecracker/releases/tag/v1.19.0) | 38759 | Cloud Hypervisor (partial) |
 | [Vagrant](https://github.com/hashicorp/vagrant) | Ruby | MIT | [v2.4.9](https://github.com/hashicorp/vagrant/releases/tag/v2.4.9) | 27246 | none |
-| [QEMU](https://github.com/qemu/qemu) | C | Other | [v11.2.0](https://github.com/qemu/qemu/releases/tag/v11.2.0) signed | 14302 | none |
-| [KubeVirt](https://github.com/kubevirt/kubevirt) | Go | Apache-2.0 | [v1.10.0](https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0) signed | 7325 | VMware vSphere (partial) |
-| [Incus](https://github.com/lxc/incus) | Go | Apache-2.0 | [v7.8.0](https://github.com/lxc/incus/releases/tag/v7.8.0) signed | 7017 | LXD (full), VMware vSphere (partial) |
+| [QEMU](https://github.com/qemu/qemu) | C | Other | [v11.2.0](https://github.com/qemu/qemu/releases/tag/v11.2.0) signed | 14303 | none |
+| [KubeVirt](https://github.com/kubevirt/kubevirt) | Go | Apache-2.0 | [v1.10.0](https://github.com/kubevirt/kubevirt/releases/tag/v1.10.0) signed | 7326 | VMware vSphere (partial) |
+| [Incus](https://github.com/lxc/incus) | Go | Apache-2.0 | [v7.8.0](https://github.com/lxc/incus/releases/tag/v7.8.0) signed | 7018 | LXD (full), VMware vSphere (partial) |
 | [Cloud Hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) | Rust | none | [v55.0](https://github.com/cloud-hypervisor/cloud-hypervisor/releases/tag/v55.0) signed | 6706 | Firecracker (partial) |
-| [Harvester](https://github.com/harvester/harvester) | Go | Apache-2.0 | [v1.9.1](https://github.com/harvester/harvester/releases/tag/v1.9.1) | 5268 | VMware vSphere (full) |
+| [Harvester](https://github.com/harvester/harvester) | Go | Apache-2.0 | [v1.9.1](https://github.com/harvester/harvester/releases/tag/v1.9.1) | 5269 | VMware vSphere (full) |
 | [LXD](https://github.com/canonical/lxd) | Go | AGPL-3.0 | [lxd-6.10.3](https://github.com/canonical/lxd/releases/tag/lxd-6.10.3) signed | 4878 | VMware vSphere (partial) |
 | [Apache CloudStack](https://github.com/apache/cloudstack) | Java | Apache-2.0 | [4.22.2.0](https://github.com/apache/cloudstack/releases/tag/4.22.2.0) | 3167 | VMware vSphere (partial) |
 | [OpenNebula](https://github.com/OpenNebula/one) | JavaScript | Apache-2.0 | [release-7.5.80](https://github.com/OpenNebula/one/releases/tag/release-7.5.80) signed | 1787 | VMware vSphere (full) |

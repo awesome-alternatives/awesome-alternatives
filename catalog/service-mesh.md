@@ -7,7 +7,7 @@ Encrypt, route and observe traffic between services in a cluster.
 | [Istio](https://github.com/istio/istio) | Go | Apache-2.0 | [1.32.2](https://github.com/istio/istio/releases/tag/1.32.2) | 38647 | Linkerd (full) |
 | [Consul](https://github.com/hashicorp/consul) | Go | Other | [v2.1.1](https://github.com/hashicorp/consul/releases/tag/v2.1.1) signed | 30164 | Istio (full) |
 | [Cilium](https://github.com/cilium/cilium) | Go | Apache-2.0 | [v1.20.6](https://github.com/cilium/cilium/releases/tag/v1.20.6) signed | 26076 | Istio (partial) |
-| [Linkerd](https://github.com/linkerd/linkerd2) | Go | Apache-2.0 | [edge-26.12.5](https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.5) signed | 11603 | Istio (full) |
+| [Linkerd](https://github.com/linkerd/linkerd2) | Go | Apache-2.0 | [edge-26.12.5](https://github.com/linkerd/linkerd2/releases/tag/edge-26.12.5) signed | 11604 | Istio (full) |
 | [Kuma](https://github.com/kumahq/kuma) | Go | Apache-2.0 | [v3.0.1](https://github.com/kumahq/kuma/releases/tag/v3.0.1) | 4027 | Linkerd (full) |
 
 [All categories](../README.md#catalog)

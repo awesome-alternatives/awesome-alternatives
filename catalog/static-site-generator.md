@@ -4,12 +4,12 @@ Build websites from templates and content files.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Hugo](https://github.com/gohugoio/hugo) | Go | Apache-2.0 | [v0.173.2](https://github.com/gohugoio/hugo/releases/tag/v0.173.2) | 91093 | Jekyll (full), Hexo (full) |
-| [Astro](https://github.com/withastro/astro) | TypeScript | Other | [@astrojs/vercel@12.0.3](https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.3) signed | 64952 | Gatsby (full), Jekyll (full), Hexo (full) |
+| [Hugo](https://github.com/gohugoio/hugo) | Go | Apache-2.0 | [v0.173.2](https://github.com/gohugoio/hugo/releases/tag/v0.173.2) | 91096 | Jekyll (full), Hexo (full) |
+| [Astro](https://github.com/withastro/astro) | TypeScript | Other | [@astrojs/vercel@12.0.3](https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.3) signed | 64960 | Gatsby (full), Jekyll (full), Hexo (full) |
 | [Gatsby](https://github.com/gatsbyjs/gatsby) | JavaScript | MIT | [gatsby-adapter-netlify@1.4.2](https://github.com/gatsbyjs/gatsby/releases/tag/gatsby-adapter-netlify%401.4.2) signed | 55890 | Jekyll (partial) |
 | [Jekyll](https://github.com/jekyll/jekyll) | Ruby | MIT | [v4.4.1](https://github.com/jekyll/jekyll/releases/tag/v4.4.1) | 51850 | none |
 | [Hexo](https://github.com/hexojs/hexo) | TypeScript | MIT | [v8.1.2](https://github.com/hexojs/hexo/releases/tag/v8.1.2) | 41796 | Jekyll (full) |
-| [Eleventy](https://github.com/11ty/buildawesome) | JavaScript | MIT | [v3.2.0](https://github.com/11ty/buildawesome/releases/tag/v3.2.0) | 20110 | Jekyll (full), Hexo (full) |
+| [Eleventy](https://github.com/11ty/buildawesome) | JavaScript | MIT | [v3.2.0](https://github.com/11ty/buildawesome/releases/tag/v3.2.0) | 20109 | Jekyll (full), Hexo (full) |
 | [Zola](https://github.com/getzola/zola) | Rust | EUPL-1.2 | [v0.23.6](https://github.com/getzola/zola/releases/tag/v0.23.6) | 17724 | Jekyll (full), Hexo (full) |
 | [Quartz](https://github.com/jackyzha0/quartz) | TypeScript | MIT | [v5.6.0](https://github.com/jackyzha0/quartz/releases/tag/v5.6.0) signed | 13786 | Obsidian Publish (full) |
 | [Pelican](https://github.com/getpelican/pelican) | Python | AGPL-3.0 | [4.12.0](https://github.com/getpelican/pelican/releases/tag/4.12.0) | 13392 | Jekyll (full), Hexo (full) |

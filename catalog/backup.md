@@ -4,15 +4,15 @@ Take deduplicated, encrypted snapshots of files and restore them from local or c
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [restic](https://github.com/restic/restic) | Go | BSD-2-Clause | [v0.20.0](https://github.com/restic/restic/releases/tag/v0.20.0) signed | 38279 | none |
+| [restic](https://github.com/restic/restic) | Go | BSD-2-Clause | [v0.20.0](https://github.com/restic/restic/releases/tag/v0.20.0) signed | 38286 | none |
 | [Duplicati](https://github.com/duplicati/duplicati) | C# | Other | [v2.4.1.2_stable_2026-11-30](https://github.com/duplicati/duplicati/releases/tag/v2.4.1.2_stable_2026-11-30) | 15375 | CrashPlan (partial), Backblaze Personal Backup (partial) |
-| [Kopia](https://github.com/kopia/kopia) | Go | Apache-2.0 | [v0.23.1](https://github.com/kopia/kopia/releases/tag/v0.23.1) | 15207 | restic (full), BorgBackup (full), CrashPlan (partial) |
-| [BorgBackup](https://github.com/borgbackup/borg) | Python | Other | [1.4.5](https://github.com/borgbackup/borg/releases/tag/1.4.5) signed | 14164 | restic (full) |
+| [Kopia](https://github.com/kopia/kopia) | Go | Apache-2.0 | [v0.23.1](https://github.com/kopia/kopia/releases/tag/v0.23.1) | 15208 | restic (full), BorgBackup (full), CrashPlan (partial) |
+| [BorgBackup](https://github.com/borgbackup/borg) | Python | Other | [1.4.5](https://github.com/borgbackup/borg/releases/tag/1.4.5) signed | 14166 | restic (full) |
 | [Backrest](https://github.com/garethgeorge/backrest) | Go | GPL-3.0 | [v1.15.1](https://github.com/garethgeorge/backrest/releases/tag/v1.15.1) signed | 8301 | Backblaze Personal Backup (partial) |
 | [Duplicacy](https://github.com/gilbertchen/duplicacy) | Go | Other | [v3.3.1](https://github.com/gilbertchen/duplicacy/releases/tag/v3.3.1) | 5712 | CrashPlan (partial) |
 | [Timeshift](https://github.com/linuxmint/timeshift) | Vala | none | [master.mint27](https://github.com/linuxmint/timeshift/releases/tag/master.mint27) | 4387 | Time Machine (partial) |
 | [rustic](https://github.com/rustic-rs/rustic) | Rust | Apache-2.0 | [v0.12.0](https://github.com/rustic-rs/rustic/releases/tag/v0.12.0) | 3571 | restic (partial) |
-| [Vorta](https://github.com/borgbase/vorta) | Python | GPL-3.0 | [v0.12.3](https://github.com/borgbase/vorta/releases/tag/v0.12.3) | 2557 | Backblaze Personal Backup (partial) |
+| [Vorta](https://github.com/borgbase/vorta) | Python | GPL-3.0 | [v0.12.3](https://github.com/borgbase/vorta/releases/tag/v0.12.3) | 2558 | Backblaze Personal Backup (partial) |
 | [Plakar](https://github.com/PlakarKorp/plakar) | Go | ISC | [v1.1.8](https://github.com/PlakarKorp/plakar/releases/tag/v1.1.8) | 2515 | restic (partial) |
 | [borgmatic](https://github.com/borgmatic-collective/borgmatic) | Python | GPL-3.0 | [2.2.3](https://github.com/borgmatic-collective/borgmatic/releases/tag/2.2.3) | 2386 | resticprofile (partial) |
 | [BackupPC](https://github.com/backuppc/backuppc) | Perl | GPL-3.0 | [4.4.0](https://github.com/backuppc/backuppc/releases/tag/4.4.0) | 1633 | CrashPlan (partial) |

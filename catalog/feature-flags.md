@@ -4,7 +4,7 @@ Turn features on for some users without a deploy, and run experiments.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Unleash](https://github.com/Unleash/unleash) | TypeScript | AGPL-3.0 | [v8.4.0](https://github.com/Unleash/unleash/releases/tag/v8.4.0) | 14412 | LaunchDarkly (full) |
+| [Unleash](https://github.com/Unleash/unleash) | TypeScript | AGPL-3.0 | [v8.4.0](https://github.com/Unleash/unleash/releases/tag/v8.4.0) | 14415 | LaunchDarkly (full) |
 | [Flagsmith](https://github.com/Flagsmith/flagsmith) | Python | BSD-3-Clause | [v2.301.2](https://github.com/Flagsmith/flagsmith/releases/tag/v2.301.2) signed | 10558 | LaunchDarkly (full) |
 | [GrowthBook](https://github.com/growthbook/growthbook) | TypeScript | Other | [v5.2.2](https://github.com/growthbook/growthbook/releases/tag/v5.2.2) | 8760 | LaunchDarkly (full) |
 | [Flipt](https://github.com/flipt-io/flipt) | Go | Other | [v2.14.3](https://github.com/flipt-io/flipt/releases/tag/v2.14.3) | 4973 | LaunchDarkly (partial) |

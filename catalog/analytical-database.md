@@ -4,12 +4,12 @@ Columnar SQL engines for analytics over large datasets.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | C++ | Apache-2.0 | [v26.8.78.4-lts](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.8.78.4-lts) | 51804 | Snowflake (full), BigQuery (full), Amazon Redshift (full) |
-| [DuckDB](https://github.com/duckdb/duckdb) | C++ | MIT | [v2.0.1](https://github.com/duckdb/duckdb/releases/tag/v2.0.1) signed | 44531 | Snowflake (partial), BigQuery (partial), Amazon Athena (partial) |
+| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | C++ | Apache-2.0 | [v26.12.10.4-stable](https://github.com/ClickHouse/ClickHouse/releases/tag/v26.12.10.4-stable) | 51806 | Snowflake (full), BigQuery (full), Amazon Redshift (full) |
+| [DuckDB](https://github.com/duckdb/duckdb) | C++ | MIT | [v2.0.1](https://github.com/duckdb/duckdb/releases/tag/v2.0.1) signed | 44545 | Snowflake (partial), BigQuery (partial), Amazon Athena (partial) |
 | [Presto](https://github.com/prestodb/presto) | Java | Apache-2.0 | [0.300](https://github.com/prestodb/presto/releases/tag/0.300) | 16783 | Amazon Athena (full) |
-| [Apache Doris](https://github.com/apache/doris) | Java | Apache-2.0 | [4.2.0](https://github.com/apache/doris/releases/tag/4.2.0) | 16368 | Snowflake (full) |
+| [Apache Doris](https://github.com/apache/doris) | Java | Apache-2.0 | [4.2.0](https://github.com/apache/doris/releases/tag/4.2.0) | 16369 | Snowflake (full) |
 | [Apache Druid](https://github.com/apache/druid) | Java | Apache-2.0 | [druid-39.0.0](https://github.com/apache/druid/releases/tag/druid-39.0.0) signed | 14108 | Apache Pinot (full), ClickHouse (partial) |
-| [Trino](https://github.com/trinodb/trino) | Java | Apache-2.0 | [484](https://github.com/trinodb/trino/releases/tag/484) | 13629 | Amazon Athena (full), BigQuery (partial) |
+| [Trino](https://github.com/trinodb/trino) | Java | Apache-2.0 | [484](https://github.com/trinodb/trino/releases/tag/484) | 13630 | Amazon Athena (full), BigQuery (partial) |
 | [StarRocks](https://github.com/StarRocks/starrocks) | Java | Apache-2.0 | [4.2.1](https://github.com/StarRocks/starrocks/releases/tag/4.2.1) | 12382 | Snowflake (full), Amazon Redshift (full) |
 | [Databend](https://github.com/databendlabs/databend) | Rust | Apache-2.0 | [v1.2.969-nightly](https://github.com/databendlabs/databend/releases/tag/v1.2.969-nightly) signed | 9544 | Snowflake (full) |
 | [Apache Pinot](https://github.com/apache/pinot) | Java | Apache-2.0 | [release-1.6.1](https://github.com/apache/pinot/releases/tag/release-1.6.1) | 6189 | Apache Druid (full) |

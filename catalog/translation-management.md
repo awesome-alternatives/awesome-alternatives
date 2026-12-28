@@ -7,6 +7,6 @@ Localisation platforms where teams translate and review an application's strings
 | [Weblate](https://github.com/WeblateOrg/weblate) verified | Python | GPL-3.0 | [weblate-2026.12.2](https://github.com/WeblateOrg/weblate/releases/tag/weblate-2026.12.2) | 6226 | Crowdin (full), Lokalise (full), Phrase (full), Transifex (full) |
 | [Tolgee](https://github.com/tolgee/tolgee-platform) | TypeScript | Other | [v3.269.4](https://github.com/tolgee/tolgee-platform/releases/tag/v3.269.4) | 4180 | Crowdin (full), Lokalise (full), Phrase (partial), Transifex (partial) |
 | [Traduora](https://github.com/ever-co/traduora) | TypeScript | AGPL-3.0 | [v0.28.0](https://github.com/ever-co/traduora/releases/tag/v0.28.0) signed | 2144 | Lokalise (partial), Crowdin (partial), Phrase (partial), Transifex (partial) |
-| [Pontoon](https://github.com/mozilla/pontoon) | Python | BSD-3-Clause | [v2026.12.22](https://github.com/mozilla/pontoon/releases/tag/v2026.12.22) signed | 1686 | Transifex (partial), Crowdin (partial), Phrase (partial) |
+| [Pontoon](https://github.com/mozilla/pontoon) | Python | BSD-3-Clause | [v2026.12.22](https://github.com/mozilla/pontoon/releases/tag/v2026.12.22) signed | 1687 | Transifex (partial), Crowdin (partial), Phrase (partial) |
 
 [All categories](../README.md#catalog)

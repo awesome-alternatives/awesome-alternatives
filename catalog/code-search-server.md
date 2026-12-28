@@ -5,8 +5,8 @@ Index many repositories and search them from a web UI.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Hound](https://github.com/hound-search/hound) | Go | MIT | [v0.7.1](https://github.com/hound-search/hound/releases/tag/v0.7.1) signed | 5922 | Sourcegraph (partial) |
-| [OpenGrok](https://github.com/oracle/opengrok) | Java | Other | [1.15.1](https://github.com/oracle/opengrok/releases/tag/1.15.1) | 5051 | Sourcegraph (partial) |
-| [Sourcebot](https://github.com/sourcebot-dev/sourcebot) | Python | MIT | [v6.2.0](https://github.com/sourcebot-dev/sourcebot/releases/tag/v6.2.0) | 4071 | Sourcegraph (partial) |
-| [Zoekt](https://github.com/sourcegraph/zoekt) | Go | Apache-2.0 | none | 2171 | Sourcegraph (partial) |
+| [OpenGrok](https://github.com/oracle/opengrok) | Java | Other | [1.15.1](https://github.com/oracle/opengrok/releases/tag/1.15.1) | 5050 | Sourcegraph (partial) |
+| [Sourcebot](https://github.com/sourcebot-dev/sourcebot) | Python | MIT | [v6.2.0](https://github.com/sourcebot-dev/sourcebot/releases/tag/v6.2.0) | 4072 | Sourcegraph (partial) |
+| [Zoekt](https://github.com/sourcegraph/zoekt) | Go | Apache-2.0 | none | 2173 | Sourcegraph (partial) |
 
 [All categories](../README.md#catalog)

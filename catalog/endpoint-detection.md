@@ -9,6 +9,6 @@ Query laptops and servers, hunt for threats on them and collect forensic evidenc
 | [Velociraptor](https://github.com/Velocidex/velociraptor) | Go | Other | [v0.77.6](https://github.com/Velocidex/velociraptor/releases/tag/v0.77.6) | 4653 | CrowdStrike Falcon (partial) |
 | [Chainsaw](https://github.com/WithSecureOpenSource/chainsaw) | Rust | GPL-3.0 | [v2.18.3](https://github.com/WithSecureOpenSource/chainsaw/releases/tag/v2.18.3) signed | 3800 | Splunk (partial) |
 | [Hayabusa](https://github.com/Yamato-Security/hayabusa) | Rust | Other | [v4.6.1](https://github.com/Yamato-Security/hayabusa/releases/tag/v4.6.1) signed | 3598 | Splunk (partial) |
-| [OpenEDR](https://github.com/ComodoSecurity/openedr) | C++ | Other | [release-2.5.1](https://github.com/ComodoSecurity/openedr/releases/tag/release-2.5.1) signed | 2769 | CrowdStrike Falcon (partial) |
+| [OpenEDR](https://github.com/ComodoSecurity/openedr) | C++ | Other | [release-2.5.1](https://github.com/ComodoSecurity/openedr/releases/tag/release-2.5.1) signed | 2770 | CrowdStrike Falcon (partial) |
 
 [All categories](../README.md#catalog)
