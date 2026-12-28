@@ -4,22 +4,22 @@ Editors for writing code.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Visual Studio Code](https://github.com/microsoft/vscode) | TypeScript | MIT | [1.151.1](https://github.com/microsoft/vscode/releases/tag/1.151.1) signed | 194809 | Atom (full), IntelliJ IDEA (partial) |
-| [Neovim](https://github.com/neovim/neovim) | Vim Script | Other | [v0.13.0](https://github.com/neovim/neovim/releases/tag/v0.13.0) signed | 104629 | Vim (drop-in) |
+| [Visual Studio Code](https://github.com/microsoft/vscode) | TypeScript | MIT | [1.151.1](https://github.com/microsoft/vscode/releases/tag/1.151.1) signed | 194812 | Atom (full), IntelliJ IDEA (partial) |
+| [Neovim](https://github.com/neovim/neovim) | Vim Script | Other | [v0.13.0](https://github.com/neovim/neovim/releases/tag/v0.13.0) signed | 104630 | Vim (drop-in) |
 | [Zed](https://github.com/zed-industries/zed) | Rust | Other | [v1.33.0](https://github.com/zed-industries/zed/releases/tag/v1.33.0) signed | 97735 | Visual Studio Code (full), Cursor (partial), Sublime Text (full), Atom (full) |
 | [Atom](https://github.com/atom/atom) archived | JavaScript | MIT | [v1.60.0](https://github.com/atom/atom/releases/tag/v1.60.0) | 60638 | none |
 | [Helix](https://github.com/helix-editor/helix) | Rust | MPL-2.0 | [25.07.1](https://github.com/helix-editor/helix/releases/tag/25.07.1) signed | 47465 | Vim (partial), Neovim (partial) |
-| [Vim](https://github.com/vim/vim) | Vim Script | Vim | [v9.2.1611](https://github.com/vim/vim/releases/tag/v9.2.1611) signed | 41627 | none |
+| [Vim](https://github.com/vim/vim) | Vim Script | Vim | [v9.2.1611](https://github.com/vim/vim/releases/tag/v9.2.1611) signed | 41628 | none |
 | [Lapce](https://github.com/lapce/lapce) | Rust | Apache-2.0 | [v0.4.6](https://github.com/lapce/lapce/releases/tag/v0.4.6) signed | 39299 | Visual Studio Code (partial), Sublime Text (full) |
-| [VSCodium](https://github.com/VSCodium/vscodium) | Shell | MIT | [1.143.17232](https://github.com/VSCodium/vscodium/releases/tag/1.143.17232) signed | 34638 | Visual Studio Code (drop-in) |
+| [VSCodium](https://github.com/VSCodium/vscodium) | Shell | MIT | [1.143.17232](https://github.com/VSCodium/vscodium/releases/tag/1.143.17232) signed | 34640 | Visual Studio Code (drop-in) |
 | [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) | C++ | Other | [v8.9.9.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.9.1) | 30283 | Sublime Text (partial) |
 | [micro](https://github.com/micro-editor/micro) | Go | MIT | [v2.0.15](https://github.com/micro-editor/micro/releases/tag/v2.0.15) | 30167 | Sublime Text (partial) |
 | [NvChad](https://github.com/NvChad/NvChad) | Lua | GPL-3.0 | [v2.5](https://github.com/NvChad/NvChad/releases/tag/v2.5) | 28596 | Visual Studio Code (partial) |
 | [LazyVim](https://github.com/LazyVim/LazyVim) | Lua | Apache-2.0 | [v16.1.0](https://github.com/LazyVim/LazyVim/releases/tag/v16.1.0) signed | 28089 | Visual Studio Code (partial) |
 | [Spacemacs](https://github.com/syl20bnr/spacemacs) | Emacs Lisp | GPL-3.0 | [v0.200.13](https://github.com/syl20bnr/spacemacs/releases/tag/v0.200.13) | 24559 | none |
 | [Doom Emacs](https://github.com/doomemacs/core) | Emacs Lisp | MIT | [v2.2.4](https://github.com/doomemacs/core/releases/tag/v2.2.4) signed | 22882 | Visual Studio Code (partial) |
-| [Eclipse Theia](https://github.com/eclipse-theia/theia) | TypeScript | EPL-2.0 | [v1.78.1](https://github.com/eclipse-theia/theia/releases/tag/v1.78.1) signed | 21857 | Visual Studio Code (partial) |
-| [IntelliJ IDEA open-source build](https://github.com/JetBrains/intellij-community) | Kotlin | Other | [pycharm/2026.3.2](https://github.com/JetBrains/intellij-community/releases/tag/pycharm/2026.3.2) | 20831 | IntelliJ IDEA (partial) |
+| [Eclipse Theia](https://github.com/eclipse-theia/theia) | TypeScript | EPL-2.0 | [v1.78.1](https://github.com/eclipse-theia/theia/releases/tag/v1.78.1) signed | 21858 | Visual Studio Code (partial) |
+| [IntelliJ IDEA open-source build](https://github.com/JetBrains/intellij-community) | Kotlin | Other | [pycharm/2026.3.2](https://github.com/JetBrains/intellij-community/releases/tag/pycharm/2026.3.2) | 20832 | IntelliJ IDEA (partial) |
 | [NotepadNext](https://github.com/dail8859/NotepadNext) | C++ | GPL-3.0 | [v0.15](https://github.com/dail8859/NotepadNext/releases/tag/v0.15) | 14938 | Notepad++ (full) |
 | [AstroNvim](https://github.com/AstroNvim/AstroNvim) | Lua | GPL-3.0 | [v7.1.3](https://github.com/AstroNvim/AstroNvim/releases/tag/v7.1.3) | 14507 | Visual Studio Code (partial) |
 | [Kakoune](https://github.com/mawww/kakoune) | C++ | Unlicense | [v2026.05.21](https://github.com/mawww/kakoune/releases/tag/v2026.05.21) | 11199 | Vim (partial) |

@@ -6,7 +6,7 @@ Manage content in an admin UI and deliver it to any front end through an API.
 |---|---|---|---|---:|---|
 | [Strapi](https://github.com/strapi/strapi) | TypeScript | Other | [v5.68.0](https://github.com/strapi/strapi/releases/tag/v5.68.0) | 73665 | Contentful (full) |
 | [Payload](https://github.com/payloadcms/payload) | TypeScript | MIT | [v3.97.0](https://github.com/payloadcms/payload/releases/tag/v3.97.0) | 46406 | Contentful (full), Strapi (full) |
-| [Directus](https://github.com/directus/directus) | TypeScript | Other | [v12.8.0](https://github.com/directus/directus/releases/tag/v12.8.0) signed | 39622 | Contentful (full) |
+| [Directus](https://github.com/directus/directus) | TypeScript | Other | [v12.8.0](https://github.com/directus/directus/releases/tag/v12.8.0) signed | 39623 | Contentful (full) |
 | [Wagtail](https://github.com/wagtail/wagtail) | Python | BSD-3-Clause | [v8.1.1](https://github.com/wagtail/wagtail/releases/tag/v8.1.1) | 20994 | Contentful (partial) |
 | [Decap CMS](https://github.com/decaporg/decap-cms) | JavaScript | MIT | [decap-cms@3.20.0](https://github.com/decaporg/decap-cms/releases/tag/decap-cms%403.20.0) | 19517 | Contentful (partial) |
 | [TinaCMS](https://github.com/tinacms/tinacms) | TypeScript | Apache-2.0 | [create-tina-app@2.2.6](https://github.com/tinacms/tinacms/releases/tag/create-tina-app%402.2.6) signed | 13915 | Contentful (partial) |

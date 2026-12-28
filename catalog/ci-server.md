@@ -4,7 +4,7 @@ Self-hosted servers that run build and deployment pipelines.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [act](https://github.com/nektos/act) | Go | MIT | [v0.2.99](https://github.com/nektos/act/releases/tag/v0.2.99) | 73043 | none |
+| [act](https://github.com/nektos/act) | Go | MIT | [v0.2.99](https://github.com/nektos/act/releases/tag/v0.2.99) | 73045 | none |
 | [Jenkins](https://github.com/jenkinsci/jenkins) | Java | MIT | [jenkins-2.596](https://github.com/jenkinsci/jenkins/releases/tag/jenkins-2.596) | 26873 | CircleCI (full) |
 | [Dagger](https://github.com/dagger/dagger) | Go | Apache-2.0 | [v1.0.0](https://github.com/dagger/dagger/releases/tag/v1.0.0) signed | 16874 | none |
 | [Tekton](https://github.com/tektoncd/pipeline) | Go | Apache-2.0 | [v1.20.0](https://github.com/tektoncd/pipeline/releases/tag/v1.20.0) | 9133 | Jenkins (partial) |

@@ -14,7 +14,7 @@ Describe the state of servers in code and converge them to it.
 | [Puppet](https://github.com/puppetlabs/puppet) | Ruby | Apache-2.0 | [7.34.0](https://github.com/puppetlabs/puppet/releases/tag/7.34.0) | 7994 | Chef (full), Ansible (full), Salt (full) |
 | [pyinfra](https://github.com/pyinfra-dev/pyinfra) | Python | MIT | [v3.12.0](https://github.com/pyinfra-dev/pyinfra/releases/tag/v3.12.0) | 6187 | Ansible (full) |
 | [mgmt](https://github.com/purpleidea/mgmt) | Go | GPL-3.0 | [1.1.0](https://github.com/purpleidea/mgmt/releases/tag/1.1.0) signed | 4372 | Puppet (partial), Ansible (partial) |
-| [Foreman](https://github.com/theforeman/foreman) | Ruby | GPL-3.0 | [5.1.1](https://github.com/theforeman/foreman/releases/tag/5.1.1) | 3016 | Red Hat Satellite (full), Red Hat Ansible Automation Platform (partial) |
+| [Foreman](https://github.com/theforeman/foreman) | Ruby | GPL-3.0 | [5.1.1](https://github.com/theforeman/foreman/releases/tag/5.1.1) | 3017 | Red Hat Satellite (full), Red Hat Ansible Automation Platform (partial) |
 | [Colmena](https://github.com/nix-community/colmena) | Rust | MIT | [v0.6.0](https://github.com/nix-community/colmena/releases/tag/v0.6.0) signed | 2525 | Ansible (partial) |
 | [Rudder](https://github.com/Normation/rudder) | Scala | GPL-3.0 | [9.2.2](https://github.com/Normation/rudder/releases/tag/9.2.2) | 750 | Puppet (full), Chef (full), Red Hat Satellite (partial) |
 | [Uyuni](https://github.com/uyuni-project/uyuni) | Java | GPL-2.0 | [spacewalk-java-5.3.7-0](https://github.com/uyuni-project/uyuni/releases/tag/spacewalk-java-5.3.7-0) signed | 619 | Red Hat Satellite (full) |

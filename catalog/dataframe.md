@@ -4,7 +4,7 @@ Load, transform and analyse tabular data in memory.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [pandas](https://github.com/pandas-dev/pandas) | Python | BSD-3-Clause | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) | 50994 | none |
+| [pandas](https://github.com/pandas-dev/pandas) | Python | BSD-3-Clause | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) | 50992 | none |
 | [Polars](https://github.com/pola-rs/polars) | Rust | MIT | [py-2.2.0](https://github.com/pola-rs/polars/releases/tag/py-2.2.0) signed | 40938 | pandas (full) |
 | [Dask](https://github.com/dask/dask) | Python | BSD-3-Clause | [2026.11.0](https://github.com/dask/dask/releases/tag/2026.11.0) | 13987 | pandas (partial) |
 | [Modin](https://github.com/modin-project/modin) | Python | Apache-2.0 | [0.37.1](https://github.com/modin-project/modin/releases/tag/0.37.1) signed | 10387 | pandas (drop-in) |

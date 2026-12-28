@@ -4,7 +4,7 @@ Show and control which apps on a computer or phone may connect to the network.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Portmaster](https://github.com/safing/portmaster) | Go | GPL-3.0 | [v2.2.9](https://github.com/safing/portmaster/releases/tag/v2.2.9) | 14566 | Little Snitch (full), GlassWire (full) |
+| [Portmaster](https://github.com/safing/portmaster) | Go | GPL-3.0 | [v2.2.9](https://github.com/safing/portmaster/releases/tag/v2.2.9) | 14567 | Little Snitch (full), GlassWire (full) |
 | [OpenSnitch](https://github.com/evilsocket/opensnitch) | Python | GPL-3.0 | [v1.8.0](https://github.com/evilsocket/opensnitch/releases/tag/v1.8.0) signed | 14476 | Little Snitch (full) |
 | [LuLu](https://github.com/objective-see/LuLu) | Objective-C | GPL-3.0 | [v4.6.0](https://github.com/objective-see/LuLu/releases/tag/v4.6.0) | 13967 | Little Snitch (partial) |
 | [simplewall](https://github.com/henrypp/simplewall) | C | GPL-3.0 | [v.3.8.7](https://github.com/henrypp/simplewall/releases/tag/v.3.8.7) signed | 9567 | GlassWire (partial) |

@@ -5,19 +5,19 @@ General-purpose SQL databases.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [TiDB](https://github.com/pingcap/tidb) | Go | Apache-2.0 | [v7.5.8](https://github.com/pingcap/tidb/releases/tag/v7.5.8) signed | 40903 | MySQL (full), Google Cloud Spanner (full) |
-| [Turso Database](https://github.com/tursodatabase/turso) | Rust | MIT | [v0.8.4](https://github.com/tursodatabase/turso/releases/tag/v0.8.4) | 25730 | SQLite (partial) |
+| [Turso Database](https://github.com/tursodatabase/turso) | Rust | MIT | [v0.8.4](https://github.com/tursodatabase/turso/releases/tag/v0.8.4) | 25731 | SQLite (partial) |
 | [Dolt](https://github.com/dolthub/dolt) | Go | Apache-2.0 | [v2.9.1](https://github.com/dolthub/dolt/releases/tag/v2.9.1) | 25223 | MySQL (full) |
 | [Neon](https://github.com/neondatabase/neon) | Rust | Apache-2.0 | [release-proxy-8853](https://github.com/neondatabase/neon/releases/tag/release-proxy-8853) | 23577 | Amazon RDS (partial) |
-| [PostgreSQL](https://github.com/postgres/postgres) | C | Other | [REL_19_0](https://github.com/postgres/postgres/releases/tag/REL_19_0) | 23392 | MySQL (full), Oracle Database (full), Microsoft SQL Server (partial) |
-| [Vitess](https://github.com/vitessio/vitess) | Go | Apache-2.0 | [v24.0.6](https://github.com/vitessio/vitess/releases/tag/v24.0.6) signed | 21468 | PlanetScale (partial), Google Cloud Spanner (partial) |
-| [rqlite](https://github.com/rqlite/rqlite) | Go | MIT | [v10.11.1](https://github.com/rqlite/rqlite/releases/tag/v10.11.1) signed | 18040 | SQLite (partial) |
+| [PostgreSQL](https://github.com/postgres/postgres) | C | Other | [REL_19_0](https://github.com/postgres/postgres/releases/tag/REL_19_0) | 23394 | MySQL (full), Oracle Database (full), Microsoft SQL Server (partial) |
+| [Vitess](https://github.com/vitessio/vitess) | Go | Apache-2.0 | [v24.0.6](https://github.com/vitessio/vitess/releases/tag/v24.0.6) signed | 21470 | PlanetScale (partial), Google Cloud Spanner (partial) |
+| [rqlite](https://github.com/rqlite/rqlite) | Go | MIT | [v10.11.1](https://github.com/rqlite/rqlite/releases/tag/v10.11.1) signed | 18041 | SQLite (partial) |
 | [libSQL](https://github.com/tursodatabase/libsql) | C | MIT | [libsql-server-v0.24.32](https://github.com/tursodatabase/libsql/releases/tag/libsql-server-v0.24.32) signed | 17517 | SQLite (drop-in) |
 | [PGlite](https://github.com/electric-sql/pglite) | TypeScript | Apache-2.0 | [@electric-sql/pglite-plpgsql-check@0.1.0](https://github.com/electric-sql/pglite/releases/tag/%40electric-sql/pglite-plpgsql-check%400.1.0) | 16492 | SQLite (partial) |
-| [MySQL](https://github.com/mysql/mysql-server) | C++ | Other | [mysql-26.10.0.1](https://github.com/mysql/mysql-server/releases/tag/mysql-26.10.0.1) | 12563 | Amazon RDS (partial), Microsoft SQL Server (partial) |
+| [MySQL](https://github.com/mysql/mysql-server) | C++ | Other | [mysql-26.10.0.1](https://github.com/mysql/mysql-server/releases/tag/mysql-26.10.0.1) | 12564 | Amazon RDS (partial), Microsoft SQL Server (partial) |
 | [SQLite](https://github.com/sqlite/sqlite) | C | Other | [version-3.55.0](https://github.com/sqlite/sqlite/releases/tag/version-3.55.0) | 11477 | none |
 | [OceanBase](https://github.com/oceanbase/oceanbase) | C++ | Apache-2.0 | [v4.6.0_CE_BP1](https://github.com/oceanbase/oceanbase/releases/tag/v4.6.0_CE_BP1) | 10498 | MySQL (full) |
 | [CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg) | Go | Apache-2.0 | [v1.31.0](https://github.com/cloudnative-pg/cloudnative-pg/releases/tag/v1.31.0) signed | 9780 | Amazon RDS (partial) |
-| [MariaDB](https://github.com/MariaDB/server) | C++ | GPL-2.0 | [mariadb-13.1.2](https://github.com/MariaDB/server/releases/tag/mariadb-13.1.2) | 8873 | MySQL (full), Oracle Database (partial), Microsoft SQL Server (partial) |
+| [MariaDB](https://github.com/MariaDB/server) | C++ | GPL-2.0 | [mariadb-13.1.2](https://github.com/MariaDB/server/releases/tag/mariadb-13.1.2) | 8874 | MySQL (full), Oracle Database (partial), Microsoft SQL Server (partial) |
 | [Postgres Operator](https://github.com/zalando/postgres-operator) | Go | MIT | [v2.0.3](https://github.com/zalando/postgres-operator/releases/tag/v2.0.3) signed | 5280 | Amazon RDS (partial) |
 | [H2 Database Engine](https://github.com/h2database/h2database) | Java | Other | [version-2.6.260](https://github.com/h2database/h2database/releases/tag/version-2.6.260) signed | 4651 | SQLite (partial) |
 | [Crunchy Postgres for Kubernetes](https://github.com/CrunchyData/postgres-operator) | Go | Apache-2.0 | [v6.0.2](https://github.com/CrunchyData/postgres-operator/releases/tag/v6.0.2) | 4457 | Amazon RDS (partial) |

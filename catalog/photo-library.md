@@ -4,9 +4,9 @@ Back up, browse and share photos and videos from your phones.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Immich](https://github.com/immich-app/immich) | TypeScript | AGPL-3.0 | [v4.0.1](https://github.com/immich-app/immich/releases/tag/v4.0.1) | 124572 | Google Photos (full) |
-| [PhotoPrism](https://github.com/photoprism/photoprism) | Go | Other | [261223-0b3d1d45a](https://github.com/photoprism/photoprism/releases/tag/261223-0b3d1d45a) | 40584 | Google Photos (partial) |
-| [Ente Photos](https://github.com/ente/ente) | Dart | AGPL-3.0 | [ente-cli-v0.4.10](https://github.com/ente/ente/releases/tag/ente-cli-v0.4.10) signed | 31412 | Google Photos (full) |
+| [Immich](https://github.com/immich-app/immich) | TypeScript | AGPL-3.0 | [v4.0.1](https://github.com/immich-app/immich/releases/tag/v4.0.1) | 124582 | Google Photos (full) |
+| [PhotoPrism](https://github.com/photoprism/photoprism) | Go | Other | [261223-0b3d1d45a](https://github.com/photoprism/photoprism/releases/tag/261223-0b3d1d45a) | 40585 | Google Photos (partial) |
+| [Ente Photos](https://github.com/ente/ente) | Dart | AGPL-3.0 | [photos-v1.3.73](https://github.com/ente/ente/releases/tag/photos-v1.3.73) | 31412 | Google Photos (full) |
 | [LibrePhotos](https://github.com/LibrePhotos/librephotos) | TypeScript | MIT | [1.9.0](https://github.com/LibrePhotos/librephotos/releases/tag/1.9.0) signed | 8259 | Google Photos (partial) |
 | [Photoview](https://github.com/photoview/photoview) | Go | AGPL-3.0 | [v2.4.0](https://github.com/photoview/photoview/releases/tag/v2.4.0) signed | 6582 | Google Photos (partial) |
 | [Lychee](https://github.com/LycheeOrg/Lychee) | PHP | MIT | [v8.0.0](https://github.com/LycheeOrg/Lychee/releases/tag/v8.0.0) signed | 4348 | Flickr (partial) |

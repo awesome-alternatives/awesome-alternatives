@@ -6,7 +6,7 @@ Encrypt single files, folders or whole volumes before they are stored or synced.
 |---|---|---|---|---:|---|
 | [age](https://github.com/FiloSottile/age) | Go | BSD-3-Clause | [v1.4.0](https://github.com/FiloSottile/age/releases/tag/v1.4.0) | 25123 | none |
 | [Cryptomator](https://github.com/cryptomator/cryptomator) | Java | GPL-3.0 | [1.20.0](https://github.com/cryptomator/cryptomator/releases/tag/1.20.0) signed | 16789 | none |
-| [VeraCrypt](https://github.com/veracrypt/VeraCrypt) | C | Other | [VeraCrypt_1.26.31](https://github.com/veracrypt/VeraCrypt/releases/tag/VeraCrypt_1.26.31) signed | 12499 | BitLocker (partial) |
+| [VeraCrypt](https://github.com/veracrypt/VeraCrypt) | C | Other | [VeraCrypt_1.26.31](https://github.com/veracrypt/VeraCrypt/releases/tag/VeraCrypt_1.26.31) signed | 12501 | BitLocker (partial) |
 | [gocryptfs](https://github.com/rfjakob/gocryptfs) | Go | MIT | [v2.7.0](https://github.com/rfjakob/gocryptfs/releases/tag/v2.7.0) signed | 4863 | none |
 
 [All categories](../README.md#catalog)

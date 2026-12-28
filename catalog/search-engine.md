@@ -4,7 +4,7 @@ Full-text search servers.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Elasticsearch](https://github.com/elastic/elasticsearch) | Java | Other | [v9.6.0](https://github.com/elastic/elasticsearch/releases/tag/v9.6.0) signed | 79680 | Elastic Cloud (full) |
+| [Elasticsearch](https://github.com/elastic/elasticsearch) | Java | Other | [v9.6.0](https://github.com/elastic/elasticsearch/releases/tag/v9.6.0) signed | 79681 | Elastic Cloud (full) |
 | [Meilisearch](https://github.com/meilisearch/meilisearch) | Rust | Other | [v1.60.2](https://github.com/meilisearch/meilisearch/releases/tag/v1.60.2) signed | 60354 | Elasticsearch (partial), Algolia (full) |
 | [Typesense](https://github.com/typesense/typesense) | C++ | GPL-3.0 | [v30.2](https://github.com/typesense/typesense/releases/tag/v30.2) | 27306 | Elasticsearch (partial), Algolia (full) |
 | [Sonic](https://github.com/valeriansaliou/sonic) | Rust | MPL-2.0 | [v1.10.2](https://github.com/valeriansaliou/sonic/releases/tag/v1.10.2) signed | 21419 | Elasticsearch (partial) |

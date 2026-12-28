@@ -5,7 +5,7 @@ Build websites from templates and content files.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Hugo](https://github.com/gohugoio/hugo) | Go | Apache-2.0 | [v0.173.2](https://github.com/gohugoio/hugo/releases/tag/v0.173.2) | 91097 | Jekyll (full), Hexo (full) |
-| [Astro](https://github.com/withastro/astro) | TypeScript | Other | [@astrojs/vercel@12.0.3](https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.3) signed | 64965 | Gatsby (full), Jekyll (full), Hexo (full) |
+| [Astro](https://github.com/withastro/astro) | TypeScript | Other | [@astrojs/vercel@12.0.3](https://github.com/withastro/astro/releases/tag/%40astrojs/vercel%4012.0.3) signed | 64968 | Gatsby (full), Jekyll (full), Hexo (full) |
 | [Gatsby](https://github.com/gatsbyjs/gatsby) | JavaScript | MIT | [gatsby-adapter-netlify@1.4.2](https://github.com/gatsbyjs/gatsby/releases/tag/gatsby-adapter-netlify%401.4.2) signed | 55890 | Jekyll (partial) |
 | [Jekyll](https://github.com/jekyll/jekyll) | Ruby | MIT | [v4.4.1](https://github.com/jekyll/jekyll/releases/tag/v4.4.1) | 51850 | none |
 | [Hexo](https://github.com/hexojs/hexo) | TypeScript | MIT | [v8.1.2](https://github.com/hexojs/hexo/releases/tag/v8.1.2) | 41797 | Jekyll (full) |
@@ -17,7 +17,7 @@ Build websites from templates and content files.
 | [Hakyll](https://github.com/jaspervdj/hakyll) | Haskell | Other | [v4.17.0.0](https://github.com/jaspervdj/hakyll/releases/tag/v4.17.0.0) signed | 2880 | Jekyll (partial) |
 | [Nikola](https://github.com/getnikola/nikola) | Python | MIT | [v8.3.3](https://github.com/getnikola/nikola/releases/tag/v8.3.3) signed | 2746 | Pelican (full) |
 | [Obsidian Digital Garden](https://github.com/oleeskild/obsidian-digital-garden) | TypeScript | MIT | [2.104.0](https://github.com/oleeskild/obsidian-digital-garden/releases/tag/2.104.0) | 2557 | Obsidian Publish (full) |
-| [Lume](https://github.com/lumeland/lume) | TypeScript | MIT | [v3.3.3](https://github.com/lumeland/lume/releases/tag/v3.3.3) | 2318 | Eleventy (full) |
+| [Lume](https://github.com/lumeland/lume) | TypeScript | MIT | [v3.3.3](https://github.com/lumeland/lume/releases/tag/v3.3.3) | 2320 | Eleventy (full) |
 | [Bridgetown](https://github.com/bridgetownrb/bridgetown) | Ruby | MIT | [v2.2.3](https://github.com/bridgetownrb/bridgetown/releases/tag/v2.2.3) | 1382 | Jekyll (full) |
 
 [All categories](../README.md#catalog)

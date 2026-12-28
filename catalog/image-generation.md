@@ -4,7 +4,7 @@ Generate images from text prompts with diffusion models running on your own hard
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Python | GPL-3.0 | [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) | 153538 | Midjourney (partial) |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Python | GPL-3.0 | [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) | 153545 | Midjourney (partial) |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Python | Apache-2.0 | [v7.0.1](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.1) | 29518 | Midjourney (partial) |
 | [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) | Python | GPL-3.0 | [v2.0.1](https://github.com/Acly/krita-ai-diffusion/releases/tag/v2.0.1) signed | 11135 | Midjourney (partial) |
 | [Easy Diffusion](https://github.com/easydiffusion/easydiffusion) | JavaScript | Other | [v3.0.16](https://github.com/easydiffusion/easydiffusion/releases/tag/v3.0.16) | 10494 | Midjourney (partial) |

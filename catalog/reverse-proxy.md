@@ -4,12 +4,12 @@ Serve sites, terminate TLS and route traffic to services.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [frp](https://github.com/fatedier/frp) | Go | Apache-2.0 | [v0.72.1](https://github.com/fatedier/frp/releases/tag/v0.72.1) | 111328 | ngrok (partial), Cloudflare Tunnel (partial) |
-| [Caddy](https://github.com/caddyserver/caddy) | Go | Apache-2.0 | [v2.11.9](https://github.com/caddyserver/caddy/releases/tag/v2.11.9) signed | 80554 | nginx (full) |
+| [frp](https://github.com/fatedier/frp) | Go | Apache-2.0 | [v0.72.1](https://github.com/fatedier/frp/releases/tag/v0.72.1) | 111329 | ngrok (partial), Cloudflare Tunnel (partial) |
+| [Caddy](https://github.com/caddyserver/caddy) | Go | Apache-2.0 | [v2.11.9](https://github.com/caddyserver/caddy/releases/tag/v2.11.9) signed | 80556 | nginx (full) |
 | [Traefik](https://github.com/traefik/traefik) | Go | MIT | [v3.8.3](https://github.com/traefik/traefik/releases/tag/v3.8.3) signed | 66223 | nginx (partial), ingress-nginx (full) |
 | [Nginx Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | JavaScript | MIT | [v2.17.1](https://github.com/NginxProxyManager/nginx-proxy-manager/releases/tag/v2.17.1) signed | 35118 | Traefik (partial), Caddy (partial) |
 | [nginx](https://github.com/nginx/nginx) | C | BSD-2-Clause | [release-1.31.11](https://github.com/nginx/nginx/releases/tag/release-1.31.11) | 34717 | HAProxy (partial) |
-| [Envoy](https://github.com/envoyproxy/envoy) | C++ | Apache-2.0 | [v1.40.2](https://github.com/envoyproxy/envoy/releases/tag/v1.40.2) | 29477 | nginx (partial) |
+| [Envoy](https://github.com/envoyproxy/envoy) | C++ | Apache-2.0 | [v1.40.2](https://github.com/envoyproxy/envoy/releases/tag/v1.40.2) | 29478 | nginx (partial) |
 | [Pangolin](https://github.com/fosrl/pangolin) | TypeScript | Other | [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3) signed | 24430 | Cloudflare Tunnel (full), ngrok (partial) |
 | [ingress-nginx](https://github.com/kubernetes/ingress-nginx) archived | Go | Apache-2.0 | [controller-v1.15.1](https://github.com/kubernetes/ingress-nginx/releases/tag/controller-v1.15.1) signed | 19410 | none |
 | [rathole](https://github.com/rathole-org/rathole) | Rust | Apache-2.0 | [v0.5.0](https://github.com/rathole-org/rathole/releases/tag/v0.5.0) signed | 14614 | ngrok (partial), frp (full) |
@@ -19,7 +19,7 @@ Serve sites, terminate TLS and route traffic to services.
 | [FrankenPHP](https://github.com/php/frankenphp) | Go | MIT | [v1.14.3](https://github.com/php/frankenphp/releases/tag/v1.14.3) | 11615 | nginx (partial) |
 | [H2O](https://github.com/h2o/h2o) | C | MIT | [tag-no-more-releases](https://github.com/h2o/h2o/releases/tag/tag-no-more-releases) | 11592 | nginx (partial) |
 | [BunkerWeb](https://github.com/bunkerity/bunkerweb) | Python | AGPL-3.0 | [v1.6.20](https://github.com/bunkerity/bunkerweb/releases/tag/v1.6.20) signed | 11540 | Cloudflare WAF (partial), ModSecurity (partial) |
-| [HAProxy](https://github.com/haproxy/haproxy) | C | Other | [v3.5.0](https://github.com/haproxy/haproxy/releases/tag/v3.5.0) | 7087 | nginx (partial) |
+| [HAProxy](https://github.com/haproxy/haproxy) | C | Other | [v3.5.0](https://github.com/haproxy/haproxy/releases/tag/v3.5.0) | 7088 | nginx (partial) |
 | [Zoraxy](https://github.com/tobychui/zoraxy) | HTML | AGPL-3.0 | [v3.3.6-rc1](https://github.com/tobychui/zoraxy/releases/tag/v3.3.6-rc1) signed | 5632 | Nginx Proxy Manager (full) |
 | [zrok](https://github.com/openziti/zrok) | Go | Apache-2.0 | [v2.0.12](https://github.com/openziti/zrok/releases/tag/v2.0.12) signed | 4876 | ngrok (full), Cloudflare Tunnel (partial) |
 | [sish](https://github.com/antoniomika/sish) | Go | MIT | [v4.2.1](https://github.com/antoniomika/sish/releases/tag/v4.2.1) | 4834 | ngrok (full) |

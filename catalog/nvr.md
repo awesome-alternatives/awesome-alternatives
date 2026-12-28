@@ -11,6 +11,6 @@ Record, watch and analyse IP camera streams on your own hardware.
 | [motionEye](https://github.com/motioneye-project/motioneye) | Python | GPL-3.0 | [0.44.0](https://github.com/motioneye-project/motioneye/releases/tag/0.44.0) signed | 4752 | Blue Iris (partial) |
 | [Viseron](https://github.com/roflcoopter/viseron) | Python | MIT | [v3.7.0](https://github.com/roflcoopter/viseron/releases/tag/v3.7.0) signed | 3785 | Blue Iris (partial), Google Nest Aware (partial), Ring (partial) |
 | [Moonfire NVR](https://github.com/scottlamb/moonfire-nvr) | Rust | Other | [v0.7.33](https://github.com/scottlamb/moonfire-nvr/releases/tag/v0.7.33) | 1787 | Blue Iris (partial) |
-| [Kerberos Agent](https://github.com/kerberos-io/agent) | Go | MIT | [v3.17.0](https://github.com/kerberos-io/agent/releases/tag/v3.17.0) signed | 1143 | Blue Iris (partial) |
+| [Kerberos Agent](https://github.com/kerberos-io/agent) | Go | MIT | [v3.17.1](https://github.com/kerberos-io/agent/releases/tag/v3.17.1) signed | 1143 | Blue Iris (partial) |
 
 [All categories](../README.md#catalog)

@@ -4,7 +4,7 @@ Run background jobs from Python through a broker.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Celery](https://github.com/celery/celery) | Python | Other | [v5.7.0](https://github.com/celery/celery/releases/tag/v5.7.0) signed | 29452 | none |
+| [Celery](https://github.com/celery/celery) | Python | Other | [v5.7.0](https://github.com/celery/celery/releases/tag/v5.7.0) signed | 29453 | none |
 | [RQ](https://github.com/rq/rq) | Python | Other | [v3.1](https://github.com/rq/rq/releases/tag/v3.1) | 10718 | Celery (partial) |
 | [Hatchet](https://github.com/hatchet-dev/hatchet) | Go | MIT | [v0.123.4](https://github.com/hatchet-dev/hatchet/releases/tag/v0.123.4) signed | 8522 | Celery (partial) |
 | [huey](https://github.com/coleifer/huey) | Python | MIT | [3.5.6](https://github.com/coleifer/huey/releases/tag/3.5.6) | 6087 | Celery (partial) |

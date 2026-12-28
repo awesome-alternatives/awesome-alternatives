@@ -9,7 +9,7 @@ Desktop and web clients to browse, edit and query databases.
 | [Chat2DB](https://github.com/OtterMind/Chat2DB) | Java | Other | [v5.3.8](https://github.com/OtterMind/Chat2DB/releases/tag/v5.3.8) | 28399 | Navicat (partial) |
 | [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) | C++ | Other | [v3.13.1](https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.1) signed | 24951 | Navicat (partial) |
 | [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) | TypeScript | Other | [v6.3.7](https://github.com/beekeeper-studio/beekeeper-studio/releases/tag/v6.3.7) | 24015 | TablePlus (full), DataGrip (partial) |
-| [pgcli](https://github.com/dbcli/pgcli) | Python | BSD-3-Clause | [v4.8.1](https://github.com/dbcli/pgcli/releases/tag/v4.8.1) signed | 13457 | pgAdmin 4 (partial) |
+| [pgcli](https://github.com/dbcli/pgcli) | Python | BSD-3-Clause | [v4.8.1](https://github.com/dbcli/pgcli/releases/tag/v4.8.1) signed | 13458 | pgAdmin 4 (partial) |
 | [Tiny RDM](https://github.com/tiny-craft/tiny-rdm) | Vue | GPL-3.0 | [v1.2.7](https://github.com/tiny-craft/tiny-rdm/releases/tag/v1.2.7) signed | 13200 | Redis Insight (full), Another Redis Desktop Manager (full) |
 | [mycli](https://github.com/dbcli/mycli) | Python | BSD-3-Clause | [v2.35.0](https://github.com/dbcli/mycli/releases/tag/v2.35.0) signed | 12012 | MySQL Workbench (partial) |
 | [Datasette](https://github.com/simonw/datasette) | Python | Apache-2.0 | [0.65.7](https://github.com/simonw/datasette/releases/tag/0.65.7) | 11868 | none |

@@ -19,7 +19,7 @@ Extract data from applications and databases and load it into a warehouse.
 | [RudderStack](https://github.com/rudderlabs/rudder-server) | Go | Other | [v1.97.2](https://github.com/rudderlabs/rudder-server/releases/tag/v1.97.2) signed | 4524 | Segment (full), Census (partial), Hightouch (partial) |
 | [ingestr](https://github.com/bruin-data/ingestr) | Go | Other | [v1.1.104](https://github.com/bruin-data/ingestr/releases/tag/v1.1.104) signed | 4076 | Fivetran (partial) |
 | [PeerDB](https://github.com/PeerDB-io/peerdb) | Go | AGPL-3.0 | [v0.37.19](https://github.com/PeerDB-io/peerdb/releases/tag/v0.37.19) signed | 3353 | Fivetran (partial) |
-| [OLake](https://github.com/datazip-inc/olake-go) | Go | Apache-2.0 | [v1.3.2](https://github.com/datazip-inc/olake-go/releases/tag/v1.3.2) signed | 2844 | Fivetran (partial) |
+| [OLake](https://github.com/datazip-inc/olake-go) | Go | Apache-2.0 | [v1.3.2](https://github.com/datazip-inc/olake-go/releases/tag/v1.3.2) signed | 2846 | Fivetran (partial) |
 | [Meltano](https://github.com/meltano/meltano) | Python | MIT | [v4.5.0](https://github.com/meltano/meltano/releases/tag/v4.5.0) signed | 2711 | Fivetran (partial), Airbyte (partial), Talend (partial) |
 | [Bento](https://github.com/warpstreamlabs/bento) | Go | Other | [v1.23.0](https://github.com/warpstreamlabs/bento/releases/tag/v1.23.0) | 2252 | Redpanda Connect (partial) |
 | [Apache Hop](https://github.com/apache/hop) | Java | Apache-2.0 | [2.20.0-rc1](https://github.com/apache/hop/releases/tag/2.20.0-rc1) | 1575 | Talend (partial), Informatica (full) |

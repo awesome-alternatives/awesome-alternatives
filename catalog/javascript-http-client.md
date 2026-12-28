@@ -4,8 +4,8 @@ Send HTTP requests from Node.js and browsers.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [axios](https://github.com/axios/axios) | JavaScript | MIT | [v1.23.0](https://github.com/axios/axios/releases/tag/v1.23.0) signed | 109620 | request (full) |
-| [request](https://github.com/request/request) | JavaScript | Apache-2.0 | [v2.88.1](https://github.com/request/request/releases/tag/v2.88.1) | 25462 | none |
+| [axios](https://github.com/axios/axios) | JavaScript | MIT | [v1.23.0](https://github.com/axios/axios/releases/tag/v1.23.0) signed | 109621 | request (full) |
+| [request](https://github.com/request/request) | JavaScript | Apache-2.0 | [v2.88.1](https://github.com/request/request/releases/tag/v2.88.1) | 25461 | none |
 | [Ky](https://github.com/sindresorhus/ky) | TypeScript | MIT | [v2.3.0](https://github.com/sindresorhus/ky/releases/tag/v2.3.0) | 17274 | request (partial), axios (full) |
 | [SuperAgent](https://github.com/forwardemail/superagent) | JavaScript | MIT | [v10.4.2](https://github.com/forwardemail/superagent/releases/tag/v10.4.2) | 16638 | request (full) |
 | [Got](https://github.com/sindresorhus/got) | TypeScript | MIT | [v16.3.2](https://github.com/sindresorhus/got/releases/tag/v16.3.2) | 14965 | request (full) |

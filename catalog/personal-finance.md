@@ -7,7 +7,7 @@ Track accounts, spending and budgets for a person or a household.
 | [Maybe](https://github.com/maybe-finance/maybe) archived | Ruby | AGPL-3.0 | [v0.6.0](https://github.com/maybe-finance/maybe/releases/tag/v0.6.0) | 54136 | none |
 | [Actual Budget](https://github.com/actualbudget/actual) | TypeScript | MIT | [v26.12.0](https://github.com/actualbudget/actual/releases/tag/v26.12.0) signed | 31091 | YNAB (full), Mint (partial), Rocket Money (partial) |
 | [Firefly III](https://github.com/firefly-iii/firefly-iii) | PHP | AGPL-3.0 | [v6.7.24](https://github.com/firefly-iii/firefly-iii/releases/tag/v6.7.24) | 25602 | YNAB (partial), Mint (full), Monarch Money (partial), Rocket Money (partial) |
-| [Sure](https://github.com/we-promise/sure) | Ruby | AGPL-3.0 | [v2026.12.9](https://github.com/we-promise/sure/releases/tag/v2026.12.9) signed | 19775 | Maybe (full), Monarch Money (full), YNAB (partial), Mint (full) |
+| [Sure](https://github.com/we-promise/sure) | Ruby | AGPL-3.0 | [v2026.12.9](https://github.com/we-promise/sure/releases/tag/v2026.12.9) signed | 19776 | Maybe (full), Monarch Money (full), YNAB (partial), Mint (full) |
 | [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | Rust | AGPL-3.0 | [v3.14.1](https://github.com/wealthfolio/wealthfolio/releases/tag/v3.14.1) | 10087 | Empower Personal Dashboard (partial) |
 | [Ghostfolio](https://github.com/ghostfolio/ghostfolio) | TypeScript | AGPL-3.0 | [3.110.1](https://github.com/ghostfolio/ghostfolio/releases/tag/3.110.1) signed | 9911 | Monarch Money (partial), Empower Personal Dashboard (partial) |
 | [Wallos](https://github.com/ellite/Wallos) | PHP | GPL-3.0 | [v6.2.1](https://github.com/ellite/Wallos/releases/tag/v6.2.1) signed | 9070 | Rocket Money (partial) |

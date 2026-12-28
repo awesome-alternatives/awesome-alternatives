@@ -4,11 +4,11 @@ Convert, compress and transcode video, audio and image files between formats.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | C | Other | [n9.1](https://github.com/FFmpeg/FFmpeg/releases/tag/n9.1) signed | 70882 | Adobe Media Encoder (partial) |
-| [Pandoc](https://github.com/jgm/pandoc) | Haskell | GPL-2.0 | [3.15](https://github.com/jgm/pandoc/releases/tag/3.15) | 47423 | none |
-| [Squoosh](https://github.com/GoogleChromeLabs/squoosh) | TypeScript | Apache-2.0 | [v1.12.0](https://github.com/GoogleChromeLabs/squoosh/releases/tag/v1.12.0) | 26345 | TinyPNG (partial) |
-| [HandBrake](https://github.com/HandBrake/HandBrake) | C | Other | [1.12.0](https://github.com/HandBrake/HandBrake/releases/tag/1.12.0) signed | 25611 | Adobe Media Encoder (partial), CloudConvert (partial) |
-| [ConvertX](https://github.com/C4illin/ConvertX) | TypeScript | AGPL-3.0 | [v0.20.0](https://github.com/C4illin/ConvertX/releases/tag/v0.20.0) signed | 19938 | CloudConvert (full), Adobe Media Encoder (partial) |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | C | Other | [n9.1](https://github.com/FFmpeg/FFmpeg/releases/tag/n9.1) signed | 70884 | Adobe Media Encoder (partial) |
+| [Pandoc](https://github.com/jgm/pandoc) | Haskell | GPL-2.0 | [3.15](https://github.com/jgm/pandoc/releases/tag/3.15) | 47422 | none |
+| [Squoosh](https://github.com/GoogleChromeLabs/squoosh) | TypeScript | Apache-2.0 | [v1.12.0](https://github.com/GoogleChromeLabs/squoosh/releases/tag/v1.12.0) | 26346 | TinyPNG (partial) |
+| [HandBrake](https://github.com/HandBrake/HandBrake) | C | Other | [1.12.0](https://github.com/HandBrake/HandBrake/releases/tag/1.12.0) signed | 25612 | Adobe Media Encoder (partial), CloudConvert (partial) |
+| [ConvertX](https://github.com/C4illin/ConvertX) | TypeScript | AGPL-3.0 | [v0.20.0](https://github.com/C4illin/ConvertX/releases/tag/v0.20.0) signed | 19939 | CloudConvert (full), Adobe Media Encoder (partial) |
 | [ImageMagick](https://github.com/ImageMagick/ImageMagick) | C | Other | [7.1.2-39](https://github.com/ImageMagick/ImageMagick/releases/tag/7.1.2-39) | 18170 | TinyPNG (partial), CloudConvert (partial) |
 | [VERT](https://github.com/VERT-sh/VERT) | TypeScript | AGPL-3.0 | none | 16480 | CloudConvert (partial) |
 | [Caesium](https://github.com/Lymphatus/caesium-image-compressor) | C++ | GPL-3.0 | [v2.8.5](https://github.com/Lymphatus/caesium-image-compressor/releases/tag/v2.8.5) | 6601 | TinyPNG (full) |

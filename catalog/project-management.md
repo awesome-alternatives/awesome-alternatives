@@ -5,8 +5,8 @@ Issues, tasks and boards for planning team work.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Plane](https://github.com/makeplane/plane) | TypeScript | AGPL-3.0 | [v1.5.3](https://github.com/makeplane/plane/releases/tag/v1.5.3) signed | 64759 | Jira (full), Linear (full), ClickUp (partial), monday.com (partial) |
-| [Huly](https://github.com/hcengineering/platform) | TypeScript | EPL-2.0 | [v0.7.426](https://github.com/hcengineering/platform/releases/tag/v0.7.426) | 28397 | Jira (partial), Linear (full), ClickUp (partial) |
-| [Focalboard](https://github.com/mattermost-community/focalboard) | TypeScript | Other | [v8.0.0](https://github.com/mattermost-community/focalboard/releases/tag/v8.0.0) signed | 26588 | Trello (full), Asana (partial), Notion (partial) |
+| [Huly](https://github.com/hcengineering/platform) | TypeScript | EPL-2.0 | [v0.7.426](https://github.com/hcengineering/platform/releases/tag/v0.7.426) | 28398 | Jira (partial), Linear (full), ClickUp (partial) |
+| [Focalboard](https://github.com/mattermost-community/focalboard) | TypeScript | Other | [v8.0.0](https://github.com/mattermost-community/focalboard/releases/tag/v8.0.0) signed | 26589 | Trello (full), Asana (partial), Notion (partial) |
 | [Super Productivity](https://github.com/super-productivity/super-productivity) | TypeScript | MIT | [v20.4.0](https://github.com/super-productivity/super-productivity/releases/tag/v20.4.0) | 24983 | Todoist (partial) |
 | [WeKan](https://github.com/wekan/wekan) | JavaScript | MIT | [v14.06](https://github.com/wekan/wekan/releases/tag/v14.06) | 21203 | Trello (full) |
 | [OpenProject](https://github.com/opf/openproject) | Ruby | GPL-3.0 | [v18.0.3](https://github.com/opf/openproject/releases/tag/v18.0.3) | 18633 | Jira (full), Asana (partial), ClickUp (partial), monday.com (partial), Microsoft Project (partial) |
@@ -29,6 +29,6 @@ Issues, tasks and boards for planning team work.
 | [Taiga](https://github.com/taigaio/taiga-back) | Python | MPL-2.0 | [6.10.2](https://github.com/taigaio/taiga-back/releases/tag/6.10.2) | 859 | Jira (full), Trello (partial) |
 | [4ga Boards](https://github.com/RARgames/4gaBoards) | JavaScript | MIT | [v3.3.17](https://github.com/RARgames/4gaBoards/releases/tag/v3.3.17) | 750 | Trello (full) |
 | [Errands](https://github.com/mrvladus/Errands) | C | Zlib | [51.3.1](https://github.com/mrvladus/Errands/releases/tag/51.3.1) | 541 | Todoist (partial) |
-| [Open Sunsama](https://github.com/kaijiabo/open-sunsama) | TypeScript | Other | [v1.2.11](https://github.com/kaijiabo/open-sunsama/releases/tag/v1.2.11) | 245 | Sunsama (full), Todoist (partial) |
+| [Open Sunsama](https://github.com/kaijiabo/open-sunsama) | TypeScript | Other | [v1.2.11](https://github.com/kaijiabo/open-sunsama/releases/tag/v1.2.11) | 246 | Sunsama (full), Todoist (partial) |
 
 [All categories](../README.md#catalog)

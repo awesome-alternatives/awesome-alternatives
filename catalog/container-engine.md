@@ -4,13 +4,13 @@ Build and run OCI containers.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Docker Engine (Moby)](https://github.com/moby/moby) | Go | Apache-2.0 | [docker-v29.10.2](https://github.com/moby/moby/releases/tag/docker-v29.10.2) signed | 72531 | none |
+| [Docker Engine (Moby)](https://github.com/moby/moby) | Go | Apache-2.0 | [docker-v29.10.2](https://github.com/moby/moby/releases/tag/docker-v29.10.2) signed | 72532 | none |
 | [Podman](https://github.com/podman-container-tools/podman) | Go | Apache-2.0 | [v6.2.1](https://github.com/podman-container-tools/podman/releases/tag/v6.2.1) signed | 33636 | Docker Engine (Moby) (drop-in) |
-| [containerd](https://github.com/containerd/containerd) | Go | Apache-2.0 | [v2.4.4](https://github.com/containerd/containerd/releases/tag/v2.4.4) signed | 21665 | Docker Engine (Moby) (partial) |
+| [containerd](https://github.com/containerd/containerd) | Go | Apache-2.0 | [v2.4.4](https://github.com/containerd/containerd/releases/tag/v2.4.4) signed | 21666 | Docker Engine (Moby) (partial) |
 | [gVisor](https://github.com/gvisor/gvisor) | Go | Apache-2.0 | [release-20261228.0](https://github.com/gvisor/gvisor/releases/tag/release-20261228.0) | 20449 | runc (drop-in) |
 | [Jib](https://github.com/GoogleContainerTools/jib) | Java | Apache-2.0 | [v3.5.6-gradle](https://github.com/GoogleContainerTools/jib/releases/tag/v3.5.6-gradle) | 14462 | Docker Engine (Moby) (partial) |
 | [runc](https://github.com/opencontainers/runc) | Go | Apache-2.0 | [v1.6.1](https://github.com/opencontainers/runc/releases/tag/v1.6.1) signed | 13644 | none |
-| [nerdctl](https://github.com/containerd/nerdctl) | Go | Apache-2.0 | [v2.4.5](https://github.com/containerd/nerdctl/releases/tag/v2.4.5) signed | 10519 | Docker Engine (Moby) (full) |
+| [nerdctl](https://github.com/containerd/nerdctl) | Go | Apache-2.0 | [v2.4.5](https://github.com/containerd/nerdctl/releases/tag/v2.4.5) signed | 10520 | Docker Engine (Moby) (full) |
 | [BuildKit](https://github.com/moby/buildkit) | Go | Apache-2.0 | [v0.35.2](https://github.com/moby/buildkit/releases/tag/v0.35.2) signed | 10505 | none |
 | [Kata Containers](https://github.com/kata-containers/kata-containers) | Rust | Apache-2.0 | [4.5.0](https://github.com/kata-containers/kata-containers/releases/tag/4.5.0) signed | 9413 | runc (drop-in) |
 | [Buildah](https://github.com/podman-container-tools/buildah) | Go | Apache-2.0 | [v1.46.1](https://github.com/podman-container-tools/buildah/releases/tag/v1.46.1) | 9238 | Docker Engine (Moby) (partial) |

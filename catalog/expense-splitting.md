@@ -7,6 +7,6 @@ Track shared expenses in a group and work out who owes whom.
 | [Spliit](https://github.com/spliit-app/spliit) | TypeScript | MIT | [1.30.0](https://github.com/spliit-app/spliit/releases/tag/1.30.0) signed | 3160 | Splitwise (full) |
 | [Split Pro](https://github.com/oss-apps/split-pro) | TypeScript | MIT | [v2.2.0](https://github.com/oss-apps/split-pro/releases/tag/v2.2.0) | 1538 | Splitwise (full) |
 | [I Hate Money](https://github.com/spiral-project/ihatemoney) | Python | Other | [7.2.1](https://github.com/spiral-project/ihatemoney/releases/tag/7.2.1) | 1401 | Splitwise (full) |
-| [ManaWG](https://github.com/Abuarchiv/manawg) | TypeScript | Apache-2.0 | [v0.6.0](https://github.com/Abuarchiv/manawg/releases/tag/v0.6.0) signed | 7 | Splitwise (partial) |
+| [ManaWG](https://github.com/Abuarchiv/manawg) | TypeScript | Apache-2.0 | [v0.7.0](https://github.com/Abuarchiv/manawg/releases/tag/v0.7.0) signed | 7 | Splitwise (partial) |
 
 [All categories](../README.md#catalog)

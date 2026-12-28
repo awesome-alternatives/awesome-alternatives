@@ -4,7 +4,7 @@ Typed database access and migrations for TypeScript.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Prisma ORM](https://github.com/prisma/orm) | TypeScript | Apache-2.0 | [v8.0.1](https://github.com/prisma/orm/releases/tag/v8.0.1) signed | 47779 | TypeORM (full), Sequelize (full) |
+| [Prisma ORM](https://github.com/prisma/orm) | TypeScript | Apache-2.0 | [v8.0.1](https://github.com/prisma/orm/releases/tag/v8.0.1) signed | 47780 | TypeORM (full), Sequelize (full) |
 | [Drizzle ORM](https://github.com/drizzle-team/drizzle-orm) | TypeScript | Apache-2.0 | [0.45.4](https://github.com/drizzle-team/drizzle-orm/releases/tag/0.45.4) signed | 36773 | Prisma ORM (full), TypeORM (full), Sequelize (full) |
 | [TypeORM](https://github.com/typeorm/typeorm) | TypeScript | MIT | [1.1.4](https://github.com/typeorm/typeorm/releases/tag/1.1.4) signed | 36743 | none |
 | [Sequelize](https://github.com/sequelize/sequelize) | TypeScript | MIT | [v6.37.8](https://github.com/sequelize/sequelize/releases/tag/v6.37.8) | 30396 | none |

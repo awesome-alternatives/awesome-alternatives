@@ -4,8 +4,8 @@ Track contacts, companies and deals.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Twenty](https://github.com/twentyhq/twenty) | TypeScript | Other | [sdk/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.75.0) signed | 62858 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
-| [Monica](https://github.com/monicahq/monica) | PHP | AGPL-3.0 | [v4.1.2](https://github.com/monicahq/monica/releases/tag/v4.1.2) signed | 26164 | none |
+| [Twenty](https://github.com/twentyhq/twenty) | TypeScript | Other | [sdk/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.75.0) signed | 62861 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
+| [Monica](https://github.com/monicahq/monica) | PHP | AGPL-3.0 | [v4.1.2](https://github.com/monicahq/monica/releases/tag/v4.1.2) signed | 26165 | none |
 | [Krayin CRM](https://github.com/krayin/laravel-crm) | PHP | MIT | [v2.2.9](https://github.com/krayin/laravel-crm/releases/tag/v2.2.9) signed | 24444 | Salesforce (partial), HubSpot (partial), Pipedrive (full) |
 | [IDURAR](https://github.com/idurar/idurar-erp-crm) | TypeScript | AGPL-3.0 | [5.1.0](https://github.com/idurar/idurar-erp-crm/releases/tag/5.1.0) signed | 9027 | QuickBooks (partial) |
 | [SuiteCRM](https://github.com/SuiteCRM/SuiteCRM) | PHP | AGPL-3.0 | [v7.15.3](https://github.com/SuiteCRM/SuiteCRM/releases/tag/v7.15.3) | 5937 | Salesforce (full) |

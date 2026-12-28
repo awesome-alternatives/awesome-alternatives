@@ -4,8 +4,8 @@ Follow sites through RSS and Atom feeds, and produce feeds for sites and account
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [RSSHub](https://github.com/DIYgod/RSSHub) | TypeScript | AGPL-3.0 | [v2026.12.28-9031.g2bd7083](https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.28-9031.g2bd7083) | 47846 | RSS.app (full) |
-| [Folo](https://github.com/RSSNext/Folo) | TypeScript | AGPL-3.0 | [desktop/v1.20.0](https://github.com/RSSNext/Folo/releases/tag/desktop/v1.20.0) signed | 39579 | Feedly (full), Inoreader (full) |
+| [RSSHub](https://github.com/DIYgod/RSSHub) | TypeScript | AGPL-3.0 | [v2026.12.28-9031.g2bd7083](https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.28-9031.g2bd7083) | 47847 | RSS.app (full) |
+| [Folo](https://github.com/RSSNext/Folo) | TypeScript | AGPL-3.0 | [desktop/v1.20.0](https://github.com/RSSNext/Folo/releases/tag/desktop/v1.20.0) signed | 39581 | Feedly (full), Inoreader (full) |
 | [FreshRSS](https://github.com/FreshRSS/FreshRSS) | PHP | AGPL-3.0 | [1.31.1](https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.1) signed | 16906 | Feedly (full), Inoreader (full) |
 | [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | Swift | MIT | [iOS-7.4.1-7256](https://github.com/Ranchero-Software/NetNewsWire/releases/tag/iOS-7.4.1-7256) | 10646 | Feedly (partial) |
 | [Miniflux](https://github.com/miniflux/v2) | Go | Apache-2.0 | [2.3.7](https://github.com/miniflux/v2/releases/tag/2.3.7) | 10094 | Feedly (full), Inoreader (partial) |
@@ -17,7 +17,7 @@ Follow sites through RSS and Atom feeds, and produce feeds for sites and account
 | [Stringer](https://github.com/stringer-rss/stringer) | Ruby | MIT | none | 4125 | Feedly (partial) |
 | [Newsboat](https://github.com/newsboat/newsboat) | C++ | MIT | [r2.45.1](https://github.com/newsboat/newsboat/releases/tag/r2.45.1) | 3969 | Feedly (partial) |
 | [Feedbin](https://github.com/feedbin/feedbin) | Ruby | MIT | none | 3791 | Feedly (full) |
-| [CommaFeed](https://github.com/Athou/commafeed) | Java | Apache-2.0 | [8.0.0](https://github.com/Athou/commafeed/releases/tag/8.0.0) | 3661 | Feedly (full) |
+| [CommaFeed](https://github.com/Athou/commafeed) | Java | Apache-2.0 | [8.0.0](https://github.com/Athou/commafeed/releases/tag/8.0.0) | 3662 | Feedly (full) |
 | [Feeder](https://github.com/spacecowboy/Feeder) | Kotlin | GPL-3.0 | [2.26.0](https://github.com/spacecowboy/Feeder/releases/tag/2.26.0) signed | 3212 | Feedly (partial) |
 | [Fusion](https://github.com/0x2E/fusion) | Go | MIT | [v1.3.2](https://github.com/0x2E/fusion/releases/tag/v1.3.2) signed | 2486 | Feedly (full) |
 | [selfoss](https://github.com/fossar/selfoss) | HTML | GPL-3.0 | [2.19](https://github.com/fossar/selfoss/releases/tag/2.19) signed | 2483 | Feedly (full) |

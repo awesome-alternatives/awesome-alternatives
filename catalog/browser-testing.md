@@ -4,7 +4,7 @@ Drive real browsers for end-to-end tests.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Playwright](https://github.com/microsoft/playwright) | TypeScript | Apache-2.0 | [v1.66.1](https://github.com/microsoft/playwright/releases/tag/v1.66.1) | 103686 | Selenium (full), Puppeteer (full), Cypress (full) |
+| [Playwright](https://github.com/microsoft/playwright) | TypeScript | Apache-2.0 | [v1.66.1](https://github.com/microsoft/playwright/releases/tag/v1.66.1) | 103689 | Selenium (full), Puppeteer (full), Cypress (full) |
 | [Puppeteer](https://github.com/puppeteer/puppeteer) | TypeScript | Apache-2.0 | [puppeteer-core-v26.3.0](https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.3.0) signed | 96010 | Selenium (partial) |
 | [Cypress](https://github.com/cypress-io/cypress) | TypeScript | MIT | [v16.7.0](https://github.com/cypress-io/cypress/releases/tag/v16.7.0) | 51128 | Selenium (partial) |
 | [Selenium](https://github.com/SeleniumHQ/selenium) | Java | Apache-2.0 | [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) signed | 34683 | none |

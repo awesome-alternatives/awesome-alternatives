@@ -16,7 +16,7 @@ Play and organise a local music library or stream it from your own server, and f
 | [ncmpcpp](https://github.com/ncmpcpp/ncmpcpp) | C++ | GPL-2.0 | [0.10.1](https://github.com/ncmpcpp/ncmpcpp/releases/tag/0.10.1) signed | 2515 | none |
 | [Supersonic](https://github.com/supersonic-app/supersonic) | Go | GPL-3.0 | [v0.22.1](https://github.com/supersonic-app/supersonic/releases/tag/v0.22.1) | 2458 | Spotify (partial) |
 | [Museeks](https://github.com/martpie/museeks) | TypeScript | MIT | [0.23.4](https://github.com/martpie/museeks/releases/tag/0.23.4) | 2141 | MusicBee (partial) |
-| [DeaDBeeF](https://github.com/DeaDBeeF-Player/deadbeef) | C | Other | [1.10.4](https://github.com/DeaDBeeF-Player/deadbeef/releases/tag/1.10.4) | 2010 | foobar2000 (full), MusicBee (partial) |
+| [DeaDBeeF](https://github.com/DeaDBeeF-Player/deadbeef) | C | Other | [1.10.4](https://github.com/DeaDBeeF-Player/deadbeef/releases/tag/1.10.4) | 2011 | foobar2000 (full), MusicBee (partial) |
 | [Quod Libet](https://github.com/quodlibet/quodlibet) | Python | GPL-2.0 | [release-4.7.1](https://github.com/quodlibet/quodlibet/releases/tag/release-4.7.1) | 1780 | MusicBee (partial) |
 | [Audacious](https://github.com/audacious-media-player/audacious) | C++ | Other | [audacious-4.6.2](https://github.com/audacious-media-player/audacious/releases/tag/audacious-4.6.2) | 1337 | foobar2000 (partial) |
 | [puddletag](https://github.com/puddletag/puddletag) | Python | GPL-3.0 | [3.0.0](https://github.com/puddletag/puddletag/releases/tag/3.0.0) | 670 | Mp3tag (full) |

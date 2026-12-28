@@ -10,6 +10,6 @@ Declare schemas and validate data against them at runtime.
 | [Ajv](https://github.com/ajv-validator/ajv) | TypeScript | MIT | [v8.21.0](https://github.com/ajv-validator/ajv/releases/tag/v8.21.0) signed | 14915 | Joi (partial), Zod (partial) |
 | [class-validator](https://github.com/typestack/class-validator) | TypeScript | MIT | [v0.15.1](https://github.com/typestack/class-validator/releases/tag/v0.15.1) signed | 11855 | Joi (partial) |
 | [Valibot](https://github.com/open-circle/valibot) | TypeScript | MIT | [v1.6.0](https://github.com/open-circle/valibot/releases/tag/v1.6.0) signed | 9193 | Zod (full), Yup (full) |
-| [ArkType](https://github.com/arktypeio/arktype) | TypeScript | MIT | [arktype@3.0.0](https://github.com/arktypeio/arktype/releases/tag/arktype%403.0.0) signed | 7965 | Zod (full) |
+| [ArkType](https://github.com/arktypeio/arktype) | TypeScript | MIT | [arktype@3.0.0](https://github.com/arktypeio/arktype/releases/tag/arktype%403.0.0) signed | 7966 | Zod (full) |
 
 [All categories](../README.md#catalog)

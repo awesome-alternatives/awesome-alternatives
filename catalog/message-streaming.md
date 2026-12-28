@@ -6,7 +6,7 @@ Durable, partitioned logs for events and messages.
 |---|---|---|---|---:|---|
 | [Apache Kafka](https://github.com/apache/kafka) | Java | Apache-2.0 | [4.4.0](https://github.com/apache/kafka/releases/tag/4.4.0) | 34564 | Confluent Cloud (full), Amazon SQS (partial) |
 | [NSQ](https://github.com/nsqio/nsq) | Go | MIT | [v1.3.0](https://github.com/nsqio/nsq/releases/tag/v1.3.0) | 25777 | Amazon SQS (partial) |
-| [Apache RocketMQ](https://github.com/apache/rocketmq) | Java | Apache-2.0 | [rocketmq-all-5.5.1](https://github.com/apache/rocketmq/releases/tag/rocketmq-all-5.5.1) signed | 22680 | Apache Kafka (full) |
+| [Apache RocketMQ](https://github.com/apache/rocketmq) | Java | Apache-2.0 | [rocketmq-all-5.5.1](https://github.com/apache/rocketmq/releases/tag/rocketmq-all-5.5.1) signed | 22681 | Apache Kafka (full) |
 | [NATS](https://github.com/nats-io/nats-server) | Go | Apache-2.0 | [v2.15.4](https://github.com/nats-io/nats-server/releases/tag/v2.15.4) signed | 21457 | Apache Kafka (partial), Amazon SQS (partial) |
 | [Apache Pulsar](https://github.com/apache/pulsar) | Java | Apache-2.0 | [v5.0.2](https://github.com/apache/pulsar/releases/tag/v5.0.2) signed | 15426 | Apache Kafka (full) |
 | [RabbitMQ](https://github.com/rabbitmq/rabbitmq-server) | JavaScript | Other | [v4.4.2](https://github.com/rabbitmq/rabbitmq-server/releases/tag/v4.4.2) signed | 14022 | Amazon SQS (full), Apache Kafka (partial), Amazon MQ (drop-in) |
@@ -18,6 +18,6 @@ Durable, partitioned logs for events and messages.
 | [ElasticMQ](https://github.com/softwaremill/elasticmq) | Scala | Apache-2.0 | [v2.0.0-rc1](https://github.com/softwaremill/elasticmq/releases/tag/v2.0.0-rc1) | 2971 | Amazon SQS (drop-in) |
 | [Apache ActiveMQ](https://github.com/apache/activemq) | Java | Apache-2.0 | [activemq-6.4.1](https://github.com/apache/activemq/releases/tag/activemq-6.4.1) | 2464 | Amazon MQ (full) |
 | [Apache ActiveMQ Artemis](https://github.com/apache/artemis) | Java | Apache-2.0 | [2.58.0](https://github.com/apache/artemis/releases/tag/2.58.0) | 1078 | Amazon MQ (partial) |
-| [LavinMQ](https://github.com/cloudamqp/lavinmq) | Crystal | Apache-2.0 | [v2.12.1](https://github.com/cloudamqp/lavinmq/releases/tag/v2.12.1) | 1054 | RabbitMQ (partial) |
+| [LavinMQ](https://github.com/cloudamqp/lavinmq) | Crystal | Apache-2.0 | [v2.12.1](https://github.com/cloudamqp/lavinmq/releases/tag/v2.12.1) | 1056 | RabbitMQ (partial) |
 
 [All categories](../README.md#catalog)
