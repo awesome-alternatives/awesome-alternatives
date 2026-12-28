@@ -7708,7 +7708,6 @@
   {"type":"released","slug":"nextcloud-forms","at":"2026-11-20T08:00:02.414Z","commit":"bdb270e9a66ff926033e6bc69d5ee51638ce5c1a","from":"v5.4.2","to":"v5.4.3"},
   {"type":"released","slug":"undici","at":"2026-11-20T08:00:02.414Z","commit":"bdb270e9a66ff926033e6bc69d5ee51638ce5c1a","from":"v8.12.4","to":"v8.13.0"},
   {"type":"released","slug":"ydb","at":"2026-11-20T08:00:02.414Z","commit":"bdb270e9a66ff926033e6bc69d5ee51638ce5c1a","from":"26.2.1.14","to":"26.2.1.16"},
-  {"type":"released","slug":"ferrflow","at":"2026-11-20T16:34:38.950Z","commit":"e6127768befa6ea30642a9400e8e4eba237cb5e2","from":"v7.36.9","to":"v7.36.10"},
   {"type":"released","slug":"ferrflow","at":"2026-11-20T18:00:39.652Z","commit":"6ce3a0f326011dd01b2c86a0e28ab5245500455f","from":"v7.36.10","to":"v7.37.0"},
   {"type":"released","slug":"2fauth","at":"2026-11-21T05:17:28.205Z","commit":"c97c391c17cace8b05d9f15e7613ea401691b32d","from":"v9.0.1","to":"v9.0.2"},
   {"type":"released","slug":"4ga-boards","at":"2026-11-21T05:17:28.205Z","commit":"c97c391c17cace8b05d9f15e7613ea401691b32d","from":"v3.3.15","to":"v3.3.16"},
@@ -12618,5 +12617,6 @@
   {"type":"released","slug":"seatsurfing","at":"2026-12-28T09:05:05.766Z","commit":null,"from":"v1.151.1","to":"v1.151.2"},
   {"type":"released","slug":"tududi","at":"2026-12-28T09:05:05.766Z","commit":null,"from":"v2.1.10","to":"v2.1.11"},
   {"type":"released","slug":"wakapi","at":"2026-12-28T09:05:05.766Z","commit":null,"from":"2.20.0","to":"2.20.1"},
-  {"type":"released","slug":"watchexec","at":"2026-12-28T09:05:05.766Z","commit":null,"from":"v2.9.1","to":"v2.10.0"}
+  {"type":"released","slug":"watchexec","at":"2026-12-28T09:05:05.766Z","commit":null,"from":"v2.9.1","to":"v2.10.0"},
+  {"type":"released","slug":"ferrflow","at":"2026-12-28T09:40:09.499Z","commit":null,"from":"v7.37.9","to":"v7.37.10"}
 ]
