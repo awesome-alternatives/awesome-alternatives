@@ -4,10 +4,10 @@ Watch processes and resource use from a terminal.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [btop](https://github.com/aristocratos/btop) | C++ | Apache-2.0 | [v1.4.8](https://github.com/aristocratos/btop/releases/tag/v1.4.8) | 35890 | htop (full) |
-| [Glances](https://github.com/nicolargo/glances) | Python | Other | [v5.0.1](https://github.com/nicolargo/glances/releases/tag/v5.0.1) | 34155 | htop (full) |
-| [bottom](https://github.com/ClementTsang/bottom) | Rust | MIT | [0.16.1](https://github.com/ClementTsang/bottom/releases/tag/0.16.1) signed | 14481 | htop (full) |
-| [bandwhich](https://github.com/imsnif/bandwhich) | Rust | MIT | [v0.23.1](https://github.com/imsnif/bandwhich/releases/tag/v0.23.1) signed | 12195 | GlassWire (partial) |
+| [btop](https://github.com/aristocratos/btop) | C++ | Apache-2.0 | [v1.4.8](https://github.com/aristocratos/btop/releases/tag/v1.4.8) | 35898 | htop (full) |
+| [Glances](https://github.com/nicolargo/glances) | Python | Other | [v5.0.1](https://github.com/nicolargo/glances/releases/tag/v5.0.1) | 34158 | htop (full) |
+| [bottom](https://github.com/ClementTsang/bottom) | Rust | MIT | [0.16.1](https://github.com/ClementTsang/bottom/releases/tag/0.16.1) signed | 14485 | htop (full) |
+| [bandwhich](https://github.com/imsnif/bandwhich) | Rust | MIT | [v0.23.1](https://github.com/imsnif/bandwhich/releases/tag/v0.23.1) signed | 12193 | GlassWire (partial) |
 | [nvtop](https://github.com/Syllo/nvtop) | C | Other | [4.0.0](https://github.com/Syllo/nvtop/releases/tag/4.0.0) | 11248 | none |
 | [htop](https://github.com/htop-dev/htop) | C | GPL-2.0 | [3.5.3](https://github.com/htop-dev/htop/releases/tag/3.5.3) | 8539 | none |
 | [procs](https://github.com/dalance/procs) | Rust | MIT | [v0.14.12](https://github.com/dalance/procs/releases/tag/v0.14.12) | 6335 | htop (partial) |

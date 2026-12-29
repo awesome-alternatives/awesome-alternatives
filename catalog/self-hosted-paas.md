@@ -4,10 +4,10 @@ Deploy apps and databases to your own servers from a git push or a dashboard.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Coolify](https://github.com/coollabsio/coolify) | PHP | Apache-2.0 | [v4.7.13](https://github.com/coollabsio/coolify/releases/tag/v4.7.13) | 68809 | Heroku (full), Render (full), Railway (full), Vercel (partial), Netlify (partial) |
-| [Dokploy](https://github.com/Dokploy/dokploy) | TypeScript | Other | [v0.32.1](https://github.com/Dokploy/dokploy/releases/tag/v0.32.1) signed | 39268 | Heroku (full), Render (full), Railway (full), Vercel (partial), Netlify (partial) |
-| [Dokku](https://github.com/dokku/dokku) | Go | MIT | [v0.38.34](https://github.com/dokku/dokku/releases/tag/v0.38.34) | 32291 | Heroku (full) |
-| [Sealos](https://github.com/labring/sealos) | Go | Other | [v5.2.0](https://github.com/labring/sealos/releases/tag/v5.2.0) signed | 18443 | Heroku (partial) |
+| [Coolify](https://github.com/coollabsio/coolify) | PHP | Apache-2.0 | [v4.7.13](https://github.com/coollabsio/coolify/releases/tag/v4.7.13) | 68820 | Heroku (full), Render (full), Railway (full), Vercel (partial), Netlify (partial) |
+| [Dokploy](https://github.com/Dokploy/dokploy) | TypeScript | Other | [v0.32.1](https://github.com/Dokploy/dokploy/releases/tag/v0.32.1) signed | 39275 | Heroku (full), Render (full), Railway (full), Vercel (partial), Netlify (partial) |
+| [Dokku](https://github.com/dokku/dokku) | Go | MIT | [v0.38.34](https://github.com/dokku/dokku/releases/tag/v0.38.34) | 32292 | Heroku (full) |
+| [Sealos](https://github.com/labring/sealos) | Go | Other | [v5.2.0](https://github.com/labring/sealos/releases/tag/v5.2.0) signed | 18446 | Heroku (partial) |
 | [CapRover](https://github.com/caprover/caprover) | TypeScript | Other | [v1.17.0](https://github.com/caprover/caprover/releases/tag/v1.17.0) signed | 15225 | Heroku (full), Vercel (partial), Netlify (partial), Railway (full), Render (full) |
 | [Kamal](https://github.com/basecamp/kamal) | Ruby | MIT | [v2.13.0](https://github.com/basecamp/kamal/releases/tag/v2.13.0) | 14832 | Heroku (partial) |
 | [Piku](https://github.com/piku/piku) | Python | MIT | [v1.0.0](https://github.com/piku/piku/releases/tag/v1.0.0) signed | 6604 | Heroku (partial) |

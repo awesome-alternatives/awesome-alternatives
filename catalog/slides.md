@@ -4,10 +4,10 @@ Write presentations, often from Markdown or code instead of a visual editor.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [reveal.js](https://github.com/hakimel/reveal.js) | JavaScript | MIT | [6.0.2](https://github.com/hakimel/reveal.js/releases/tag/6.0.2) | 72833 | Microsoft PowerPoint (partial), Google Slides (partial), Keynote (partial) |
-| [Slidev](https://github.com/slidevjs/slidev) | TypeScript | MIT | [v53.6.0](https://github.com/slidevjs/slidev/releases/tag/v53.6.0) signed | 49979 | Microsoft PowerPoint (partial), Google Slides (partial), Keynote (partial) |
-| [Presenton](https://github.com/presenton/presenton) | TypeScript | Apache-2.0 | [electron-v0.9.13-beta](https://github.com/presenton/presenton/releases/tag/electron-v0.9.13-beta) signed | 12486 | Canva (partial) |
-| [presenterm](https://github.com/mfontanini/presenterm) | Rust | BSD-2-Clause | [v0.16.1](https://github.com/mfontanini/presenterm/releases/tag/v0.16.1) signed | 9053 | Microsoft PowerPoint (partial), Keynote (partial) |
-| [Marp CLI](https://github.com/marp-team/marp-cli) | TypeScript | MIT | [v4.5.1](https://github.com/marp-team/marp-cli/releases/tag/v4.5.1) | 3985 | Microsoft PowerPoint (partial), Google Slides (partial), Keynote (partial) |
+| [reveal.js](https://github.com/hakimel/reveal.js) | JavaScript | MIT | [6.0.2](https://github.com/hakimel/reveal.js/releases/tag/6.0.2) | 72835 | Microsoft PowerPoint (partial), Google Slides (partial), Keynote (partial) |
+| [Slidev](https://github.com/slidevjs/slidev) | TypeScript | MIT | [v54.0.0](https://github.com/slidevjs/slidev/releases/tag/v54.0.0) signed | 49982 | Microsoft PowerPoint (partial), Google Slides (partial), Keynote (partial) |
+| [Presenton](https://github.com/presenton/presenton) | TypeScript | Apache-2.0 | [electron-v0.9.13-beta](https://github.com/presenton/presenton/releases/tag/electron-v0.9.13-beta) signed | 12491 | Canva (partial) |
+| [presenterm](https://github.com/mfontanini/presenterm) | Rust | BSD-2-Clause | [v0.16.1](https://github.com/mfontanini/presenterm/releases/tag/v0.16.1) signed | 9054 | Microsoft PowerPoint (partial), Keynote (partial) |
+| [Marp CLI](https://github.com/marp-team/marp-cli) | TypeScript | MIT | [v4.5.1](https://github.com/marp-team/marp-cli/releases/tag/v4.5.1) | 3986 | Microsoft PowerPoint (partial), Google Slides (partial), Keynote (partial) |
 
 [All categories](../README.md#catalog)

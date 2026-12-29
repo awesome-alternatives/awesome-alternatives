@@ -7,10 +7,10 @@ Compile, test and package projects from a declared build, for C, C++, the JVM an
 | [Gradle](https://github.com/gradle/gradle) | Groovy | Apache-2.0 | [v9.9.4](https://github.com/gradle/gradle/releases/tag/v9.9.4) signed | 18994 | Apache Maven (full) |
 | [Ninja](https://github.com/ninja-build/ninja) | C++ | Apache-2.0 | [v1.13.2](https://github.com/ninja-build/ninja/releases/tag/v1.13.2) | 13451 | none |
 | [Xmake](https://github.com/xmake-io/xmake) | Lua | Apache-2.0 | [v3.1.3](https://github.com/xmake-io/xmake/releases/tag/v3.1.3) | 12415 | Meson (full) |
-| [sccache](https://github.com/mozilla/sccache) | Rust | Apache-2.0 | [v0.23.0](https://github.com/mozilla/sccache/releases/tag/v0.23.0) | 8211 | ccache (full) |
+| [sccache](https://github.com/mozilla/sccache) | Rust | Apache-2.0 | [v0.23.0](https://github.com/mozilla/sccache/releases/tag/v0.23.0) | 8230 | ccache (full) |
 | [CMake](https://github.com/Kitware/CMake) | C | BSD-3-Clause | [v4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) signed | 8206 | none |
 | [Meson](https://github.com/mesonbuild/meson) | Python | Apache-2.0 | [1.13.1](https://github.com/mesonbuild/meson/releases/tag/1.13.1) signed | 6705 | CMake (full) |
-| [Apache Maven](https://github.com/apache/maven) | Java | Apache-2.0 | [maven-3.10.3](https://github.com/apache/maven/releases/tag/maven-3.10.3) | 5405 | Gradle (full) |
+| [Apache Maven](https://github.com/apache/maven) | Java | Apache-2.0 | [maven-3.10.3](https://github.com/apache/maven/releases/tag/maven-3.10.3) | 5406 | Gradle (full) |
 | [sbt](https://github.com/sbt/sbt) | Scala | Apache-2.0 | [v2.1.4](https://github.com/sbt/sbt/releases/tag/v2.1.4) signed | 4960 | Apache Maven (partial) |
 | [Premake](https://github.com/premake/premake-core) | C | BSD-3-Clause | [v5.0.0](https://github.com/premake/premake-core/releases/tag/v5.0.0) signed | 3662 | Meson (partial) |
 | [ccache](https://github.com/ccache/ccache) | C++ | Other | [v4.14.4](https://github.com/ccache/ccache/releases/tag/v4.14.4) signed | 3047 | none |
