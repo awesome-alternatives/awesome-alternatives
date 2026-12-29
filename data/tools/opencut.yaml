@@ -1,5 +1,5 @@
 name: OpenCut
-repository: https://github.com/OpenCut-app/OpenCut
+repository: https://github.com/OpenCut-app/editor
 category: video-editing
 replaces:
   - tool: capcut
