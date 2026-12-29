@@ -13,5 +13,6 @@ Drive real browsers for end-to-end tests.
 | [WebdriverIO](https://github.com/webdriverio/webdriverio) | TypeScript | MIT | [v10.2.0](https://github.com/webdriverio/webdriverio/releases/tag/v10.2.0) | 9912 | Selenium (full) |
 | [TestCafe](https://github.com/DevExpress/testcafe) | JavaScript | MIT | [v3.7.10](https://github.com/DevExpress/testcafe/releases/tag/v3.7.10) signed | 9891 | Selenium (partial) |
 | [agent-qa](https://github.com/vostride/agent-qa) | TypeScript | Apache-2.0 | [v0.3.16](https://github.com/vostride/agent-qa/releases/tag/v0.3.16) | 847 | Playwright (partial) |
+| [LocIn CLI](https://github.com/LocIn-AI/locin-cli) | TypeScript | MIT | [v1.6.2](https://github.com/LocIn-AI/locin-cli/releases/tag/v1.6.2) signed | 0 | Playwright (partial) |
 
 [All categories](../README.md#catalog)

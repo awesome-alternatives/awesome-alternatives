@@ -1,6 +1,6 @@
 {
   "stats": {
-    "tools": 2770,
+    "tools": 2771,
     "categories": 344,
     "targets": 928,
     "verified": 6
@@ -19798,6 +19798,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "LocIn-AI": {
+      "login": "LocIn-AI",
+      "kind": "organization",
+      "name": "LocIn AI",
+      "bio": "Your agent translates your app. LocIn checks every string.",
+      "website": "https://locin.dev",
+      "url": "https://github.com/LocIn-AI"
     }
   },
   "tools": [
@@ -172223,6 +172231,86 @@
           ]
         }
       ],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
+    },
+    {
+      "slug": "locin-cli",
+      "name": "LocIn CLI",
+      "repository": "https://github.com/LocIn-AI/locin-cli",
+      "category": "browser-testing",
+      "replaces": [
+        {
+          "tool": "playwright",
+          "fit": "partial",
+          "note": "Uses Playwright to check for clipped text across locales and screen sizes without writing a test script. Custom user flows still need their own tests."
+        }
+      ],
+      "affiliation": null,
+      "website": "https://locin.dev/developers/cli",
+      "path": null,
+      "addedAt": "2026-12-29T12:17:39.000Z",
+      "editedAt": "2026-12-29T12:17:39.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "LocIn-AI/locin-cli",
+        "description": "Check your app in multiple languages with screenshots, catch broken layouts, and translate i18next files from the terminal.",
+        "homepage": "https://locin.dev/developers/cli",
+        "language": "TypeScript",
+        "license": "MIT",
+        "stars": 0,
+        "forks": 5,
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "cli",
+          "cursor",
+          "i18n",
+          "i18next",
+          "internationalization",
+          "localization",
+          "playwright",
+          "translation",
+          "visual-testing"
+        ],
+        "databaseId": 1162964478,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-02-20T22:56:54Z",
+        "pushedAt": "2026-12-29T04:04:13Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-29",
+        "stars": [0]
+      },
+      "release": {
+        "tag": "v1.6.2",
+        "publishedAt": "2026-12-28T15:50:55Z",
+        "url": "https://github.com/LocIn-AI/locin-cli/releases/tag/v1.6.2",
+        "source": "release",
+        "signed": true
+      },
+      "releases": [
+        {
+          "tag": "v1.6.2",
+          "name": "LocIn CLI 1.6.2 · Six optional localization skills",
+          "publishedAt": "2026-12-28T15:50:55Z",
+          "url": "https://github.com/LocIn-AI/locin-cli/releases/tag/v1.6.2",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 1,
+        "capped": false
+      },
+      "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
       "flags": [],

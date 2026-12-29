@@ -12704,5 +12704,6 @@
   {"type":"released","slug":"tududi","at":"2026-12-29T10:33:50.375Z","commit":null,"from":"v2.1.12","to":"v2.2.0"},
   {"type":"released","slug":"vim","at":"2026-12-29T10:33:50.375Z","commit":null,"from":"v9.2.1617","to":"v9.2.1619"},
   {"type":"released","slug":"voxtmini","at":"2026-12-29T10:33:50.375Z","commit":null,"from":"v0.1.2","to":"v0.1.3"},
-  {"type":"released","slug":"windmill","at":"2026-12-29T10:33:50.375Z","commit":null,"from":"v1.922.0","to":"v1.922.1"}
+  {"type":"released","slug":"windmill","at":"2026-12-29T10:33:50.375Z","commit":null,"from":"v1.922.0","to":"v1.922.1"},
+  {"type":"added","slug":"locin-cli","at":"2026-12-29T12:19:11.089Z","commit":null}
 ]
