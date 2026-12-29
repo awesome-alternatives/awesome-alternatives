@@ -183806,7 +183806,7 @@
     {
       "slug": "meshcentral",
       "name": "MeshCentral",
-      "repository": "https://github.com/Ylianst/MeshCentral",
+      "repository": "https://github.com/MeshCentral-org/MeshCentral",
       "category": "remote-desktop",
       "replaces": [
         {
@@ -183828,7 +183828,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-09-24T17:57:37.549Z",
-      "editedAt": "2026-10-07T06:47:15.000Z",
+      "editedAt": "2026-12-29T10:33:18.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "MeshCentral-org/MeshCentral",
@@ -183837,7 +183837,7 @@
         "language": "JavaScript",
         "license": "Apache-2.0",
         "stars": 8000,
-        "forks": 1161,
+        "forks": 1162,
         "topics": [
           "amt",
           "file-transfer",
@@ -183851,13 +183851,13 @@
         "fork": false,
         "private": false,
         "createdAt": "2017-08-28T16:21:11Z",
-        "pushedAt": "2026-12-29T00:45:38Z",
+        "pushedAt": "2026-12-29T08:57:27Z",
         "defaultBranch": "master"
       },
       "trend": {
         "stars": 224,
         "exact": true,
-        "since": "2026-11-29T05:17:48.001Z"
+        "since": "2026-11-29T10:34:23.507Z"
       },
       "starHistory": {
         "from": "2026-11-28",
@@ -183914,9 +183914,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": [
