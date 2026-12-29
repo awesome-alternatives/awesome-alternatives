@@ -164796,27 +164796,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-12-29T12:12:52Z",
+        "pushedAt": "2026-12-29T14:11:28Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-11-29T12:18:15.731Z"
+        "since": "2026-11-29T14:12:28.845Z"
       },
       "starHistory": {
         "from": "2026-11-28",
         "stars": [8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,10,10,10]
       },
       "release": {
-        "tag": "site@2026.12.27",
-        "publishedAt": "2026-12-28T21:30:59Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.27",
+        "tag": "site@2026.12.28",
+        "publishedAt": "2026-12-29T14:11:37Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.28",
         "source": "release",
         "signed": true,
-        "tagOid": "430393048d623500ddfc6dadf5d05feea9f6ad28"
+        "tagOid": "9d513cbf2c772a144ec12b903d647732207e438b"
       },
       "releases": [
+        {
+          "tag": "site@2026.12.28",
+          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.6.0 (#1029)",
+          "publishedAt": "2026-12-29T14:11:37Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.28",
+          "prerelease": false
+        },
         {
           "tag": "site@2026.12.27",
           "name": "fix(deps): update dependency @fontsource/archivo to v6 (#1024)",
@@ -164843,13 +164850,6 @@
           "name": "feat(site): show the language switch and the GitHub link as icons (#1016)",
           "publishedAt": "2026-12-26T14:17:18Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.24",
-          "prerelease": false
-        },
-        {
-          "tag": "site@2026.12.23",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.1.2 (#995)",
-          "publishedAt": "2026-12-12T16:06:04Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.23",
           "prerelease": false
         }
       ],
