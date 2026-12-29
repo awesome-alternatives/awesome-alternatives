@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.146.27] - 2026-12-29
+
+### Bug Fixes
+
+- chore(catalog): refresh locin-cli
+
 ## [0.146.26] - 2026-12-29
 
 ### Bug Fixes
