@@ -4,13 +4,13 @@ Fine-tune language and diffusion models on your own data and GPUs.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Unsloth](https://github.com/unslothai/unsloth) | Python | Apache-2.0 | [v0.1.942-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta) signed | 85533 | Amazon SageMaker (partial) |
-| [LLaMA-Factory](https://github.com/hiyouga/LlamaFactory) | Python | Apache-2.0 | [v0.9.5](https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.5) signed | 76736 | Amazon SageMaker (partial), Vertex AI (partial) |
-| [TRL](https://github.com/huggingface/trl) | Python | Apache-2.0 | [v1.20.0](https://github.com/huggingface/trl/releases/tag/v1.20.0) | 20111 | Vertex AI (partial) |
-| [AI Toolkit](https://github.com/ostris/ai-toolkit) | Python | MIT | none | 13002 | Kohya's GUI (partial) |
-| [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Python | Apache-2.0 | [v0.22.0](https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.22.0) signed | 12828 | Amazon SageMaker (partial), Vertex AI (partial) |
-| [Kohya's GUI](https://github.com/bmaltais/kohya_ss) | Python | Apache-2.0 | [v28.2.0](https://github.com/bmaltais/kohya_ss/releases/tag/v28.2.0) signed | 12704 | none |
+| [Unsloth](https://github.com/unslothai/unsloth) | Python | Apache-2.0 | [v0.1.943-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta) signed | 85644 | Amazon SageMaker (partial) |
+| [LLaMA-Factory](https://github.com/hiyouga/LlamaFactory) | Python | Apache-2.0 | [v0.9.5](https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.5) signed | 76741 | Amazon SageMaker (partial), Vertex AI (partial) |
+| [TRL](https://github.com/huggingface/trl) | Python | Apache-2.0 | [v1.20.0](https://github.com/huggingface/trl/releases/tag/v1.20.0) | 20118 | Vertex AI (partial) |
+| [AI Toolkit](https://github.com/ostris/ai-toolkit) | Python | MIT | none | 13006 | Kohya's GUI (partial) |
+| [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Python | Apache-2.0 | [v0.22.0](https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.22.0) signed | 12830 | Amazon SageMaker (partial), Vertex AI (partial) |
+| [Kohya's GUI](https://github.com/bmaltais/kohya_ss) | Python | Apache-2.0 | [v28.2.0](https://github.com/bmaltais/kohya_ss/releases/tag/v28.2.0) signed | 12702 | none |
 | [torchtune](https://github.com/meta-pytorch/torchtune) | Python | BSD-3-Clause | [v0.6.1](https://github.com/meta-pytorch/torchtune/releases/tag/v0.6.1) signed | 5845 | Amazon SageMaker (partial) |
-| [OneTrainer](https://github.com/Nerogar/OneTrainer) | Python | AGPL-3.0 | [pre-upgrade](https://github.com/Nerogar/OneTrainer/releases/tag/pre-upgrade) signed | 3305 | Kohya's GUI (partial) |
+| [OneTrainer](https://github.com/Nerogar/OneTrainer) | Python | AGPL-3.0 | [pre-upgrade](https://github.com/Nerogar/OneTrainer/releases/tag/pre-upgrade) signed | 3306 | Kohya's GUI (partial) |
 
 [All categories](../README.md#catalog)

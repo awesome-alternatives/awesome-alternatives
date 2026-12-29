@@ -4,18 +4,18 @@ Host email for your own domains, archive and search every message for retention,
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2) signed | 19835 | Google Workspace (partial) |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.4.0](https://github.com/stalwartlabs/stalwart/releases/tag/v1.4.0) | 17318 | Google Workspace (partial), Microsoft 365 (partial) |
-| [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17047 | SendGrid (full) |
-| [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15495 | Google Workspace (partial) |
-| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12a](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12a) signed | 13993 | Google Workspace (partial), Microsoft 365 (partial) |
-| [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.82](https://github.com/Mailu/Mailu/releases/tag/2024.06.82) signed | 7707 | Google Workspace (partial) |
+| [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2) signed | 19836 | Google Workspace (partial) |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.4.0](https://github.com/stalwartlabs/stalwart/releases/tag/v1.4.0) | 17341 | Google Workspace (partial), Microsoft 365 (partial) |
+| [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17048 | SendGrid (full) |
+| [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15498 | Google Workspace (partial) |
+| [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12b](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b) signed | 13995 | Google Workspace (partial), Microsoft 365 (partial) |
+| [Mailu](https://github.com/Mailu/Mailu) | Python | Other | [2024.06.84](https://github.com/Mailu/Mailu/releases/tag/2024.06.84) signed | 7709 | Google Workspace (partial) |
 | [Maddy](https://github.com/foxcpp/maddy) | Go | GPL-3.0 | [v0.9.8](https://github.com/foxcpp/maddy/releases/tag/v0.9.8) signed | 6152 | Google Workspace (partial) |
 | [Mox](https://github.com/mjl-/mox) | Go | MIT | [v0.0.18](https://github.com/mjl-/mox/releases/tag/v0.0.18) signed | 6023 | Google Workspace (partial) |
 | [Haraka](https://github.com/haraka/Haraka) | JavaScript | MIT | [v3.6.1](https://github.com/haraka/Haraka/releases/tag/v3.6.1) signed | 5663 | SendGrid (partial) |
-| [Modoboa](https://github.com/modoboa/modoboa) | Python | ISC | [2.14.1](https://github.com/modoboa/modoboa/releases/tag/2.14.1) signed | 3550 | Google Workspace (partial) |
-| [Rspamd](https://github.com/rspamd/rspamd) | C | Other | [4.3.5](https://github.com/rspamd/rspamd/releases/tag/4.3.5) signed | 2588 | Proofpoint (partial) |
-| [Open Archiver](https://github.com/LogicLabs-OU/OpenArchiver) | TypeScript | AGPL-3.0 | [v0.7.0](https://github.com/LogicLabs-OU/OpenArchiver/releases/tag/v0.7.0) signed | 2536 | MailStore (partial), Mimecast (partial) |
+| [Modoboa](https://github.com/modoboa/modoboa) | Python | ISC | [2.14.2](https://github.com/modoboa/modoboa/releases/tag/2.14.2) signed | 3551 | Google Workspace (partial) |
+| [Rspamd](https://github.com/rspamd/rspamd) | C | Other | [4.3.5](https://github.com/rspamd/rspamd/releases/tag/4.3.5) signed | 2589 | Proofpoint (partial) |
+| [Open Archiver](https://github.com/LogicLabs-OU/OpenArchiver) | TypeScript | AGPL-3.0 | [v0.7.0](https://github.com/LogicLabs-OU/OpenArchiver/releases/tag/v0.7.0) signed | 2538 | MailStore (partial), Mimecast (partial) |
 | [WildDuck](https://github.com/zone-eu/wildduck) | JavaScript | EUPL-1.2 | [v1.56.1](https://github.com/zone-eu/wildduck/releases/tag/v1.56.1) signed | 2114 | Google Workspace (partial) |
 | [iRedMail](https://github.com/iredmail/iRedMail) | Shell | GPL-3.0 | [1.8.11](https://github.com/iredmail/iRedMail/releases/tag/1.8.11) | 1867 | Google Workspace (partial) |
 | [parsedmarc](https://github.com/domainaware/parsedmarc) | Python | Apache-2.0 | [11.3.0](https://github.com/domainaware/parsedmarc/releases/tag/11.3.0) | 1329 | dmarcian (partial) |
@@ -27,7 +27,7 @@ Host email for your own domains, archive and search every message for retention,
 | [Cyrus IMAP](https://github.com/cyrusimap/cyrus-imapd) | C | Other | [cyrus-imapd-3.12.5](https://github.com/cyrusimap/cyrus-imapd/releases/tag/cyrus-imapd-3.12.5) | 659 | Google Workspace (partial) |
 | [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD) | C | Other | [7.9.0p0](https://github.com/OpenSMTPD/OpenSMTPD/releases/tag/7.9.0p0) | 593 | Google Workspace (partial) |
 | [chatmail relay](https://github.com/chatmail/relay) | Python | MIT | [1.14.0](https://github.com/chatmail/relay/releases/tag/1.14.0) | 506 | none |
-| [piler](https://github.com/jsuto/piler) | PHP | Other | [piler-1.4.9](https://github.com/jsuto/piler/releases/tag/piler-1.4.9) signed | 376 | MailStore (full), Mimecast (partial) |
+| [piler](https://github.com/jsuto/piler) | PHP | Other | [piler-1.4.9](https://github.com/jsuto/piler/releases/tag/piler-1.4.9) signed | 377 | MailStore (full), Mimecast (partial) |
 | [DmarcSrg](https://github.com/liuch/dmarc-srg) | PHP | GPL-3.0 | [v2.3](https://github.com/liuch/dmarc-srg/releases/tag/v2.3) | 304 | dmarcian (partial) |
 
 [All categories](../README.md#catalog)
