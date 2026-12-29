@@ -5,9 +5,9 @@ Store embeddings and search them by similarity.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Milvus](https://github.com/milvus-io/milvus) | Go | Apache-2.0 | [v3.0.8](https://github.com/milvus-io/milvus/releases/tag/v3.0.8) signed | 46967 | Pinecone (full) |
-| [Qdrant](https://github.com/qdrant/qdrant) | Rust | Apache-2.0 | [v1.21.0](https://github.com/qdrant/qdrant/releases/tag/v1.21.0) signed | 36224 | Pinecone (full) |
-| [Chroma](https://github.com/chroma-core/chroma) | Rust | Apache-2.0 | [1.5.9](https://github.com/chroma-core/chroma/releases/tag/1.5.9) signed | 29971 | Pinecone (partial) |
-| [pgvector](https://github.com/pgvector/pgvector) | C | Other | [v1.0.0](https://github.com/pgvector/pgvector/releases/tag/v1.0.0) | 24144 | Pinecone (partial) |
+| [Qdrant](https://github.com/qdrant/qdrant) | Rust | Apache-2.0 | [v1.21.0](https://github.com/qdrant/qdrant/releases/tag/v1.21.0) signed | 36226 | Pinecone (full) |
+| [Chroma](https://github.com/chroma-core/chroma) | Rust | Apache-2.0 | [1.5.9](https://github.com/chroma-core/chroma/releases/tag/1.5.9) signed | 29970 | Pinecone (partial) |
+| [pgvector](https://github.com/pgvector/pgvector) | C | Other | [v1.0.0](https://github.com/pgvector/pgvector/releases/tag/v1.0.0) | 24145 | Pinecone (partial) |
 | [Weaviate](https://github.com/weaviate/weaviate) | Go | Other | [v1.41.3](https://github.com/weaviate/weaviate/releases/tag/v1.41.3) | 17023 | Pinecone (full) |
 | [LanceDB](https://github.com/lancedb/lancedb) | Rust | Apache-2.0 | [v0.42.1](https://github.com/lancedb/lancedb/releases/tag/v0.42.1) | 12166 | Pinecone (partial) |
 | [Deep Lake](https://github.com/activeloopai/deeplake) | C++ | Apache-2.0 | [v4.5.2](https://github.com/activeloopai/deeplake/releases/tag/v4.5.2) signed | 9292 | Pinecone (partial) |

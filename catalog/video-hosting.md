@@ -14,7 +14,7 @@ Publish videos and live streams on your own site for an audience to watch.
 | [Red5 Server](https://github.com/Red5/red5-server) | HTML | Apache-2.0 | [v2.3.1](https://github.com/Red5/red5-server/releases/tag/v2.3.1) | 3416 | Wowza Streaming Engine (full) |
 | [OvenMediaEngine](https://github.com/OvenMediaLabs/OvenMediaEngine) | C++ | AGPL-3.0 | [v0.21.3](https://github.com/OvenMediaLabs/OvenMediaEngine/releases/tag/v0.21.3) | 3321 | Wowza Streaming Engine (full) |
 | [AVideo](https://github.com/WWBN/AVideo) | PHP | Other | [v29.22.0](https://github.com/WWBN/AVideo/releases/tag/v29.22.0) | 2114 | YouTube (partial), Vimeo (partial), Twitch (partial) |
-| [Fireshare](https://github.com/fireshare-app/fireshare) | Python | GPL-3.0 | [v2.0.2](https://github.com/fireshare-app/fireshare/releases/tag/v2.0.2) signed | 1577 | YouTube (partial) |
+| [Fireshare](https://github.com/fireshare-app/fireshare) | Python | GPL-3.0 | [v2.0.2](https://github.com/fireshare-app/fireshare/releases/tag/v2.0.2) signed | 1578 | YouTube (partial) |
 | [ClipBucket](https://github.com/MacWarrior/clipbucket-v5) | JavaScript | Other | [5.5.3-#250](https://github.com/MacWarrior/clipbucket-v5/releases/tag/5.5.3-%23250) signed | 184 | YouTube (partial), Vimeo (partial) |
 
 [All categories](../README.md#catalog)

@@ -4,8 +4,8 @@ Self-hosted repositories, code review and issues.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Gitea](https://github.com/go-gitea/gitea) | Go | MIT | [v29.0.0](https://github.com/go-gitea/gitea/releases/tag/v29.0.0) | 59912 | GitLab (full), GitHub (full), Jenkins (partial), Bitbucket (full), Gogs (full) |
-| [Gogs](https://github.com/gogs/gogs) | Go | MIT | [v0.14.4](https://github.com/gogs/gogs/releases/tag/v0.14.4) signed | 48081 | GitHub (partial), Bitbucket (partial) |
+| [Gitea](https://github.com/go-gitea/gitea) | Go | MIT | [v29.0.0](https://github.com/go-gitea/gitea/releases/tag/v29.0.0) | 59910 | GitLab (full), GitHub (full), Jenkins (partial), Bitbucket (full), Gogs (full) |
+| [Gogs](https://github.com/gogs/gogs) | Go | MIT | [v0.14.4](https://github.com/gogs/gogs/releases/tag/v0.14.4) signed | 48082 | GitHub (partial), Bitbucket (partial) |
 | [Harness Open Source](https://github.com/harness/harness) | Go | Apache-2.0 | [v2.28.4](https://github.com/harness/harness/releases/tag/v2.28.4) signed | 39185 | GitHub (full), GitLab (full) |
 | [GitLab](https://github.com/gitlabhq/gitlabhq) | Ruby | Other | [v19.5.1](https://github.com/gitlabhq/gitlabhq/releases/tag/v19.5.1) | 24538 | GitHub (full), Jenkins (partial), Bitbucket (full) |
 | [OneDev](https://github.com/theonedev/onedev) | Java | MIT | [v17.2.13](https://github.com/theonedev/onedev/releases/tag/v17.2.13) | 15446 | GitLab (full), GitHub (full), Jenkins (partial), Bitbucket (full) |

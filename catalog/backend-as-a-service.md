@@ -4,9 +4,9 @@ Auth, database, storage and APIs for an app, without writing the backend.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Supabase](https://github.com/supabase/supabase) | TypeScript | Apache-2.0 | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) signed | 116586 | Firebase (full) |
-| [PocketBase](https://github.com/pocketbase/pocketbase) archived | Go | MIT | [v0.40.6](https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6) | 61646 | Firebase (partial) |
-| [Appwrite](https://github.com/appwrite/appwrite) | TypeScript | BSD-3-Clause | [2.8.2](https://github.com/appwrite/appwrite/releases/tag/2.8.2) signed | 59554 | Firebase (full) |
+| [Supabase](https://github.com/supabase/supabase) | TypeScript | Apache-2.0 | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) signed | 116589 | Firebase (full) |
+| [PocketBase](https://github.com/pocketbase/pocketbase) archived | Go | MIT | [v0.40.6](https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6) | 61647 | Firebase (partial) |
+| [Appwrite](https://github.com/appwrite/appwrite) | TypeScript | BSD-3-Clause | [2.8.2](https://github.com/appwrite/appwrite/releases/tag/2.8.2) signed | 59555 | Firebase (full) |
 | [Hasura GraphQL Engine](https://github.com/hasura/graphql-engine) | TypeScript | Apache-2.0 | [v2.50.12](https://github.com/hasura/graphql-engine/releases/tag/v2.50.12) | 32131 | Firebase (partial) |
 | [Parse Server](https://github.com/parse-community/parse-server) | JavaScript | Apache-2.0 | [9.12.0](https://github.com/parse-community/parse-server/releases/tag/9.12.0) | 21397 | Firebase (full) |
 | [Convex](https://github.com/convex/convex-backend) | TypeScript | Other | [precompiled-2026-12-21-26984c6](https://github.com/convex/convex-backend/releases/tag/precompiled-2026-12-21-26984c6) | 12887 | Firebase (full) |

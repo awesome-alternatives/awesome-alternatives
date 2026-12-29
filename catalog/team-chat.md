@@ -5,11 +5,11 @@ Self-hosted messaging for teams.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | TypeScript | Other | [9.1.2](https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.2) | 46930 | Mattermost (full), Slack (full), Microsoft Teams (partial) |
-| [Mattermost](https://github.com/mattermost/mattermost) | TypeScript | Other | [v11.7.18](https://github.com/mattermost/mattermost/releases/tag/v11.7.18) signed | 39989 | Slack (full), Microsoft Teams (partial) |
-| [Zulip](https://github.com/zulip/zulip) | Python | Apache-2.0 | [13.5](https://github.com/zulip/zulip/releases/tag/13.5) | 26584 | Mattermost (full), Slack (full) |
-| [Tinode](https://github.com/tinode/chat) | Go | GPL-3.0 | [v0.25.5](https://github.com/tinode/chat/releases/tag/v0.25.5) signed | 13620 | WhatsApp (partial) |
+| [Mattermost](https://github.com/mattermost/mattermost) | TypeScript | Other | [v11.7.18](https://github.com/mattermost/mattermost/releases/tag/v11.7.18) signed | 39987 | Slack (full), Microsoft Teams (partial) |
+| [Zulip](https://github.com/zulip/zulip) | Python | Apache-2.0 | [13.5](https://github.com/zulip/zulip/releases/tag/13.5) | 26585 | Mattermost (full), Slack (full) |
+| [Tinode](https://github.com/tinode/chat) | Go | GPL-3.0 | [v0.25.5](https://github.com/tinode/chat/releases/tag/v0.25.5) signed | 13621 | WhatsApp (partial) |
 | [Fluxer](https://github.com/fluxerapp/fluxer) | TypeScript | AGPL-3.0 | [fluxer-release@2026.1229.53243](https://github.com/fluxerapp/fluxer/releases/tag/fluxer-release%402026.1229.53243) signed | 11923 | Discord (full) |
-| [Mumble](https://github.com/mumble-voip/mumble) | C++ | Other | [v1.5.939](https://github.com/mumble-voip/mumble/releases/tag/v1.5.939) | 8502 | Discord (partial) |
+| [Mumble](https://github.com/mumble-voip/mumble) | C++ | Other | [v1.5.939](https://github.com/mumble-voip/mumble/releases/tag/v1.5.939) | 8501 | Discord (partial) |
 | [ejabberd](https://github.com/processone/ejabberd) | Erlang | Other | [26.12](https://github.com/processone/ejabberd/releases/tag/26.12) | 6770 | Slack (partial) |
 | [Synapse](https://github.com/element-hq/synapse) | Python | AGPL-3.0 | [v1.167.1](https://github.com/element-hq/synapse/releases/tag/v1.167.1) signed | 4910 | Slack (partial), Microsoft Teams (partial), Discord (partial) |
 | [Campfire](https://github.com/basecamp/once-campfire) | Ruby | MIT | [v1.11.0](https://github.com/basecamp/once-campfire/releases/tag/v1.11.0) signed | 4879 | Slack (partial) |

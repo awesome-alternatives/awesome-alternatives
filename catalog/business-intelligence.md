@@ -5,7 +5,7 @@ Query databases and build charts and dashboards for the rest of the company.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Apache Superset](https://github.com/apache/superset) | Python | Apache-2.0 | [6.1.0](https://github.com/apache/superset/releases/tag/6.1.0) | 76165 | Tableau (full), Power BI (partial), Looker (partial) |
-| [Metabase](https://github.com/metabase/metabase) | Clojure | Other | [v0.66.3](https://github.com/metabase/metabase/releases/tag/v0.66.3) signed | 51180 | Tableau (partial), Looker (partial), Power BI (partial) |
+| [Metabase](https://github.com/metabase/metabase) | Clojure | Other | [v0.66.3](https://github.com/metabase/metabase/releases/tag/v0.66.3) signed | 51182 | Tableau (partial), Looker (partial), Power BI (partial) |
 | [Redash](https://github.com/getredash/redash) | TypeScript | BSD-2-Clause | [v26.9.0](https://github.com/getredash/redash/releases/tag/v26.9.0) | 28943 | Tableau (partial), Power BI (partial) |
 | [DataEase](https://github.com/dataease/dataease) | Java | Other | [v3.4.0](https://github.com/dataease/dataease/releases/tag/v3.4.0) | 24824 | Tableau (partial), Power BI (partial) |
 | [WrenAI](https://github.com/Canner/WrenAI) | Python | Other | [wren-v0.19.0](https://github.com/Canner/WrenAI/releases/tag/wren-v0.19.0) signed | 18656 | Looker (partial) |

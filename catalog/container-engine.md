@@ -4,7 +4,7 @@ Build and run OCI containers.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Docker Engine (Moby)](https://github.com/moby/moby) | Go | Apache-2.0 | [docker-v29.10.2](https://github.com/moby/moby/releases/tag/docker-v29.10.2) signed | 72548 | none |
+| [Docker Engine (Moby)](https://github.com/moby/moby) | Go | Apache-2.0 | [docker-v29.10.2](https://github.com/moby/moby/releases/tag/docker-v29.10.2) signed | 72550 | none |
 | [Podman](https://github.com/podman-container-tools/podman) | Go | Apache-2.0 | [v6.2.1](https://github.com/podman-container-tools/podman/releases/tag/v6.2.1) signed | 33643 | Docker Engine (Moby) (drop-in) |
 | [containerd](https://github.com/containerd/containerd) | Go | Apache-2.0 | [v2.4.4](https://github.com/containerd/containerd/releases/tag/v2.4.4) signed | 21665 | Docker Engine (Moby) (partial) |
 | [gVisor](https://github.com/gvisor/gvisor) | Go | Apache-2.0 | [release-20261229.0](https://github.com/gvisor/gvisor/releases/tag/release-20261229.0) | 20463 | runc (drop-in) |

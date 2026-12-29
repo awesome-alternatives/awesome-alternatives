@@ -6,7 +6,7 @@ Caches and data structure servers speaking the Redis protocol or close to it.
 |---|---|---|---|---:|---|
 | [Redis](https://github.com/redis/redis) | C | Other | [8.12.2](https://github.com/redis/redis/releases/tag/8.12.2) | 78187 | Redis Cloud (full) |
 | [Dragonfly](https://github.com/dragonflydb/dragonfly) | C++ | Other | [v2.2.1](https://github.com/dragonflydb/dragonfly/releases/tag/v2.2.1) signed | 32110 | Redis (drop-in), Memcached (full), Redis Cloud (full) |
-| [Valkey](https://github.com/valkey-io/valkey) | C | BSD-3-Clause | [9.2.2](https://github.com/valkey-io/valkey/releases/tag/9.2.2) signed | 28192 | Redis (drop-in), Memcached (partial), Redis Cloud (full) |
+| [Valkey](https://github.com/valkey-io/valkey) | C | BSD-3-Clause | [9.2.2](https://github.com/valkey-io/valkey/releases/tag/9.2.2) signed | 28194 | Redis (drop-in), Memcached (partial), Redis Cloud (full) |
 | [Memcached](https://github.com/memcached/memcached) | C | BSD-3-Clause | [1.6.47](https://github.com/memcached/memcached/releases/tag/1.6.47) | 14338 | Redis (partial) |
 | [KeyDB](https://github.com/Snapchat/KeyDB) | C++ | BSD-3-Clause | [v6.3.4](https://github.com/Snapchat/KeyDB/releases/tag/v6.3.4) | 12501 | Redis (drop-in) |
 | [Garnet](https://github.com/microsoft/garnet) | C# | MIT | [v2.2.15](https://github.com/microsoft/garnet/releases/tag/v2.2.15) signed | 12144 | Redis (partial) |

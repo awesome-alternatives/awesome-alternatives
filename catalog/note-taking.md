@@ -4,17 +4,17 @@ Personal notes on desktop and mobile, with sync.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [MarkText](https://github.com/marktext/marktext) | TypeScript | MIT | [v0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0) | 65414 | Typora (full) |
+| [MarkText](https://github.com/marktext/marktext) | TypeScript | MIT | [v0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0) | 65417 | Typora (full) |
 | [Memos](https://github.com/usememos/memos) | Go | MIT | [26.11.3](https://github.com/usememos/memos/releases/tag/26.11.3) | 65358 | Google Keep (full) |
-| [Joplin](https://github.com/laurent22/joplin) | TypeScript | Other | [v3.7.27](https://github.com/laurent22/joplin/releases/tag/v3.7.27) signed | 57877 | Evernote (full), Obsidian (partial), OneNote (full) |
-| [SiYuan](https://github.com/siyuan-note/siyuan) | TypeScript | AGPL-3.0 | [v3.9.1](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1) signed | 47899 | Obsidian (full), Notion (partial), Typora (partial) |
-| [Logseq](https://github.com/logseq/logseq) | Clojure | AGPL-3.0 | [2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) | 46117 | Obsidian (full) |
-| [Trilium Notes](https://github.com/TriliumNext/Trilium) | TypeScript | AGPL-3.0 | [v0.109.0](https://github.com/TriliumNext/Trilium/releases/tag/v0.109.0) signed | 39755 | Evernote (full), OneNote (partial) |
-| [Foam](https://github.com/foambubble/foam) | TypeScript | Other | [vscode@0.53.0](https://github.com/foambubble/foam/releases/tag/vscode%400.53.0) | 17563 | Obsidian (partial) |
+| [Joplin](https://github.com/laurent22/joplin) | TypeScript | Other | [v3.7.27](https://github.com/laurent22/joplin/releases/tag/v3.7.27) signed | 57878 | Evernote (full), Obsidian (partial), OneNote (full) |
+| [SiYuan](https://github.com/siyuan-note/siyuan) | TypeScript | AGPL-3.0 | [v3.9.1](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1) signed | 47900 | Obsidian (full), Notion (partial), Typora (partial) |
+| [Logseq](https://github.com/logseq/logseq) | Clojure | AGPL-3.0 | [2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) | 46114 | Obsidian (full) |
+| [Trilium Notes](https://github.com/TriliumNext/Trilium) | TypeScript | AGPL-3.0 | [v0.109.0](https://github.com/TriliumNext/Trilium/releases/tag/v0.109.0) signed | 39758 | Evernote (full), OneNote (partial) |
+| [Foam](https://github.com/foambubble/foam) | TypeScript | Other | [vscode@0.53.0](https://github.com/foambubble/foam/releases/tag/vscode%400.53.0) | 17564 | Obsidian (partial) |
 | [Xournal++](https://github.com/xournalpp/xournalpp) | C++ | GPL-2.0 | [v1.3.8](https://github.com/xournalpp/xournalpp/releases/tag/v1.3.8) | 15899 | OneNote (partial), GoodNotes (partial) |
-| [Notesnook](https://github.com/streetwriters/notesnook) | TypeScript | GPL-3.0 | [v3.4.15](https://github.com/streetwriters/notesnook/releases/tag/v3.4.15) | 15126 | Evernote (full), Google Keep (full) |
+| [Notesnook](https://github.com/streetwriters/notesnook) | TypeScript | GPL-3.0 | [v3.4.15](https://github.com/streetwriters/notesnook/releases/tag/v3.4.15) | 15127 | Evernote (full), Google Keep (full) |
 | [Zettlr](https://github.com/Zettlr/Zettlr) | TypeScript | GPL-3.0 | [v4.11.1](https://github.com/Zettlr/Zettlr/releases/tag/v4.11.1) signed | 14079 | Obsidian (partial), Typora (partial) |
-| [Rnote](https://github.com/flxzt/rnote) | Rust | GPL-3.0 | [v0.14.2](https://github.com/flxzt/rnote/releases/tag/v0.14.2) signed | 12042 | GoodNotes (partial), OneNote (partial) |
+| [Rnote](https://github.com/flxzt/rnote) | Rust | GPL-3.0 | [v0.14.2](https://github.com/flxzt/rnote/releases/tag/v0.14.2) signed | 12044 | GoodNotes (partial), OneNote (partial) |
 | [Blinko](https://github.com/blinkospace/blinko) | TypeScript | GPL-3.0 | [1.8.9](https://github.com/blinkospace/blinko/releases/tag/1.8.9) signed | 11322 | Google Keep (full) |
 | [Anytype](https://github.com/anyproto/anytype-ts) | TypeScript | Other | [v0.58.0](https://github.com/anyproto/anytype-ts/releases/tag/v0.58.0) signed | 9246 | Notion (full) |
 | [Standard Notes](https://github.com/standardnotes/app) | TypeScript | AGPL-3.0 | [@standardnotes/desktop@3.203.0](https://github.com/standardnotes/app/releases/tag/%40standardnotes/desktop%403.203.0) signed | 6792 | Evernote (partial), Google Keep (partial) |

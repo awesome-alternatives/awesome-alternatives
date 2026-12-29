@@ -5,7 +5,7 @@ Schedule and run containers across a cluster of machines, from full Kubernetes d
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Kubernetes](https://github.com/kubernetes/kubernetes) | Go | Apache-2.0 | [v1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0) | 128006 | Amazon EKS (full) |
-| [Docker Compose](https://github.com/docker/compose) | Go | Apache-2.0 | [v5.8.1](https://github.com/docker/compose/releases/tag/v5.8.1) signed | 39638 | none |
+| [Docker Compose](https://github.com/docker/compose) | Go | Apache-2.0 | [v5.8.1](https://github.com/docker/compose/releases/tag/v5.8.1) signed | 39642 | none |
 | [Kubespray](https://github.com/kubernetes-sigs/kubespray) | Jinja | Apache-2.0 | [v2.32.0](https://github.com/kubernetes-sigs/kubespray/releases/tag/v2.32.0) signed | 18913 | Amazon EKS (full) |
 | [Nomad](https://github.com/hashicorp/nomad) | Go | Other | [v2.1.1](https://github.com/hashicorp/nomad/releases/tag/v2.1.1) | 17195 | Kubernetes (partial) |
 | [Talos Linux](https://github.com/siderolabs/talos) | Go | MPL-2.0 | [v1.15.0](https://github.com/siderolabs/talos/releases/tag/v1.15.0) signed | 11799 | Amazon EKS (full) |

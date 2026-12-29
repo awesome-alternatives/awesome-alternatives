@@ -4,12 +4,12 @@ Install dependencies, manage environments and lock Python projects.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [uv](https://github.com/astral-sh/uv) | Rust | Apache-2.0 | [0.14.0](https://github.com/astral-sh/uv/releases/tag/0.14.0) signed | 94026 | pip (full), Poetry (full), Pipenv (full), pyenv (full), pip-tools (full) |
+| [uv](https://github.com/astral-sh/uv) | Rust | Apache-2.0 | [0.14.0](https://github.com/astral-sh/uv/releases/tag/0.14.0) signed | 94035 | pip (full), Poetry (full), Pipenv (full), pyenv (full), pip-tools (full) |
 | [pyenv](https://github.com/pyenv/pyenv) | Shell | MIT | [v2.9.1](https://github.com/pyenv/pyenv/releases/tag/v2.9.1) | 45200 | none |
 | [Poetry](https://github.com/python-poetry/poetry) | Python | MIT | [2.5.4](https://github.com/python-poetry/poetry/releases/tag/2.5.4) | 34428 | Pipenv (full) |
 | [Pipenv](https://github.com/pypa/pipenv) | Python | MIT | [v2026.19.0](https://github.com/pypa/pipenv/releases/tag/v2026.19.0) | 25016 | none |
 | [pipx](https://github.com/pypa/pipx) | Python | MIT | [1.22.0](https://github.com/pypa/pipx/releases/tag/1.22.0) | 13082 | none |
-| [pip](https://github.com/pypa/pip) | Python | MIT | [26.3.1](https://github.com/pypa/pip/releases/tag/26.3.1) signed | 10364 | none |
+| [pip](https://github.com/pypa/pip) | Python | MIT | [26.3.1](https://github.com/pypa/pip/releases/tag/26.3.1) signed | 10365 | none |
 | [PDM](https://github.com/pdm-project/pdm) | Python | MIT | [2.30.1](https://github.com/pdm-project/pdm/releases/tag/2.30.1) | 8750 | Poetry (full), Pipenv (full) |
 | [mamba](https://github.com/mamba-org/mamba) | C++ | BSD-3-Clause | [2.10.0](https://github.com/mamba-org/mamba/releases/tag/2.10.0) | 8133 | conda (drop-in) |
 | [pixi](https://github.com/prefix-dev/pixi) | Rust | BSD-3-Clause | [v0.87.0](https://github.com/prefix-dev/pixi/releases/tag/v0.87.0) | 8102 | conda (full), Poetry (partial) |

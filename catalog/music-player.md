@@ -5,10 +5,10 @@ Play and organise a local music library or stream it from your own server, and f
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [beets](https://github.com/beetbox/beets) | Python | MIT | [v2.15.0](https://github.com/beetbox/beets/releases/tag/v2.15.0) | 16143 | Mp3tag (partial) |
-| [Feishin](https://github.com/jeffvli/feishin) | TypeScript | GPL-3.0 | [v1.17.0](https://github.com/jeffvli/feishin/releases/tag/v1.17.0) | 10763 | Spotify (partial) |
-| [MusicBrainz Picard](https://github.com/metabrainz/picard) | Python | GPL-2.0 | [release-3.0.6](https://github.com/metabrainz/picard/releases/tag/release-3.0.6) signed | 5482 | Mp3tag (partial) |
+| [Feishin](https://github.com/jeffvli/feishin) | TypeScript | GPL-3.0 | [v1.17.0](https://github.com/jeffvli/feishin/releases/tag/v1.17.0) | 10766 | Spotify (partial) |
+| [MusicBrainz Picard](https://github.com/metabrainz/picard) | Python | GPL-2.0 | [release-3.0.6](https://github.com/metabrainz/picard/releases/tag/release-3.0.6) signed | 5481 | Mp3tag (partial) |
 | [Harmonoid](https://github.com/harmonoid/harmonoid) | Dart | Other | [v0.3.40](https://github.com/harmonoid/harmonoid/releases/tag/v0.3.40) | 4858 | MusicBee (partial) |
-| [Finamp](https://github.com/finamp-app/finamp) | Dart | MPL-2.0 | [1.1.0](https://github.com/finamp-app/finamp/releases/tag/1.1.0) signed | 4730 | Spotify (partial) |
+| [Finamp](https://github.com/finamp-app/finamp) | Dart | MPL-2.0 | [1.1.0](https://github.com/finamp-app/finamp/releases/tag/1.1.0) signed | 4732 | Spotify (partial) |
 | [Clementine](https://github.com/clementine-player/Clementine) | C++ | GPL-3.0 | [1.4.12](https://github.com/clementine-player/Clementine/releases/tag/1.4.12) | 4304 | MusicBee (partial) |
 | [Strawberry](https://github.com/strawberrymusicplayer/strawberry) | C++ | GPL-3.0 | [1.2.31](https://github.com/strawberrymusicplayer/strawberry/releases/tag/1.2.31) | 4167 | MusicBee (full), foobar2000 (full) |
 | [Tauon](https://github.com/Taiko2k/Tauon) | Python | GPL-3.0 | [v15.2.0](https://github.com/Taiko2k/Tauon/releases/tag/v15.2.0) | 3100 | MusicBee (partial) |

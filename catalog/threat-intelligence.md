@@ -6,7 +6,7 @@ Collect, enrich and share indicators of compromise and knowledge about threats.
 |---|---|---|---|---:|---|
 | [OpenCTI](https://github.com/OpenCTI-Platform/opencti) | TypeScript | Other | [7.261224.0](https://github.com/OpenCTI-Platform/opencti/releases/tag/7.261224.0) signed | 10706 | Recorded Future (partial), Anomali ThreatStream (partial) |
 | [MISP](https://github.com/MISP/MISP) | PHP | AGPL-3.0 | [v3.0.2](https://github.com/MISP/MISP/releases/tag/v3.0.2) signed | 6834 | Anomali ThreatStream (partial) |
-| [IntelOwl](https://github.com/intelowlproject/IntelOwl) | Python | AGPL-3.0 | [v6.8.0](https://github.com/intelowlproject/IntelOwl/releases/tag/v6.8.0) signed | 4874 | Recorded Future (partial) |
+| [IntelOwl](https://github.com/intelowlproject/IntelOwl) | Python | AGPL-3.0 | [v6.8.0](https://github.com/intelowlproject/IntelOwl/releases/tag/v6.8.0) signed | 4875 | Recorded Future (partial) |
 | [Yeti](https://github.com/yeti-platform/yeti) | Python | Apache-2.0 | [2.14.0](https://github.com/yeti-platform/yeti/releases/tag/2.14.0) signed | 2061 | Anomali ThreatStream (partial) |
 
 [All categories](../README.md#catalog)

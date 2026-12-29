@@ -14,14 +14,14 @@ Extract data from applications and databases and load it into a warehouse.
 | [Snowplow](https://github.com/snowplow/snowplow) | Scala | Apache-2.0 | [22.01](https://github.com/snowplow/snowplow/releases/tag/22.01) | 7057 | Segment (partial) |
 | [CloudQuery](https://github.com/cloudquery/cloudquery) | Go | MPL-2.0 | [plugins-destination-snowflake-v5.5.2](https://github.com/cloudquery/cloudquery/releases/tag/plugins-destination-snowflake-v5.5.2) signed | 6598 | Fivetran (partial) |
 | [Apache NiFi](https://github.com/apache/nifi) | Java | Apache-2.0 | [rel/nifi-2.13.0](https://github.com/apache/nifi/releases/tag/rel/nifi-2.13.0) signed | 6383 | Informatica (partial), Talend (partial) |
-| [dlt](https://github.com/dlt-hub/dlt) | Python | Apache-2.0 | [1.34.0](https://github.com/dlt-hub/dlt/releases/tag/1.34.0) signed | 6260 | Fivetran (partial) |
+| [dlt](https://github.com/dlt-hub/dlt) | Python | Apache-2.0 | [1.34.0](https://github.com/dlt-hub/dlt/releases/tag/1.34.0) signed | 6261 | Fivetran (partial) |
 | [Jitsu](https://github.com/jitsucom/jitsu) | TypeScript | MIT | [jitsu-cli1.11.0](https://github.com/jitsucom/jitsu/releases/tag/jitsu-cli1.11.0) | 5173 | Segment (full) |
 | [RudderStack](https://github.com/rudderlabs/rudder-server) | Go | Other | [v1.97.2](https://github.com/rudderlabs/rudder-server/releases/tag/v1.97.2) signed | 4525 | Segment (full), Census (partial), Hightouch (partial) |
 | [ingestr](https://github.com/bruin-data/ingestr) | Go | Other | [v1.1.104](https://github.com/bruin-data/ingestr/releases/tag/v1.1.104) signed | 4079 | Fivetran (partial) |
 | [PeerDB](https://github.com/PeerDB-io/peerdb) | Go | AGPL-3.0 | [v0.37.19](https://github.com/PeerDB-io/peerdb/releases/tag/v0.37.19) signed | 3354 | Fivetran (partial) |
-| [OLake](https://github.com/datazip-inc/olake-go) | Go | Apache-2.0 | [v1.3.2](https://github.com/datazip-inc/olake-go/releases/tag/v1.3.2) signed | 2934 | Fivetran (partial) |
+| [OLake](https://github.com/datazip-inc/olake-go) | Go | Apache-2.0 | [v1.3.2](https://github.com/datazip-inc/olake-go/releases/tag/v1.3.2) signed | 2944 | Fivetran (partial) |
 | [Meltano](https://github.com/meltano/meltano) | Python | MIT | [v4.5.0](https://github.com/meltano/meltano/releases/tag/v4.5.0) signed | 2712 | Fivetran (partial), Airbyte (partial), Talend (partial) |
-| [Bento](https://github.com/warpstreamlabs/bento) | Go | Other | [v1.23.0](https://github.com/warpstreamlabs/bento/releases/tag/v1.23.0) | 2254 | Redpanda Connect (partial) |
+| [Bento](https://github.com/warpstreamlabs/bento) | Go | Other | [v1.23.0](https://github.com/warpstreamlabs/bento/releases/tag/v1.23.0) | 2255 | Redpanda Connect (partial) |
 | [Apache Hop](https://github.com/apache/hop) | Java | Apache-2.0 | [2.20.0-rc1](https://github.com/apache/hop/releases/tag/2.20.0-rc1) | 1576 | Talend (partial), Informatica (full) |
 | [Estuary Flow](https://github.com/estuary/flow) | Rust | Other | [v0.6.17](https://github.com/estuary/flow/releases/tag/v0.6.17) | 1001 | Fivetran (partial), Census (partial), Hightouch (partial) |
 | [Sling](https://github.com/slingdata-io/sling-cli) | Go | GPL-3.0 | [v1.6.10](https://github.com/slingdata-io/sling-cli/releases/tag/v1.6.10) | 938 | Fivetran (partial) |

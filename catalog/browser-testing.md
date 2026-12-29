@@ -4,8 +4,8 @@ Drive real browsers for end-to-end tests.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Playwright](https://github.com/microsoft/playwright) | TypeScript | Apache-2.0 | [v1.66.1](https://github.com/microsoft/playwright/releases/tag/v1.66.1) | 103791 | Selenium (full), Puppeteer (full), Cypress (full) |
-| [Puppeteer](https://github.com/puppeteer/puppeteer) | TypeScript | Apache-2.0 | [puppeteer-core-v26.3.0](https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.3.0) signed | 96014 | Selenium (partial) |
+| [Playwright](https://github.com/microsoft/playwright) | TypeScript | Apache-2.0 | [v1.66.1](https://github.com/microsoft/playwright/releases/tag/v1.66.1) | 103799 | Selenium (full), Puppeteer (full), Cypress (full) |
+| [Puppeteer](https://github.com/puppeteer/puppeteer) | TypeScript | Apache-2.0 | [puppeteer-core-v26.3.0](https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.3.0) signed | 96013 | Selenium (partial) |
 | [Cypress](https://github.com/cypress-io/cypress) | TypeScript | MIT | [v16.7.0](https://github.com/cypress-io/cypress/releases/tag/v16.7.0) | 51126 | Selenium (partial) |
 | [Selenium](https://github.com/SeleniumHQ/selenium) | Java | Apache-2.0 | [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) signed | 34688 | none |
 | [chromedp](https://github.com/chromedp/chromedp) | Go | MIT | [v0.25.0](https://github.com/chromedp/chromedp/releases/tag/v0.25.0) | 13431 | Puppeteer (partial) |

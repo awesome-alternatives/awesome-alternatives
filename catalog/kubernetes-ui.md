@@ -4,8 +4,8 @@ Browse and operate Kubernetes clusters from a desktop, web or terminal UI.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Portainer](https://github.com/portainer/portainer) | TypeScript | Zlib | [2.45.6](https://github.com/portainer/portainer/releases/tag/2.45.6) signed | 39088 | Lens (partial) |
-| [k9s](https://github.com/derailed/k9s) | Go | Apache-2.0 | [v0.60.0](https://github.com/derailed/k9s/releases/tag/v0.60.0) | 35387 | Lens (partial) |
+| [Portainer](https://github.com/portainer/portainer) | TypeScript | Zlib | [2.45.6](https://github.com/portainer/portainer/releases/tag/2.45.6) signed | 39089 | Lens (partial) |
+| [k9s](https://github.com/derailed/k9s) | Go | Apache-2.0 | [v0.60.0](https://github.com/derailed/k9s/releases/tag/v0.60.0) | 35388 | Lens (partial) |
 | [Rancher](https://github.com/rancher/rancher) | Go | Apache-2.0 | [v2.16.0](https://github.com/rancher/rancher/releases/tag/v2.16.0) signed | 26507 | Lens (full) |
 | [KubeSphere](https://github.com/kubesphere/kubesphere) | Go | Other | [v4.1.3](https://github.com/kubesphere/kubesphere/releases/tag/v4.1.3) signed | 17110 | Rancher (full), Lens (partial) |
 | [Headlamp](https://github.com/kubernetes-sigs/headlamp) | TypeScript | Apache-2.0 | [v0.47.0](https://github.com/kubernetes-sigs/headlamp/releases/tag/v0.47.0) signed | 7843 | Lens (full) |

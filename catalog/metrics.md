@@ -4,8 +4,8 @@ Collect, store and query time series.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Netdata](https://github.com/netdata/netdata) | Go | GPL-3.0 | [v2.13.1](https://github.com/netdata/netdata/releases/tag/v2.13.1) | 82083 | Datadog (partial) |
-| [Prometheus](https://github.com/prometheus/prometheus) | Go | Apache-2.0 | [v3.17.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) signed | 68520 | Datadog (partial) |
+| [Netdata](https://github.com/netdata/netdata) | Go | GPL-3.0 | [v2.13.2](https://github.com/netdata/netdata/releases/tag/v2.13.2) | 82085 | Datadog (partial) |
+| [Prometheus](https://github.com/prometheus/prometheus) | Go | Apache-2.0 | [v3.17.0](https://github.com/prometheus/prometheus/releases/tag/v3.17.0) signed | 68521 | Datadog (partial) |
 | [Beszel](https://github.com/henrygd/beszel) | Go | MIT | [v0.21.2](https://github.com/henrygd/beszel/releases/tag/v0.21.2) signed | 28501 | Netdata (partial), Datadog (partial) |
 | [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) | Go | Apache-2.0 | [v1.159.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.159.0) | 18443 | Prometheus (full), InfluxDB (partial), Datadog (partial) |
 | [Telegraf](https://github.com/influxdata/telegraf) | Go | MIT | [v1.41.0](https://github.com/influxdata/telegraf/releases/tag/v1.41.0) | 17977 | collectd (full), Datadog (partial) |

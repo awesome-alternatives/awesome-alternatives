@@ -4,13 +4,13 @@ Fine-tune language and diffusion models on your own data and GPUs.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Unsloth](https://github.com/unslothai/unsloth) | Python | Apache-2.0 | [v0.1.943-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta) signed | 85677 | Amazon SageMaker (partial) |
+| [Unsloth](https://github.com/unslothai/unsloth) | Python | Apache-2.0 | [v0.1.943-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta) signed | 85681 | Amazon SageMaker (partial) |
 | [LLaMA-Factory](https://github.com/hiyouga/LlamaFactory) | Python | Apache-2.0 | [v0.9.5](https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.5) signed | 76746 | Amazon SageMaker (partial), Vertex AI (partial) |
-| [TRL](https://github.com/huggingface/trl) | Python | Apache-2.0 | [v1.21.0](https://github.com/huggingface/trl/releases/tag/v1.21.0) | 20121 | Vertex AI (partial) |
-| [AI Toolkit](https://github.com/ostris/ai-toolkit) | Python | MIT | none | 13010 | Kohya's GUI (partial) |
+| [TRL](https://github.com/huggingface/trl) | Python | Apache-2.0 | [v1.21.0](https://github.com/huggingface/trl/releases/tag/v1.21.0) | 20124 | Vertex AI (partial) |
+| [AI Toolkit](https://github.com/ostris/ai-toolkit) | Python | MIT | none | 13012 | Kohya's GUI (partial) |
 | [Axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Python | Apache-2.0 | [v0.22.0](https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.22.0) signed | 12830 | Amazon SageMaker (partial), Vertex AI (partial) |
 | [Kohya's GUI](https://github.com/bmaltais/kohya_ss) | Python | Apache-2.0 | [v28.2.0](https://github.com/bmaltais/kohya_ss/releases/tag/v28.2.0) signed | 12703 | none |
 | [torchtune](https://github.com/meta-pytorch/torchtune) | Python | BSD-3-Clause | [v0.6.1](https://github.com/meta-pytorch/torchtune/releases/tag/v0.6.1) signed | 5844 | Amazon SageMaker (partial) |
-| [OneTrainer](https://github.com/Nerogar/OneTrainer) | Python | AGPL-3.0 | [pre-upgrade](https://github.com/Nerogar/OneTrainer/releases/tag/pre-upgrade) signed | 3307 | Kohya's GUI (partial) |
+| [OneTrainer](https://github.com/Nerogar/OneTrainer) | Python | AGPL-3.0 | [pre-upgrade](https://github.com/Nerogar/OneTrainer/releases/tag/pre-upgrade) signed | 3308 | Kohya's GUI (partial) |
 
 [All categories](../README.md#catalog)

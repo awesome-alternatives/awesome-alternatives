@@ -5,14 +5,14 @@ Bundle, transform and serve front-end code.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Create React App](https://github.com/react/create-react-app) | JavaScript | MIT | [v5.0.1](https://github.com/react/create-react-app/releases/tag/v5.0.1) signed | 103175 | none |
-| [Vite](https://github.com/vitejs/vite) | TypeScript | MIT | [v8.4.6](https://github.com/vitejs/vite/releases/tag/v8.4.6) signed | 85123 | webpack (full), Create React App (full) |
+| [Vite](https://github.com/vitejs/vite) | TypeScript | MIT | [v8.4.6](https://github.com/vitejs/vite/releases/tag/v8.4.6) signed | 85127 | webpack (full), Create React App (full) |
 | [webpack](https://github.com/webpack/webpack) | JavaScript | MIT | [v5.114.5](https://github.com/webpack/webpack/releases/tag/v5.114.5) signed | 66028 | Parcel (full) |
 | [Babel](https://github.com/babel/babel) | TypeScript | MIT | [v8.1.9](https://github.com/babel/babel/releases/tag/v8.1.9) | 44118 | none |
 | [Parcel](https://github.com/parcel-bundler/parcel) | Rust | MIT | [v2.16.4](https://github.com/parcel-bundler/parcel/releases/tag/v2.16.4) | 44038 | webpack (full), Create React App (partial) |
 | [esbuild](https://github.com/evanw/esbuild) | Go | MIT | [v0.28.2](https://github.com/evanw/esbuild/releases/tag/v0.28.2) | 40414 | webpack (partial) |
 | [SWC](https://github.com/swc-project/swc) | Rust | Apache-2.0 | [v1.16.32](https://github.com/swc-project/swc/releases/tag/v1.16.32) | 34241 | Babel (full) |
 | [Rollup](https://github.com/rollup/rollup) | JavaScript | Other | [v5.2.1](https://github.com/rollup/rollup/releases/tag/v5.2.1) | 26348 | webpack (partial), Parcel (partial) |
-| [Rolldown](https://github.com/rolldown/rolldown) | Rust | MIT | [v1.6.0](https://github.com/rolldown/rolldown/releases/tag/v1.6.0) signed | 14199 | Rollup (full) |
+| [Rolldown](https://github.com/rolldown/rolldown) | Rust | MIT | [v1.6.0](https://github.com/rolldown/rolldown/releases/tag/v1.6.0) signed | 14200 | Rollup (full) |
 | [Rspack](https://github.com/web-infra-dev/rspack) | Rust | MIT | [v2.3.7](https://github.com/web-infra-dev/rspack/releases/tag/v2.3.7) | 13039 | webpack (drop-in) |
 
 [All categories](../README.md#catalog)
