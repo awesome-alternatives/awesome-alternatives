@@ -1,5 +1,5 @@
 name: proto
-repository: https://github.com/moonrepo/proto
+repository: https://github.com/titon/proto
 category: runtime-version-manager
 replaces:
   - tool: volta
