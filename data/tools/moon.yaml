@@ -1,5 +1,5 @@
 name: moon
-repository: https://github.com/moonrepo/moon
+repository: https://github.com/titon/moon
 category: monorepo-tool
 replaces:
   - tool: lerna
