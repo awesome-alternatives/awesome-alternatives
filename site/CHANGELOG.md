@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.146.30] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
 ## [0.146.29] - 2026-12-29
 
 ### Bug Fixes
