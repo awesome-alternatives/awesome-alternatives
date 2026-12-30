@@ -10228,7 +10228,6 @@
   {"type":"released","slug":"zulip","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"13.4","to":"13.5"},
   {"type":"released","slug":"zwave-js-ui","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"v11.27.3","to":"v11.28.0"},
   {"type":"released","slug":"stashden","at":"2026-12-12T09:57:51.029Z","commit":"f1405a1daaa40856a9cb1166aad879a37caf25a4","from":"v0.63.1","to":"v0.63.2"},
-  {"type":"released","slug":"lfsx","at":"2026-12-12T14:07:45.878Z","commit":"1c0d8f54367418a87792b25defe9bcc7621e5ddd","from":"site@2026.12.21","to":"site@2026.12.22"},
   {"type":"released","slug":"lfsx","at":"2026-12-12T16:07:11.351Z","commit":"42afbc2026bc1ebfc3c3467dcb07c15f03ba598e","from":"site@2026.12.22","to":"site@2026.12.23"},
   {"type":"released","slug":"another-redis-desktop-manager","at":"2026-12-13T05:17:45.034Z","commit":"2f392157dfedf68effbb1aa5dbe76e10ccc8ae38","from":"v1.7.4","to":"v1.7.6"},
   {"type":"released","slug":"arize-phoenix","at":"2026-12-13T05:17:45.034Z","commit":"2f392157dfedf68effbb1aa5dbe76e10ccc8ae38","from":"arize-phoenix-client-v5.0.0","to":"arize-phoenix-evals-v5.0.0"},
@@ -12801,5 +12800,6 @@
   {"type":"released","slug":"vim","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v9.2.1629","to":"v9.2.1638"},
   {"type":"released","slug":"wekan","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v14.16","to":"v14.18"},
   {"type":"released","slug":"xinference","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v5.1.0","to":"v5.2.0"},
-  {"type":"released","slug":"zoo-modeling-app","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v2.0.0","to":"v2.0.1"}
+  {"type":"released","slug":"zoo-modeling-app","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v2.0.0","to":"v2.0.1"},
+  {"type":"released","slug":"lfsx","at":"2026-12-30T20:27:00.506Z","commit":null,"from":"site@2026.12.31","to":"site@2026.12.33"}
 ]
