@@ -10117,7 +10117,6 @@
   {"type":"released","slug":"whitebophir","at":"2026-12-11T05:17:47.063Z","commit":"2b77f7fc730ede05b091748898d66b0c1472557f","from":"v2.18.52","to":"v2.18.53"},
   {"type":"released","slug":"yeti","at":"2026-12-11T05:17:47.063Z","commit":"2b77f7fc730ede05b091748898d66b0c1472557f","from":"2.13.1","to":"2.14.0"},
   {"type":"released","slug":"stashden","at":"2026-12-11T22:32:50.551Z","commit":"dd601a33a2d7c57433a41d9d5a3c6f246f43f69d","from":"v0.63.0","to":"v0.63.1"},
-  {"type":"released","slug":"lfsx","at":"2026-12-12T00:26:29.194Z","commit":"4a8d7b79e8b101f5af71ec5caffe268c9b099fbd","from":"site@2026.12.19","to":"site@2026.12.20"},
   {"type":"released","slug":"akaunting","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"3.3.2","to":"3.3.3"},
   {"type":"released","slug":"appflowy","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"0.15.2","to":"0.15.3"},
   {"type":"released","slug":"appsmith","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"v2.8.0","to":"v2.8.1"},
@@ -12778,5 +12777,6 @@
   {"type":"released","slug":"tooljet","at":"2026-12-30T12:13:26.592Z","commit":null,"from":"v4.0.18-lts","to":"v4.0.20-lts"},
   {"type":"released","slug":"truedraft-cad","at":"2026-12-30T12:13:26.592Z","commit":null,"from":"v1.5.1","to":"v1.6.0"},
   {"type":"released","slug":"tududi","at":"2026-12-30T12:13:26.592Z","commit":null,"from":"v2.2.0","to":"v2.2.1"},
-  {"type":"released","slug":"workout-tracker","at":"2026-12-30T12:13:26.592Z","commit":null,"from":"v3.1.0","to":"v3.1.1"}
+  {"type":"released","slug":"workout-tracker","at":"2026-12-30T12:13:26.592Z","commit":null,"from":"v3.1.0","to":"v3.1.1"},
+  {"type":"released","slug":"lfsx","at":"2026-12-30T12:42:47.958Z","commit":null,"from":"site@2026.12.29","to":"site@2026.12.30"}
 ]
