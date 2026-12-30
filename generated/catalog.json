@@ -211989,7 +211989,7 @@
     {
       "slug": "opencut",
       "name": "OpenCut",
-      "repository": "https://github.com/OpenCut-app/OpenCut",
+      "repository": "https://github.com/OpenCut-app/editor",
       "category": "video-editing",
       "replaces": [
         {
@@ -212001,7 +212001,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-06T15:55:24.000Z",
-      "editedAt": "2026-10-06T15:55:24.000Z",
+      "editedAt": "2026-12-30T12:12:45.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "OpenCut-app/editor",
@@ -212009,8 +212009,8 @@
         "homepage": "https://opencut.app",
         "language": "TypeScript",
         "license": "MIT",
-        "stars": 101367,
-        "forks": 10186,
+        "stars": 101375,
+        "forks": 10189,
         "topics": [
           "editor",
           "oss",
@@ -212025,13 +212025,13 @@
         "defaultBranch": "main"
       },
       "trend": {
-        "stars": 1806,
+        "stars": 1814,
         "exact": true,
-        "since": "2026-11-30T05:17:48.669Z"
+        "since": "2026-11-30T12:13:48.987Z"
       },
       "starHistory": {
         "from": "2026-11-29",
-        "stars": [99561,99609,99684,99729,99784,99843,99898,99943,99993,100099,100141,100237,100264,100320,100362,100413,100473,100533,100609,100649,100698,100739,100786,100839,100884,100952,101032,101125,101158,101233,101316,101367]
+        "stars": [99561,99609,99684,99729,99784,99843,99898,99943,99993,100099,100141,100237,100264,100320,100362,100413,100473,100533,100609,100649,100698,100739,100786,100839,100884,100952,101032,101125,101158,101233,101316,101375]
       },
       "release": {
         "tag": "v0.3.0",
@@ -212077,9 +212077,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": []

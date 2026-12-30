@@ -4,7 +4,7 @@ Cut, compose and render video on a timeline or a node graph.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [OpenCut](https://github.com/OpenCut-app/OpenCut) | TypeScript | MIT | [v0.3.0](https://github.com/OpenCut-app/editor/releases/tag/v0.3.0) | 101367 | CapCut (partial) |
+| [OpenCut](https://github.com/OpenCut-app/editor) | TypeScript | MIT | [v0.3.0](https://github.com/OpenCut-app/editor/releases/tag/v0.3.0) | 101375 | CapCut (partial) |
 | [Remotion](https://github.com/remotion-dev/remotion) | TypeScript | Other | [v4.0.552](https://github.com/remotion-dev/remotion/releases/tag/v4.0.552) | 82373 | After Effects (partial) |
 | [LosslessCut](https://github.com/mifi/lossless-cut) | TypeScript | GPL-2.0 | [v3.70.2](https://github.com/mifi/lossless-cut/releases/tag/v3.70.2) signed | 47771 | Avidemux (partial) |
 | [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | TypeScript | MIT | [v3.17.2](https://github.com/motion-canvas/motion-canvas/releases/tag/v3.17.2) | 21817 | After Effects (partial) |
