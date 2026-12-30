@@ -15,6 +15,6 @@ Install several versions of a language runtime and switch between them per proje
 | [rustup](https://github.com/rust-lang/rustup) | Rust | Apache-2.0 | [1.29.4](https://github.com/rust-lang/rustup/releases/tag/1.29.4) signed | 7198 | none |
 | [SDKMAN!](https://github.com/sdkman/sdkman-cli) | Shell | Apache-2.0 | [5.24.1](https://github.com/sdkman/sdkman-cli/releases/tag/5.24.1) | 6905 | none |
 | [vfox](https://github.com/version-fox/vfox) | Go | Apache-2.0 | [v1.1.1](https://github.com/version-fox/vfox/releases/tag/v1.1.1) | 4033 | asdf (partial) |
-| [proto](https://github.com/moonrepo/proto) | Rust | MIT | [v0.65.3](https://github.com/titon/proto/releases/tag/v0.65.3) | 1476 | Volta (full), nvm (full) |
+| [proto](https://github.com/titon/proto) | Rust | MIT | [v0.65.3](https://github.com/titon/proto/releases/tag/v0.65.3) | 1475 | Volta (full), nvm (full) |
 
 [All categories](../README.md#catalog)

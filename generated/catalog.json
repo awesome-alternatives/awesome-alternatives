@@ -243305,7 +243305,7 @@
     {
       "slug": "proto",
       "name": "proto",
-      "repository": "https://github.com/moonrepo/proto",
+      "repository": "https://github.com/titon/proto",
       "category": "runtime-version-manager",
       "replaces": [
         {
@@ -243322,7 +243322,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-06T13:22:00.000Z",
-      "editedAt": "2026-10-06T13:22:00.000Z",
+      "editedAt": "2026-12-30T12:12:32.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "titon/proto",
@@ -243330,8 +243330,8 @@
         "homepage": "https://moonrepo.dev/proto",
         "language": "Rust",
         "license": "MIT",
-        "stars": 1476,
-        "forks": 107,
+        "stars": 1475,
+        "forks": 108,
         "topics": [
           "bun",
           "deno",
@@ -243346,17 +243346,17 @@
         "fork": false,
         "private": false,
         "createdAt": "2023-02-17T00:02:23Z",
-        "pushedAt": "2026-12-29T05:08:08Z",
+        "pushedAt": "2026-12-30T05:22:01Z",
         "defaultBranch": "master"
       },
       "trend": {
-        "stars": 17,
+        "stars": 16,
         "exact": true,
-        "since": "2026-11-30T05:17:48.669Z"
+        "since": "2026-11-30T12:13:19.191Z"
       },
       "starHistory": {
         "from": "2026-11-29",
-        "stars": [1459,1460,1461,1461,1461,1462,1462,1464,1464,1465,1465,1465,1464,1465,1466,1466,1467,1468,1469,1472,1471,1473,1474,1474,1474,1474,1474,1475,1475,1476,1476,1476]
+        "stars": [1459,1460,1461,1461,1461,1462,1462,1464,1464,1465,1465,1465,1464,1465,1466,1466,1467,1468,1469,1472,1471,1473,1474,1474,1474,1474,1474,1475,1475,1476,1476,1475]
       },
       "release": {
         "tag": "v0.65.3",
@@ -243430,9 +243430,7 @@
       ],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": []
