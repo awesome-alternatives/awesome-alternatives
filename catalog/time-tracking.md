@@ -4,7 +4,7 @@ Log time against projects and clients, and turn it into reports or invoices.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ActivityWatch](https://github.com/ActivityWatch/activitywatch) | Python | MPL-2.0 | [v0.14.6](https://github.com/ActivityWatch/activitywatch/releases/tag/v0.14.6) signed | 20284 | RescueTime (full), WakaTime (partial) |
+| [ActivityWatch](https://github.com/ActivityWatch/activitywatch) | Python | MPL-2.0 | [v0.14.6](https://github.com/ActivityWatch/activitywatch/releases/tag/v0.14.6) signed | 20290 | RescueTime (full), WakaTime (partial) |
 | [solidtime](https://github.com/solidtime-io/solidtime) | PHP | AGPL-3.0 | [v0.25.0](https://github.com/solidtime-io/solidtime/releases/tag/v0.25.0) | 9207 | Toggl Track (full), Harvest (partial) |
 | [Kimai](https://github.com/kimai/kimai) | PHP | AGPL-3.0 | [2.78.0](https://github.com/kimai/kimai/releases/tag/2.78.0) signed | 5240 | Toggl Track (full), Harvest (partial) |
 | [Wakapi](https://github.com/muety/wakapi) | Go | MIT | [2.20.2](https://github.com/muety/wakapi/releases/tag/2.20.2) | 4498 | WakaTime (full) |

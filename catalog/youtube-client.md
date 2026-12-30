@@ -4,10 +4,10 @@ Apps that play YouTube and other video sites without ads or a Google account.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Java | GPL-3.0 | [v0.29.3](https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3) | 41716 | YouTube (partial) |
-| [SmartTube](https://github.com/yuliskov/SmartTube) | Java | MIT | [33.07s](https://github.com/yuliskov/SmartTube/releases/tag/33.07s) | 37708 | YouTube (partial) |
-| [FreeTube](https://github.com/FreeTubeApp/FreeTube) | Vue | AGPL-3.0 | [v0.26.1-beta](https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.1-beta) signed | 22834 | YouTube (partial) |
-| [LibreTube](https://github.com/libre-tube/LibreTube) | Kotlin | GPL-3.0 | [v32.1](https://github.com/libre-tube/LibreTube/releases/tag/v32.1) | 13260 | YouTube (partial) |
-| [Grayjay](https://github.com/futo-org/grayjay-android) | Kotlin | Other | [424](https://github.com/futo-org/grayjay-android/releases/tag/424) | 1903 | YouTube (partial) |
+| [NewPipe](https://github.com/TeamNewPipe/NewPipe) | Java | GPL-3.0 | [v0.29.3](https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3) | 41726 | YouTube (partial) |
+| [SmartTube](https://github.com/yuliskov/SmartTube) | Java | MIT | [33.07s](https://github.com/yuliskov/SmartTube/releases/tag/33.07s) | 37715 | YouTube (partial) |
+| [FreeTube](https://github.com/FreeTubeApp/FreeTube) | Vue | AGPL-3.0 | [v0.26.1-beta](https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.1-beta) signed | 22837 | YouTube (partial) |
+| [LibreTube](https://github.com/libre-tube/LibreTube) | Kotlin | GPL-3.0 | [v32.1](https://github.com/libre-tube/LibreTube/releases/tag/v32.1) | 13262 | YouTube (partial) |
+| [Grayjay](https://github.com/futo-org/grayjay-android) | Kotlin | Other | [425](https://github.com/futo-org/grayjay-android/releases/tag/425) | 1903 | YouTube (partial) |
 
 [All categories](../README.md#catalog)
