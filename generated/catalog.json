@@ -284560,27 +284560,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-30T20:47:27Z",
+        "pushedAt": "2026-12-30T21:09:13Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-11-30T20:48:27.689Z"
+        "since": "2026-11-30T21:10:18.837Z"
       },
       "starHistory": {
         "from": "2026-11-29",
         "stars": [2,2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2]
       },
       "release": {
-        "tag": "v0.64.6",
-        "publishedAt": "2026-12-30T20:47:29Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.6",
+        "tag": "v0.64.7",
+        "publishedAt": "2026-12-30T21:09:15Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.7",
         "source": "release",
         "signed": false,
-        "tagOid": "3dfaa842d89ba240d57b08bed0c1d93fd42e8ed8"
+        "tagOid": "be62d150abda69f718ab284129251677b704f070"
       },
       "releases": [
+        {
+          "tag": "v0.64.7",
+          "name": "refactor(web): declare english message keys by namespace (#702)",
+          "publishedAt": "2026-12-30T21:09:15Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.7",
+          "prerelease": false
+        },
         {
           "tag": "v0.64.6",
           "name": "fix(deps): update rust crate gpui-kit to v1 (#665)",
@@ -284607,13 +284614,6 @@
           "name": "fix(deps): update rust crate quick-xml to 0.43 (#676)",
           "publishedAt": "2026-12-28T14:57:07Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.3",
-          "prerelease": false
-        },
-        {
-          "tag": "v0.64.2",
-          "name": "fix(deps): update dependency @ferrlabs/archtest to ^0.1.2 (#690)",
-          "publishedAt": "2026-12-28T13:28:24Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.2",
           "prerelease": false
         }
       ],
