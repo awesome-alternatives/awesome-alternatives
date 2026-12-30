@@ -14,5 +14,6 @@ Caches and data structure servers speaking the Redis protocol or close to it.
 | [Apache Kvrocks](https://github.com/apache/kvrocks) | C++ | Apache-2.0 | [v2.17.0](https://github.com/apache/kvrocks/releases/tag/v2.17.0) | 4548 | Redis (partial), Redis Cloud (partial) |
 | [Aerospike](https://github.com/aerospike/aerospike-server) | C | Other | [8.2.0.1](https://github.com/aerospike/aerospike-server/releases/tag/8.2.0.1) signed | 1409 | Amazon DynamoDB (partial) |
 | [KiviDB](https://github.com/kividbio/kividb) | Rust | AGPL-3.0 | [v1.3.2](https://github.com/kividbio/kividb/releases/tag/v1.3.2) | 1103 | Redis (full), Memcached (partial), Redis Cloud (full) |
+| [NazoState](https://github.com/nazozero/nazo-state) | Rust | Apache-2.0 | [v0.2.3](https://github.com/nazozero/nazo-state/releases/tag/v0.2.3) | 3 | Redis (partial) |
 
 [All categories](../README.md#catalog)

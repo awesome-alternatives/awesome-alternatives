@@ -1,6 +1,6 @@
 {
   "stats": {
-    "tools": 2771,
+    "tools": 2772,
     "categories": 344,
     "targets": 928,
     "verified": 6
@@ -19806,6 +19806,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "nazozero": {
+      "login": "nazozero",
+      "kind": "organization",
+      "name": null,
+      "bio": null,
+      "website": "https://nazo.run/",
+      "url": "https://github.com/nazozero"
     }
   },
   "tools": [
@@ -196028,6 +196036,149 @@
         "container",
         "binary",
         "package"
+      ]
+    },
+    {
+      "slug": "nazo-state",
+      "name": "NazoState",
+      "repository": "https://github.com/nazozero/nazo-state",
+      "category": "key-value-store",
+      "replaces": [
+        {
+          "tool": "redis",
+          "fit": "partial",
+          "note": "RESP2/RESP3 clients using the supported commands, with its own write-ahead log instead of AOF, so configuration and data files do not carry over."
+        }
+      ],
+      "affiliation": null,
+      "path": null,
+      "addedAt": "2026-12-30T12:55:14.000Z",
+      "editedAt": "2026-12-30T12:55:14.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "nazozero/nazo-state",
+        "description": "NazoState is a high-performance key-value database written in Rust. Embed it in your app or run a multithreaded RESP2/RESP3 server for Redis clients on Linux, macOS and Windows. The browser preview in PR #188 supports wasm32, wasm64 and OPFS persistence.",
+        "homepage": "https://nazozero.github.io/benchmarks/",
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "stars": 3,
+        "forks": 1,
+        "topics": [
+          "cross-platform",
+          "database",
+          "embedded-database",
+          "high-performance",
+          "in-memory-database",
+          "key-value-store",
+          "low-latency",
+          "multithreaded",
+          "nosql",
+          "opfs",
+          "redis",
+          "redis-alternative",
+          "redis-compatible",
+          "resp",
+          "rust",
+          "wasm32",
+          "wasm64",
+          "webassembly",
+          "write-ahead-log"
+        ],
+        "databaseId": 1475592348,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-11-28T13:11:27Z",
+        "pushedAt": "2026-12-30T08:40:44Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2026-12-30",
+        "stars": [3]
+      },
+      "release": {
+        "tag": "v0.2.3",
+        "publishedAt": "2026-12-29T11:11:43Z",
+        "url": "https://github.com/nazozero/nazo-state/releases/tag/v0.2.3",
+        "source": "release",
+        "signed": false,
+        "tagOid": "dc2ba9775e4d665a9d078776af53edb7fe8570cb"
+      },
+      "releases": [
+        {
+          "tag": "v0.2.3",
+          "name": "NazoState v0.2.3",
+          "publishedAt": "2026-12-29T11:11:43Z",
+          "url": "https://github.com/nazozero/nazo-state/releases/tag/v0.2.3",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.2.2",
+          "name": "NazoState v0.2.2",
+          "publishedAt": "2026-12-28T09:37:10Z",
+          "url": "https://github.com/nazozero/nazo-state/releases/tag/v0.2.2",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "NazoState v0.2.0",
+          "publishedAt": "2026-12-27T13:42:52Z",
+          "url": "https://github.com/nazozero/nazo-state/releases/tag/v0.2.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.1.2",
+          "name": "Nazo-State v0.1.2",
+          "publishedAt": "2026-12-24T06:36:07Z",
+          "url": "https://github.com/nazozero/nazo-state/releases/tag/v0.1.2",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.1.1",
+          "name": "Nazo-State v0.1.1",
+          "publishedAt": "2026-12-23T16:46:25Z",
+          "url": "https://github.com/nazozero/nazo-state/releases/tag/v0.1.1",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 1,
+        "capped": true
+      },
+      "platforms": [
+        {
+          "os": "linux",
+          "architectures": [
+            "x86_64",
+            "arm64",
+            "x86",
+            "armv7"
+          ]
+        },
+        {
+          "os": "macos",
+          "architectures": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "os": "windows",
+          "architectures": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": [
+        "container",
+        "binary"
       ]
     },
     {
