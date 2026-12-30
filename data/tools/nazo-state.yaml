@@ -1,0 +1,8 @@
+name: NazoState
+repository: https://github.com/nazozero/nazo-state
+category: key-value-store
+replaces:
+  - tool: redis
+    fit: partial
+    note: RESP2/RESP3 clients using the supported commands, with its own write-ahead log instead of AOF, so configuration and data files do not carry over.
+deploy: [container, binary]
