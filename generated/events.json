@@ -10134,7 +10134,6 @@
   {"type":"released","slug":"victorialogs","at":"2026-12-11T05:17:47.063Z","commit":"2b77f7fc730ede05b091748898d66b0c1472557f","from":"v1.55.0","to":"v1.56.0"},
   {"type":"released","slug":"whitebophir","at":"2026-12-11T05:17:47.063Z","commit":"2b77f7fc730ede05b091748898d66b0c1472557f","from":"v2.18.52","to":"v2.18.53"},
   {"type":"released","slug":"yeti","at":"2026-12-11T05:17:47.063Z","commit":"2b77f7fc730ede05b091748898d66b0c1472557f","from":"2.13.1","to":"2.14.0"},
-  {"type":"released","slug":"lfsx","at":"2026-12-11T22:26:26.614Z","commit":"ca5daa6d51f67fdcfd1dcf5e7ad8824a2fc4b475","from":"site@2026.12.18","to":"site@2026.12.19"},
   {"type":"released","slug":"stashden","at":"2026-12-11T22:32:50.551Z","commit":"dd601a33a2d7c57433a41d9d5a3c6f246f43f69d","from":"v0.63.0","to":"v0.63.1"},
   {"type":"released","slug":"lfsx","at":"2026-12-12T00:26:29.194Z","commit":"4a8d7b79e8b101f5af71ec5caffe268c9b099fbd","from":"site@2026.12.19","to":"site@2026.12.20"},
   {"type":"released","slug":"akaunting","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"3.3.2","to":"3.3.3"},
@@ -12761,5 +12760,6 @@
   {"type":"released","slug":"wekan","at":"2026-12-30T05:17:48.669Z","commit":null,"from":"v14.11","to":"v14.16"},
   {"type":"released","slug":"wikijs","at":"2026-12-30T05:17:48.669Z","commit":null,"from":"3.13.0","to":"3.14.0"},
   {"type":"released","slug":"windmill","at":"2026-12-30T05:17:48.669Z","commit":null,"from":"v1.922.1","to":"v1.923.0"},
-  {"type":"released","slug":"woocommerce","at":"2026-12-30T05:17:48.669Z","commit":null,"from":"11.4.1","to":"11.4.2"}
+  {"type":"released","slug":"woocommerce","at":"2026-12-30T05:17:48.669Z","commit":null,"from":"11.4.1","to":"11.4.2"},
+  {"type":"released","slug":"lfsx","at":"2026-12-30T10:38:42.948Z","commit":null,"from":"site@2026.12.28","to":"site@2026.12.29"}
 ]
