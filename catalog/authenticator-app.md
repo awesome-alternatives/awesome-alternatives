@@ -9,6 +9,6 @@ Generate one-time codes for two-factor authentication.
 | [Stratum](https://github.com/stratumauth/app) | C# | GPL-3.0 | [v1.7.0](https://github.com/stratumauth/app/releases/tag/v1.7.0) signed | 4709 | Twilio Authy (full), Google Authenticator (full) |
 | [2FAuth](https://github.com/Bubka/2FAuth) | PHP | AGPL-3.0 | [v10.0.0](https://github.com/Bubka/2FAuth/releases/tag/v10.0.0) | 4499 | Google Authenticator (partial) |
 | [FreeOTP](https://github.com/freeotp/freeotp-android) | Java | Apache-2.0 | [v2.0.6](https://github.com/freeotp/freeotp-android/releases/tag/v2.0.6) | 1698 | Google Authenticator (full) |
-| [2FAS Auth](https://github.com/twofas/2fas-android) | Kotlin | GPL-3.0 | [6.1.0](https://github.com/twofas/2fas-android/releases/tag/6.1.0) | 1618 | Twilio Authy (full), Google Authenticator (full) |
+| [2FAS Auth](https://github.com/twofas/2fas-android) | Kotlin | GPL-3.0 | [6.1.0](https://github.com/twofas/2fas-android/releases/tag/6.1.0) | 1619 | Twilio Authy (full), Google Authenticator (full) |
 
 [All categories](../README.md#catalog)

@@ -4,9 +4,9 @@ Install dependencies, manage environments and lock Python projects.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [uv](https://github.com/astral-sh/uv) | Rust | Apache-2.0 | [0.14.0](https://github.com/astral-sh/uv/releases/tag/0.14.0) signed | 94064 | pip (full), Poetry (full), Pipenv (full), pyenv (full), pip-tools (full) |
+| [uv](https://github.com/astral-sh/uv) | Rust | Apache-2.0 | [0.14.0](https://github.com/astral-sh/uv/releases/tag/0.14.0) signed | 94067 | pip (full), Poetry (full), Pipenv (full), pyenv (full), pip-tools (full) |
 | [pyenv](https://github.com/pyenv/pyenv) | Shell | MIT | [v2.9.1](https://github.com/pyenv/pyenv/releases/tag/v2.9.1) | 45199 | none |
-| [Poetry](https://github.com/python-poetry/poetry) | Python | MIT | [2.5.4](https://github.com/python-poetry/poetry/releases/tag/2.5.4) | 34437 | Pipenv (full) |
+| [Poetry](https://github.com/python-poetry/poetry) | Python | MIT | [2.5.4](https://github.com/python-poetry/poetry/releases/tag/2.5.4) | 34438 | Pipenv (full) |
 | [Pipenv](https://github.com/pypa/pipenv) | Python | MIT | [v2026.20.3](https://github.com/pypa/pipenv/releases/tag/v2026.20.3) | 25014 | none |
 | [pipx](https://github.com/pypa/pipx) | Python | MIT | [1.22.0](https://github.com/pypa/pipx/releases/tag/1.22.0) | 13081 | none |
 | [pip](https://github.com/pypa/pip) | Python | MIT | [26.3.1](https://github.com/pypa/pip/releases/tag/26.3.1) signed | 10365 | none |

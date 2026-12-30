@@ -8,7 +8,7 @@ Self-hostable, privacy-friendly site analytics.
 | [Umami](https://github.com/umami-software/umami) | TypeScript | MIT | [v3.5.1](https://github.com/umami-software/umami/releases/tag/v3.5.1) signed | 41133 | Matomo (full), Google Analytics (partial) |
 | [Plausible Analytics](https://github.com/plausible/analytics) | Elixir | AGPL-3.0 | [v3.2.2](https://github.com/plausible/analytics/releases/tag/v3.2.2) | 30264 | Matomo (full), Google Analytics (partial) |
 | [Matomo](https://github.com/matomo-org/matomo) | PHP | GPL-3.0 | [6.0.1](https://github.com/matomo-org/matomo/releases/tag/6.0.1) | 22143 | Google Analytics (full) |
-| [GoAccess](https://github.com/allinurl/goaccess) | C | MIT | [v1.13.1](https://github.com/allinurl/goaccess/releases/tag/v1.13.1) | 21249 | Google Analytics (partial) |
+| [GoAccess](https://github.com/allinurl/goaccess) | C | MIT | [v1.13.1](https://github.com/allinurl/goaccess/releases/tag/v1.13.1) | 21248 | Google Analytics (partial) |
 | [Rybbit](https://github.com/rybbit-io/rybbit) | TypeScript | AGPL-3.0 | [v2.10.0](https://github.com/rybbit-io/rybbit/releases/tag/v2.10.0) signed | 13537 | Google Analytics (full) |
 | [OpenReplay](https://github.com/openreplay/openreplay) | TypeScript | Other | [v2.0.0](https://github.com/openreplay/openreplay/releases/tag/v2.0.0) signed | 13358 | Hotjar (partial), Mixpanel (partial), Amplitude (partial) |
 | [OpenPanel](https://github.com/Openpanel-dev/openpanel) | TypeScript | AGPL-3.0 | [v3.40.5](https://github.com/Openpanel-dev/openpanel/releases/tag/v3.40.5) signed | 7442 | Mixpanel (full), Amplitude (full) |

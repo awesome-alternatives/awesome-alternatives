@@ -4,15 +4,15 @@ Editors for writing code.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Visual Studio Code](https://github.com/microsoft/vscode) | TypeScript | MIT | [1.151.1](https://github.com/microsoft/vscode/releases/tag/1.151.1) signed | 194862 | Atom (full), IntelliJ IDEA (partial) |
-| [Neovim](https://github.com/neovim/neovim) | Vim Script | Other | [v0.13.0](https://github.com/neovim/neovim/releases/tag/v0.13.0) signed | 104659 | Vim (drop-in) |
-| [Zed](https://github.com/zed-industries/zed) | Rust | Other | [v1.33.0](https://github.com/zed-industries/zed/releases/tag/v1.33.0) signed | 97882 | Visual Studio Code (full), Cursor (partial), Sublime Text (full), Atom (full) |
+| [Visual Studio Code](https://github.com/microsoft/vscode) | TypeScript | MIT | [1.151.1](https://github.com/microsoft/vscode/releases/tag/1.151.1) signed | 194863 | Atom (full), IntelliJ IDEA (partial) |
+| [Neovim](https://github.com/neovim/neovim) | Vim Script | Other | [v0.13.0](https://github.com/neovim/neovim/releases/tag/v0.13.0) signed | 104661 | Vim (drop-in) |
+| [Zed](https://github.com/zed-industries/zed) | Rust | Other | [v1.33.0](https://github.com/zed-industries/zed/releases/tag/v1.33.0) signed | 97887 | Visual Studio Code (full), Cursor (partial), Sublime Text (full), Atom (full) |
 | [Atom](https://github.com/atom/atom) archived | JavaScript | MIT | [v1.60.0](https://github.com/atom/atom/releases/tag/v1.60.0) | 60631 | none |
-| [Helix](https://github.com/helix-editor/helix) | Rust | MPL-2.0 | [25.07.1](https://github.com/helix-editor/helix/releases/tag/25.07.1) signed | 47501 | Vim (partial), Neovim (partial) |
+| [Helix](https://github.com/helix-editor/helix) | Rust | MPL-2.0 | [25.07.1](https://github.com/helix-editor/helix/releases/tag/25.07.1) signed | 47502 | Vim (partial), Neovim (partial) |
 | [Vim](https://github.com/vim/vim) | Vim Script | Vim | [v9.2.1629](https://github.com/vim/vim/releases/tag/v9.2.1629) signed | 41638 | none |
-| [Lapce](https://github.com/lapce/lapce) | Rust | Apache-2.0 | [v0.4.6](https://github.com/lapce/lapce/releases/tag/v0.4.6) signed | 39308 | Visual Studio Code (partial), Sublime Text (full) |
+| [Lapce](https://github.com/lapce/lapce) | Rust | Apache-2.0 | [v0.4.6](https://github.com/lapce/lapce/releases/tag/v0.4.6) signed | 39309 | Visual Studio Code (partial), Sublime Text (full) |
 | [VSCodium](https://github.com/VSCodium/vscodium) | Shell | MIT | [1.143.17232](https://github.com/VSCodium/vscodium/releases/tag/1.143.17232) signed | 34649 | Visual Studio Code (drop-in) |
-| [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) | C++ | Other | [v8.9.9.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.9.1) | 30313 | Sublime Text (partial) |
+| [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus) | C++ | Other | [v8.9.9.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.9.1) | 30316 | Sublime Text (partial) |
 | [micro](https://github.com/micro-editor/micro) | Go | MIT | [v2.0.15](https://github.com/micro-editor/micro/releases/tag/v2.0.15) | 30172 | Sublime Text (partial) |
 | [NvChad](https://github.com/NvChad/NvChad) | Lua | GPL-3.0 | [v2.5](https://github.com/NvChad/NvChad/releases/tag/v2.5) | 28597 | Visual Studio Code (partial) |
 | [LazyVim](https://github.com/LazyVim/LazyVim) | Lua | Apache-2.0 | [v16.1.0](https://github.com/LazyVim/LazyVim/releases/tag/v16.1.0) signed | 28115 | Visual Studio Code (partial) |

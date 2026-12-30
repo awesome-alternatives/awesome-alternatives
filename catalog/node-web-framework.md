@@ -4,9 +4,9 @@ Routing and middleware for HTTP servers in JavaScript and TypeScript.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [NestJS](https://github.com/nestjs/nest) | TypeScript | MIT | [v12.8.0](https://github.com/nestjs/nest/releases/tag/v12.8.0) | 77520 | none |
-| [Express](https://github.com/expressjs/express) | JavaScript | MIT | [v5.3.0](https://github.com/expressjs/express/releases/tag/v5.3.0) signed | 69965 | none |
-| [Fastify](https://github.com/fastify/fastify) | JavaScript | MIT | [v5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) | 37569 | Express (full), Koa (full) |
+| [NestJS](https://github.com/nestjs/nest) | TypeScript | MIT | [v12.8.0](https://github.com/nestjs/nest/releases/tag/v12.8.0) | 77522 | none |
+| [Express](https://github.com/expressjs/express) | JavaScript | MIT | [v5.3.0](https://github.com/expressjs/express/releases/tag/v5.3.0) signed | 69967 | none |
+| [Fastify](https://github.com/fastify/fastify) | JavaScript | MIT | [v5.12.10](https://github.com/fastify/fastify/releases/tag/v5.12.10) | 37570 | Express (full), Koa (full) |
 | [Koa](https://github.com/koajs/koa) | TypeScript | MIT | [v3.3.1](https://github.com/koajs/koa/releases/tag/v3.3.1) signed | 35718 | Express (full) |
 | [Hono](https://github.com/honojs/hono) | TypeScript | MIT | [v5.0.7](https://github.com/honojs/hono/releases/tag/v5.0.7) | 33728 | Express (full), Koa (full) |
 | [Elysia](https://github.com/elysiajs/elysia) | TypeScript | MIT | [1.4.34](https://github.com/elysiajs/elysia/releases/tag/1.4.34) signed | 19532 | Express (full) |

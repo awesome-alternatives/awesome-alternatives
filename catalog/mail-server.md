@@ -5,7 +5,7 @@ Host email for your own domains, archive and search every message for retention,
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [docker-mailserver](https://github.com/docker-mailserver/docker-mailserver) | Shell | MIT | [v18.1.2](https://github.com/docker-mailserver/docker-mailserver/releases/tag/v18.1.2) signed | 19840 | Google Workspace (partial) |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.4.0](https://github.com/stalwartlabs/stalwart/releases/tag/v1.4.0) | 17369 | Google Workspace (partial), Microsoft 365 (partial) |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Rust | none | [v1.4.0](https://github.com/stalwartlabs/stalwart/releases/tag/v1.4.0) | 17371 | Google Workspace (partial), Microsoft 365 (partial) |
 | [Postal](https://github.com/postalserver/postal) | Ruby | MIT | [3.5.0](https://github.com/postalserver/postal/releases/tag/3.5.0) signed | 17050 | SendGrid (full) |
 | [Mail-in-a-Box](https://github.com/mail-in-a-box/mailinabox) | Python | CC0-1.0 | [v77](https://github.com/mail-in-a-box/mailinabox/releases/tag/v77) | 15497 | Google Workspace (partial) |
 | [mailcow](https://github.com/mailcow/mailcow-dockerized) | PHP | GPL-3.0 | [2026-12b](https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b) signed | 14008 | Google Workspace (partial), Microsoft 365 (partial) |

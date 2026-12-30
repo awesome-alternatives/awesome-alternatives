@@ -4,8 +4,8 @@ Accounting, inventory, sales and operations in one system.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Odoo](https://github.com/odoo/odoo) | Python | Other | [5.0.0-2-addons](https://github.com/odoo/odoo/releases/tag/5.0.0-2-addons) | 56763 | NetSuite (full), Sortly (partial), Square Point of Sale (partial) |
-| [ERPNext](https://github.com/frappe/erpnext) | Python | GPL-3.0 | [v15.129.5](https://github.com/frappe/erpnext/releases/tag/v15.129.5) | 42636 | NetSuite (full), Odoo (full), Sortly (partial), Square Point of Sale (partial) |
+| [Odoo](https://github.com/odoo/odoo) | Python | Other | [5.0.0-2-addons](https://github.com/odoo/odoo/releases/tag/5.0.0-2-addons) | 56764 | NetSuite (full), Sortly (partial), Square Point of Sale (partial) |
+| [ERPNext](https://github.com/frappe/erpnext) | Python | GPL-3.0 | [v16.64.2](https://github.com/frappe/erpnext/releases/tag/v16.64.2) | 42638 | NetSuite (full), Odoo (full), Sortly (partial), Square Point of Sale (partial) |
 | [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) | PHP | Other | [v5.14.3](https://github.com/invoiceninja/invoiceninja/releases/tag/v5.14.3) signed | 10832 | QuickBooks (partial) |
 | [Akaunting](https://github.com/akaunting/akaunting) | PHP | Other | [3.3.3](https://github.com/akaunting/akaunting/releases/tag/3.3.3) | 10418 | QuickBooks (full), Xero (full) |
 | [Ever Gauzy](https://github.com/ever-co/gauzy) | TypeScript | AGPL-3.0 | [v111.355.8](https://github.com/ever-co/gauzy/releases/tag/v111.355.8) signed | 8995 | NetSuite (partial), Harvest (full) |

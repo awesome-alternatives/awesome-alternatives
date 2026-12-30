@@ -4,8 +4,8 @@ Auth, database, storage and APIs for an app, without writing the backend.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Supabase](https://github.com/supabase/supabase) | TypeScript | Apache-2.0 | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) signed | 116621 | Firebase (full) |
-| [PocketBase](https://github.com/pocketbase/pocketbase) archived | Go | MIT | [v0.40.6](https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6) | 61655 | Firebase (partial) |
+| [Supabase](https://github.com/supabase/supabase) | TypeScript | Apache-2.0 | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) signed | 116622 | Firebase (full) |
+| [PocketBase](https://github.com/pocketbase/pocketbase) archived | Go | MIT | [v0.40.6](https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6) | 61656 | Firebase (partial) |
 | [Appwrite](https://github.com/appwrite/appwrite) | TypeScript | BSD-3-Clause | [2.8.2](https://github.com/appwrite/appwrite/releases/tag/2.8.2) signed | 59585 | Firebase (full) |
 | [Hasura GraphQL Engine](https://github.com/hasura/graphql-engine) | TypeScript | Apache-2.0 | [v2.50.12](https://github.com/hasura/graphql-engine/releases/tag/v2.50.12) | 32130 | Firebase (partial) |
 | [Parse Server](https://github.com/parse-community/parse-server) | JavaScript | Apache-2.0 | [9.12.0](https://github.com/parse-community/parse-server/releases/tag/9.12.0) | 21395 | Firebase (full) |

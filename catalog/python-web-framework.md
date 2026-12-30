@@ -4,9 +4,9 @@ Build HTTP APIs and sites in Python.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [FastAPI](https://github.com/fastapi/fastapi) | Python | MIT | [0.170.5](https://github.com/fastapi/fastapi/releases/tag/0.170.5) signed | 105926 | Flask (full), Django REST framework (partial) |
-| [Django](https://github.com/django/django) | Python | BSD-3-Clause | [6.1.4](https://github.com/django/django/releases/tag/6.1.4) signed | 90441 | none |
-| [Flask](https://github.com/pallets/flask) | Python | BSD-3-Clause | [3.1.3](https://github.com/pallets/flask/releases/tag/3.1.3) signed | 73841 | none |
+| [FastAPI](https://github.com/fastapi/fastapi) | Python | MIT | [0.170.6](https://github.com/fastapi/fastapi/releases/tag/0.170.6) signed | 105928 | Flask (full), Django REST framework (partial) |
+| [Django](https://github.com/django/django) | Python | BSD-3-Clause | [6.1.4](https://github.com/django/django/releases/tag/6.1.4) signed | 90442 | none |
+| [Flask](https://github.com/pallets/flask) | Python | BSD-3-Clause | [3.1.3](https://github.com/pallets/flask/releases/tag/3.1.3) signed | 73844 | none |
 | [Django REST framework](https://github.com/encode/django-rest-framework) | Python | Other | [3.18.3](https://github.com/encode/django-rest-framework/releases/tag/3.18.3) signed | 30295 | none |
 | [Reflex](https://github.com/reflex-dev/reflex) | Python | Apache-2.0 | [v0.12.1.post1](https://github.com/reflex-dev/reflex/releases/tag/v0.12.1.post1) signed | 29129 | none |
 | [Tornado](https://github.com/tornadoweb/tornado) | Python | Apache-2.0 | [v6.6.2](https://github.com/tornadoweb/tornado/releases/tag/v6.6.2) | 22198 | none |

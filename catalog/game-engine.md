@@ -4,12 +4,12 @@ Build 2D and 3D games with an engine, an editor or a framework, design their map
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Godot](https://github.com/godotengine/godot) | C++ | MIT | [4.8-stable](https://github.com/godotengine/godot/releases/tag/4.8-stable) signed | 123220 | Unity (full), Construct (partial), GameMaker (partial), Unreal Engine (partial) |
+| [Godot](https://github.com/godotengine/godot) | C++ | MIT | [4.8-stable](https://github.com/godotengine/godot/releases/tag/4.8-stable) signed | 123223 | Unity (full), Construct (partial), GameMaker (partial), Unreal Engine (partial) |
 | [Bevy](https://github.com/bevyengine/bevy) | Rust | Apache-2.0 | [v0.20.1](https://github.com/bevyengine/bevy/releases/tag/v0.20.1) | 51003 | Unity (partial) |
-| [Phaser](https://github.com/phaserjs/phaser) | JavaScript | MIT | [v4.3.0](https://github.com/phaserjs/phaser/releases/tag/v4.3.0) | 41236 | Construct (partial), GameMaker (partial) |
-| [raylib](https://github.com/raysan5/raylib) | C | Zlib | [6.2](https://github.com/raysan5/raylib/releases/tag/6.2) | 36171 | none |
-| [GDevelop](https://github.com/4ian/GDevelop) | JavaScript | Other | [v5.7.290](https://github.com/4ian/GDevelop/releases/tag/v5.7.290) signed | 30768 | Construct (full), GameMaker (partial) |
-| [MonoGame](https://github.com/MonoGame/MonoGame) | C# | Other | [v3.8.6.1](https://github.com/MonoGame/MonoGame/releases/tag/v3.8.6.1) signed | 14768 | Unity (partial) |
+| [Phaser](https://github.com/phaserjs/phaser) | JavaScript | MIT | [v4.3.0](https://github.com/phaserjs/phaser/releases/tag/v4.3.0) | 41238 | Construct (partial), GameMaker (partial) |
+| [raylib](https://github.com/raysan5/raylib) | C | Zlib | [6.2](https://github.com/raysan5/raylib/releases/tag/6.2) | 36172 | none |
+| [GDevelop](https://github.com/4ian/GDevelop) | JavaScript | Other | [v5.7.290](https://github.com/4ian/GDevelop/releases/tag/v5.7.290) signed | 30770 | Construct (full), GameMaker (partial) |
+| [MonoGame](https://github.com/MonoGame/MonoGame) | C# | Other | [v3.8.6.1](https://github.com/MonoGame/MonoGame/releases/tag/v3.8.6.1) signed | 14769 | Unity (partial) |
 | [Ebitengine](https://github.com/hajimehoshi/ebiten) | Go | Apache-2.0 | [v2.10.7](https://github.com/hajimehoshi/ebiten/releases/tag/v2.10.7) | 13741 | none |
 | [Tiled](https://github.com/mapeditor/tiled) | C++ | Other | [v1.12.2](https://github.com/mapeditor/tiled/releases/tag/v1.12.2) signed | 13220 | LDtk (partial) |
 | [Open 3D Engine](https://github.com/o3de/o3de) | C++ | Other | [2610.0](https://github.com/o3de/o3de/releases/tag/2610.0) signed | 10060 | Unreal Engine (partial) |

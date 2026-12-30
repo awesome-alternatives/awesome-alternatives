@@ -4,7 +4,7 @@ Draft 2D drawings, model parametric 3D parts and lay out printed circuit boards 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [FreeCAD](https://github.com/FreeCAD/FreeCAD) | C++ | LGPL-2.1 | [26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) | 37167 | SolidWorks (partial), Fusion (partial), AutoCAD (partial), Onshape (partial) |
+| [FreeCAD](https://github.com/FreeCAD/FreeCAD) | C++ | LGPL-2.1 | [26.3](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) | 37168 | SolidWorks (partial), Fusion (partial), AutoCAD (partial), Onshape (partial) |
 | [OpenSCAD](https://github.com/openscad/openscad) | C++ | Other | [openscad-2021.01](https://github.com/openscad/openscad/releases/tag/openscad-2021.01) signed | 11077 | Fusion (partial), SolidWorks (partial) |
 | [LibreCAD](https://github.com/LibreCAD/LibreCAD) | C++ | Other | [v2.2.1.7](https://github.com/LibreCAD/LibreCAD/releases/tag/v2.2.1.7) | 6777 | AutoCAD (partial) |
 | [CadQuery](https://github.com/CadQuery/cadquery) | Python | Other | [v2.8.0](https://github.com/CadQuery/cadquery/releases/tag/v2.8.0) signed | 6515 | Fusion (partial) |
@@ -17,6 +17,6 @@ Draft 2D drawings, model parametric 3D parts and lay out printed circuit boards 
 | [Dune 3D](https://github.com/dune3d/dune3d) | C | GPL-3.0 | [v1.4.0](https://github.com/dune3d/dune3d/releases/tag/v1.4.0) | 2171 | SolidWorks (partial) |
 | [QCAD](https://github.com/qcad/qcad) | C++ | Other | [v27.1.0.0](https://github.com/qcad/qcad/releases/tag/v27.1.0.0) | 1967 | AutoCAD (partial) |
 | [Zoo Modeling App](https://github.com/KittyCAD/modeling-app) | TypeScript | MIT | [v2.0.0](https://github.com/KittyCAD/modeling-app/releases/tag/v2.0.0) | 1396 | Onshape (partial), SolidWorks (partial) |
-| [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) | Svelte | AGPL-3.0 | [v1.6.0](https://github.com/truedraftcad/truedraft-cad/releases/tag/v1.6.0) | 19 | AutoCAD (partial) |
+| [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) | Svelte | AGPL-3.0 | [v1.6.0](https://github.com/truedraftcad/truedraft-cad/releases/tag/v1.6.0) | 20 | AutoCAD (partial) |
 
 [All categories](../README.md#catalog)

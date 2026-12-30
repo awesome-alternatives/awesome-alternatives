@@ -4,7 +4,7 @@ Linters, static checkers and formatters for Go, the JVM, PHP, Ruby, Swift, Lua, 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ShellCheck](https://github.com/koalaman/shellcheck) | Haskell | GPL-3.0 | [v0.12.0](https://github.com/koalaman/shellcheck/releases/tag/v0.12.0) | 40653 | none |
+| [ShellCheck](https://github.com/koalaman/shellcheck) | Haskell | GPL-3.0 | [v0.12.0](https://github.com/koalaman/shellcheck/releases/tag/v0.12.0) | 40654 | none |
 | [SwiftLint](https://github.com/realm/SwiftLint) | Swift | MIT | [0.65.1](https://github.com/realm/SwiftLint/releases/tag/0.65.1) | 19836 | none |
 | [golangci-lint](https://github.com/golangci/golangci-lint) | Go | GPL-3.0 | [v2.16.0](https://github.com/golangci/golangci-lint/releases/tag/v2.16.0) signed | 19621 | Staticcheck (full), revive (full) |
 | [PHPStan](https://github.com/phpstan/phpstan) | PHP | MIT | [2.4.1](https://github.com/phpstan/phpstan/releases/tag/2.4.1) | 14190 | Psalm (full) |
@@ -15,9 +15,9 @@ Linters, static checkers and formatters for Go, the JVM, PHP, Ruby, Swift, Lua, 
 | [Checkstyle](https://github.com/checkstyle/checkstyle) | Java | LGPL-2.1 | [checkstyle-14.6.0](https://github.com/checkstyle/checkstyle/releases/tag/checkstyle-14.6.0) | 9706 | SonarQube Community Build (partial) |
 | [shfmt](https://github.com/mvdan/sh) | Go | BSD-3-Clause | [v3.15.0](https://github.com/mvdan/sh/releases/tag/v3.15.0) signed | 9308 | none |
 | [SwiftFormat](https://github.com/swiftformat/SwiftFormat) | Swift | MIT | [0.64.8](https://github.com/swiftformat/SwiftFormat/releases/tag/0.64.8) | 8981 | none |
-| [detekt](https://github.com/detekt/detekt) | Kotlin | Apache-2.0 | [v1.23.8](https://github.com/detekt/detekt/releases/tag/v1.23.8) signed | 7153 | SonarQube Community Build (partial) |
+| [detekt](https://github.com/detekt/detekt) | Kotlin | Apache-2.0 | [v1.23.8](https://github.com/detekt/detekt/releases/tag/v1.23.8) signed | 7154 | SonarQube Community Build (partial) |
 | [Staticcheck](https://github.com/dominikh/go-tools) | Go | MIT | [2026.2.2](https://github.com/dominikh/go-tools/releases/tag/2026.2.2) signed | 6950 | golangci-lint (partial) |
-| [ktlint](https://github.com/ktlint/ktlint) | Kotlin | MIT | [2.0.0](https://github.com/ktlint/ktlint/releases/tag/2.0.0) | 6809 | none |
+| [ktlint](https://github.com/ktlint/ktlint) | Kotlin | MIT | [2.0.0](https://github.com/ktlint/ktlint/releases/tag/2.0.0) | 6810 | none |
 | [markdownlint](https://github.com/DavidAnson/markdownlint) | JavaScript | MIT | [v0.42.2](https://github.com/DavidAnson/markdownlint/releases/tag/v0.42.2) | 6488 | none |
 | [google-java-format](https://github.com/google/google-java-format) | Java | Other | [v2.0.0](https://github.com/google/google-java-format/releases/tag/v2.0.0) | 6250 | none |
 | [Psalm](https://github.com/vimeo/psalm) | PHP | MIT | [7.59.0](https://github.com/vimeo/psalm/releases/tag/7.59.0) signed | 5959 | PHPStan (full) |
@@ -32,7 +32,7 @@ Linters, static checkers and formatters for Go, the JVM, PHP, Ruby, Swift, Lua, 
 | [codespell](https://github.com/codespell-project/codespell) | Python | GPL-2.0 | [v2.4.3](https://github.com/codespell-project/codespell/releases/tag/v2.4.3) signed | 2449 | typos (full) |
 | [StyLua](https://github.com/JohnnyMorganz/StyLua) | Rust | MPL-2.0 | [v2.7.0](https://github.com/JohnnyMorganz/StyLua/releases/tag/v2.7.0) | 2410 | none |
 | [CSpell](https://github.com/streetsidesoftware/cspell) | TypeScript | MIT | [v10.7.0](https://github.com/streetsidesoftware/cspell/releases/tag/v10.7.0) | 1715 | codespell (partial), typos (partial) |
-| [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) | PHP | BSD-3-Clause | [4.0.4](https://github.com/PHPCSStandards/PHP_CodeSniffer/releases/tag/4.0.4) signed | 1584 | PHP CS Fixer (partial) |
+| [PHP_CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer) | PHP | BSD-3-Clause | [4.0.4](https://github.com/PHPCSStandards/PHP_CodeSniffer/releases/tag/4.0.4) signed | 1585 | PHP CS Fixer (partial) |
 | [treefmt](https://github.com/numtide/treefmt) | Go | MIT | [v2.6.0](https://github.com/numtide/treefmt/releases/tag/v2.6.0) signed | 1121 | none |
 | [markdownlint-cli](https://github.com/igorshubovych/markdownlint-cli) | JavaScript | MIT | [v0.50.1](https://github.com/igorshubovych/markdownlint-cli/releases/tag/v0.50.1) | 1114 | none |
 | [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) | JavaScript | MIT | [v0.25.0](https://github.com/DavidAnson/markdownlint-cli2/releases/tag/v0.25.0) | 1014 | markdownlint-cli (full) |

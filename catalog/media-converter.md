@@ -4,8 +4,8 @@ Convert, compress and transcode video, audio and image files between formats.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | C | Other | [n9.1](https://github.com/FFmpeg/FFmpeg/releases/tag/n9.1) signed | 71160 | Adobe Media Encoder (partial) |
-| [Pandoc](https://github.com/jgm/pandoc) | Haskell | GPL-2.0 | [3.15](https://github.com/jgm/pandoc/releases/tag/3.15) | 47447 | none |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | C | Other | [n9.1](https://github.com/FFmpeg/FFmpeg/releases/tag/n9.1) signed | 71166 | Adobe Media Encoder (partial) |
+| [Pandoc](https://github.com/jgm/pandoc) | Haskell | GPL-2.0 | [3.15](https://github.com/jgm/pandoc/releases/tag/3.15) | 47448 | none |
 | [Squoosh](https://github.com/GoogleChromeLabs/squoosh) | TypeScript | Apache-2.0 | [v1.12.0](https://github.com/GoogleChromeLabs/squoosh/releases/tag/v1.12.0) | 26350 | TinyPNG (partial) |
 | [HandBrake](https://github.com/HandBrake/HandBrake) | C | Other | [1.12.0](https://github.com/HandBrake/HandBrake/releases/tag/1.12.0) signed | 25656 | Adobe Media Encoder (partial), CloudConvert (partial) |
 | [ConvertX](https://github.com/C4illin/ConvertX) | TypeScript | AGPL-3.0 | [v0.20.0](https://github.com/C4illin/ConvertX/releases/tag/v0.20.0) signed | 19952 | CloudConvert (full), Adobe Media Encoder (partial) |

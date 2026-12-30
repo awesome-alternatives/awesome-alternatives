@@ -4,8 +4,8 @@ Self-hosted messaging for teams.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | TypeScript | Other | [9.1.2](https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.2) | 46926 | Mattermost (full), Slack (full), Microsoft Teams (partial) |
-| [Mattermost](https://github.com/mattermost/mattermost) | TypeScript | Other | [v11.7.18](https://github.com/mattermost/mattermost/releases/tag/v11.7.18) signed | 39985 | Slack (full), Microsoft Teams (partial) |
+| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | TypeScript | Other | [9.1.2](https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.2) | 46925 | Mattermost (full), Slack (full), Microsoft Teams (partial) |
+| [Mattermost](https://github.com/mattermost/mattermost) | TypeScript | Other | [v11.7.18](https://github.com/mattermost/mattermost/releases/tag/v11.7.18) signed | 39986 | Slack (full), Microsoft Teams (partial) |
 | [Zulip](https://github.com/zulip/zulip) | Python | Apache-2.0 | [13.5](https://github.com/zulip/zulip/releases/tag/13.5) | 26579 | Mattermost (full), Slack (full) |
 | [Tinode](https://github.com/tinode/chat) | Go | GPL-3.0 | [v0.25.5](https://github.com/tinode/chat/releases/tag/v0.25.5) signed | 13623 | WhatsApp (partial) |
 | [Fluxer](https://github.com/fluxerapp/fluxer) | TypeScript | AGPL-3.0 | [fluxer-release@2026.1229.162338](https://github.com/fluxerapp/fluxer/releases/tag/fluxer-release%402026.1229.162338) signed | 11932 | Discord (full) |

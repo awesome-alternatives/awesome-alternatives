@@ -5,7 +5,7 @@ Install and run the checks a repository wants before a commit or a push, and che
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [husky](https://github.com/typicode/husky) | JavaScript | MIT | [v9.1.7](https://github.com/typicode/husky/releases/tag/v9.1.7) | 35424 | pre-commit (partial) |
-| [commitlint](https://github.com/conventional-changelog/commitlint) | TypeScript | MIT | [v21.3.0](https://github.com/conventional-changelog/commitlint/releases/tag/v21.3.0) | 18887 | none |
+| [commitlint](https://github.com/conventional-changelog/commitlint) | TypeScript | MIT | [v21.3.0](https://github.com/conventional-changelog/commitlint/releases/tag/v21.3.0) | 18886 | none |
 | [pre-commit](https://github.com/pre-commit/pre-commit) | Python | MIT | [v4.7.0](https://github.com/pre-commit/pre-commit/releases/tag/v4.7.0) | 15756 | husky (partial) |
 | [lefthook](https://github.com/evilmartians/lefthook) | Go | MIT | [v2.3.3](https://github.com/evilmartians/lefthook/releases/tag/v2.3.3) signed | 9144 | husky (full), pre-commit (full) |
 | [prek](https://github.com/j178/prek) | Rust | MIT | [v0.6.2](https://github.com/j178/prek/releases/tag/v0.6.2) signed | 9003 | pre-commit (drop-in) |

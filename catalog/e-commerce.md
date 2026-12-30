@@ -5,10 +5,10 @@ Run an online store, from catalogue to checkout, or ring up in-store sales and p
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Medusa](https://github.com/medusajs/medusa) | TypeScript | Other | [v2.25.8](https://github.com/medusajs/medusa/releases/tag/v2.25.8) signed | 37965 | Shopify (partial) |
-| [Bagisto](https://github.com/bagisto/bagisto) | PHP | MIT | [v2.5.3](https://github.com/bagisto/bagisto/releases/tag/v2.5.3) signed | 28713 | Shopify (full) |
+| [Bagisto](https://github.com/bagisto/bagisto) | PHP | MIT | [v2.5.3](https://github.com/bagisto/bagisto/releases/tag/v2.5.3) signed | 28714 | Shopify (full) |
 | [Saleor](https://github.com/saleor/saleor) | Python | BSD-3-Clause | [3.23.56](https://github.com/saleor/saleor/releases/tag/3.23.56) signed | 23699 | Shopify (partial) |
 | [Spree Commerce](https://github.com/spree/spree) | Ruby | BSD-3-Clause | [v6.1.1](https://github.com/spree/spree/releases/tag/v6.1.1) signed | 15915 | Shopify (full) |
-| [Magento Open Source](https://github.com/magento/magento2) | PHP | OSL-3.0 | [2.4.10-alpha1](https://github.com/magento/magento2/releases/tag/2.4.10-alpha1) | 12257 | Shopify (full) |
+| [Magento Open Source](https://github.com/magento/magento2) | PHP | OSL-3.0 | [2.4.10-alpha1](https://github.com/magento/magento2/releases/tag/2.4.10-alpha1) | 12258 | Shopify (full) |
 | [WooCommerce](https://github.com/woocommerce/woocommerce) | PHP | GPL-2.0 | [11.4.2](https://github.com/woocommerce/woocommerce/releases/tag/11.4.2) signed | 10658 | Shopify (full) |
 | [EverShop](https://github.com/evershopcommerce/evershop) | TypeScript | GPL-3.0 | [v2.4.0](https://github.com/evershopcommerce/evershop/releases/tag/v2.4.0) | 10609 | Shopify (full) |
 | [nopCommerce](https://github.com/nopSolutions/nopCommerce) | C# | Other | [release-5.00.2](https://github.com/nopSolutions/nopCommerce/releases/tag/release-5.00.2) | 10192 | Shopify (full) |
@@ -25,7 +25,7 @@ Run an online store, from catalogue to checkout, or ring up in-store sales and p
 | [Shopware](https://github.com/shopware/shopware) | PHP | MIT | [v6.7.17.1](https://github.com/shopware/shopware/releases/tag/v6.7.17.1) signed | 3492 | Shopify (full) |
 | [NexoPOS](https://github.com/Blair2004/NexoPOS) | PHP | GPL-3.0 | [v6.3.0](https://github.com/Blair2004/NexoPOS/releases/tag/v6.3.0) signed | 1325 | Square Point of Sale (partial) |
 | [Shopper](https://github.com/shopperlabs/shopper) | PHP | MIT | [v2.13.1](https://github.com/shopperlabs/shopper/releases/tag/v2.13.1) signed | 1285 | Shopify (partial) |
-| [Thelia](https://github.com/thelia/thelia) | PHP | GPL-3.0 | [3.4.7](https://github.com/thelia/thelia/releases/tag/3.4.7) | 885 | Shopify (partial) |
+| [Thelia](https://github.com/thelia/thelia) | PHP | GPL-3.0 | [3.4.8](https://github.com/thelia/thelia/releases/tag/3.4.8) | 885 | Shopify (partial) |
 | [OroCommerce](https://github.com/oroinc/orocommerce) | PHP | Other | [1.2.0](https://github.com/oroinc/orocommerce/releases/tag/1.2.0) | 212 | Shopify (partial) |
 
 [All categories](../README.md#catalog)

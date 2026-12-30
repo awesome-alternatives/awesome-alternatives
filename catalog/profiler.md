@@ -14,7 +14,7 @@ Measure where a program spends its time and memory, draw it as flame graphs or t
 | [pyinstrument](https://github.com/joerick/pyinstrument) | Python | BSD-3-Clause | [v5.1.4](https://github.com/joerick/pyinstrument/releases/tag/v5.1.4) | 8048 | none |
 | [speedscope](https://github.com/jlfwong/speedscope) | TypeScript | MIT | [v1.25.0](https://github.com/jlfwong/speedscope/releases/tag/v1.25.0) | 6806 | none |
 | [cargo-flamegraph](https://github.com/flamegraph-rs/flamegraph) | Rust | Apache-2.0 | [v0.6.15](https://github.com/flamegraph-rs/flamegraph/releases/tag/v0.6.15) signed | 6096 | none |
-| [samply](https://github.com/mstange/samply) | Rust | Apache-2.0 | [samply-v0.13.1](https://github.com/mstange/samply/releases/tag/samply-v0.13.1) | 4538 | none |
+| [samply](https://github.com/mstange/samply) | Rust | Apache-2.0 | [samply-v0.13.1](https://github.com/mstange/samply/releases/tag/samply-v0.13.1) | 4539 | none |
 | [poop](https://github.com/andrewrk/poop) | Zig | MIT | [0.5.0](https://github.com/andrewrk/poop/releases/tag/0.5.0) | 2061 | hyperfine (partial) |
 
 [All categories](../README.md#catalog)

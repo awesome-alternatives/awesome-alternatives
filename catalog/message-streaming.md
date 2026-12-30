@@ -4,7 +4,7 @@ Durable, partitioned logs for events and messages.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Apache Kafka](https://github.com/apache/kafka) | Java | Apache-2.0 | [4.4.0](https://github.com/apache/kafka/releases/tag/4.4.0) | 34567 | Confluent Cloud (full), Amazon SQS (partial) |
+| [Apache Kafka](https://github.com/apache/kafka) | Java | Apache-2.0 | [4.4.0](https://github.com/apache/kafka/releases/tag/4.4.0) | 34568 | Confluent Cloud (full), Amazon SQS (partial) |
 | [NSQ](https://github.com/nsqio/nsq) | Go | MIT | [v1.3.0](https://github.com/nsqio/nsq/releases/tag/v1.3.0) | 25777 | Amazon SQS (partial) |
 | [Apache RocketMQ](https://github.com/apache/rocketmq) | Java | Apache-2.0 | [rocketmq-all-5.5.1](https://github.com/apache/rocketmq/releases/tag/rocketmq-all-5.5.1) signed | 22687 | Apache Kafka (full) |
 | [NATS](https://github.com/nats-io/nats-server) | Go | Apache-2.0 | [v2.15.4](https://github.com/nats-io/nats-server/releases/tag/v2.15.4) signed | 21465 | Apache Kafka (partial), Amazon SQS (partial) |

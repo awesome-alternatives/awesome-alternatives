@@ -4,11 +4,11 @@ Shared pages and documentation for teams, edited in the browser.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [AFFiNE](https://github.com/toeverything/AFFiNE) | TypeScript | Other | [v0.27.5](https://github.com/toeverything/AFFiNE/releases/tag/v0.27.5) signed | 83465 | Notion (full), Miro (partial), OneNote (partial) |
-| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Dart | AGPL-3.0 | [0.16.0](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) signed | 81086 | Notion (full) |
-| [Outline](https://github.com/outline/outline) | TypeScript | Other | [v1.14.1](https://github.com/outline/outline/releases/tag/v1.14.1) signed | 41725 | Notion (partial), Confluence (full), HackMD (partial) |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | TypeScript | Other | [v0.27.5](https://github.com/toeverything/AFFiNE/releases/tag/v0.27.5) signed | 83466 | Notion (full), Miro (partial), OneNote (partial) |
+| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Dart | AGPL-3.0 | [0.16.0](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.16.0) signed | 81088 | Notion (full) |
+| [Outline](https://github.com/outline/outline) | TypeScript | Other | [v1.14.1](https://github.com/outline/outline/releases/tag/v1.14.1) signed | 41727 | Notion (partial), Confluence (full), HackMD (partial) |
 | [Wiki.js](https://github.com/requarks/wiki) | TypeScript | AGPL-3.0 | [3.14.0](https://github.com/requarks/wiki/releases/tag/3.14.0) signed | 29563 | Confluence (full) |
-| [Docmost](https://github.com/docmost/docmost) | TypeScript | AGPL-3.0 | [v0.98.2](https://github.com/docmost/docmost/releases/tag/v0.98.2) | 22778 | Confluence (full), Notion (partial) |
+| [Docmost](https://github.com/docmost/docmost) | TypeScript | AGPL-3.0 | [v0.98.2](https://github.com/docmost/docmost/releases/tag/v0.98.2) | 22779 | Confluence (full), Notion (partial) |
 | [BookStack](https://github.com/BookStackApp/BookStack) | PHP | MIT | [v26.12.1](https://github.com/BookStackApp/BookStack/releases/tag/v26.12.1) signed | 19195 | Confluence (full), Notion (partial) |
 | [La Suite Docs](https://github.com/suitenumerique/docs) | TypeScript | MIT | [v6.2.0](https://github.com/suitenumerique/docs/releases/tag/v6.2.0) signed | 17068 | Notion (partial), Confluence (partial) |
 | [TiddlyWiki](https://github.com/TiddlyWiki/TiddlyWiki5) | JavaScript | Other | [v5.4.1](https://github.com/TiddlyWiki/TiddlyWiki5/releases/tag/v5.4.1) | 8725 | Notion (partial) |

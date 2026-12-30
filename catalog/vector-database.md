@@ -5,7 +5,7 @@ Store embeddings and search them by similarity.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Milvus](https://github.com/milvus-io/milvus) | Go | Apache-2.0 | [v3.0.8](https://github.com/milvus-io/milvus/releases/tag/v3.0.8) signed | 46971 | Pinecone (full) |
-| [Qdrant](https://github.com/qdrant/qdrant) | Rust | Apache-2.0 | [v1.21.0](https://github.com/qdrant/qdrant/releases/tag/v1.21.0) signed | 36237 | Pinecone (full) |
+| [Qdrant](https://github.com/qdrant/qdrant) | Rust | Apache-2.0 | [v1.21.0](https://github.com/qdrant/qdrant/releases/tag/v1.21.0) signed | 36238 | Pinecone (full) |
 | [Chroma](https://github.com/chroma-core/chroma) | Rust | Apache-2.0 | [1.5.9](https://github.com/chroma-core/chroma/releases/tag/1.5.9) signed | 29980 | Pinecone (partial) |
 | [pgvector](https://github.com/pgvector/pgvector) | C | Other | [v1.0.0](https://github.com/pgvector/pgvector/releases/tag/v1.0.0) | 24156 | Pinecone (partial) |
 | [Weaviate](https://github.com/weaviate/weaviate) | Go | Other | [v1.41.3](https://github.com/weaviate/weaviate/releases/tag/v1.41.3) | 17022 | Pinecone (full) |

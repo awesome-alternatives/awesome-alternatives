@@ -5,7 +5,7 @@ Desktop and web clients to browse, edit and query databases.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [DBeaver](https://github.com/dbeaver/dbeaver) | Java | Apache-2.0 | [26.3.1](https://github.com/dbeaver/dbeaver/releases/tag/26.3.1) | 52851 | TablePlus (full), DataGrip (full), Navicat (full) |
-| [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) | JavaScript | MIT | [v1.7.6](https://github.com/qishibo/AnotherRedisDesktopManager/releases/tag/v1.7.6) | 34882 | Redis Insight (full) |
+| [Another Redis Desktop Manager](https://github.com/qishibo/AnotherRedisDesktopManager) | JavaScript | MIT | [v1.7.6](https://github.com/qishibo/AnotherRedisDesktopManager/releases/tag/v1.7.6) | 34883 | Redis Insight (full) |
 | [Chat2DB](https://github.com/OtterMind/Chat2DB) | Java | Other | [v5.3.8](https://github.com/OtterMind/Chat2DB/releases/tag/v5.3.8) | 28400 | Navicat (partial) |
 | [DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser) | C++ | Other | [v3.13.1](https://github.com/sqlitebrowser/sqlitebrowser/releases/tag/v3.13.1) signed | 24957 | Navicat (partial) |
 | [Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio) | TypeScript | Other | [v6.3.7](https://github.com/beekeeper-studio/beekeeper-studio/releases/tag/v6.3.7) | 24024 | TablePlus (full), DataGrip (partial) |

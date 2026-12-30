@@ -4,7 +4,7 @@ Customisable prompts showing git state, runtimes and context.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) | Shell | MIT | none | 191822 | Prezto (full) |
+| [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh) | Shell | MIT | none | 191823 | Prezto (full) |
 | [Starship](https://github.com/starship/starship) | Rust | ISC | [v1.28.1](https://github.com/starship/starship/releases/tag/v1.28.1) | 61498 | Powerlevel10k (full), Oh My Zsh (partial) |
 | [Powerlevel10k](https://github.com/romkatv/powerlevel10k) | Shell | MIT | [v1.21.0](https://github.com/romkatv/powerlevel10k/releases/tag/v1.21.0) signed | 55482 | Starship (partial), Spaceship (full) |
 | [Oh My Posh](https://github.com/JanDeDobbeleer/oh-my-posh) | Go | MIT | [v33.6.1](https://github.com/JanDeDobbeleer/oh-my-posh/releases/tag/v33.6.1) | 23932 | Powerlevel10k (full), Oh My Zsh (partial) |

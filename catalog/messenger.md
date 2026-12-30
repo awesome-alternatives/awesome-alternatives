@@ -4,7 +4,7 @@ End-to-end encrypted messaging apps for one-to-one and group chats on a phone or
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Signal for Android](https://github.com/signalapp/Signal-Android) | Kotlin | AGPL-3.0 | [v8.39.5](https://github.com/signalapp/Signal-Android/releases/tag/v8.39.5) | 29876 | WhatsApp (full) |
+| [Signal for Android](https://github.com/signalapp/Signal-Android) | Kotlin | AGPL-3.0 | [v8.39.5](https://github.com/signalapp/Signal-Android/releases/tag/v8.39.5) | 29877 | WhatsApp (full) |
 | [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) | Haskell | AGPL-3.0 | [v7.1.10](https://github.com/simplex-chat/simplex-chat/releases/tag/v7.1.10) signed | 19974 | WhatsApp (full) |
 | [Signal Desktop](https://github.com/signalapp/Signal-Desktop) | TypeScript | AGPL-3.0 | [v8.39.3](https://github.com/signalapp/Signal-Desktop/releases/tag/v8.39.3) | 16867 | WhatsApp (partial) |
 | [Signal Server](https://github.com/signalapp/Signal-Server) | Java | AGPL-3.0 | [v20261218.1.0](https://github.com/signalapp/Signal-Server/releases/tag/v20261218.1.0) | 10843 | WhatsApp (partial) |

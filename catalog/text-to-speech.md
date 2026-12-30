@@ -4,9 +4,9 @@ Generate speech from text, with voice cloning on some models, on your own hardwa
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Fish Speech](https://github.com/fishaudio/fish-speech) | Python | Other | [v1.5.1](https://github.com/fishaudio/fish-speech/releases/tag/v1.5.1) signed | 34426 | ElevenLabs (partial) |
-| [Chatterbox](https://github.com/resemble-ai/chatterbox) | Python | MIT | [v0.1.2](https://github.com/resemble-ai/chatterbox/releases/tag/v0.1.2) signed | 29405 | ElevenLabs (partial) |
-| [IndexTTS](https://github.com/index-tts/index-tts) | Python | Other | [v2.5.0](https://github.com/index-tts/index-tts/releases/tag/v2.5.0) signed | 25740 | ElevenLabs (partial) |
+| [Fish Speech](https://github.com/fishaudio/fish-speech) | Python | Other | [v1.5.1](https://github.com/fishaudio/fish-speech/releases/tag/v1.5.1) signed | 34427 | ElevenLabs (partial) |
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) | Python | MIT | [v0.1.2](https://github.com/resemble-ai/chatterbox/releases/tag/v0.1.2) signed | 29403 | ElevenLabs (partial) |
+| [IndexTTS](https://github.com/index-tts/index-tts) | Python | Other | [v2.5.0](https://github.com/index-tts/index-tts/releases/tag/v2.5.0) signed | 25743 | ElevenLabs (partial) |
 | [CosyVoice](https://github.com/QwenAudio/CosyVoice) | Python | Apache-2.0 | [v2.0](https://github.com/QwenAudio/CosyVoice/releases/tag/v2.0) | 25076 | ElevenLabs (partial) |
 | [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | Python | Apache-2.0 | [v26.12.28](https://github.com/DrewThomasson/ebook2audiobook/releases/tag/v26.12.28) signed | 20966 | ElevenLabs (partial) |
 | [F5-TTS](https://github.com/SWivid/F5-TTS) | Python | MIT | [1.2.1](https://github.com/SWivid/F5-TTS/releases/tag/1.2.1) signed | 15845 | ElevenLabs (partial) |

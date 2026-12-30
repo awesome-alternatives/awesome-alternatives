@@ -4,7 +4,7 @@ Stage, commit, branch, browse and rewrite history outside the bare git command, 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [lazygit](https://github.com/jesseduffield/lazygit) | Go | MIT | [v0.69.0](https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0) | 84842 | GitKraken (partial), Sourcetree (partial), tig (full) |
+| [lazygit](https://github.com/jesseduffield/lazygit) | Go | MIT | [v0.69.0](https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0) | 84843 | GitKraken (partial), Sourcetree (partial), tig (full) |
 | [Jujutsu](https://github.com/jj-vcs/jj) | Rust | Apache-2.0 | [v0.48.0](https://github.com/jj-vcs/jj/releases/tag/v0.48.0) | 33062 | Git (partial) |
 | [GitUI](https://github.com/gitui-org/gitui) | Rust | MIT | [v0.28.1](https://github.com/gitui-org/gitui/releases/tag/v0.28.1) | 22773 | GitKraken (partial), tig (full) |
 | [GitHub Desktop](https://github.com/desktop/desktop) | TypeScript | MIT | [release-4.0.1](https://github.com/desktop/desktop/releases/tag/release-4.0.1) | 22316 | GitKraken (partial), Sourcetree (partial) |

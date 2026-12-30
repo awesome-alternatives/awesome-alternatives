@@ -4,7 +4,7 @@ Control and automate smart home devices locally.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Home Assistant](https://github.com/home-assistant/core) | Python | Apache-2.0 | [2026.12.4](https://github.com/home-assistant/core/releases/tag/2026.12.4) signed | 93446 | SmartThings (full), Homey (full) |
+| [Home Assistant](https://github.com/home-assistant/core) | Python | Apache-2.0 | [2026.12.4](https://github.com/home-assistant/core/releases/tag/2026.12.4) signed | 93447 | SmartThings (full), Homey (full) |
 | [Homebridge](https://github.com/homebridge/homebridge) | TypeScript | Apache-2.0 | [v2.6.0](https://github.com/homebridge/homebridge/releases/tag/v2.6.0) | 25597 | none |
 | [Tasmota](https://github.com/arendst/Tasmota) | C | GPL-3.0 | [v16.1.0](https://github.com/arendst/Tasmota/releases/tag/v16.1.0) | 25139 | none |
 | [WLED](https://github.com/wled/WLED) | C++ | EUPL-1.2 | [v16.1.0](https://github.com/wled/WLED/releases/tag/v16.1.0) | 19387 | none |
