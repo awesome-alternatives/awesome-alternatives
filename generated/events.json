@@ -9614,7 +9614,6 @@
   {"type":"released","slug":"umbraco","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"release-18.3.2","to":"release-18.3.3"},
   {"type":"released","slug":"vite","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"v8.4.1","to":"v8.4.2"},
   {"type":"released","slug":"wapiti","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"3.3.5","to":"3.3.6"},
-  {"type":"released","slug":"stashden","at":"2026-12-08T10:14:25.500Z","commit":"0600dcb0b51dc3c7a1d8874acebdcc71daf411d4","from":"v0.62.14","to":"v0.62.15"},
   {"type":"added","slug":"knovum","at":"2026-12-08T17:06:03.469Z","commit":"4ccfd9e783c6ae199a4cabdcaecea0818064bf5b"},
   {"type":"renamed","slug":"armory","at":"2026-12-08T17:15:58.774Z","commit":"1c33075e7541e8b02e34fb246c848f0bb273f1b0","from":"armory3d/armory","to":"armory3d/armory_legacy"},
   {"type":"license-changed","slug":"armory","at":"2026-12-08T17:15:58.774Z","commit":"1c33075e7541e8b02e34fb246c848f0bb273f1b0","from":"Other","to":"Zlib"},
@@ -12801,5 +12800,6 @@
   {"type":"released","slug":"xinference","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v5.1.0","to":"v5.2.0"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v2.0.0","to":"v2.0.1"},
   {"type":"released","slug":"lfsx","at":"2026-12-30T20:27:00.506Z","commit":null,"from":"site@2026.12.31","to":"site@2026.12.33"},
-  {"type":"released","slug":"stashden","at":"2026-12-30T20:38:04.863Z","commit":null,"from":"v0.64.4","to":"v0.64.5"}
+  {"type":"released","slug":"stashden","at":"2026-12-30T20:38:04.863Z","commit":null,"from":"v0.64.4","to":"v0.64.5"},
+  {"type":"released","slug":"stashden","at":"2026-12-30T20:48:58.607Z","commit":null,"from":"v0.64.5","to":"v0.64.6"}
 ]
