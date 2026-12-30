@@ -4,9 +4,9 @@ Video meetings in the browser or an app.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Jitsi Meet](https://github.com/jitsi/jitsi-meet) | TypeScript | Apache-2.0 | [stable/jitsi-meet_11653](https://github.com/jitsi/jitsi-meet/releases/tag/stable/jitsi-meet_11653) | 30527 | Zoom (full), Microsoft Teams (partial) |
+| [Jitsi Meet](https://github.com/jitsi/jitsi-meet) | TypeScript | Apache-2.0 | [stable/jitsi-meet_11653](https://github.com/jitsi/jitsi-meet/releases/tag/stable/jitsi-meet_11653) | 30525 | Zoom (full), Microsoft Teams (partial) |
 | [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) | TypeScript | LGPL-3.0 | [v4.0.8](https://github.com/bigbluebutton/bigbluebutton/releases/tag/v4.0.8) signed | 9311 | Zoom (partial) |
-| [MiroTalk P2P](https://github.com/miroslavpejic85/mirotalk) | JavaScript | Other | none | 5023 | Zoom (partial) |
+| [MiroTalk P2P](https://github.com/miroslavpejic85/mirotalk) | JavaScript | Other | none | 5024 | Zoom (partial) |
 | [MiroTalk SFU](https://github.com/miroslavpejic85/mirotalksfu) | JavaScript | Other | none | 3196 | Zoom (partial) |
 | [La Suite Meet](https://github.com/suitenumerique/meet) | Python | MIT | [v1.42.0](https://github.com/suitenumerique/meet/releases/tag/v1.42.0) signed | 2549 | Zoom (full) |
 | [Nextcloud Talk](https://github.com/nextcloud/spreed) | JavaScript | AGPL-3.0 | [v24.0.11](https://github.com/nextcloud/spreed/releases/tag/v24.0.11) signed | 2249 | Zoom (partial), Microsoft Teams (partial) |

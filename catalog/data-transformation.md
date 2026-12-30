@@ -4,11 +4,11 @@ Build and test SQL and Python models inside a warehouse, and define metrics and 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Cube](https://github.com/cube-js/cube) | Rust | Other | [v1.8.49](https://github.com/cube-js/cube/releases/tag/v1.8.49) | 21825 | Looker (partial) |
-| [dbt](https://github.com/dbt-labs/dbt) | Rust | Apache-2.0 | [v2.0.15](https://github.com/dbt-labs/dbt/releases/tag/v2.0.15) | 14376 | dbt Cloud (partial) |
-| [SQLMesh](https://github.com/SQLMesh/sqlmesh) | Python | Apache-2.0 | [v0.237.0](https://github.com/SQLMesh/sqlmesh/releases/tag/v0.237.0) signed | 3402 | dbt (partial), dbt Cloud (full) |
-| [MetricFlow](https://github.com/dbt-labs/metricflow) | Python | Apache-2.0 | [v0.214.0](https://github.com/dbt-labs/metricflow/releases/tag/v0.214.0) signed | 1967 | Cube (full), Looker (partial) |
-| [Bruin](https://github.com/bruin-data/bruin) | Go | Apache-2.0 | [v0.11.869](https://github.com/bruin-data/bruin/releases/tag/v0.11.869) signed | 1840 | dbt (partial) |
-| [Dataform](https://github.com/dataform-co/dataform) | TypeScript | Apache-2.0 | [3.4.0](https://github.com/dataform-co/dataform/releases/tag/3.4.0) signed | 1001 | dbt (partial), dbt Cloud (partial) |
+| [Cube](https://github.com/cube-js/cube) | Rust | Other | [v1.8.50](https://github.com/cube-js/cube/releases/tag/v1.8.50) | 21835 | Looker (partial) |
+| [dbt](https://github.com/dbt-labs/dbt) | Rust | Apache-2.0 | [v2.0.15](https://github.com/dbt-labs/dbt/releases/tag/v2.0.15) | 14381 | dbt Cloud (partial) |
+| [SQLMesh](https://github.com/SQLMesh/sqlmesh) | Python | Apache-2.0 | [v0.237.0](https://github.com/SQLMesh/sqlmesh/releases/tag/v0.237.0) signed | 3403 | dbt (partial), dbt Cloud (full) |
+| [MetricFlow](https://github.com/dbt-labs/metricflow) | Python | Apache-2.0 | [v0.214.0](https://github.com/dbt-labs/metricflow/releases/tag/v0.214.0) signed | 1969 | Cube (full), Looker (partial) |
+| [Bruin](https://github.com/bruin-data/bruin) | Go | Apache-2.0 | [v0.11.870](https://github.com/bruin-data/bruin/releases/tag/v0.11.870) signed | 1840 | dbt (partial) |
+| [Dataform](https://github.com/dataform-co/dataform) | TypeScript | Apache-2.0 | [3.4.0](https://github.com/dataform-co/dataform/releases/tag/3.4.0) signed | 1002 | dbt (partial), dbt Cloud (partial) |
 
 [All categories](../README.md#catalog)
