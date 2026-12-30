@@ -10248,7 +10248,6 @@
   {"type":"released","slug":"zulip","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"13.4","to":"13.5"},
   {"type":"released","slug":"zwave-js-ui","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"v11.27.3","to":"v11.28.0"},
   {"type":"released","slug":"stashden","at":"2026-12-12T09:57:51.029Z","commit":"f1405a1daaa40856a9cb1166aad879a37caf25a4","from":"v0.63.1","to":"v0.63.2"},
-  {"type":"released","slug":"lfsx","at":"2026-12-12T12:07:39.532Z","commit":"29040e985a5e332d28abb0073d25b87f9373d424","from":"site@2026.12.20","to":"site@2026.12.21"},
   {"type":"released","slug":"lfsx","at":"2026-12-12T14:07:45.878Z","commit":"1c0d8f54367418a87792b25defe9bcc7621e5ddd","from":"site@2026.12.21","to":"site@2026.12.22"},
   {"type":"released","slug":"lfsx","at":"2026-12-12T16:07:11.351Z","commit":"42afbc2026bc1ebfc3c3467dcb07c15f03ba598e","from":"site@2026.12.22","to":"site@2026.12.23"},
   {"type":"released","slug":"another-redis-desktop-manager","at":"2026-12-13T05:17:45.034Z","commit":"2f392157dfedf68effbb1aa5dbe76e10ccc8ae38","from":"v1.7.4","to":"v1.7.6"},
@@ -12779,5 +12778,6 @@
   {"type":"released","slug":"mineru","at":"2026-12-30T12:55:48.349Z","commit":null,"from":"mineru-4.5.7-released","to":"mineru-4.5.8-released"},
   {"type":"added","slug":"nazo-state","at":"2026-12-30T12:55:48.349Z","commit":null},
   {"type":"released","slug":"opik","at":"2026-12-30T12:55:48.349Z","commit":null,"from":"2.5.23","to":"2.5.24"},
-  {"type":"released","slug":"thelia","at":"2026-12-30T12:55:48.349Z","commit":null,"from":"3.4.7","to":"3.4.8"}
+  {"type":"released","slug":"thelia","at":"2026-12-30T12:55:48.349Z","commit":null,"from":"3.4.7","to":"3.4.8"},
+  {"type":"released","slug":"lfsx","at":"2026-12-30T16:25:08.569Z","commit":null,"from":"site@2026.12.30","to":"site@2026.12.31"}
 ]
