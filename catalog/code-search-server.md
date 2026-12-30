@@ -6,7 +6,7 @@ Index many repositories and search them from a web UI.
 |---|---|---|---|---:|---|
 | [Hound](https://github.com/hound-search/hound) | Go | MIT | [v0.7.1](https://github.com/hound-search/hound/releases/tag/v0.7.1) signed | 5923 | Sourcegraph (partial) |
 | [OpenGrok](https://github.com/oracle/opengrok) | Java | Other | [1.15.1](https://github.com/oracle/opengrok/releases/tag/1.15.1) | 5050 | Sourcegraph (partial) |
-| [Sourcebot](https://github.com/sourcebot-dev/sourcebot) | Python | MIT | [v6.2.0](https://github.com/sourcebot-dev/sourcebot/releases/tag/v6.2.0) | 4074 | Sourcegraph (partial) |
-| [Zoekt](https://github.com/sourcegraph/zoekt) | Go | Apache-2.0 | none | 2181 | Sourcegraph (partial) |
+| [Sourcebot](https://github.com/sourcebot-dev/sourcebot) | Python | MIT | [v6.2.0](https://github.com/sourcebot-dev/sourcebot/releases/tag/v6.2.0) | 4076 | Sourcegraph (partial) |
+| [Zoekt](https://github.com/sourcegraph/zoekt) | Go | Apache-2.0 | none | 2183 | Sourcegraph (partial) |
 
 [All categories](../README.md#catalog)

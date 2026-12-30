@@ -4,14 +4,14 @@ Handle customer requests from email, chat and other channels as tickets.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Chatwoot](https://github.com/chatwoot/chatwoot) | Ruby | Other | [v4.21.0](https://github.com/chatwoot/chatwoot/releases/tag/v4.21.0) | 42098 | Intercom (full), Zendesk (partial) |
-| [UVdesk](https://github.com/uvdesk/community-skeleton) | CSS | OSL-3.0 | [v1.1.8](https://github.com/uvdesk/community-skeleton/releases/tag/v1.1.8) signed | 19817 | Zendesk (partial), Freshdesk (partial) |
-| [GLPI](https://github.com/glpi-project/glpi) | PHP | GPL-3.0 | [12.0.3](https://github.com/glpi-project/glpi/releases/tag/12.0.3) | 6787 | ServiceNow (partial) |
-| [Zammad](https://github.com/zammad/zammad) | Ruby | AGPL-3.0 | [7.3.1](https://github.com/zammad/zammad/releases/tag/7.3.1) signed | 6240 | Zendesk (full), Freshdesk (full) |
-| [Libredesk](https://github.com/abhinavxd/libredesk) | Go | AGPL-3.0 | [v2.10.0](https://github.com/abhinavxd/libredesk/releases/tag/v2.10.0) signed | 5888 | Zendesk (partial), Freshdesk (partial), Intercom (partial) |
-| [FreeScout](https://github.com/freescout-help-desk/freescout) | PHP | AGPL-3.0 | [1.8.257](https://github.com/freescout-help-desk/freescout/releases/tag/1.8.257) | 4751 | Zendesk (partial) |
-| [osTicket](https://github.com/osTicket/osTicket) | PHP | GPL-2.0 | [v1.18.5](https://github.com/osTicket/osTicket/releases/tag/v1.18.5) | 4039 | Zendesk (partial), Freshdesk (partial) |
-| [Chaskiq](https://github.com/chaskiq/chaskiq) | TypeScript | Other | [2.0.3](https://github.com/chaskiq/chaskiq/releases/tag/2.0.3) signed | 3589 | Intercom (full) |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) | Ruby | Other | [v4.21.0](https://github.com/chatwoot/chatwoot/releases/tag/v4.21.0) | 42110 | Intercom (full), Zendesk (partial) |
+| [UVdesk](https://github.com/uvdesk/community-skeleton) | CSS | OSL-3.0 | [v1.1.8](https://github.com/uvdesk/community-skeleton/releases/tag/v1.1.8) signed | 19820 | Zendesk (partial), Freshdesk (partial) |
+| [GLPI](https://github.com/glpi-project/glpi) | PHP | GPL-3.0 | [12.0.3](https://github.com/glpi-project/glpi/releases/tag/12.0.3) | 6791 | ServiceNow (partial) |
+| [Zammad](https://github.com/zammad/zammad) | Ruby | AGPL-3.0 | [7.3.1](https://github.com/zammad/zammad/releases/tag/7.3.1) signed | 6241 | Zendesk (full), Freshdesk (full) |
+| [Libredesk](https://github.com/abhinavxd/libredesk) | Go | AGPL-3.0 | [v2.10.0](https://github.com/abhinavxd/libredesk/releases/tag/v2.10.0) signed | 5899 | Zendesk (partial), Freshdesk (partial), Intercom (partial) |
+| [FreeScout](https://github.com/freescout-help-desk/freescout) | PHP | AGPL-3.0 | [1.8.257](https://github.com/freescout-help-desk/freescout/releases/tag/1.8.257) | 4752 | Zendesk (partial) |
+| [osTicket](https://github.com/osTicket/osTicket) | PHP | GPL-2.0 | [v1.18.5](https://github.com/osTicket/osTicket/releases/tag/v1.18.5) | 4040 | Zendesk (partial), Freshdesk (partial) |
+| [Chaskiq](https://github.com/chaskiq/chaskiq) | TypeScript | Other | [2.0.3](https://github.com/chaskiq/chaskiq/releases/tag/2.0.3) signed | 3588 | Intercom (full) |
 | [Helpdesk](https://github.com/frappe/helpdesk) | Vue | AGPL-3.0 | [v16.4.0](https://github.com/frappe/helpdesk/releases/tag/v16.4.0) | 3569 | Zendesk (partial), Freshdesk (partial) |
 | [Live Helper Chat](https://github.com/LiveHelperChat/livehelperchat) | PHP | Apache-2.0 | [5.09v](https://github.com/LiveHelperChat/livehelperchat/releases/tag/5.09v) | 2264 | Intercom (partial) |
 | [Trudesk](https://github.com/polonel/trudesk) | JavaScript | Other | [v1.2.11](https://github.com/polonel/trudesk/releases/tag/v1.2.11) | 1499 | Zendesk (partial) |
@@ -20,6 +20,6 @@ Handle customer requests from email, chat and other channels as tickets.
 | [Request Tracker](https://github.com/bestpractical/rt) | Perl | GPL-2.0 | [rt-6.0.4](https://github.com/bestpractical/rt/releases/tag/rt-6.0.4) signed | 1189 | Zendesk (partial) |
 | [Znuny](https://github.com/znuny/Znuny) | Perl | GPL-3.0 | [rel-7_5_2](https://github.com/znuny/Znuny/releases/tag/rel-7_5_2) | 628 | ServiceNow (partial), Zendesk (partial) |
 | [OTOBO](https://github.com/RotherOSS/otobo) | Perl | GPL-3.0 | [rel-11_1_3](https://github.com/RotherOSS/otobo/releases/tag/rel-11_1_3) | 352 | ServiceNow (partial), Zendesk (partial) |
-| [Tiledesk](https://github.com/Tiledesk/tiledesk) | Mustache | MIT | [1.2.1](https://github.com/Tiledesk/tiledesk/releases/tag/1.2.1) | 333 | Intercom (partial) |
+| [Tiledesk](https://github.com/Tiledesk/tiledesk) | Mustache | MIT | [1.2.1](https://github.com/Tiledesk/tiledesk/releases/tag/1.2.1) | 332 | Intercom (partial) |
 
 [All categories](../README.md#catalog)

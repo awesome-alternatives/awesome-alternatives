@@ -4,10 +4,10 @@ Turn a machine at home into a server with an app store, storage management and a
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [CasaOS](https://github.com/IceWhaleTech/CasaOS) | Go | Apache-2.0 | [v0.4.15](https://github.com/IceWhaleTech/CasaOS/releases/tag/v0.4.15) signed | 37947 | Unraid (partial), Synology DiskStation Manager (partial) |
-| [umbrelOS](https://github.com/getumbrel/umbrel) | TypeScript | Other | [2.1.1](https://github.com/getumbrel/umbrel/releases/tag/2.1.1) signed | 12788 | Unraid (partial) |
+| [CasaOS](https://github.com/IceWhaleTech/CasaOS) | Go | Apache-2.0 | [v0.4.15](https://github.com/IceWhaleTech/CasaOS/releases/tag/v0.4.15) signed | 37946 | Unraid (partial), Synology DiskStation Manager (partial) |
+| [umbrelOS](https://github.com/getumbrel/umbrel) | TypeScript | Other | [2.1.1](https://github.com/getumbrel/umbrel/releases/tag/2.1.1) signed | 12786 | Unraid (partial) |
 | [Runtipi](https://github.com/runtipi/runtipi) | TypeScript | GPL-3.0 | [v4.13.0](https://github.com/runtipi/runtipi/releases/tag/v4.13.0) signed | 9791 | Unraid (partial) |
-| [openmediavault](https://github.com/openmediavault/openmediavault) | PHP | Other | none | 7181 | Synology DiskStation Manager (partial), Unraid (partial) |
+| [openmediavault](https://github.com/openmediavault/openmediavault) | PHP | Other | none | 7183 | Synology DiskStation Manager (partial), Unraid (partial) |
 | [Cosmos](https://github.com/azukaar/Cosmos-Server) | Go | Other | [v0.24.2](https://github.com/azukaar/Cosmos-Server/releases/tag/v0.24.2) | 6217 | Unraid (partial) |
 | [YunoHost](https://github.com/YunoHost/yunohost) | Python | AGPL-3.0 | [debian/13.0.13](https://github.com/YunoHost/yunohost/releases/tag/debian/13.0.13) | 3016 | Synology DiskStation Manager (partial) |
 

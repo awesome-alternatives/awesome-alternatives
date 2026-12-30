@@ -4,16 +4,16 @@ Play local video files and streams, or the library of your own media server.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [IINA](https://github.com/iina/iina) | Swift | GPL-3.0 | [v1.5.2](https://github.com/iina/iina/releases/tag/v1.5.2) | 47760 | QuickTime Player (full) |
-| [mpv](https://github.com/mpv-player/mpv) | C | Other | [v0.42.0](https://github.com/mpv-player/mpv/releases/tag/v0.42.0) signed | 38871 | PotPlayer (partial) |
-| [Kodi](https://github.com/xbmc/xbmc) | C++ | GPL-2.0 | [21.3-Omega](https://github.com/xbmc/xbmc/releases/tag/21.3-Omega) signed | 21704 | Infuse (partial) |
-| [VLC](https://github.com/videolan/vlc) | C | GPL-2.0 | [3.0.24](https://github.com/videolan/vlc/releases/tag/3.0.24) | 21010 | QuickTime Player (partial) |
-| [Jellyfin Desktop](https://github.com/jellyfin/jellyfin-desktop) | C++ | GPL-2.0 | [v1.12.0](https://github.com/jellyfin/jellyfin-desktop/releases/tag/v1.12.0) | 6237 | Plex (partial) |
-| [Streamyfin](https://github.com/streamyfin/streamyfin) | TypeScript | MPL-2.0 | [v0.56.0](https://github.com/streamyfin/streamyfin/releases/tag/v0.56.0) signed | 5471 | Plex (partial), Infuse (partial) |
-| [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) | C | GPL-3.0 | [1.9.4](https://github.com/Aleksoid1978/MPC-BE/releases/tag/1.9.4) | 4908 | PotPlayer (full) |
-| [Swiftfin](https://github.com/jellyfin/Swiftfin) | Swift | MPL-2.0 | [1.7.2](https://github.com/jellyfin/Swiftfin/releases/tag/1.7.2) | 4361 | Infuse (partial) |
-| [Findroid](https://github.com/jarnedemeulemeester/findroid) | Kotlin | GPL-3.0 | [v1.2.1](https://github.com/jarnedemeulemeester/findroid/releases/tag/v1.2.1) signed | 4339 | Plex (partial) |
-| [Celluloid](https://github.com/celluloid-player/celluloid) | C | GPL-3.0 | [v0.30](https://github.com/celluloid-player/celluloid/releases/tag/v0.30) | 1505 | VLC (partial) |
+| [IINA](https://github.com/iina/iina) | Swift | GPL-3.0 | [v1.5.2](https://github.com/iina/iina/releases/tag/v1.5.2) | 47762 | QuickTime Player (full) |
+| [mpv](https://github.com/mpv-player/mpv) | C | Other | [v0.42.0](https://github.com/mpv-player/mpv/releases/tag/v0.42.0) signed | 38879 | PotPlayer (partial) |
+| [Kodi](https://github.com/xbmc/xbmc) | C++ | GPL-2.0 | [21.3-Omega](https://github.com/xbmc/xbmc/releases/tag/21.3-Omega) signed | 21710 | Infuse (partial) |
+| [VLC](https://github.com/videolan/vlc) | C | GPL-2.0 | [3.0.24](https://github.com/videolan/vlc/releases/tag/3.0.24) | 21013 | QuickTime Player (partial) |
+| [Jellyfin Desktop](https://github.com/jellyfin/jellyfin-desktop) | C++ | GPL-2.0 | [v1.12.0](https://github.com/jellyfin/jellyfin-desktop/releases/tag/v1.12.0) | 6240 | Plex (partial) |
+| [Streamyfin](https://github.com/streamyfin/streamyfin) | TypeScript | MPL-2.0 | [v0.56.0](https://github.com/streamyfin/streamyfin/releases/tag/v0.56.0) signed | 5472 | Plex (partial), Infuse (partial) |
+| [MPC-BE](https://github.com/Aleksoid1978/MPC-BE) | C | GPL-3.0 | [1.9.4](https://github.com/Aleksoid1978/MPC-BE/releases/tag/1.9.4) | 4909 | PotPlayer (full) |
+| [Swiftfin](https://github.com/jellyfin/Swiftfin) | Swift | MPL-2.0 | [1.7.2](https://github.com/jellyfin/Swiftfin/releases/tag/1.7.2) | 4362 | Infuse (partial) |
+| [Findroid](https://github.com/jarnedemeulemeester/findroid) | Kotlin | GPL-3.0 | [v1.2.1](https://github.com/jarnedemeulemeester/findroid/releases/tag/v1.2.1) signed | 4341 | Plex (partial) |
+| [Celluloid](https://github.com/celluloid-player/celluloid) | C | GPL-3.0 | [v0.30](https://github.com/celluloid-player/celluloid/releases/tag/v0.30) | 1504 | VLC (partial) |
 | [SMPlayer](https://github.com/smplayer-dev/smplayer) | C++ | GPL-2.0 | [v26.8.29](https://github.com/smplayer-dev/smplayer/releases/tag/v26.8.29) | 1101 | VLC (partial) |
 
 [All categories](../README.md#catalog)

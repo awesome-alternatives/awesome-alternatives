@@ -4,10 +4,10 @@ Self-hosted and federated social networks, for short public posts, photos and vi
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Mastodon](https://github.com/mastodon/mastodon) | Ruby | AGPL-3.0 | [v5.0.4](https://github.com/mastodon/mastodon/releases/tag/v5.0.4) signed | 50967 | X (Twitter) (full), Threads (full) |
+| [Mastodon](https://github.com/mastodon/mastodon) | Ruby | AGPL-3.0 | [v5.0.4](https://github.com/mastodon/mastodon/releases/tag/v5.0.4) signed | 50974 | X (Twitter) (full), Threads (full) |
 | [diaspora*](https://github.com/diaspora/diaspora) | Ruby | AGPL-3.0 | [v0.10.1](https://github.com/diaspora/diaspora/releases/tag/v0.10.1) signed | 13652 | Facebook (partial) |
 | [Misskey](https://github.com/misskey-dev/misskey) | TypeScript | AGPL-3.0 | [2026.12.1](https://github.com/misskey-dev/misskey/releases/tag/2026.12.1) | 11449 | X (Twitter) (full), Threads (full) |
-| [Pixelfed](https://github.com/pixelfed/pixelfed) | PHP | AGPL-3.0 | [v0.15.2](https://github.com/pixelfed/pixelfed/releases/tag/v0.15.2) signed | 7183 | Instagram (full), TikTok (partial) |
+| [Pixelfed](https://github.com/pixelfed/pixelfed) | PHP | AGPL-3.0 | [v0.15.2](https://github.com/pixelfed/pixelfed/releases/tag/v0.15.2) signed | 7184 | Instagram (full), TikTok (partial) |
 | [HumHub](https://github.com/humhub/humhub) | PHP | Other | [v1.19.6](https://github.com/humhub/humhub/releases/tag/v1.19.6) | 6810 | Facebook (partial) |
 | [Bluesky PDS](https://github.com/bluesky-social/pds) | Shell | Other | [v0.4.7001](https://github.com/bluesky-social/pds/releases/tag/v0.4.7001) | 2692 | X (Twitter) (partial) |
 | [Elgg](https://github.com/Elgg/Elgg) | PHP | Other | [7.2.0](https://github.com/Elgg/Elgg/releases/tag/7.2.0) signed | 1683 | Facebook (partial) |
