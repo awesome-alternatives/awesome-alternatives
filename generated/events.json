@@ -9609,7 +9609,6 @@
   {"type":"released","slug":"rspack","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"v2.3.6","to":"v2.3.7"},
   {"type":"released","slug":"sensu","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"v6.15.0","to":"v6.16.0"},
   {"type":"renamed","slug":"shlink","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"shlinkio/shlink","to":"getshlink/shlink"},
-  {"type":"released","slug":"stashden","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"v0.62.13","to":"v0.62.14"},
   {"type":"released","slug":"testcafe","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"v3.7.8","to":"v3.7.9"},
   {"type":"released","slug":"thelia","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"3.4.0","to":"3.4.1"},
   {"type":"released","slug":"umbraco","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"release-18.3.2","to":"release-18.3.3"},
@@ -12801,5 +12800,6 @@
   {"type":"released","slug":"wekan","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v14.16","to":"v14.18"},
   {"type":"released","slug":"xinference","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v5.1.0","to":"v5.2.0"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-30T18:43:37.954Z","commit":null,"from":"v2.0.0","to":"v2.0.1"},
-  {"type":"released","slug":"lfsx","at":"2026-12-30T20:27:00.506Z","commit":null,"from":"site@2026.12.31","to":"site@2026.12.33"}
+  {"type":"released","slug":"lfsx","at":"2026-12-30T20:27:00.506Z","commit":null,"from":"site@2026.12.31","to":"site@2026.12.33"},
+  {"type":"released","slug":"stashden","at":"2026-12-30T20:38:04.863Z","commit":null,"from":"v0.64.4","to":"v0.64.5"}
 ]
