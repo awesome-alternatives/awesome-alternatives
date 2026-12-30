@@ -12,7 +12,7 @@ Drive real browsers for end-to-end tests.
 | [Nightwatch](https://github.com/nightwatchjs/nightwatch) | JavaScript | MIT | [v3.16.0](https://github.com/nightwatchjs/nightwatch/releases/tag/v3.16.0) | 11953 | Cypress (full) |
 | [WebdriverIO](https://github.com/webdriverio/webdriverio) | TypeScript | MIT | [v10.2.0](https://github.com/webdriverio/webdriverio/releases/tag/v10.2.0) | 9912 | Selenium (full) |
 | [TestCafe](https://github.com/DevExpress/testcafe) | JavaScript | MIT | [v3.7.10](https://github.com/DevExpress/testcafe/releases/tag/v3.7.10) signed | 9891 | Selenium (partial) |
-| [agent-qa](https://github.com/vostride/agent-qa) | TypeScript | Apache-2.0 | [v0.3.16](https://github.com/vostride/vostride/releases/tag/v0.3.16) | 848 | Playwright (partial) |
+| [agent-qa](https://github.com/vostride/vostride) | TypeScript | Apache-2.0 | [v0.3.16](https://github.com/vostride/vostride/releases/tag/v0.3.16) | 848 | Playwright (partial) |
 | [LocIn CLI](https://github.com/LocIn-AI/locin-cli) | TypeScript | MIT | [v1.6.3](https://github.com/LocIn-AI/locin-cli/releases/tag/v1.6.3) signed | 1 | Playwright (partial) |
 
 [All categories](../README.md#catalog)
