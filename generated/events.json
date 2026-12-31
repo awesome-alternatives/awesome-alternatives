@@ -12360,7 +12360,6 @@
   {"type":"released","slug":"poetry","at":"2026-12-28T12:22:13.427Z","commit":"5da74d4bc459b743e2059cac52a8684bf2825b80","from":"2.5.3","to":"2.5.4"},
   {"type":"released","slug":"stashden","at":"2026-12-28T13:29:52.980Z","commit":"172fce9d4d23806a8f3daf5caaad32c9f2bb4e1f","from":"v0.64.1","to":"v0.64.2"},
   {"type":"released","slug":"stashden","at":"2026-12-28T14:58:37.546Z","commit":"10134bfdfb600b578e5fdcc4eaaabccd9f3f61e3","from":"v0.64.2","to":"v0.64.3"},
-  {"type":"released","slug":"lfsx","at":"2026-12-28T19:14:48.774Z","commit":"44ab1a4d4c4ce6aa75f40f2b4ec7c64d3b1a567a","from":"site@2026.12.25","to":"site@2026.12.26"},
   {"type":"released","slug":"stashden","at":"2026-12-28T19:29:04.771Z","commit":"ecc2949b54dea616200ff037ae24b90a9abdbda9","from":"v0.64.3","to":"v0.64.4"},
   {"type":"released","slug":"lfsx","at":"2026-12-28T21:32:49.368Z","commit":"24062737479e4dca78b9d50b629d35720da880e6","from":"site@2026.12.26","to":"site@2026.12.27"},
   {"type":"license-changed","slug":"agent-qa","at":"2026-12-29T05:17:48.001Z","commit":"e2394d37b98dfa3c7041765468c6688f4cc6da87","from":"Other","to":"Apache-2.0"},
@@ -12829,5 +12828,6 @@
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-31T05:17:54.715Z","commit":null,"from":"v2.0.1","to":"v2.0.2"},
   {"type":"released","slug":"lfsx","at":"2026-12-31T09:27:58.544Z","commit":null,"from":"site@2026.12.34","to":"site@2026.12.35"},
   {"type":"released","slug":"stashden","at":"2026-12-31T11:49:46.859Z","commit":null,"from":"v0.64.7","to":"v0.66.0"},
-  {"type":"released","slug":"lfsx","at":"2026-12-31T13:29:01.582Z","commit":null,"from":"site@2026.12.35","to":"site@2026.12.36"}
+  {"type":"released","slug":"lfsx","at":"2026-12-31T13:29:01.582Z","commit":null,"from":"site@2026.12.35","to":"site@2026.12.36"},
+  {"type":"released","slug":"lfsx","at":"2026-12-31T16:22:30.692Z","commit":null,"from":"site@2026.12.36","to":"site@2026.12.37"}
 ]
