@@ -284564,27 +284564,41 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2026-12-31T00:32:06Z",
+        "pushedAt": "2026-12-31T11:48:27Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-12-01T05:17:54.715Z"
+        "since": "2026-12-01T11:49:13.925Z"
       },
       "starHistory": {
         "from": "2026-11-30",
         "stars": [2,2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2]
       },
       "release": {
-        "tag": "v0.64.7",
-        "publishedAt": "2026-12-30T21:09:15Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.7",
+        "tag": "v0.66.0",
+        "publishedAt": "2026-12-31T11:48:29Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.66.0",
         "source": "release",
         "signed": false,
-        "tagOid": "be62d150abda69f718ab284129251677b704f070"
+        "tagOid": "3fec3b104029959e2ad81377a3ef952a85cdd8e6"
       },
       "releases": [
+        {
+          "tag": "v0.66.0",
+          "name": "feat(site): add user documentation at /docs (#712)",
+          "publishedAt": "2026-12-31T11:48:29Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.66.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.65.0",
+          "name": "feat(site): rebuild the homepage around real product screenshots (#700)",
+          "publishedAt": "2026-12-31T09:26:46Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.65.0",
+          "prerelease": false
+        },
         {
           "tag": "v0.64.7",
           "name": "refactor(web): declare english message keys by namespace (#702)",
@@ -284605,40 +284619,13 @@
           "publishedAt": "2026-12-30T20:36:38Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.5",
           "prerelease": false
-        },
-        {
-          "tag": "v0.64.4",
-          "name": "fix(deps): update dependency @fontsource-variable/fraunces to v6 (#697)",
-          "publishedAt": "2026-12-28T19:27:34Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.4",
-          "prerelease": false
-        },
-        {
-          "tag": "v0.64.3",
-          "name": "fix(deps): update rust crate quick-xml to 0.43 (#676)",
-          "publishedAt": "2026-12-28T14:57:07Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.3",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": false
       },
-      "platforms": [
-        {
-          "os": "linux",
-          "architectures": [
-            "x86_64"
-          ]
-        },
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],

@@ -10070,7 +10070,6 @@
   {"type":"released","slug":"victorialogs","at":"2026-12-11T05:17:47.063Z","commit":"2b77f7fc730ede05b091748898d66b0c1472557f","from":"v1.55.0","to":"v1.56.0"},
   {"type":"released","slug":"whitebophir","at":"2026-12-11T05:17:47.063Z","commit":"2b77f7fc730ede05b091748898d66b0c1472557f","from":"v2.18.52","to":"v2.18.53"},
   {"type":"released","slug":"yeti","at":"2026-12-11T05:17:47.063Z","commit":"2b77f7fc730ede05b091748898d66b0c1472557f","from":"2.13.1","to":"2.14.0"},
-  {"type":"released","slug":"stashden","at":"2026-12-11T22:32:50.551Z","commit":"dd601a33a2d7c57433a41d9d5a3c6f246f43f69d","from":"v0.63.0","to":"v0.63.1"},
   {"type":"released","slug":"akaunting","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"3.3.2","to":"3.3.3"},
   {"type":"released","slug":"appflowy","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"0.15.2","to":"0.15.3"},
   {"type":"released","slug":"appsmith","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"v2.8.0","to":"v2.8.1"},
@@ -12829,5 +12828,6 @@
   {"type":"released","slug":"webdriverio","at":"2026-12-31T05:17:54.715Z","commit":null,"from":"v10.2.0","to":"v10.3.0"},
   {"type":"released","slug":"wekan","at":"2026-12-31T05:17:54.715Z","commit":null,"from":"v14.18","to":"v14.20"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-31T05:17:54.715Z","commit":null,"from":"v2.0.1","to":"v2.0.2"},
-  {"type":"released","slug":"lfsx","at":"2026-12-31T09:27:58.544Z","commit":null,"from":"site@2026.12.34","to":"site@2026.12.35"}
+  {"type":"released","slug":"lfsx","at":"2026-12-31T09:27:58.544Z","commit":null,"from":"site@2026.12.34","to":"site@2026.12.35"},
+  {"type":"released","slug":"stashden","at":"2026-12-31T11:49:46.859Z","commit":null,"from":"v0.64.7","to":"v0.66.0"}
 ]
