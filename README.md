@@ -215,7 +215,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [ERP](catalog/erp.md) | 13 | Accounting, inventory, sales and operations in one system. |
 | [Budgeting and personal finance](catalog/personal-finance.md) | 17 | Track accounts, spending and budgets for a person or a household. |
 | [CRM](catalog/crm.md) | 12 | Track contacts, companies and deals. |
-| [Help desks](catalog/helpdesk.md) | 17 | Handle customer requests from email, chat and other channels as tickets. |
+| [Help desks](catalog/helpdesk.md) | 16 | Handle customer requests from email, chat and other channels as tickets. |
 | [E-commerce and point of sale](catalog/e-commerce.md) | 23 | Run an online store, from catalogue to checkout, or ring up in-store sales and print receipts. |
 | [URL shorteners](catalog/url-shortener.md) | 7 | Short links on your own domain, with click statistics. |
 | [Mail servers](catalog/mail-server.md) | 25 | Host email for your own domains, archive and search every message for retention, and collect the DMARC reports sent about your domains. |
@@ -314,7 +314,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [LLM app builders](catalog/llm-app-builder.md) | 8 | Build chatbots, agents and RAG workflows in a visual editor and serve them behind an API. |
 | [Document Q&A](catalog/document-qa.md) | 9 | Ask questions about your own documents and sources through retrieval-augmented generation, with cited answers. |
 | [AI search engines](catalog/ai-search.md) | 5 | Answer questions from live web searches with a language model, citing the pages it read. |
-| [Autonomous AI agents](catalog/autonomous-agent.md) | 9 | Agents that plan and carry out multi-step tasks on their own, browsing, running code and calling tools. |
+| [Autonomous AI agents](catalog/autonomous-agent.md) | 8 | Agents that plan and carry out multi-step tasks on their own, browsing, running code and calling tools. |
 | [AI browser agents](catalog/browser-agent.md) | 8 | Let a language model drive a web browser to navigate sites, fill forms and extract data. |
 | [AI app builders](catalog/ai-app-builder.md) | 5 | Generate and edit a web app or interface from a chat prompt, with a live preview. |
 | [Speech to text](catalog/speech-to-text.md) | 16 | Transcribe recordings, meetings and dictation with speech recognition models on your own hardware. |

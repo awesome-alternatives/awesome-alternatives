@@ -4,8 +4,8 @@ Open pull requests that bump dependencies when new versions are released.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Renovate](https://github.com/renovatebot/renovate) | TypeScript | AGPL-3.0 | [45.60.4](https://github.com/renovatebot/renovate/releases/tag/45.60.4) signed | 23693 | Dependabot (full) |
-| [Dependabot](https://github.com/dependabot/dependabot-core) | Ruby | MIT | [v0.409.0](https://github.com/dependabot/dependabot-core/releases/tag/v0.409.0) signed | 5933 | Renovate (partial) |
+| [Renovate](https://github.com/renovatebot/renovate) | TypeScript | AGPL-3.0 | [45.60.6](https://github.com/renovatebot/renovate/releases/tag/45.60.6) signed | 23695 | Dependabot (full) |
+| [Dependabot](https://github.com/dependabot/dependabot-core) | Ruby | MIT | [v0.409.0](https://github.com/dependabot/dependabot-core/releases/tag/v0.409.0) signed | 5934 | Renovate (partial) |
 | [Updatecli](https://github.com/updatecli/updatecli) | Go | Apache-2.0 | [v0.127.0](https://github.com/updatecli/updatecli/releases/tag/v0.127.0) signed | 1041 | Renovate (partial) |
 
 [All categories](../README.md#catalog)

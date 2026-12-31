@@ -5,9 +5,9 @@ Inject failures such as killed pods, network latency and resource pressure to te
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Toxiproxy](https://github.com/Shopify/toxiproxy) | Go | MIT | [v2.13.0](https://github.com/Shopify/toxiproxy/releases/tag/v2.13.0) signed | 12632 | Gremlin (partial) |
-| [Chaos Mesh](https://github.com/chaos-mesh/chaos-mesh) | Go | Apache-2.0 | [v2.8.10](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.8.10) signed | 8032 | Gremlin (full) |
+| [Chaos Mesh](https://github.com/chaos-mesh/chaos-mesh) | Go | Apache-2.0 | [v2.8.11](https://github.com/chaos-mesh/chaos-mesh/releases/tag/v2.8.11) signed | 8034 | Gremlin (full) |
 | [ChaosBlade](https://github.com/chaosblade-io/chaosblade) | Python | Apache-2.0 | [v1.8.4](https://github.com/chaosblade-io/chaosblade/releases/tag/v1.8.4) | 6496 | Gremlin (full) |
-| [LitmusChaos](https://github.com/litmuschaos/litmus) | Go | Apache-2.0 | [3.33.0](https://github.com/litmuschaos/litmus/releases/tag/3.33.0) | 5771 | Gremlin (full) |
+| [LitmusChaos](https://github.com/litmuschaos/litmus) | Go | Apache-2.0 | [3.33.0](https://github.com/litmuschaos/litmus/releases/tag/3.33.0) | 5772 | Gremlin (full) |
 | [Pumba](https://github.com/alexei-led/pumba) | Go | Apache-2.0 | [1.6.0](https://github.com/alexei-led/pumba/releases/tag/1.6.0) | 3193 | Gremlin (partial) |
 | [Chaos Toolkit](https://github.com/chaostoolkit/chaostoolkit) | Python | Apache-2.0 | [1.21.4](https://github.com/chaostoolkit/chaostoolkit/releases/tag/1.21.4) signed | 2041 | Gremlin (partial) |
 

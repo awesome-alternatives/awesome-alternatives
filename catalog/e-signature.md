@@ -4,9 +4,9 @@ Send documents for signature and collect legally binding signatures online.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [DocuSeal](https://github.com/docusealco/docuseal) | Ruby | AGPL-3.0 | [3.4.5](https://github.com/docusealco/docuseal/releases/tag/3.4.5) signed | 19438 | DocuSign (partial) |
-| [Documenso](https://github.com/documenso/documenso) | TypeScript | AGPL-3.0 | [v2.23.1](https://github.com/documenso/documenso/releases/tag/v2.23.1) | 16230 | DocuSign (full) |
-| [OpenSign](https://github.com/OpenSignLabs/OpenSign) | JavaScript | Other | [v3.3.3](https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.3) signed | 7483 | DocuSign (full) |
-| [LibreSign](https://github.com/LibreSign/libresign) | PHP | AGPL-3.0 | [v15.0.14](https://github.com/LibreSign/libresign/releases/tag/v15.0.14) signed | 851 | DocuSign (partial) |
+| [DocuSeal](https://github.com/docusealco/docuseal) | Ruby | AGPL-3.0 | [3.4.5](https://github.com/docusealco/docuseal/releases/tag/3.4.5) signed | 19439 | DocuSign (partial) |
+| [Documenso](https://github.com/documenso/documenso) | TypeScript | AGPL-3.0 | [v2.23.1](https://github.com/documenso/documenso/releases/tag/v2.23.1) | 16236 | DocuSign (full) |
+| [OpenSign](https://github.com/OpenSignLabs/OpenSign) | JavaScript | Other | [v3.3.4](https://github.com/OpenSignLabs/OpenSign/releases/tag/v3.3.4) signed | 7484 | DocuSign (full) |
+| [LibreSign](https://github.com/LibreSign/libresign) | PHP | AGPL-3.0 | [v15.0.15](https://github.com/LibreSign/libresign/releases/tag/v15.0.15) signed | 851 | DocuSign (partial) |
 
 [All categories](../README.md#catalog)
