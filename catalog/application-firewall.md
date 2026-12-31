@@ -4,9 +4,9 @@ Show and control which apps on a computer or phone may connect to the network.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Portmaster](https://github.com/safing/portmaster) | Go | GPL-3.0 | [v2.2.9](https://github.com/safing/portmaster/releases/tag/v2.2.9) | 14584 | Little Snitch (full), GlassWire (full) |
-| [OpenSnitch](https://github.com/evilsocket/opensnitch) | Python | GPL-3.0 | [v1.8.0](https://github.com/evilsocket/opensnitch/releases/tag/v1.8.0) signed | 14486 | Little Snitch (full) |
-| [LuLu](https://github.com/objective-see/LuLu) | Objective-C | GPL-3.0 | [v4.6.0](https://github.com/objective-see/LuLu/releases/tag/v4.6.0) | 13981 | Little Snitch (partial) |
+| [Portmaster](https://github.com/safing/portmaster) | Go | GPL-3.0 | [v2.2.9](https://github.com/safing/portmaster/releases/tag/v2.2.9) | 14587 | Little Snitch (full), GlassWire (full) |
+| [OpenSnitch](https://github.com/evilsocket/opensnitch) | Python | GPL-3.0 | [v1.8.0](https://github.com/evilsocket/opensnitch/releases/tag/v1.8.0) signed | 14485 | Little Snitch (full) |
+| [LuLu](https://github.com/objective-see/LuLu) | Objective-C | GPL-3.0 | [v4.6.0](https://github.com/objective-see/LuLu/releases/tag/v4.6.0) | 13985 | Little Snitch (partial) |
 | [simplewall](https://github.com/henrypp/simplewall) | C | GPL-3.0 | [v.3.8.7](https://github.com/henrypp/simplewall/releases/tag/v.3.8.7) signed | 9574 | GlassWire (partial) |
 | [Rethink DNS + Firewall](https://github.com/celzero/rethink-app) | Kotlin | Apache-2.0 | [v0.5.9](https://github.com/celzero/rethink-app/releases/tag/v0.5.9) signed | 6219 | GlassWire (partial) |
 | [Blokada](https://github.com/blokadaorg/blokada) | Dart | MPL-2.0 | [android.v5.23.2.1](https://github.com/blokadaorg/blokada/releases/tag/android.v5.23.2.1) | 3273 | NextDNS (partial) |

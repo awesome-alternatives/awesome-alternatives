@@ -4,17 +4,17 @@ Schedule and run containers across a cluster of machines, from full Kubernetes d
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Kubernetes](https://github.com/kubernetes/kubernetes) | Go | Apache-2.0 | [v1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0) | 128039 | Amazon EKS (full) |
-| [Docker Compose](https://github.com/docker/compose) | Go | Apache-2.0 | [v5.8.1](https://github.com/docker/compose/releases/tag/v5.8.1) signed | 39663 | none |
+| [Kubernetes](https://github.com/kubernetes/kubernetes) | Go | Apache-2.0 | [v1.38.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0) | 128059 | Amazon EKS (full) |
+| [Docker Compose](https://github.com/docker/compose) | Go | Apache-2.0 | [v5.8.1](https://github.com/docker/compose/releases/tag/v5.8.1) signed | 39673 | none |
 | [Kubespray](https://github.com/kubernetes-sigs/kubespray) | Jinja | Apache-2.0 | [v2.32.0](https://github.com/kubernetes-sigs/kubespray/releases/tag/v2.32.0) signed | 18915 | Amazon EKS (full) |
 | [Nomad](https://github.com/hashicorp/nomad) | Go | Other | [v2.1.1](https://github.com/hashicorp/nomad/releases/tag/v2.1.1) | 17200 | Kubernetes (partial) |
 | [Talos Linux](https://github.com/siderolabs/talos) | Go | MPL-2.0 | [v1.15.0](https://github.com/siderolabs/talos/releases/tag/v1.15.0) signed | 11809 | Amazon EKS (full) |
-| [vcluster](https://github.com/loft-sh/vcluster) | Go | Apache-2.0 | [v0.38.1](https://github.com/loft-sh/vcluster/releases/tag/v0.38.1) | 11493 | none |
+| [vcluster](https://github.com/loft-sh/vcluster) | Go | Apache-2.0 | [v0.38.1](https://github.com/loft-sh/vcluster/releases/tag/v0.38.1) | 11495 | none |
 | [k0s](https://github.com/k0sproject/k0s) | Go | Other | [v1.37.4+k0s.0](https://github.com/k0sproject/k0s/releases/tag/v1.37.4%2Bk0s.0) signed | 6662 | Amazon EKS (full) |
-| [Cluster API](https://github.com/kubernetes-sigs/cluster-api) | Go | Apache-2.0 | [v1.15.1](https://github.com/kubernetes-sigs/cluster-api/releases/tag/v1.15.1) | 4505 | Rancher (partial) |
+| [Cluster API](https://github.com/kubernetes-sigs/cluster-api) | Go | Apache-2.0 | [v1.15.1](https://github.com/kubernetes-sigs/cluster-api/releases/tag/v1.15.1) | 4506 | Rancher (partial) |
 | [SwarmKit](https://github.com/moby/swarmkit) | Go | Apache-2.0 | [v2.1.2](https://github.com/moby/swarmkit/releases/tag/v2.1.2) signed | 3664 | Kubernetes (partial) |
-| [Gardener](https://github.com/gardener/gardener) | Go | Apache-2.0 | [v1.155.4](https://github.com/gardener/gardener/releases/tag/v1.155.4) signed | 3496 | Amazon EKS (full) |
-| [RKE2](https://github.com/rancher/rke2) | Go | Apache-2.0 | [v1.37.4+rke2r1](https://github.com/rancher/rke2/releases/tag/v1.37.4%2Brke2r1) | 2448 | Amazon EKS (full) |
+| [Gardener](https://github.com/gardener/gardener) | Go | Apache-2.0 | [v1.155.4](https://github.com/gardener/gardener/releases/tag/v1.155.4) signed | 3495 | Amazon EKS (full) |
+| [RKE2](https://github.com/rancher/rke2) | Go | Apache-2.0 | [v1.37.4+rke2r1](https://github.com/rancher/rke2/releases/tag/v1.37.4%2Brke2r1) | 2449 | Amazon EKS (full) |
 | [Kamaji](https://github.com/clastix/kamaji) | Go | Apache-2.0 | [26.12.5-edge](https://github.com/clastix/kamaji/releases/tag/26.12.5-edge) signed | 2127 | Amazon EKS (partial) |
 
 [All categories](../README.md#catalog)

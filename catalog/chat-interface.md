@@ -4,17 +4,17 @@ Apps to chat with language models, whether the model runs locally or behind an A
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Open WebUI](https://github.com/open-webui/open-webui) | Svelte | Other | [v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3) signed | 162527 | ChatGPT (partial), Claude (partial) |
-| [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | TypeScript | MIT | [v2.16.1](https://github.com/ChatGPTNextWeb/NextChat/releases/tag/v2.16.1) | 88966 | ChatGPT (partial), Claude (partial) |
-| [LobeHub](https://github.com/lobehub/lobehub) | TypeScript | Other | [v2.3.12](https://github.com/lobehub/lobehub/releases/tag/v2.3.12) signed | 87021 | ChatGPT (partial), Claude (partial) |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | JavaScript | MIT | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) signed | 69803 | ChatGPT (partial), Claude (partial) |
-| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | TypeScript | AGPL-3.0 | [v2.2.12](https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.12) signed | 54981 | ChatGPT (partial), Claude (partial) |
-| [LibreChat](https://github.com/LibreChat-AI/LibreChat) | TypeScript | MIT | [v0.9.0](https://github.com/LibreChat-AI/LibreChat/releases/tag/v0.9.0) signed | 48770 | ChatGPT (partial), Claude (partial) |
-| [TextGen](https://github.com/oobabooga/textgen) | Python | AGPL-3.0 | [v4.9](https://github.com/oobabooga/textgen/releases/tag/v4.9) | 47775 | ChatGPT (partial), Claude (partial) |
-| [Jan](https://github.com/janhq/jan) | Rust | Other | [v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8) signed | 46967 | ChatGPT (partial), Claude (partial) |
-| [Chatbox](https://github.com/chatboxai/chatbox) | TypeScript | GPL-3.0 | [v1.25.3](https://github.com/chatboxai/chatbox/releases/tag/v1.25.3) | 42909 | ChatGPT (partial), Claude (partial) |
-| [Khoj](https://github.com/khoj-ai/khoj) | Python | AGPL-3.0 | [2.0.0](https://github.com/khoj-ai/khoj/releases/tag/2.0.0) | 38571 | ChatGPT (partial) |
-| [SillyTavern](https://github.com/SillyTavern/SillyTavern) | JavaScript | AGPL-3.0 | [1.20.2](https://github.com/SillyTavern/SillyTavern/releases/tag/1.20.2) signed | 37269 | ChatGPT (partial) |
+| [Open WebUI](https://github.com/open-webui/open-webui) | Svelte | Other | [v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3) signed | 162560 | ChatGPT (partial), Claude (partial) |
+| [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | TypeScript | MIT | [v2.16.1](https://github.com/ChatGPTNextWeb/NextChat/releases/tag/v2.16.1) | 88962 | ChatGPT (partial), Claude (partial) |
+| [LobeHub](https://github.com/lobehub/lobehub) | TypeScript | Other | [v2.3.12](https://github.com/lobehub/lobehub/releases/tag/v2.3.12) signed | 87025 | ChatGPT (partial), Claude (partial) |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | JavaScript | MIT | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) signed | 69818 | ChatGPT (partial), Claude (partial) |
+| [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | TypeScript | AGPL-3.0 | [v2.2.12](https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.12) signed | 54989 | ChatGPT (partial), Claude (partial) |
+| [LibreChat](https://github.com/LibreChat-AI/LibreChat) | TypeScript | MIT | [v0.9.0](https://github.com/LibreChat-AI/LibreChat/releases/tag/v0.9.0) signed | 48779 | ChatGPT (partial), Claude (partial) |
+| [TextGen](https://github.com/oobabooga/textgen) | Python | AGPL-3.0 | [v4.9](https://github.com/oobabooga/textgen/releases/tag/v4.9) | 47777 | ChatGPT (partial), Claude (partial) |
+| [Jan](https://github.com/janhq/jan) | Rust | Other | [v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8) signed | 46975 | ChatGPT (partial), Claude (partial) |
+| [Chatbox](https://github.com/chatboxai/chatbox) | TypeScript | GPL-3.0 | [v1.25.3](https://github.com/chatboxai/chatbox/releases/tag/v1.25.3) | 42912 | ChatGPT (partial), Claude (partial) |
+| [Khoj](https://github.com/khoj-ai/khoj) | Python | AGPL-3.0 | [2.0.0](https://github.com/khoj-ai/khoj/releases/tag/2.0.0) | 38574 | ChatGPT (partial) |
+| [SillyTavern](https://github.com/SillyTavern/SillyTavern) | JavaScript | AGPL-3.0 | [1.20.2](https://github.com/SillyTavern/SillyTavern/releases/tag/1.20.2) signed | 37276 | ChatGPT (partial) |
 | [Chat UI](https://github.com/huggingface/chat-ui) | TypeScript | Apache-2.0 | [v0.10.0](https://github.com/huggingface/chat-ui/releases/tag/v0.10.0) | 11100 | ChatGPT (partial) |
 | [Page Assist](https://github.com/n4ze3m/page-assist) | TypeScript | MIT | [v1.5.98](https://github.com/n4ze3m/page-assist/releases/tag/v1.5.98) signed | 8413 | ChatGPT (partial) |
 | [big-AGI](https://github.com/enricoros/big-AGI) | TypeScript | MIT | [v2.2.0](https://github.com/enricoros/big-AGI/releases/tag/v2.2.0) | 7192 | ChatGPT (partial) |

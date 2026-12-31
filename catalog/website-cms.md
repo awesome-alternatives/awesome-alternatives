@@ -5,12 +5,12 @@ Run a website from a web back office, with pages, menus, themes and plugins.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [WordPress](https://github.com/WordPress/WordPress) | PHP | Other | [7.2](https://github.com/WordPress/WordPress/releases/tag/7.2) | 21615 | Squarespace (partial), Wix (partial) |
-| [Grav](https://github.com/getgrav/grav) | PHP | MIT | [2.2.48](https://github.com/getgrav/grav/releases/tag/2.2.48) signed | 15754 | Squarespace (partial) |
-| [October CMS](https://github.com/octobercms/october) | PHP | Other | [v4.4.0](https://github.com/octobercms/october/releases/tag/v4.4.0) | 11147 | WordPress (partial) |
+| [Grav](https://github.com/getgrav/grav) | PHP | MIT | [2.2.49](https://github.com/getgrav/grav/releases/tag/2.2.49) signed | 15754 | Squarespace (partial) |
+| [October CMS](https://github.com/octobercms/october) | PHP | Other | [v4.4.0](https://github.com/octobercms/october/releases/tag/v4.4.0) | 11146 | WordPress (partial) |
 | [django CMS](https://github.com/django-cms/django-cms) | Python | Other | [5.1.3](https://github.com/django-cms/django-cms/releases/tag/5.1.3) signed | 10680 | Wagtail (partial) |
 | [Orchard Core](https://github.com/OrchardCMS/OrchardCore) | C# | BSD-3-Clause | [v3.0.2](https://github.com/OrchardCMS/OrchardCore/releases/tag/v3.0.2) signed | 8254 | Contentful (partial) |
 | [Umbraco](https://github.com/umbraco/Umbraco-CMS) | C# | MIT | [release-19.0.0](https://github.com/umbraco/Umbraco-CMS/releases/tag/release-19.0.0) signed | 5319 | Contentful (partial) |
-| [Joomla](https://github.com/joomla/joomla-cms) | PHP | GPL-2.0 | [6.2.2](https://github.com/joomla/joomla-cms/releases/tag/6.2.2) signed | 5184 | Wix (partial), Squarespace (partial) |
+| [Joomla](https://github.com/joomla/joomla-cms) | PHP | GPL-2.0 | [6.2.2](https://github.com/joomla/joomla-cms/releases/tag/6.2.2) signed | 5185 | Wix (partial), Squarespace (partial) |
 | [Statamic](https://github.com/statamic/cms) | PHP | Other | [v6.45.0](https://github.com/statamic/cms/releases/tag/v6.45.0) | 4940 | Contentful (partial) |
 | [Drupal](https://github.com/drupal/drupal) | PHP | none | [12.0.1](https://github.com/drupal/drupal/releases/tag/12.0.1) | 4307 | WordPress (partial) |
 | [Craft CMS](https://github.com/craftcms/cms) | PHP | Other | [5.12.10](https://github.com/craftcms/cms/releases/tag/5.12.10) | 3637 | Contentful (partial) |
@@ -18,7 +18,7 @@ Run a website from a web back office, with pages, menus, themes and plugins.
 | [Piranha CMS](https://github.com/PiranhaCMS/piranha.core) | C# | MIT | [v12.2](https://github.com/PiranhaCMS/piranha.core/releases/tag/v12.2) | 2196 | Umbraco (partial), Orchard Core (partial) |
 | [Kirby](https://github.com/getkirby/kirby) | PHP | Other | [6.0.4](https://github.com/getkirby/kirby/releases/tag/6.0.4) signed | 1551 | Contentful (partial) |
 | [Winter CMS](https://github.com/wintercms/winter) | PHP | MIT | [v1.2.15](https://github.com/wintercms/winter/releases/tag/v1.2.15) | 1533 | October CMS (full) |
-| [TYPO3](https://github.com/TYPO3/typo3) | PHP | GPL-2.0 | [v14.3.14](https://github.com/TYPO3/typo3/releases/tag/v14.3.14) signed | 1228 | WordPress (partial) |
+| [TYPO3](https://github.com/TYPO3/typo3) | PHP | GPL-2.0 | [v14.3.14](https://github.com/TYPO3/typo3/releases/tag/v14.3.14) signed | 1227 | WordPress (partial) |
 | [ProcessWire](https://github.com/processwire/processwire) | PHP | Other | [3.0.262](https://github.com/processwire/processwire/releases/tag/3.0.262) | 1169 | Craft CMS (partial), Kirby (partial) |
 | [Backdrop CMS](https://github.com/backdrop/backdrop) | PHP | GPL-2.0 | [1.35.2](https://github.com/backdrop/backdrop/releases/tag/1.35.2) | 1054 | Drupal (full) |
 | [ClassicPress](https://github.com/ClassicPress/ClassicPress) | PHP | GPL-2.0 | [2.8.0+dev](https://github.com/ClassicPress/ClassicPress/releases/tag/2.8.0%2Bdev) | 867 | WordPress (full) |

@@ -4,7 +4,7 @@ Measure bandwidth and latency to your own server, or track your connection over 
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [LibreSpeed](https://github.com/librespeed/speedtest) | JavaScript | LGPL-3.0 | [v6.3.3](https://github.com/librespeed/speedtest/releases/tag/v6.3.3) | 15422 | Speedtest by Ookla (partial) |
+| [LibreSpeed](https://github.com/librespeed/speedtest) | JavaScript | LGPL-3.0 | [v6.3.3](https://github.com/librespeed/speedtest/releases/tag/v6.3.3) | 15424 | Speedtest by Ookla (partial) |
 | [iperf](https://github.com/esnet/iperf) | C | Other | [3.22.2](https://github.com/esnet/iperf/releases/tag/3.22.2) | 8972 | Speedtest by Ookla (partial) |
 | [Speedtest Tracker](https://github.com/alexjustesen/speedtest-tracker) | PHP | MIT | [v1.19.0](https://github.com/alexjustesen/speedtest-tracker/releases/tag/v1.19.0) signed | 6171 | Speedtest by Ookla (partial) |
 | [OpenSpeedTest](https://github.com/openspeedtest/Speed-Test) | JavaScript | MIT | none | 3917 | Speedtest by Ookla (partial) |

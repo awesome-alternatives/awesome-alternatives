@@ -5,20 +5,20 @@ Track accounts, spending and budgets for a person or a household.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Maybe](https://github.com/maybe-finance/maybe) archived | Ruby | AGPL-3.0 | [v0.6.0](https://github.com/maybe-finance/maybe/releases/tag/v0.6.0) | 54123 | none |
-| [Actual Budget](https://github.com/actualbudget/actual) | TypeScript | MIT | [v26.12.0](https://github.com/actualbudget/actual/releases/tag/v26.12.0) signed | 31131 | YNAB (full), Mint (partial), Rocket Money (partial) |
-| [Firefly III](https://github.com/firefly-iii/firefly-iii) | PHP | AGPL-3.0 | [v6.7.25](https://github.com/firefly-iii/firefly-iii/releases/tag/v6.7.25) | 25621 | YNAB (partial), Mint (full), Monarch Money (partial), Rocket Money (partial) |
-| [Sure](https://github.com/we-promise/sure) | Ruby | AGPL-3.0 | [v2026.12.9](https://github.com/we-promise/sure/releases/tag/v2026.12.9) signed | 19822 | Maybe (full), Monarch Money (full), YNAB (partial), Mint (full) |
-| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | Rust | AGPL-3.0 | [v3.14.1](https://github.com/wealthfolio/wealthfolio/releases/tag/v3.14.1) | 10126 | Empower Personal Dashboard (partial) |
-| [Ghostfolio](https://github.com/ghostfolio/ghostfolio) | TypeScript | AGPL-3.0 | [3.111.0](https://github.com/ghostfolio/ghostfolio/releases/tag/3.111.0) signed | 9929 | Monarch Money (partial), Empower Personal Dashboard (partial) |
+| [Actual Budget](https://github.com/actualbudget/actual) | TypeScript | MIT | [v26.12.0](https://github.com/actualbudget/actual/releases/tag/v26.12.0) signed | 31143 | YNAB (full), Mint (partial), Rocket Money (partial) |
+| [Firefly III](https://github.com/firefly-iii/firefly-iii) | PHP | AGPL-3.0 | [v6.7.25](https://github.com/firefly-iii/firefly-iii/releases/tag/v6.7.25) | 25623 | YNAB (partial), Mint (full), Monarch Money (partial), Rocket Money (partial) |
+| [Sure](https://github.com/we-promise/sure) | Ruby | AGPL-3.0 | [v2026.12.31](https://github.com/we-promise/sure/releases/tag/v2026.12.31) | 19831 | Maybe (full), Monarch Money (full), YNAB (partial), Mint (full) |
+| [Wealthfolio](https://github.com/wealthfolio/wealthfolio) | Rust | AGPL-3.0 | [v3.14.1](https://github.com/wealthfolio/wealthfolio/releases/tag/v3.14.1) | 10134 | Empower Personal Dashboard (partial) |
+| [Ghostfolio](https://github.com/ghostfolio/ghostfolio) | TypeScript | AGPL-3.0 | [3.111.0](https://github.com/ghostfolio/ghostfolio/releases/tag/3.111.0) signed | 9933 | Monarch Money (partial), Empower Personal Dashboard (partial) |
 | [Wallos](https://github.com/ellite/Wallos) | PHP | GPL-3.0 | [v6.2.1](https://github.com/ellite/Wallos/releases/tag/v6.2.1) signed | 9075 | Rocket Money (partial) |
-| [Beancount](https://github.com/beancount/beancount) | Python | GPL-2.0 | [3.2.4](https://github.com/beancount/beancount/releases/tag/3.2.4) | 6419 | Quicken (partial) |
-| [ezBookkeeping](https://github.com/mayswind/ezbookkeeping) | Go | MIT | [v2.2.0](https://github.com/mayswind/ezbookkeeping/releases/tag/v2.2.0) | 6351 | Mint (partial), Quicken (partial) |
+| [Beancount](https://github.com/beancount/beancount) | Python | GPL-2.0 | [3.2.4](https://github.com/beancount/beancount/releases/tag/3.2.4) | 6425 | Quicken (partial) |
+| [ezBookkeeping](https://github.com/mayswind/ezbookkeeping) | Go | MIT | [v2.2.0](https://github.com/mayswind/ezbookkeeping/releases/tag/v2.2.0) | 6353 | Mint (partial), Quicken (partial) |
 | [Ledger](https://github.com/ledger/ledger) | C++ | Other | [v3.4.1](https://github.com/ledger/ledger/releases/tag/v3.4.1) signed | 6094 | Quicken (partial) |
-| [hledger](https://github.com/hledgerorg/hledger) | Haskell | GPL-3.0 | [2.0.3](https://github.com/hledgerorg/hledger/releases/tag/2.0.3) signed | 4885 | Quicken (partial) |
+| [hledger](https://github.com/hledgerorg/hledger) | Haskell | GPL-3.0 | [2.0.4](https://github.com/hledgerorg/hledger/releases/tag/2.0.4) signed | 4887 | Quicken (partial) |
 | [GnuCash](https://github.com/Gnucash/gnucash) | C | Other | [5.18](https://github.com/Gnucash/gnucash/releases/tag/5.18) | 4474 | Quicken (partial) |
-| [Portfolio Performance](https://github.com/portfolio-performance/portfolio) | Java | EPL-1.0 | [0.91.0](https://github.com/portfolio-performance/portfolio/releases/tag/0.91.0) signed | 4239 | Empower Personal Dashboard (partial) |
+| [Portfolio Performance](https://github.com/portfolio-performance/portfolio) | Java | EPL-1.0 | [0.91.0](https://github.com/portfolio-performance/portfolio/releases/tag/0.91.0) signed | 4241 | Empower Personal Dashboard (partial) |
 | [Paisa](https://github.com/ananthakumaran/paisa) | Go | AGPL-3.0 | [v0.8.2](https://github.com/ananthakumaran/paisa/releases/tag/v0.8.2) | 3256 | Quicken (partial) |
-| [Fava](https://github.com/beancount/fava) | Python | MIT | [v1.31](https://github.com/beancount/fava/releases/tag/v1.31) signed | 2658 | Quicken (partial) |
+| [Fava](https://github.com/beancount/fava) | Python | MIT | [v1.31](https://github.com/beancount/fava/releases/tag/v1.31) signed | 2659 | Quicken (partial) |
 | [Money Manager Ex](https://github.com/moneymanagerex/moneymanagerex) | C++ | GPL-2.0 | [v1.9.5](https://github.com/moneymanagerex/moneymanagerex/releases/tag/v1.9.5) signed | 2315 | Quicken (partial) |
 | [Budget Board](https://github.com/teelur/budget-board) | C# | AGPL-3.0 | [v3.9.6](https://github.com/teelur/budget-board/releases/tag/v3.9.6) signed | 921 | Mint (partial) |
 

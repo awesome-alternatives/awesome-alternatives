@@ -4,13 +4,13 @@ Filter lists interactively in a terminal, for files, anything piped in and the s
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [fzf](https://github.com/junegunn/fzf) | Go | MIT | [v0.77.0](https://github.com/junegunn/fzf/releases/tag/v0.77.0) signed | 85134 | peco (full), skim (full) |
-| [atuin](https://github.com/atuinsh/atuin) | Rust | MIT | [v18.30.0](https://github.com/atuinsh/atuin/releases/tag/v18.30.0) | 33153 | mcfly (full) |
-| [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | Lua | MIT | [v0.2.1](https://github.com/nvim-telescope/telescope.nvim/releases/tag/v0.2.1) | 20022 | fzf (partial) |
+| [fzf](https://github.com/junegunn/fzf) | Go | MIT | [v0.77.0](https://github.com/junegunn/fzf/releases/tag/v0.77.0) signed | 85137 | peco (full), skim (full) |
+| [atuin](https://github.com/atuinsh/atuin) | Rust | MIT | [v18.30.0](https://github.com/atuinsh/atuin/releases/tag/v18.30.0) | 33152 | mcfly (full) |
+| [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | Lua | MIT | [v0.2.1](https://github.com/nvim-telescope/telescope.nvim/releases/tag/v0.2.1) | 20020 | fzf (partial) |
 | [peco](https://github.com/peco/peco) | Go | MIT | [v0.6.0](https://github.com/peco/peco/releases/tag/v0.6.0) | 7917 | fzf (partial) |
 | [mcfly](https://github.com/cantino/mcfly) | Rust | MIT | [v0.9.4](https://github.com/cantino/mcfly/releases/tag/v0.9.4) | 7849 | atuin (partial) |
-| [skim](https://github.com/skim-rs/skim) | Rust | MIT | [v6.0.0](https://github.com/skim-rs/skim/releases/tag/v6.0.0) | 7055 | fzf (full) |
-| [Television](https://github.com/alexpasmantier/television) | Rust | MIT | [0.15.9](https://github.com/alexpasmantier/television/releases/tag/0.15.9) | 6491 | fzf (full) |
+| [skim](https://github.com/skim-rs/skim) | Rust | MIT | [v6.0.1](https://github.com/skim-rs/skim/releases/tag/v6.0.1) signed | 7056 | fzf (full) |
+| [Television](https://github.com/alexpasmantier/television) | Rust | MIT | [0.15.9](https://github.com/alexpasmantier/television/releases/tag/0.15.9) | 6492 | fzf (full) |
 | [fzf-lua](https://github.com/ibhagwan/fzf-lua) | Lua | MIT | [0.7](https://github.com/ibhagwan/fzf-lua/releases/tag/0.7) signed | 4525 | telescope.nvim (full) |
 
 [All categories](../README.md#catalog)
