@@ -10203,7 +10203,6 @@
   {"type":"released","slug":"zettlr","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"v4.11.0","to":"v4.11.1"},
   {"type":"released","slug":"zulip","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"13.4","to":"13.5"},
   {"type":"released","slug":"zwave-js-ui","at":"2026-12-12T05:17:47.394Z","commit":"0d53a3c44101275eb8e6f6c3b0e0b98ebeca988c","from":"v11.27.3","to":"v11.28.0"},
-  {"type":"released","slug":"stashden","at":"2026-12-12T09:57:51.029Z","commit":"f1405a1daaa40856a9cb1166aad879a37caf25a4","from":"v0.63.1","to":"v0.63.2"},
   {"type":"released","slug":"another-redis-desktop-manager","at":"2026-12-13T05:17:45.034Z","commit":"2f392157dfedf68effbb1aa5dbe76e10ccc8ae38","from":"v1.7.4","to":"v1.7.6"},
   {"type":"released","slug":"arize-phoenix","at":"2026-12-13T05:17:45.034Z","commit":"2f392157dfedf68effbb1aa5dbe76e10ccc8ae38","from":"arize-phoenix-client-v5.0.0","to":"arize-phoenix-evals-v5.0.0"},
   {"type":"released","slug":"ast-grep","at":"2026-12-13T05:17:45.034Z","commit":"2f392157dfedf68effbb1aa5dbe76e10ccc8ae38","from":"0.51.3","to":"0.51.4"},
@@ -12829,5 +12828,6 @@
   {"type":"released","slug":"lfsx","at":"2026-12-31T09:27:58.544Z","commit":null,"from":"site@2026.12.34","to":"site@2026.12.35"},
   {"type":"released","slug":"stashden","at":"2026-12-31T11:49:46.859Z","commit":null,"from":"v0.64.7","to":"v0.66.0"},
   {"type":"released","slug":"lfsx","at":"2026-12-31T13:29:01.582Z","commit":null,"from":"site@2026.12.35","to":"site@2026.12.36"},
-  {"type":"released","slug":"lfsx","at":"2026-12-31T16:22:30.692Z","commit":null,"from":"site@2026.12.36","to":"site@2026.12.37"}
+  {"type":"released","slug":"lfsx","at":"2026-12-31T16:22:30.692Z","commit":null,"from":"site@2026.12.36","to":"site@2026.12.37"},
+  {"type":"released","slug":"stashden","at":"2026-12-31T16:34:09.526Z","commit":null,"from":"v0.66.0","to":"v0.66.1"}
 ]
