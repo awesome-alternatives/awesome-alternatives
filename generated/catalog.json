@@ -164849,27 +164849,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-12-30T22:30:22Z",
+        "pushedAt": "2026-12-31T09:26:20Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-12-01T05:17:54.715Z"
+        "since": "2026-12-01T09:27:29.884Z"
       },
       "starHistory": {
         "from": "2026-11-30",
         "stars": [8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,10,10,10,10,10]
       },
       "release": {
-        "tag": "site@2026.12.34",
-        "publishedAt": "2026-12-30T22:30:32Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.34",
+        "tag": "site@2026.12.35",
+        "publishedAt": "2026-12-31T09:26:30Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.35",
         "source": "release",
         "signed": true,
-        "tagOid": "861194845cac1ef04750396b2c19c47a5cfa03bd"
+        "tagOid": "ca8352bd8a984fa9fff88bf53c9eb56eb3423c8a"
       },
       "releases": [
+        {
+          "tag": "site@2026.12.35",
+          "name": "feat(site): rebuild the homepage around the dashboard and setup steps (#1026)",
+          "publishedAt": "2026-12-31T09:26:30Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.35",
+          "prerelease": false
+        },
         {
           "tag": "site@2026.12.34",
           "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.8.3 (#1036)",
@@ -164896,13 +164903,6 @@
           "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.7.1 (#1032)",
           "publishedAt": "2026-12-30T16:23:52Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.31",
-          "prerelease": false
-        },
-        {
-          "tag": "site@2026.12.30",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.6.1 (#1031)",
-          "publishedAt": "2026-12-30T12:41:13Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.30",
           "prerelease": false
         }
       ],

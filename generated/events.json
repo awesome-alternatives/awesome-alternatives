@@ -12112,7 +12112,6 @@
   {"type":"released","slug":"typebot","at":"2026-12-26T11:50:14.928Z","commit":"4e2b217285deab21f0766117bba6bb2a3fe11b58","from":"v3.21.0","to":"v3.21.1"},
   {"type":"released","slug":"wekan","at":"2026-12-26T11:50:14.928Z","commit":"4e2b217285deab21f0766117bba6bb2a3fe11b58","from":"v13.92","to":"v13.94"},
   {"type":"released","slug":"windmill","at":"2026-12-26T11:50:14.928Z","commit":"4e2b217285deab21f0766117bba6bb2a3fe11b58","from":"v1.921.1","to":"v1.921.2"},
-  {"type":"released","slug":"lfsx","at":"2026-12-26T14:18:37.985Z","commit":"0876f8cb21a17761541c34f992e25de98745110b","from":"site@2026.12.23","to":"site@2026.12.24"},
   {"type":"released","slug":"stashden","at":"2026-12-26T14:48:43.958Z","commit":"b8742ab2f08faabfb6b0ae803eae8e01f07c252d","from":"v0.63.2","to":"v0.64.0"},
   {"type":"released","slug":"stashden","at":"2026-12-26T14:59:00.777Z","commit":"19b63339a1581b939bf567099dc041f7d1807199","from":"v0.64.0","to":"v0.64.1"},
   {"type":"added","slug":"agentschat","at":"2026-12-26T15:48:13.236Z","commit":"0552e897f3223fca0889e5700737a4fa10814648"},
@@ -12829,5 +12828,6 @@
   {"type":"released","slug":"urbackup","at":"2026-12-31T05:17:54.715Z","commit":null,"from":"2.5.39","to":"2.5.40"},
   {"type":"released","slug":"webdriverio","at":"2026-12-31T05:17:54.715Z","commit":null,"from":"v10.2.0","to":"v10.3.0"},
   {"type":"released","slug":"wekan","at":"2026-12-31T05:17:54.715Z","commit":null,"from":"v14.18","to":"v14.20"},
-  {"type":"released","slug":"zoo-modeling-app","at":"2026-12-31T05:17:54.715Z","commit":null,"from":"v2.0.1","to":"v2.0.2"}
+  {"type":"released","slug":"zoo-modeling-app","at":"2026-12-31T05:17:54.715Z","commit":null,"from":"v2.0.1","to":"v2.0.2"},
+  {"type":"released","slug":"lfsx","at":"2026-12-31T09:27:58.544Z","commit":null,"from":"site@2026.12.34","to":"site@2026.12.35"}
 ]
