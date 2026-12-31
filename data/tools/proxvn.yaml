@@ -1,0 +1,14 @@
+name: ProxVN
+tagline: Free HTTP, TCP and UDP tunnels to expose localhost behind CGNAT without port forwarding.
+description: >-
+  ProxVN is a free ngrok alternative for exposing local services to the internet without opening router ports. It supports HTTP/HTTPS tunnels (WebSocket/SSE), TCP and UDP tunnels for SSH, databases and game servers such as Minecraft or Terraria behind CGNAT, an SSH gateway over port 443, and password-protected folder sharing over the web (WebDAV). It is free with no paid plans; use it anonymously or register for free for an API key and fixed subdomains (current account limits: 10 tunnels, 3 fixed subdomains). A single static Go binary runs on Windows, macOS, Linux and Android (Termux), and it can be self-hosted. The repository license is custom non-commercial, source-available (not OSI open source).
+website: https://proxvn.io.vn/
+repository: https://github.com/hoangtuvungcao/proxvn_tunnel_full
+category: reverse-proxy
+replaces:
+  - tool: ngrok
+    fit: full
+    note: Covers HTTP/HTTPS, TCP and UDP tunnels to localhost and game servers behind CGNAT, with fixed subdomains on a free account.
+terms: source-available
+added: 2026-12-30
+verified: 2026-12-30
