@@ -449,7 +449,9 @@ The pull requests are opened by the [Refresh](.github/workflows/refresh.yml) and
 `WRITE_APP_PRIVATE_KEY`), which needs Contents and Pull requests: write on this repository and
 nothing on yours. The pull request then runs the checks like any other. Refresh tools covers the
 tools it refreshes; Refresh covers every tool and runs after a change to the rest of `data/` on main
-or by hand. The nightly run in the cluster applies the fields above but does not open pull requests.
+or by hand. So a maintainer file edited without a release of its tool waits for one of those: no
+pull request is opened for it before then. The nightly run in the cluster applies the fields above
+but does not open pull requests.
 
 ### Refreshing your entry after a release
 

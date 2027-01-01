@@ -29,6 +29,7 @@ refreshed="$workdir/refreshed"
 rm -rf "$checkout" "$refreshed"
 git clone --quiet "https://github.com/$repository.git" "$checkout"
 cd "$checkout"
+base=$(git rev-parse HEAD)
 
 if [ "$command" = backfill ]; then
   exec env -u APP_PRIVATE_KEY -u WRITE_APP_PRIVATE_KEY node "$app/scripts/backfill-facts.ts"
@@ -55,5 +56,5 @@ GIT_CONFIG_COUNT=1 \
   GIT_CONFIG_KEY_0="http.https://github.com/.extraheader" \
   GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$push_token" | base64 -w0)" \
   COMMIT_MESSAGE_FILE="$message" \
-  "$app/scripts/ci/push-catalog.sh" "chore(catalog): refresh from GitHub" bash "$app/scripts/ci/restore-refreshed.sh" "$refreshed" "$patch" "$drafted"
+  "$app/scripts/ci/push-catalog.sh" "chore(catalog): refresh from GitHub" bash "$app/scripts/ci/restore-refreshed.sh" "$refreshed" "$patch" "$drafted" "$base"
 exit "$status"

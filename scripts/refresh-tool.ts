@@ -4,6 +4,7 @@ import { installationsFromEnv } from "./lib/app.ts";
 import { loadListedCatalog } from "./lib/catalog.ts";
 import { createGitHub } from "./lib/github.ts";
 import { createGraphQL } from "./lib/graphql.ts";
+import { blobOf } from "./lib/history.ts";
 import { githubChecks } from "./lib/maintainer-apply.ts";
 import type { RefreshedEntry } from "./lib/merge.ts";
 import { readMigrationPages } from "./lib/migrations.ts";
@@ -25,6 +26,8 @@ if (!tool && !catalog.banned.some((t) => t.slug === slug)) {
   process.exit(1);
 }
 
+const blob = blobOf(root, `data/tools/${slug}.yaml`);
+
 async function refreshed(target: Tool): Promise<RefreshedEntry> {
   const clients = {
     gh: createGitHub(process.env.GITHUB_TOKEN),
@@ -37,10 +40,10 @@ async function refreshed(target: Tool): Promise<RefreshedEntry> {
   });
   const [enriched = null] = tools;
   const [owner = null] = Object.values(owners);
-  return { slug: target.slug, tool: enriched, owner, applied, proposed };
+  return { slug: target.slug, blob, tool: enriched, owner, applied, proposed };
 }
 
-const entry: RefreshedEntry = tool ? await refreshed(tool) : { slug, tool: null, owner: null, applied: [], proposed: [] };
+const entry: RefreshedEntry = tool ? await refreshed(tool) : { slug, blob, tool: null, owner: null, applied: [], proposed: [] };
 
 await mkdir(outDir, { recursive: true });
 await writeFile(join(outDir, `${slug}.json`), `${JSON.stringify(entry)}\n`);

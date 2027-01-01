@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-if [ "$#" -ne 3 ]; then
-  echo "usage: COMMIT_MESSAGE_FILE=<path> scripts/ci/restore-refreshed.sh <refreshed directory> <patch of data/tools> <drafted message>" >&2
+if [ "$#" -ne 4 ]; then
+  echo "usage: COMMIT_MESSAGE_FILE=<path> scripts/ci/restore-refreshed.sh <refreshed directory> <patch of data/tools> <drafted message> <commit the refresh read>" >&2
   exit 2
 fi
 : "${COMMIT_MESSAGE_FILE:?COMMIT_MESSAGE_FILE is required}"
@@ -10,18 +10,23 @@ fi
 refreshed=$1
 patch=$2
 drafted=$3
+base=$4
 
-if [ -d "$refreshed/catalog" ]; then
-  rm -rf catalog
+if git diff --quiet "$base" HEAD -- data generated; then
+  if [ -d "$refreshed/catalog" ]; then
+    rm -rf catalog
+  fi
+  kept_readme=$(mktemp)
+  cp README.md "$kept_readme" 2>/dev/null || : >"$kept_readme"
+  cp -r "$refreshed/." .
+  if [ -f "$refreshed/README.md" ] && [ -s "$kept_readme" ]; then
+    cp "$kept_readme" README.md
+    node "$(dirname "$0")/splice-readme.ts" README.md "$refreshed/README.md"
+  fi
+  rm -f "$kept_readme"
+else
+  node "$(dirname "$0")/rebase-refreshed.ts" "$base" "$refreshed"
 fi
-kept_readme=$(mktemp)
-cp README.md "$kept_readme" 2>/dev/null || : >"$kept_readme"
-cp -r "$refreshed/." .
-if [ -f "$refreshed/README.md" ] && [ -s "$kept_readme" ]; then
-  cp "$kept_readme" README.md
-  node "$(dirname "$0")/splice-readme.ts" README.md "$refreshed/README.md"
-fi
-rm -f "$kept_readme"
 : >"$COMMIT_MESSAGE_FILE"
 if [ ! -s "$patch" ]; then
   exit 0

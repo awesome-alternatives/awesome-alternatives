@@ -1,3 +1,4 @@
+import { isDeepStrictEqual } from "node:util";
 import { ownerOf } from "./facts.ts";
 import type { ListedCatalog } from "./listed.ts";
 import type { Applied } from "./maintainer-apply.ts";
@@ -8,6 +9,7 @@ import type { EnrichedTool, OwnerFacts } from "./types.ts";
 
 export interface RefreshedEntry {
   slug: string;
+  blob: string;
   tool: EnrichedTool | null;
   owner: OwnerFacts | null;
   applied: Applied[];
@@ -31,18 +33,32 @@ export function mergeEntries(previous: Snapshot, entries: readonly RefreshedFact
   };
 }
 
-export function onlyListed(snapshot: Snapshot, { tools: listed, banned }: ListedCatalog): Snapshot {
-  const slugs = new Set(listed.map((t) => t.slug));
-  const bannedSlugs = new Set(banned.map((t) => t.slug));
-  const tools = snapshot.tools
-    .filter((t) => slugs.has(t.slug))
-    .map((t) =>
-      t.replaces?.some((r) => bannedSlugs.has(r.tool)) ? { ...t, replaces: t.replaces.filter((r) => !bannedSlugs.has(r.tool)) } : t,
-    );
+export function onlyListed(snapshot: Snapshot, { tools: listed }: ListedCatalog): Snapshot {
+  const declared = new Map(listed.map((t) => [t.slug, t]));
+  const slugs = new Set(declared.keys());
+  const tools = snapshot.tools.flatMap((t) => {
+    const entry = declared.get(t.slug);
+    return entry ? [{ ...t, replaces: entry.replaces ?? [] }] : [];
+  });
   const kept = new Set(tools.map((t) => ownerOf(t.repo.fullName)));
   const orphaned = new Set(snapshot.tools.filter((t) => !slugs.has(t.slug)).map((t) => ownerOf(t.repo.fullName)));
   const owners = Object.fromEntries(Object.entries(snapshot.owners).filter(([login]) => kept.has(login) || !orphaned.has(login)));
   return { ...snapshot, owners, tools };
+}
+
+export function rebaseSnapshot(base: Snapshot, refreshed: Snapshot, current: Snapshot): Snapshot {
+  const before = new Map(base.tools.map((t) => [t.slug, t]));
+  const ours = new Map(refreshed.tools.map((t) => [t.slug, t]));
+  const theirs = new Map(current.tools.map((t) => [t.slug, t]));
+  const tools = [...new Set([...ours.keys(), ...theirs.keys()])].flatMap((slug) => {
+    const changedSinceBase = !isDeepStrictEqual(before.get(slug), theirs.get(slug));
+    return (changedSinceBase ? theirs : ours).get(slug) ?? [];
+  });
+  return {
+    checkedAt: refreshed.checkedAt,
+    owners: { ...current.owners, ...refreshed.owners },
+    tools: tools.sort((a, b) => a.slug.localeCompare(b.slug)),
+  };
 }
 
 function withKeptSeries(published: EnrichedTool | undefined, refreshed: EnrichedTool): EnrichedTool {

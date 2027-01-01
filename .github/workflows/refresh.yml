@@ -79,8 +79,9 @@ jobs:
           GH_TOKEN: ${{ steps.write.outputs.token }}
           COMMIT_MESSAGE_FILE: ${{ runner.temp }}/commit-message
         run: |
+          base=$(git rev-parse HEAD)
           scripts/ci/push-catalog.sh "chore(catalog): refresh from GitHub" \
-            bash scripts/ci/restore-refreshed.sh "$RUNNER_TEMP/refreshed" "$RUNNER_TEMP/maintainer-values.patch" "$RUNNER_TEMP/drafted-message"
+            bash scripts/ci/restore-refreshed.sh "$RUNNER_TEMP/refreshed" "$RUNNER_TEMP/maintainer-values.patch" "$RUNNER_TEMP/drafted-message" "$base"
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
         with:
           name: maintainer-proposals
