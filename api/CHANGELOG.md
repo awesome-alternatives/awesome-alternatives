@@ -4,6 +4,12 @@ All notable changes to `api` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.3] - 2027-01-01
+
+### Bug Fixes
+
+- perf(ci): build the site image once and cache API dependencies (#636)
+
 ## [2027.1.2] - 2027-01-01
 
 ### Bug Fixes
