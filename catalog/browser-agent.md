@@ -4,11 +4,11 @@ Let a language model drive a web browser to navigate sites, fill forms and extra
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Browser Use](https://github.com/browser-use/browser-use) | Python | MIT | [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) signed | 124760 | Manus (partial) |
-| [Lightpanda](https://github.com/lightpanda-io/browser) | Zig | AGPL-3.0 | [1.0.11](https://github.com/lightpanda-io/browser/releases/tag/1.0.11) signed | 44138 | Browserbase (partial) |
-| [Skyvern](https://github.com/Skyvern-AI/skyvern) | Python | AGPL-3.0 | [v1.0.60](https://github.com/Skyvern-AI/skyvern/releases/tag/v1.0.60) signed | 23795 | UiPath (partial) |
-| [Browser Use Web UI](https://github.com/browser-use/web-ui) | Python | MIT | [v3.0.0](https://github.com/browser-use/web-ui/releases/tag/v3.0.0) signed | 16712 | Manus (partial) |
-| [Nanobrowser](https://github.com/nanobrowser/nanobrowser) | TypeScript | Apache-2.0 | [v0.3.0](https://github.com/nanobrowser/nanobrowser/releases/tag/v0.3.0) | 14709 | ChatGPT (partial) |
+| [Browser Use](https://github.com/browser-use/browser-use) | Python | MIT | [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) signed | 124782 | Manus (partial) |
+| [Lightpanda](https://github.com/lightpanda-io/browser) | Zig | AGPL-3.0 | [1.0.11](https://github.com/lightpanda-io/browser/releases/tag/1.0.11) signed | 44149 | Browserbase (partial) |
+| [Skyvern](https://github.com/Skyvern-AI/skyvern) | Python | AGPL-3.0 | [v1.0.60](https://github.com/Skyvern-AI/skyvern/releases/tag/v1.0.60) signed | 23798 | UiPath (partial) |
+| [Browser Use Web UI](https://github.com/browser-use/web-ui) | Python | MIT | [v3.0.0](https://github.com/browser-use/web-ui/releases/tag/v3.0.0) signed | 16713 | Manus (partial) |
+| [Nanobrowser](https://github.com/nanobrowser/nanobrowser) | TypeScript | Apache-2.0 | [v0.3.0](https://github.com/nanobrowser/nanobrowser/releases/tag/v0.3.0) | 14716 | ChatGPT (partial) |
 | [Browserless](https://github.com/browserless/browserless) | TypeScript | Other | [v2.68.0](https://github.com/browserless/browserless/releases/tag/v2.68.0) signed | 14082 | Browserbase (full) |
 | [Steel Browser](https://github.com/steel-dev/steel-browser) | TypeScript | Apache-2.0 | [v0.5.7-beta](https://github.com/steel-dev/steel-browser/releases/tag/v0.5.7-beta) signed | 8172 | Browserbase (full) |
 | [Open-CUAK](https://github.com/Aident-AI/open-cuak) | TypeScript | Apache-2.0 | [v0.0.1-alpha](https://github.com/Aident-AI/open-cuak/releases/tag/v0.0.1-alpha) signed | 391 | ChatGPT (partial) |

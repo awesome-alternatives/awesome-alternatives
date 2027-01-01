@@ -4,9 +4,9 @@ Usage-based billing, subscription management and invoicing.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Lago](https://github.com/getlago/lago) | Go | AGPL-3.0 | [v1.59.0](https://github.com/getlago/lago/releases/tag/v1.59.0) signed | 11047 | Stripe Billing (full), Chargebee (full) |
-| [Polar](https://github.com/polarsource/polar) | Python | Apache-2.0 | [sdk/1.9.0](https://github.com/polarsource/polar/releases/tag/sdk/1.9.0) | 10596 | Paddle (partial), Lemon Squeezy (partial), Stripe Billing (partial) |
-| [Flexprice](https://github.com/flexprice/flexprice) | Go | AGPL-3.0 | [v2.1.61](https://github.com/flexprice/flexprice/releases/tag/v2.1.61) signed | 6859 | Stripe Billing (full), Chargebee (partial) |
+| [Lago](https://github.com/getlago/lago) | Go | AGPL-3.0 | [v1.59.0](https://github.com/getlago/lago/releases/tag/v1.59.0) signed | 11048 | Stripe Billing (full), Chargebee (full) |
+| [Polar](https://github.com/polarsource/polar) | Python | Apache-2.0 | [sdk/1.9.0](https://github.com/polarsource/polar/releases/tag/sdk/1.9.0) | 10597 | Paddle (partial), Lemon Squeezy (partial), Stripe Billing (partial) |
+| [Flexprice](https://github.com/flexprice/flexprice) | Go | AGPL-3.0 | [v2.1.61](https://github.com/flexprice/flexprice/releases/tag/v2.1.61) signed | 6860 | Stripe Billing (full), Chargebee (partial) |
 | [Kill Bill](https://github.com/killbill/killbill) | Java | Apache-2.0 | [killbill-0.25.8](https://github.com/killbill/killbill/releases/tag/killbill-0.25.8) | 5923 | Stripe Billing (full), Chargebee (full), Stripe Payments (partial) |
 | [OpenMeter](https://github.com/openmeterio/openmeter) | Go | Apache-2.0 | [v1.0.0-beta.242](https://github.com/openmeterio/openmeter/releases/tag/v1.0.0-beta.242) | 2511 | Stripe Billing (partial) |
 

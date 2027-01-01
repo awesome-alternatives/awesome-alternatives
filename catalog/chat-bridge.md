@@ -4,7 +4,7 @@ Relay conversations between Matrix and other chat networks, so one client reache
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [mautrix-whatsapp](https://github.com/mautrix/whatsapp) | Go | AGPL-3.0 | [v0.2612.0](https://github.com/mautrix/whatsapp/releases/tag/v0.2612.0) | 1972 | Beeper (partial) |
+| [mautrix-whatsapp](https://github.com/mautrix/whatsapp) | Go | AGPL-3.0 | [v0.2612.0](https://github.com/mautrix/whatsapp/releases/tag/v0.2612.0) | 1973 | Beeper (partial) |
 | [mautrix-telegram](https://github.com/mautrix/telegram) | Go | AGPL-3.0 | [v0.2612.0](https://github.com/mautrix/telegram/releases/tag/v0.2612.0) | 1792 | Beeper (partial) |
 | [mautrix-signal](https://github.com/mautrix/signal) | Go | AGPL-3.0 | [v0.2612.0](https://github.com/mautrix/signal/releases/tag/v0.2612.0) | 687 | Beeper (partial) |
 | [mautrix-discord](https://github.com/mautrix/discord) | Go | AGPL-3.0 | [v0.7.8](https://github.com/mautrix/discord/releases/tag/v0.7.8) | 529 | Beeper (partial) |

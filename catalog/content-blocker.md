@@ -4,9 +4,9 @@ Browser extensions that block ads, trackers and other unwanted content on web pa
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [uBlock Origin](https://github.com/gorhill/uBlock) | JavaScript | GPL-3.0 | [1.78.2](https://github.com/gorhill/uBlock/releases/tag/1.78.2) signed | 70701 | Adblock Plus (full) |
-| [AdGuard Browser Extension](https://github.com/AdguardTeam/AdguardBrowserExtension) | TypeScript | GPL-3.0 | [v5.6.4](https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.4) signed | 4647 | Adblock Plus (full) |
-| [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home) | JavaScript | GPL-3.0 | [2026.1228.1533](https://github.com/uBlockOrigin/uBOL-home/releases/tag/2026.1228.1533) | 4241 | Adblock Plus (full), uBlock Origin (partial) |
+| [uBlock Origin](https://github.com/gorhill/uBlock) | JavaScript | GPL-3.0 | [1.78.2](https://github.com/gorhill/uBlock/releases/tag/1.78.2) signed | 70711 | Adblock Plus (full) |
+| [AdGuard Browser Extension](https://github.com/AdguardTeam/AdguardBrowserExtension) | TypeScript | GPL-3.0 | [v5.6.4](https://github.com/AdguardTeam/AdguardBrowserExtension/releases/tag/v5.6.4) signed | 4650 | Adblock Plus (full) |
+| [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home) | JavaScript | GPL-3.0 | [2026.1228.1533](https://github.com/uBlockOrigin/uBOL-home/releases/tag/2026.1228.1533) | 4245 | Adblock Plus (full), uBlock Origin (partial) |
 | [Privacy Badger](https://github.com/EFForg/privacybadger) | JavaScript | Other | [release-2026.9.15](https://github.com/EFForg/privacybadger/releases/tag/release-2026.9.15) signed | 3924 | Adblock Plus (partial) |
 | [Ghostery](https://github.com/ghostery/ghostery-extension) | JavaScript | GPL-3.0 | [v10.6.19](https://github.com/ghostery/ghostery-extension/releases/tag/v10.6.19) signed | 1787 | Adblock Plus (partial), Privacy Badger (partial) |
 

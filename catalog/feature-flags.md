@@ -8,9 +8,9 @@ Turn features on for some users without a deploy, and run experiments.
 | [Flagsmith](https://github.com/Flagsmith/flagsmith) | Python | BSD-3-Clause | [v2.304.0](https://github.com/Flagsmith/flagsmith/releases/tag/v2.304.0) signed | 10558 | LaunchDarkly (full) |
 | [GrowthBook](https://github.com/growthbook/growthbook) | TypeScript | Other | [v5.2.2](https://github.com/growthbook/growthbook/releases/tag/v5.2.2) | 8785 | LaunchDarkly (full) |
 | [Flipt](https://github.com/flipt-io/flipt) | Go | Other | [v2.14.3](https://github.com/flipt-io/flipt/releases/tag/v2.14.3) | 4973 | LaunchDarkly (partial) |
-| [GO Feature Flag](https://github.com/thomaspoignant/go-feature-flag) | Go | MIT | [v1.61.0](https://github.com/thomaspoignant/go-feature-flag/releases/tag/v1.61.0) signed | 2177 | LaunchDarkly (partial) |
-| [FeatBit](https://github.com/featbit/featbit) | C# | MIT | [6.1.6](https://github.com/featbit/featbit/releases/tag/6.1.6) | 2018 | LaunchDarkly (full) |
-| [flagd](https://github.com/open-feature/flagd) | Go | Apache-2.0 | [core/v0.20.0](https://github.com/open-feature/flagd/releases/tag/core/v0.20.0) signed | 1042 | LaunchDarkly (partial) |
+| [GO Feature Flag](https://github.com/thomaspoignant/go-feature-flag) | Go | MIT | [v1.61.0](https://github.com/thomaspoignant/go-feature-flag/releases/tag/v1.61.0) signed | 2176 | LaunchDarkly (partial) |
+| [FeatBit](https://github.com/featbit/featbit) | C# | MIT | [6.1.6](https://github.com/featbit/featbit/releases/tag/6.1.6) | 2027 | LaunchDarkly (full) |
+| [flagd](https://github.com/open-feature/flagd) | Go | Apache-2.0 | [core/v0.20.0](https://github.com/open-feature/flagd/releases/tag/core/v0.20.0) signed | 1043 | LaunchDarkly (partial) |
 | [Featurevisor](https://github.com/featurevisor/featurevisor) | TypeScript | MIT | [v4.24.0](https://github.com/featurevisor/featurevisor/releases/tag/v4.24.0) | 820 | LaunchDarkly (partial) |
 
 [All categories](../README.md#catalog)
