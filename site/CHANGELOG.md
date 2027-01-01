@@ -4,6 +4,391 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.10] - 2027-01-01
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [2027.1.9] - 2027-01-01
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [2027.1.8] - 2027-01-01
+
+### Bug Fixes
+
+- perf(site): memoize targets() and build pages concurrently (#640)
+
+## [2027.1.7] - 2027-01-01
+
+### Refactoring
+
+- refactor(site): one constant for the site and repository URLs (#639)
+
+## [2027.1.6] - 2027-01-01
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [2027.1.5] - 2027-01-01
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [2027.1.4] - 2027-01-01
+
+### Bug Fixes
+
+- perf(refresh): keep the commit walks in the Actions cache (#637)
+- chore(catalog): refresh lfsx
+
+## [2027.1.3] - 2027-01-01
+
+### Bug Fixes
+
+- perf(site): compress the image files in parallel (#635)
+
+## [2027.1.2] - 2027-01-01
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [2027.1.1] - 2027-01-01
+
+### Bug Fixes
+
+- chore(catalog): refresh fumiha
+- chore(catalog): refresh nibleaf
+
+## [0.146.51] - 2027-01-01
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.50] - 2026-12-31
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.49] - 2026-12-31
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.48] - 2026-12-31
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.47] - 2026-12-31
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.46] - 2026-12-31
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.45] - 2026-12-31
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.44] - 2026-12-31
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.43] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.42] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.41] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.40] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.39] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.38] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.37] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.36] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh agent-qa
+
+## [0.146.35] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.34] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.33] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh nazo-state
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh from GitHub
+
+## [0.146.32] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh moon
+- chore(catalog): refresh opencut
+- chore(catalog): refresh proto
+
+## [0.146.31] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.30] - 2026-12-30
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.29] - 2026-12-29
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.28] - 2026-12-29
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.27] - 2026-12-29
+
+### Bug Fixes
+
+- chore(catalog): refresh locin-cli
+
+## [0.146.26] - 2026-12-29
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.25] - 2026-12-29
+
+### Bug Fixes
+
+- chore(catalog): refresh meshcentral
+
+## [0.146.24] - 2026-12-29
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.23] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.22] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.21] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.20] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.19] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.18] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.17] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh myxterm
+- chore(catalog): refresh aisix
+
+## [0.146.16] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.15] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh truedraft-cad
+
+## [0.146.14] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh ferrflow
+
+## [0.146.13] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh ferrflow
+
+## [0.146.12] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.11] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh swiftformat
+
+## [0.146.10] - 2026-12-28
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.9] - 2026-12-27
+
+### Bug Fixes
+
+- chore(catalog): refresh ferrflow
+
+## [0.146.8] - 2026-12-27
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.7] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.6] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
+## [0.146.5] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh agentschat
+
+## [0.146.4] - 2026-12-26
+
+### Bug Fixes
+
+- fix(site): keep serving the assets of earlier releases (#586)
+
+## [0.146.3] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.2] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+
+## [0.146.1] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [0.146.0] - 2026-12-26
+
+### Features
+
+- feat(site): show the language select as a translate icon (#585)
+
+## [0.145.84] - 2026-12-26
+
+### Bug Fixes
+
+- chore(catalog): refresh from GitHub
+
 ## [0.145.83] - 2026-12-26
 
 ### Bug Fixes

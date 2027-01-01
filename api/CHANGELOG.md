@@ -4,6 +4,24 @@ All notable changes to `api` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.4] - 2027-01-01
+
+### Bug Fixes
+
+- perf(api): compute the catalog vectors when the image is built (#638)
+
+## [2027.1.3] - 2027-01-01
+
+### Bug Fixes
+
+- perf(ci): build the site image once and cache API dependencies (#636)
+
+## [2027.1.2] - 2027-01-01
+
+### Bug Fixes
+
+- fix(api): read advisories that carry both url and html_url (#634)
+
 ## [0.28.2] - 2026-12-08
 
 ### Bug Fixes

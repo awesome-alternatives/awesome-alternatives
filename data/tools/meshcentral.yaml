@@ -1,5 +1,5 @@
 name: MeshCentral
-repository: https://github.com/Ylianst/MeshCentral
+repository: https://github.com/MeshCentral-org/MeshCentral
 category: remote-desktop
 replaces:
   - tool: teamviewer

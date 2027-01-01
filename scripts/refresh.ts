@@ -1,9 +1,10 @@
 import { writeFile } from "node:fs/promises";
 import { installationsFromEnv } from "./lib/app.ts";
 import { loadListedCatalog } from "./lib/catalog.ts";
+import type { CommitWindow } from "./lib/commit-window.ts";
 import { gitEventHistory } from "./lib/event-history.ts";
 import { loadWindows, RECORD_FAILED_EXIT_CODE, recordFacts } from "./lib/facts-db.ts";
-import { createGitHub } from "./lib/github.ts";
+import { createGitHub, repoPath } from "./lib/github.ts";
 import { createGraphQL } from "./lib/graphql.ts";
 import { githubChecks } from "./lib/maintainer-apply.ts";
 import { commitMessage, writeApplied } from "./lib/maintainer-write.ts";
@@ -12,6 +13,7 @@ import { publishOrExplain, readPublished } from "./lib/publish.ts";
 import { refreshTools } from "./lib/refresh-run.ts";
 import { secondsSince } from "./lib/timing.ts";
 import { runRows } from "./lib/tool-facts.ts";
+import { loadWindowFile, saveWindowFile } from "./lib/window-cache.ts";
 
 const started = performance.now();
 const root = process.cwd();
@@ -26,7 +28,10 @@ const clients = {
 const now = new Date();
 const previous = await readPublished(root);
 const databaseUrl = process.env.DATABASE_URL;
-const stored = databaseUrl ? await loadWindows(databaseUrl) : new Map();
+const windowsFile = databaseUrl ? undefined : process.env.REFRESH_WINDOWS;
+let stored = new Map<string, CommitWindow>();
+if (databaseUrl) stored = await loadWindows(databaseUrl);
+else if (windowsFile) stored = await loadWindowFile(windowsFile);
 const { tools, owners, facts, windows, applied, proposed } = await refreshTools(root, previous, clients, catalog.tools, catalog.tools, now, {
   windows: stored,
   force: process.env.REFRESH_FORCE === "true",
@@ -41,6 +46,11 @@ if (published) {
   const messageFile = process.env.REFRESH_COMMIT_MESSAGE;
   if (messageFile) await writeFile(messageFile, commitMessage("chore(catalog): refresh from GitHub", applied));
   for (const { slug, changes } of applied) console.log(`${slug}: applied ${changes.length} values from its maintainer file`);
+}
+
+if (published && windowsFile) {
+  const listed = [...tools.map((tool) => tool.repo.fullName), ...catalog.tools.map((tool) => repoPath(tool.repository))];
+  await saveWindowFile(windowsFile, stored, windows, listed);
 }
 
 const proposalsFile = process.env.REFRESH_PROPOSALS;

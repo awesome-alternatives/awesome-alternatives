@@ -13,6 +13,7 @@ use crate::interpret;
 use crate::jev_budget::MeteredJev;
 use crate::lexical;
 use crate::memory::{self, Weight};
+use crate::precomputed::Precomputed;
 use crate::qualifiers::{self, Unchecked};
 use crate::state::Loaded;
 use crate::vocabulary::Vocabulary;
@@ -112,6 +113,13 @@ impl Search {
             model: embedder.map(Model::new),
             cache: memory::cache(cache_bytes, shared.ttl.search),
             shared,
+        }
+    }
+
+    pub fn with_precomputed(self, precomputed: Precomputed) -> Self {
+        Self {
+            model: self.model.map(|model| model.with_precomputed(precomputed)),
+            ..self
         }
     }
 

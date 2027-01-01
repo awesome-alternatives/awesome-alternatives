@@ -21,11 +21,6 @@ export function localePathsFor<P>(
   );
 }
 
-export function localeFromParams(params: { locale?: string }): Locale {
-  const value = params.locale;
-  return value && (LOCALES as readonly string[]).includes(value) ? (value as Locale) : DEFAULT_LOCALE;
-}
-
 export function t(locale: Locale): Messages {
   return messages(locale);
 }

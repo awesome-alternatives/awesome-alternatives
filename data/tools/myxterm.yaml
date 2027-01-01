@@ -1,0 +1,11 @@
+name: MyXterm
+repository: https://github.com/adramelech/MyXterm
+category: terminal-emulator
+website: https://myxterm.org
+replaces:
+  - tool: termius
+    fit: full
+    note: SSH, SFTP, RDP and VNC session manager with no account; encrypted sync through a folder you choose; desktop only, no phone app.
+  - tool: mobaxterm
+    fit: full
+    note: Session tree, SFTP, RDP and VNC tabs, tunnels and serial on macOS, Windows and Linux; imports MobaXterm sessions and saved passwords; its own X server is experimental and Windows only.

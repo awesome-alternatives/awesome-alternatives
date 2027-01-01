@@ -3,13 +3,12 @@ import { readFileSync } from "node:fs";
 import { describe, it } from "node:test";
 import { type CommitAuthor, HISTORY_PAGES, type HistoryPage } from "../scripts/lib/contributors.ts";
 import {
+  completeRepositories,
   fetchOwnerFacts,
-  fetchRepositories,
   type GqlOwner,
   detailQuery,
   type GqlRepository,
   mapOwner,
-  mapRepository,
   pulseQuery,
   readRepositories,
   type RepositoryFacts,
@@ -90,10 +89,34 @@ function restTags(verified: Record<string, boolean>, asked: string[] = []): GitH
   };
 }
 
-describe("mapRepository on a recorded response", () => {
+async function repositoryFacts(
+  gql: GraphQL,
+  gh: GitHub,
+  tools: readonly Tool[],
+  now: Date,
+  published: ReadonlyMap<string, ReleaseFacts | null> = new Map(),
+  shape?: Parameters<typeof readRepositories>[4],
+): Promise<Map<string, Read<RepositoryFacts>>> {
+  const reads = await readRepositories(gql, tools, now, new Map(), shape);
+  return (await completeRepositories(gql, gh, tools, reads, now, { releases: published })).facts;
+}
+
+async function mapRepository(repository: GqlRepository) {
+  const gql: GraphQL = {
+    async query<T>() {
+      return { data: { r0: repository } as T, errors: [] };
+    },
+    spent: () => ({ queries: 0, cost: 0, remaining: null }),
+  };
+  const [read] = await readRepositories(gql, [{ ...(tools[0] as Tool), slug: "mapped" }], NOW);
+  assert.ok(read?.status === "read");
+  return read.value;
+}
+
+describe("reading a recorded response", () => {
   for (const slug of ["deno", "gitea", "deno-std", "kafka", "fd", "ferrflow", "oxlint"]) {
-    it(`maps ${slug} onto the facts the REST mapper produced the same day`, () => {
-      const mapped = mapRepository(node(slug));
+    it(`maps ${slug} onto the facts the REST mapper produced the same day`, async () => {
+      const mapped = (await mapRepository(node(slug)));
       const want = expected(slug);
       assert.deepEqual(mapped.repo, want.repo);
       assert.equal(mapped.releases.length, want.releases.length);
@@ -110,80 +133,80 @@ describe("mapRepository on a recorded response", () => {
     });
   }
 
-  it("orders the release history by creation, newest first", () => {
+  it("orders the release history by creation, newest first", async () => {
     assert.deepEqual(
-      mapRepository(node("oxlint")).releases.map((r) => r.tag),
+      (await mapRepository(node("oxlint"))).releases.map((r) => r.tag),
       ["oxlint_v1.85.0", "oxfmt_v0.70.0", "apps_v1.84.0", "crates_v0.151.0", "apps_v1.83.0"],
     );
   });
 
-  it("counts open issues beside the repository facts, so they stay out of the catalog", () => {
-    const mapped = mapRepository(node("deno"));
+  it("counts open issues beside the repository facts, so they stay out of the catalog", async () => {
+    const mapped = (await mapRepository(node("deno")));
     assert.equal(mapped.openIssues, 2381);
     assert.ok(!("openIssues" in mapped.repo));
-    assert.equal(mapRepository(node("deno-std")).openIssues, 0);
+    assert.equal((await mapRepository(node("deno-std"))).openIssues, 0);
   });
 
-  it("reads a signed commit behind the release tag as signed", () => {
-    assert.equal(mapRepository(node("deno")).release?.signed, true);
+  it("reads a signed commit behind the release tag as signed", async () => {
+    assert.equal((await mapRepository(node("deno"))).release?.signed, true);
   });
 
-  it("reads an unsigned commit behind the release tag as unsigned, with nothing left to check", () => {
-    const { release, annotatedTag } = mapRepository(node("oxlint"));
+  it("reads an unsigned commit behind the release tag as unsigned, with nothing left to check", async () => {
+    const { release, annotatedTag } = (await mapRepository(node("oxlint")));
     assert.equal(release?.signed, false);
     assert.equal(annotatedTag, null);
   });
 
-  it("leaves an annotated tag's signature to REST, since GraphQL does not expose it", () => {
-    const { release, annotatedTag } = mapRepository(node("gitea"));
+  it("leaves an annotated tag's signature to REST, since GraphQL does not expose it", async () => {
+    const { release, annotatedTag } = (await mapRepository(node("gitea")));
     assert.equal(release?.signed, false);
     assert.match(annotatedTag ?? "", /^[0-9a-f]{40}$/);
   });
 
-  it("falls back to the newest version among the recent tags when there is no release", () => {
+  it("falls back to the newest version among the recent tags when there is no release", async () => {
     const kafka = node("kafka");
     const [recorded] = kafka.tags.nodes;
     assert.ok(recorded);
     const names = ["4.4.0-rc3", "4.2.2", "show", "4.3.1", "4.3.1-rc2"];
     const tags = { nodes: names.map((name) => ({ ...recorded, name })) };
-    const { release, releases, annotatedTag } = mapRepository({ ...kafka, tags });
+    const { release, releases, annotatedTag } = (await mapRepository({ ...kafka, tags }));
     assert.deepEqual(
       { tag: release?.tag, source: release?.source, publishedAt: release?.publishedAt, url: release?.url },
       { tag: "4.3.1", source: "tag", publishedAt: null, url: "https://github.com/apache/kafka/releases/tag/4.3.1" },
     );
-    assert.equal(annotatedTag, mapRepository(kafka).annotatedTag);
+    assert.equal(annotatedTag, (await mapRepository(kafka)).annotatedTag);
     assert.deepEqual(releases, []);
   });
 
-  it("asks for the most recent tags by commit date, not the last by name", () => {
+  it("asks for the most recent tags by commit date, not the last by name", async () => {
     const { query } = detailQuery(["apache/kafka"]);
     assert.match(query, /refs\(refPrefix: "refs\/tags\/", first: 20, orderBy: \{field: TAG_COMMIT_DATE, direction: DESC\}\)/);
   });
 
-  it("follows a renamed repository to its new name, which keeps the moved flag", () => {
-    const mapped = mapRepository(node("deno-std"));
+  it("follows a renamed repository to its new name, which keeps the moved flag", async () => {
+    const mapped = (await mapRepository(node("deno-std")));
     assert.equal(mapped.repo.fullName, "denoland/std");
     const codes = judge(tools[2] as Tool, { ...mapped, starHistory: [] }, new Date("2026-09-24T00:00:00Z"), new Set()).map((f) => f.code);
     assert.ok(codes.includes("moved"));
   });
 
-  it("drops a homepage that is not a web URL, so it never reaches a link", () => {
-    const homepage = (homepageUrl: string) => mapRepository({ ...node("deno"), homepageUrl }).repo.homepage;
-    assert.equal(homepage("javascript:alert(document.cookie)"), null);
-    assert.equal(homepage("JavaScript:alert(1)"), null);
-    assert.equal(homepage("data:text/html,<script>alert(1)</script>"), null);
-    assert.equal(homepage("deno.com"), "https://deno.com");
-    assert.equal(homepage(""), null);
+  it("drops a homepage that is not a web URL, so it never reaches a link", async () => {
+    const homepage = async (homepageUrl: string) => (await mapRepository({ ...node("deno"), homepageUrl })).repo.homepage;
+    assert.equal(await homepage("javascript:alert(document.cookie)"), null);
+    assert.equal(await homepage("JavaScript:alert(1)"), null);
+    assert.equal(await homepage("data:text/html,<script>alert(1)</script>"), null);
+    assert.equal(await homepage("deno.com"), "https://deno.com");
+    assert.equal(await homepage(""), null);
   });
 
-  it("reads the maintainer file at the root and in a monorepo package's directory", () => {
+  it("reads the maintainer file at the root and in a monorepo package's directory", async () => {
     const withPath = { ...node("ferrflow"), claimAt: { text: "# the CLI\nferrflow-cli\n" } };
-    assert.deepEqual(mapRepository(withPath).claim, ["ferrflow", "ferrflow-cli"]);
+    assert.deepEqual((await mapRepository(withPath)).claim, ["ferrflow", "ferrflow-cli"]);
   });
 
-  it("claims the keys of a richer file and keeps it parsed, with the commit it was read at", () => {
+  it("claims the keys of a richer file and keeps it parsed, with the commit it was read at", async () => {
     const richer = { ...node("ferrflow"), claim: null, claimAt: { text: "tools:\n  ferrflow-cli:\n    deploy: [binary]\n" } };
-    const mapped = mapRepository(richer);
+    const mapped = (await mapRepository(richer));
     assert.deepEqual(mapped.claim, ["ferrflow-cli"]);
     assert.deepEqual(
       mapped.maintainerFiles.map(({ scope, commit, file }) => [scope, commit, file.form]),
@@ -191,24 +214,24 @@ describe("mapRepository on a recorded response", () => {
     );
   });
 
-  it("keeps the repository's id, so a name taken over by another repository can be told apart", () => {
-    assert.equal(mapRepository({ ...node("ferrflow"), databaseId: 42 }).repo.databaseId, 42);
-    assert.equal("databaseId" in mapRepository({ ...node("ferrflow"), databaseId: null }).repo, false);
+  it("keeps the repository's id, so a name taken over by another repository can be told apart", async () => {
+    assert.equal((await mapRepository({ ...node("ferrflow"), databaseId: 42 })).repo.databaseId, 42);
+    assert.equal("databaseId" in (await mapRepository({ ...node("ferrflow"), databaseId: null })).repo, false);
     assert.match(pulseQuery([{ repository: "https://github.com/o/r" }]).query, /nameWithOwner databaseId/);
   });
 
-  it("claims nothing from a richer file that fails a check", () => {
+  it("claims nothing from a richer file that fails a check", async () => {
     const rejected = { ...node("ferrflow"), claim: { text: "tools:\n  ferrflow:\n    path: ../../\n" } };
-    assert.deepEqual(mapRepository(rejected).claim, []);
+    assert.deepEqual((await mapRepository(rejected)).claim, []);
   });
 });
 
-describe("fetchRepositories", () => {
+describe("repository facts", () => {
   it("leaves a missing repository out and resolves annotated tags through REST", async () => {
-    const annotated = ["gitea", "kafka", "ferrflow"].map((slug) => mapRepository(node(slug)).annotatedTag as string);
+    const annotated = await Promise.all(["gitea", "kafka", "ferrflow"].map(async (slug) => (await mapRepository(node(slug))).annotatedTag as string));
     const verified = Object.fromEntries(annotated.map((oid, i) => [oid, i !== 1]));
     const asked: string[] = [];
-    const facts = await fetchRepositories(recordedGraphQL(), restTags(verified, asked), tools, NOW);
+    const facts = await repositoryFacts(recordedGraphQL(), restTags(verified, asked), tools, NOW);
 
     assert.deepEqual(facts.get("gone"), GONE);
     assert.equal(factsOf(facts, "gitea")?.release?.signed, true);
@@ -238,7 +261,7 @@ describe("fetchRepositories", () => {
     const five = ["a", "b", "c", "d", "e"].map(
       (name) => ({ slug: name, name, repository: `https://github.com/acme/${name}`, category: "c", file: "" }) as Tool,
     );
-    const facts = await fetchRepositories(gql, restTags({}), five, NOW, new Map(), { size: 5, concurrency: 1 });
+    const facts = await repositoryFacts(gql, restTags({}), five, NOW, new Map(), { size: 5, concurrency: 1 });
     assert.deepEqual(
       five.map((t) => factsOf(facts, t.slug)?.repo.fullName),
       ["acme/a", "acme/b", "acme/c", "acme/d", "acme/e"],
@@ -277,7 +300,7 @@ describe("fetchRepositories", () => {
       },
       spent: () => ({ queries: 0, cost: 0, remaining: null }),
     };
-    await assert.rejects(fetchRepositories(gql, restTags({}), tools.slice(0, 1), NOW), /r0: nope/);
+    await assert.rejects(repositoryFacts(gql, restTags({}), tools.slice(0, 1), NOW), /r0: nope/);
   });
 });
 
@@ -307,8 +330,8 @@ describe("readRepositories with the published catalog", () => {
     };
   }
 
-  function publishedAs(tool: Tool, change: Partial<EnrichedTool> = {}): EnrichedTool {
-    const mapped = mapRepository(node(tool.slug));
+  async function publishedAs(tool: Tool, change: Partial<EnrichedTool> = {}): Promise<EnrichedTool> {
+    const mapped = (await mapRepository(node(tool.slug)));
     const base = published({ ...tool, repository: `https://github.com/${mapped.repo.fullName}` }, 1, false);
     return {
       ...base,
@@ -325,7 +348,7 @@ describe("readRepositories with the published catalog", () => {
   const starred = (repository: GqlRepository) => ({ ...repository, stargazerCount: 99_999, claim: { text: "fd\n" } });
 
   it("reads only the pulse of a repository nothing moved in, and keeps its published releases, topics and platforms", async () => {
-    const before = publishedAs(fd);
+    const before = await publishedAs(fd);
     const gql = answering(starred);
     const [read] = await readRepositories(gql, [fd], quiet, new Map([["fd", before]]));
 
@@ -342,7 +365,7 @@ describe("readRepositories with the published catalog", () => {
   });
 
   it("lays the repository facts out in the same order either way, so a carried tool does not churn the catalog", async () => {
-    const [carried] = await readRepositories(answering(starred), [fd], quiet, new Map([["fd", publishedAs(fd)]]));
+    const [carried] = await readRepositories(answering(starred), [fd], quiet, new Map([["fd", await publishedAs(fd)]]));
     const [full] = await readRepositories(answering(starred), [fd], quiet);
     assert.ok(carried?.status === "read" && full?.status === "read");
     const catalogOrder = Object.keys(published(fd, 1, false).repo);
@@ -351,9 +374,9 @@ describe("readRepositories with the published catalog", () => {
   });
 
   it("reads in full only the repositories whose releases moved, and takes their topics and releases from GitHub", async () => {
-    const stale = publishedAs(gitea, { releases: [] });
+    const stale = await publishedAs(gitea, { releases: [] });
     const gql = answering((repository) => repository);
-    const reads = await readRepositories(gql, [fd, gitea], quiet, new Map([["fd", publishedAs(fd)], ["gitea", stale]]));
+    const reads = await readRepositories(gql, [fd, gitea], quiet, new Map([["fd", await publishedAs(fd)], ["gitea", stale]]));
 
     const details = gql.asked.filter(({ query }) => query.includes("...Detail"));
     assert.deepEqual(
@@ -361,15 +384,15 @@ describe("readRepositories with the published catalog", () => {
       [{ o0: "go-gitea", n0: "gitea" }],
     );
     const value = reads[1]?.status === "read" ? reads[1].value : undefined;
-    assert.deepEqual(value?.releases, mapRepository(node("gitea")).releases);
-    assert.deepEqual(value?.repo.topics, mapRepository(node("gitea")).repo.topics);
-    assert.equal(value?.annotatedTag, mapRepository(node("gitea")).annotatedTag);
+    assert.deepEqual(value?.releases, (await mapRepository(node("gitea"))).releases);
+    assert.deepEqual(value?.repo.topics, (await mapRepository(node("gitea"))).repo.topics);
+    assert.equal(value?.annotatedTag, (await mapRepository(node("gitea"))).annotatedTag);
   });
 });
 
-describe("fetchRepositories with the published catalog", () => {
-  const annotatedOf = (slug: string) => mapRepository(node(slug)).annotatedTag as string;
-  const releaseOf = (slug: string) => mapRepository(node(slug)).release as ReleaseFacts;
+describe("repository facts with the published catalog", () => {
+  const annotatedOf = async (slug: string) => (await mapRepository(node(slug))).annotatedTag as string;
+  const releaseOf = async (slug: string) => (await mapRepository(node(slug))).release as ReleaseFacts;
   const gitea: GraphQL = {
     async query<T>() {
       return { data: { r0: node("gitea") } as T, errors: [] };
@@ -379,21 +402,21 @@ describe("fetchRepositories with the published catalog", () => {
 
   it("carries a release's signature over when both its tag and the tag object it points at are unchanged", async () => {
     const asked: string[] = [];
-    const published = new Map([["gitea", { ...releaseOf("gitea"), signed: true, tagOid: annotatedOf("gitea") }]]);
-    const facts = await fetchRepositories(gitea, restTags({}, asked), [tools[1] as Tool], NOW, published);
+    const published = new Map([["gitea", { ...(await releaseOf("gitea")), signed: true, tagOid: await annotatedOf("gitea") }]]);
+    const facts = await repositoryFacts(gitea, restTags({}, asked), [tools[1] as Tool], NOW, published);
     assert.deepEqual(asked, []);
     assert.equal(factsOf(facts, "gitea")?.release?.signed, true);
-    assert.equal(factsOf(facts, "gitea")?.release?.tagOid, annotatedOf("gitea"));
+    assert.equal(factsOf(facts, "gitea")?.release?.tagOid, await annotatedOf("gitea"));
   });
 
   it("checks the signature again when the tag was moved, renamed, or never had its object recorded", async () => {
-    const oid = annotatedOf("gitea");
-    const moved = { ...releaseOf("gitea"), signed: true, tagOid: "0".repeat(40) };
-    const renamed = { ...releaseOf("gitea"), tag: "v0.0.1", signed: true, tagOid: oid };
-    const unrecorded = { ...releaseOf("gitea"), signed: true };
+    const oid = await annotatedOf("gitea");
+    const moved = { ...(await releaseOf("gitea")), signed: true, tagOid: "0".repeat(40) };
+    const renamed = { ...(await releaseOf("gitea")), tag: "v0.0.1", signed: true, tagOid: oid };
+    const unrecorded = { ...(await releaseOf("gitea")), signed: true };
     for (const previous of [moved, renamed, unrecorded]) {
       const asked: string[] = [];
-      const facts = await fetchRepositories(gitea, restTags({ [oid]: false }, asked), [tools[1] as Tool], NOW, new Map([["gitea", previous]]));
+      const facts = await repositoryFacts(gitea, restTags({ [oid]: false }, asked), [tools[1] as Tool], NOW, new Map([["gitea", previous]]));
       assert.deepEqual(asked, [`/repos/go-gitea/gitea/git/tags/${oid}`]);
       assert.equal(factsOf(facts, "gitea")?.release?.signed, false);
       assert.equal(factsOf(facts, "gitea")?.release?.tagOid, oid);
@@ -409,17 +432,17 @@ function refusedAt(alias: string) {
 }
 
 describe("isAllowListError", () => {
-  it("recognises the error GitHub puts on a repository behind an IP allow list", () => {
+  it("recognises the error GitHub puts on a repository behind an IP allow list", async () => {
     assert.equal(isAllowListError(refusedAt("r0")), true);
   });
 
-  it("does not take another refusal, or the same words under another type, for an allow list", () => {
+  it("does not take another refusal, or the same words under another type, for an allow list", async () => {
     assert.equal(isAllowListError({ type: "FORBIDDEN", path: ["r0"], message: "Resource not accessible by integration" }), false);
     assert.equal(isAllowListError({ type: "NOT_FOUND", path: ["r0"], message: ALLOW_LIST_MESSAGE }), false);
   });
 });
 
-describe("fetchRepositories with an organisation behind an IP allow list", () => {
+describe("repository facts with an organisation behind an IP allow list", () => {
   function refusing(): GraphQL & { asked: number } {
     const gql = {
       asked: 0,
@@ -439,7 +462,7 @@ describe("fetchRepositories with an organisation behind an IP allow list", () =>
   it("marks the refused repository and still reads the others of the same batch", async () => {
     const neon = { slug: "neon", name: "Neon", repository: "https://github.com/neondatabase/neon", category: "c", file: "" } as Tool;
     const gql = refusing();
-    const facts = await fetchRepositories(gql, restTags({}), [neon, tools[0] as Tool], NOW);
+    const facts = await repositoryFacts(gql, restTags({}), [neon, tools[0] as Tool], NOW);
     assert.deepEqual(facts.get("neon"), BEHIND_ALLOW_LIST);
     assert.equal(factsOf(facts, "deno")?.repo.fullName, "denoland/deno");
   });
@@ -495,7 +518,7 @@ describe("active contributors", () => {
         ? page([person("alice"), bot, person("bob"), unlinked("Carol@Example.org")], "c1")
         : page([person("Alice"), unlinked("carol@example.org"), unlinked("dave@example.org")], null),
     );
-    const facts = await fetchRepositories(gql, restTags({}), tools.slice(5, 6), NOW);
+    const facts = await repositoryFacts(gql, restTags({}), tools.slice(5, 6), NOW);
     assert.deepEqual(factsOf(facts, "fd")?.contributors, { count: 4, capped: false });
     assert.deepEqual(
       gql.variables.map((v) => ({ head: v.h0, after: v.a0, since: v.s0 })),
@@ -508,44 +531,44 @@ describe("active contributors", () => {
 
   it("stops after the page cap and publishes the count as a lower bound", async () => {
     const gql = paging((asked) => page([person(`p${asked}`)], `c${asked}`));
-    const facts = await fetchRepositories(gql, restTags({}), tools.slice(5, 6), NOW);
+    const facts = await repositoryFacts(gql, restTags({}), tools.slice(5, 6), NOW);
     assert.deepEqual(factsOf(facts, "fd")?.contributors, { count: HISTORY_PAGES, capped: true });
     assert.equal(gql.variables.length, HISTORY_PAGES);
   });
 
   it("reads a later page GitHub did not return as a lower bound rather than a complete count", async () => {
     const gql = paging((asked) => (asked === 0 ? page([person("alice")], "c1") : null));
-    const facts = await fetchRepositories(gql, restTags({}), tools.slice(5, 6), NOW);
+    const facts = await repositoryFacts(gql, restTags({}), tools.slice(5, 6), NOW);
     assert.deepEqual(factsOf(facts, "fd")?.contributors, { count: 1, capped: true });
   });
 
   it("has no count when not even the first page came back, and zero when nobody committed", async () => {
-    const lost = await fetchRepositories(paging(() => null), restTags({}), tools.slice(5, 6), NOW);
+    const lost = await repositoryFacts(paging(() => null), restTags({}), tools.slice(5, 6), NOW);
     assert.equal(factsOf(lost, "fd")?.contributors, null);
-    const quiet = await fetchRepositories(paging(() => page([], null)), restTags({}), tools.slice(5, 6), NOW);
+    const quiet = await repositoryFacts(paging(() => page([], null)), restTags({}), tools.slice(5, 6), NOW);
     assert.deepEqual(factsOf(quiet, "fd")?.contributors, { count: 0, capped: false });
   });
 
   it("walks no history for a default branch that points at no commit", async () => {
     const gql = recordedGraphQL();
-    const facts = await fetchRepositories(gql, restTags({}), tools.slice(5, 6), NOW);
+    const facts = await repositoryFacts(gql, restTags({}), tools.slice(5, 6), NOW);
     assert.equal(factsOf(facts, "fd")?.contributors, null);
     assert.ok(!gql.asked.some((query) => query.includes("history(")));
   });
 
-  it("keeps commit history out of the facts queries, which GitHub times out on when they carry both", () => {
+  it("keeps commit history out of the facts queries, which GitHub times out on when they carry both", async () => {
     assert.ok(!pulseQuery(tools).query.includes("history("));
     assert.ok(!detailQuery(["sharkdp/fd"]).query.includes("history("));
   });
 });
 
 describe("platforms", () => {
-  it("reads operating systems and architectures from the latest release's asset names", () => {
+  it("reads operating systems and architectures from the latest release's asset names", async () => {
     const latest = node("fd").latestRelease;
     assert.ok(latest);
     const names = ["fd-v10.3.0-x86_64-unknown-linux-musl.tar.gz", "fd-v10.3.0-aarch64-apple-darwin.tar.gz", "checksums.txt"];
     const released = { ...node("fd"), latestRelease: { ...latest, releaseAssets: { nodes: names.map((name) => ({ name })) } } };
-    assert.deepEqual(mapRepository(released).platforms, [
+    assert.deepEqual((await mapRepository(released)).platforms, [
       { os: "linux", architectures: ["x86_64"] },
       { os: "macos", architectures: ["arm64"] },
     ]);
@@ -563,18 +586,18 @@ describe("platforms", () => {
       spent: () => ({ queries: 0, cost: 0, remaining: null }),
     };
     const { path: _, ...oxlint } = tools[7] as Tool;
-    const facts = await fetchRepositories(gql, restTags({}), [tools[7] as Tool, { ...oxlint, slug: "oxc" }], NOW);
+    const facts = await repositoryFacts(gql, restTags({}), [tools[7] as Tool, { ...oxlint, slug: "oxc" }], NOW);
     assert.deepEqual(factsOf(facts, "oxlint")?.platforms, []);
     assert.deepEqual(factsOf(facts, "oxc")?.platforms, [{ os: "linux", architectures: ["x86_64"] }]);
   });
 
-  it("reads no platform from a repository that only has tags", () => {
-    assert.deepEqual(mapRepository(node("kafka")).platforms, []);
+  it("reads no platform from a repository that only has tags", async () => {
+    assert.deepEqual((await mapRepository(node("kafka"))).platforms, []);
   });
 });
 
 describe("pulseQuery and detailQuery", () => {
-  it("passes owners, names and file paths as variables, never inside the query text", () => {
+  it("passes owners, names and file paths as variables, never inside the query text", async () => {
     const { query, variables } = pulseQuery([
       { repository: "https://github.com/acme/tool" },
       { repository: "https://github.com/acme/mono", path: "apps/cli" },
@@ -593,7 +616,7 @@ describe("pulseQuery and detailQuery", () => {
     assert.equal(query.match(/claimAt:/g)?.length, 1);
   });
 
-  it("asks the detail only by variables, and leaves the fields that change daily to the pulse", () => {
+  it("asks the detail only by variables, and leaves the fields that change daily to the pulse", async () => {
     const { query, variables } = detailQuery(["acme/tool", "acme/mono"]);
     assert.deepEqual(variables, { o0: "acme", n0: "tool", o1: "acme", n1: "mono" });
     assert.ok(!query.includes("acme"));
@@ -604,7 +627,7 @@ describe("pulseQuery and detailQuery", () => {
 });
 
 describe("owners", () => {
-  it("maps an organization and a user onto the REST owner facts", () => {
+  it("maps an organization and a user onto the REST owner facts", async () => {
     const org: GqlOwner = {
       __typename: "Organization",
       login: "go-gitea",
@@ -639,7 +662,7 @@ describe("owners", () => {
     });
   });
 
-  it("reads an organization with no public name as nameless, as REST does, where GraphQL repeats the login", () => {
+  it("reads an organization with no public name as nameless, as REST does, where GraphQL repeats the login", async () => {
     const org: GqlOwner = { __typename: "Organization", login: "react", url: "https://github.com/react", name: "react", description: null, websiteUrl: null };
     assert.equal(mapOwner(org).name, null);
   });

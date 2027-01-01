@@ -1,0 +1,5 @@
+name: MobaXterm
+homepage: https://mobaxterm.mobatek.net
+vendor: Mobatek
+category: terminal-emulator
+description: Windows toolbox for remote computing with a tabbed SSH client, X server, SFTP browser and RDP and VNC sessions.

@@ -2,7 +2,7 @@ name: SonarQube
 
 # Static analysis against the self-hosted SonarQube, with the coverage the
 # existing workflows already produce but throw away. api.yml, site.yml and
-# validate.yml stay as they are: they gate a pull request, this only reports.
+# validate.yml stay as they are: they gate a pull request.
 
 on:
   push:
@@ -116,7 +116,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: FerrLabs/.github/.github/workflows/reusable-sonarqube-scan.yml@e056bc558880db30ee871328878c3a5098d11e4d # main
+    uses: FerrLabs/.github/.github/workflows/reusable-sonarqube-scan.yml@bee7b9194a6ac4bcdc4fcbb4275a4aaec2e33308 # main
     with:
       runner: ubuntu-latest
       project-key: awesome-alternatives

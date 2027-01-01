@@ -36,12 +36,22 @@ jobs:
       - run: cargo audit --deny warnings
       - run: cargo clippy --locked --all-targets -- -D warnings
       - run: cargo test --locked
-      - run: docker build -t api:ci .
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7
+        with:
+          context: api
+          load: true
+          tags: api:ci
+          cache-from: type=gha,scope=api
+          cache-to: type=gha,scope=api,mode=max
       - name: Smoke test the image
         run: |
           docker run -d --name api -p 3000:3000 api:ci
           for _ in $(seq 1 180); do curl -sf localhost:3000/healthz && break; sleep 1; done
           docker logs api 2>&1 | tee api.log
           grep -q "local embedding model loaded" api.log
+          grep -q "precomputed embeddings loaded" api.log
+          embedded=$(sed 's/\x1b\[[0-9;]*m//g' api.log | sed -n 's/.*semantic index built embedded=\([0-9]*\).*/\1/p')
+          test "$embedded" -le 50
           curl -sf -X POST localhost:3000/v1/search -H 'content-type: application/json' -d '{"q":"generate a changelog from git history"}' | tee search.json
           grep -q '"interpretedBy":"local"' search.json

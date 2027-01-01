@@ -1,5 +1,5 @@
 name: agent-qa
-repository: https://github.com/vostride/agent-qa
+repository: https://github.com/vostride/vostride
 category: browser-testing
 terms: source-available
 replaces:

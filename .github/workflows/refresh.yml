@@ -26,8 +26,7 @@ jobs:
     name: Refresh catalog from GitHub
     runs-on: ubuntu-latest
     permissions:
-      contents: write
-      actions: write
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -44,6 +43,11 @@ jobs:
         with:
           client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
+      - uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ runner.temp }}/commit-windows.json
+          key: refresh-windows-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: refresh-windows-
       - run: pnpm refresh
         env:
           GITHUB_TOKEN: ${{ steps.app.outputs.token }}
@@ -52,6 +56,11 @@ jobs:
           REFRESH_FORCE: ${{ inputs.force }}
           REFRESH_COMMIT_MESSAGE: ${{ runner.temp }}/drafted-message
           REFRESH_PROPOSALS: ${{ runner.temp }}/proposals.json
+          REFRESH_WINDOWS: ${{ runner.temp }}/commit-windows.json
+      - uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ runner.temp }}/commit-windows.json
+          key: refresh-windows-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Keep the refreshed catalog aside
         run: |
           mkdir -p "$RUNNER_TEMP/refreshed/generated"
@@ -59,9 +68,14 @@ jobs:
           cp README.md "$RUNNER_TEMP/refreshed/"
           cp -r catalog "$RUNNER_TEMP/refreshed/"
           git diff --binary -- data/tools > "$RUNNER_TEMP/maintainer-values.patch"
+      - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+        id: write
+        with:
+          client-id: ${{ vars.WRITE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.WRITE_APP_PRIVATE_KEY }}
       - name: Commit the refreshed catalog
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.write.outputs.token }}
           COMMIT_MESSAGE_FILE: ${{ runner.temp }}/commit-message
         run: |
           scripts/ci/push-catalog.sh "chore(catalog): refresh from GitHub" \

@@ -30,6 +30,9 @@ for attempt in 1 2 3 4 5; do
   else
     git commit --quiet -m "$message"
   fi
+  if [ "${GITHUB_ACTIONS:-}" = true ]; then
+    git commit --quiet --amend -m "$(git log -1 --format=%B)"$'\n\n\nskip-checks: true' --cleanup=verbatim
+  fi
   if git push --quiet origin HEAD:main; then
     if [ "${GITHUB_ACTIONS:-}" = true ]; then
       gh workflow run release.yml --ref main

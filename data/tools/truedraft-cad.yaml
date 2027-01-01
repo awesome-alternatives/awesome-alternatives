@@ -1,0 +1,8 @@
+name: TrueDraft CAD
+repository: https://github.com/truedraftcad/truedraft-cad
+website: https://www.truedraftcad.com
+category: cad
+replaces:
+  - tool: autocad
+    fit: partial
+    note: Browser-based 2D and 3D architectural floor plan drafting with true-scale PDF blueprints, layered DXF R12 import/export, 3D OBJ, and watertight 3D-print STL.

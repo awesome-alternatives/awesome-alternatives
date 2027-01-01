@@ -650,8 +650,15 @@ GRANT SELECT, INSERT, UPDATE ON tool_facts, contributor_windows TO awesome_alter
 ```
 
 The tables have no sequences. `pnpm backfill-facts` also refreshes the `tool_facts_daily` aggregate,
-which Timescale only allows its owner to do, so run it with the owner role. Without `DATABASE_URL`,
-the refresh does exactly what it does in Actions. To seed the table from every day in the catalog's
+which Timescale only allows its owner to do, so run it with the owner role.
+
+Without `DATABASE_URL`, nothing is recorded, and `REFRESH_WINDOWS` may name a JSON file that takes
+the place of `contributor_windows`: the walks are read from it and, once the catalog is published,
+written back without the repositories that left the catalog. A missing or unreadable file only means
+every history is walked in full. The Actions workflow keeps that file in the Actions cache between
+runs. With `DATABASE_URL` set, `REFRESH_WINDOWS` is ignored.
+
+To seed the table from every day in the catalog's
 git history, which is safe to run again:
 
 ```bash

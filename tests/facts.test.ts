@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { claimedSlugs, fetchMaintainerClaim, fetchOwner, fetchRelease, fetchReleases, fetchRepo, licenseOf, ownerOf, RELEASE_HISTORY, summaryOf } from "../scripts/lib/facts.ts";
-import { type GitHub, GitHubError } from "../scripts/lib/github.ts";
+import type { GitHub } from "../scripts/lib/github.ts";
 
 describe("licenseOf", () => {
   it("keeps the SPDX id GitHub detected", () => {

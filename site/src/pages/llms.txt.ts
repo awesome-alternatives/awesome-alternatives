@@ -1,9 +1,9 @@
 import { categoryGroups, categoryName, targets, tools } from "../lib/catalog.ts";
 import { markdownText } from "../lib/markdownText.ts";
+import { REPO } from "../lib/repo.ts";
+import { SITE } from "../lib/site.ts";
 
-const SITE = "https://awesome-alternatives.com";
-const CATALOG =
-  "https://raw.githubusercontent.com/awesome-alternatives/awesome-alternatives/main/generated/catalog.json";
+const CATALOG = `https://raw.githubusercontent.com${new URL(REPO).pathname}/main/generated/catalog.json`;
 
 function body(): string {
   const alternatives = targets()

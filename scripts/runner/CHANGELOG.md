@@ -4,6 +4,12 @@ All notable changes to `refresh` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.4] - 2027-01-01
+
+### Bug Fixes
+
+- perf(refresh): keep the commit walks in the Actions cache (#637)
+
 ## [0.23.2] - 2026-12-09
 
 ### Bug Fixes

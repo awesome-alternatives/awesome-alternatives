@@ -1,4 +1,5 @@
 import type { EnrichedTool } from "../../../scripts/lib/types.ts";
+import { REPO } from "./repo.ts";
 
 export type Dated = Pick<EnrichedTool, "editedAt" | "factsChangedAt"> & {
   release: { publishedAt: string | null } | null;
@@ -11,5 +12,5 @@ export function lastModified(tool: Dated): string {
 }
 
 export function historyUrl(slug: string): string {
-  return `https://github.com/awesome-alternatives/awesome-alternatives/commits/main/data/tools/${slug}.yaml`;
+  return `${REPO}/commits/main/data/tools/${slug}.yaml`;
 }

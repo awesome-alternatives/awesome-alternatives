@@ -15,15 +15,11 @@ pub const README_BYTES: usize = 2 * 1024 * 1024;
 #[derive(Debug, Clone, PartialEq, Deserialize, Serialize)]
 #[serde(rename_all = "camelCase")]
 pub struct Advisory {
-    #[serde(alias = "ghsa_id")]
     pub ghsa_id: String,
-    #[serde(alias = "cve_id")]
     pub cve_id: Option<String>,
     pub summary: String,
     pub severity: Option<String>,
-    #[serde(alias = "published_at")]
     pub published_at: Option<String>,
-    #[serde(alias = "html_url")]
     pub url: String,
 }
 
@@ -40,6 +36,29 @@ pub struct Check {
     pub score: Option<u8>,
     pub reason: String,
     pub url: Option<String>,
+}
+
+#[derive(Deserialize)]
+struct ApiAdvisory {
+    ghsa_id: String,
+    cve_id: Option<String>,
+    summary: String,
+    severity: Option<String>,
+    published_at: Option<String>,
+    html_url: String,
+}
+
+impl From<ApiAdvisory> for Advisory {
+    fn from(api: ApiAdvisory) -> Self {
+        Self {
+            ghsa_id: api.ghsa_id,
+            cve_id: api.cve_id,
+            summary: api.summary,
+            severity: api.severity,
+            published_at: api.published_at,
+            url: api.html_url,
+        }
+    }
 }
 
 #[derive(Deserialize)]
@@ -169,7 +188,8 @@ impl Upstream {
         if response.status() == StatusCode::NOT_FOUND {
             return Ok(Vec::new());
         }
-        response.error_for_status()?.json().await
+        let api: Vec<ApiAdvisory> = response.error_for_status()?.json().await?;
+        Ok(api.into_iter().map(Advisory::from).collect())
     }
 
     pub async fn scorecard(&self, full_name: &str) -> Result<Option<Scorecard>, reqwest::Error> {

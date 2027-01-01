@@ -1,6 +1,7 @@
 use std::env;
 use std::net::SocketAddr;
 use std::num::{NonZeroU32, NonZeroU64};
+use std::path::PathBuf;
 use std::str::FromStr;
 use std::time::Duration;
 
@@ -27,6 +28,7 @@ pub struct Config {
     pub bind: SocketAddr,
     pub catalog_source: String,
     pub catalog_refresh: Duration,
+    pub embeddings_path: Option<PathBuf>,
     pub searches_per_minute: NonZeroU32,
     pub mcp_searches_per_minute: NonZeroU32,
     pub details_per_minute: NonZeroU32,
@@ -58,6 +60,7 @@ impl Config {
             bind: parsed("BIND", "0.0.0.0:3000")?,
             catalog_source: text("CATALOG_SOURCE").unwrap_or_else(|| DEFAULT_CATALOG.into()),
             catalog_refresh: Duration::from_secs(parsed("CATALOG_REFRESH_SECS", "3600")?),
+            embeddings_path: text("EMBEDDINGS_PATH").map(PathBuf::from),
             searches_per_minute: parsed(
                 "SEARCHES_PER_MINUTE",
                 &limits::SEARCHES_PER_MINUTE.to_string(),

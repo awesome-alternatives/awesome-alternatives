@@ -6,6 +6,7 @@ import { messages, pathFor } from "../../i18n/index.ts";
 import { localePaths } from "../../i18n/paths.ts";
 import { nameOf, tools } from "../../lib/catalog.ts";
 import { feedItem, newestTools } from "../../lib/feed.ts";
+import { SITE } from "../../lib/site.ts";
 
 export const getStaticPaths = (() => localePaths()) satisfies GetStaticPaths;
 
@@ -15,7 +16,7 @@ export function GET(context: APIContext) {
   return rss({
     title: m.feed.title,
     description: m.feed.description,
-    site: context.site ?? "https://awesome-alternatives.com",
+    site: context.site ?? SITE,
     items: newestTools(tools).map((tool) =>
       feedItem(tool, nameOf, m.feed, (path) => pathFor(locale, path)),
     ),

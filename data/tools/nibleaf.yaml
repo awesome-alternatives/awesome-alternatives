@@ -1,0 +1,14 @@
+name: Nibleaf
+repository: https://github.com/lord007tn/nibleaf
+category: documentation-site
+website: https://nibleaf.com
+replaces:
+  - tool: gitbook
+    fit: full
+    note: Browser editor over Markdown with Git sync, published as a hosted or self-hosted documentation site; imports a GitBook space from its Git Sync repository.
+  - tool: mintlify
+    fit: partial
+    note: Documentation site with a browser editor, Git sync, search and OpenAPI reference pages; pages cannot use custom React components.
+  - tool: readme
+    fit: partial
+    note: Guides with OpenAPI 3 reference pages and try-it; no API usage metrics or developer dashboard.

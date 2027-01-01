@@ -1,0 +1,8 @@
+name: LocIn CLI
+repository: https://github.com/LocIn-AI/locin-cli
+category: browser-testing
+website: https://locin.dev/developers/cli
+replaces:
+  - tool: playwright
+    fit: partial
+    note: Uses Playwright to check for clipped text across locales and screen sizes without writing a test script. Custom user flows still need their own tests.

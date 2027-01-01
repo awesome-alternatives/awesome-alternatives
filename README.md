@@ -103,7 +103,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Linters and formatters](catalog/lint-format.md) | 35 | Linters, static checkers and formatters for Go, the JVM, PHP, Ruby, Swift, Lua, shell, SQL, Markdown, config files and code spelling, and formatters that cover many languages. |
 | [Infrastructure as code](catalog/infrastructure-as-code.md) | 18 | Declare cloud infrastructure in files and apply the difference. |
 | [Container engines](catalog/container-engine.md) | 18 | Build and run OCI containers. |
-| [In-memory key-value stores](catalog/key-value-store.md) | 10 | Caches and data structure servers speaking the Redis protocol or close to it. |
+| [In-memory key-value stores](catalog/key-value-store.md) | 11 | Caches and data structure servers speaking the Redis protocol or close to it. |
 | [Search engines](catalog/search-engine.md) | 15 | Full-text search servers. |
 | [Metrics and monitoring](catalog/metrics.md) | 19 | Collect, store and query time series. |
 | [Command-line HTTP clients](catalog/http-client.md) | 5 | Send HTTP requests from a terminal. |
@@ -117,7 +117,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Graph databases](catalog/graph-database.md) | 13 | Databases storing nodes and the relationships between them, queried by traversing the graph. |
 | [Event streaming](catalog/message-streaming.md) | 15 | Durable, partitioned logs for events and messages. |
 | [Web servers and reverse proxies](catalog/reverse-proxy.md) | 31 | Serve sites, terminate TLS and route traffic to services. |
-| [Documentation site generators](catalog/documentation-site.md) | 16 | Turn Markdown into a searchable documentation site. |
+| [Documentation site generators](catalog/documentation-site.md) | 17 | Turn Markdown into a searchable documentation site. |
 | [Static site generators](catalog/static-site-generator.md) | 15 | Build websites from templates and content files. |
 | [Python type checkers](catalog/python-type-checker.md) | 5 | Check Python type annotations before the code runs. |
 | [Node.js web frameworks](catalog/node-web-framework.md) | 8 | Routing and middleware for HTTP servers in JavaScript and TypeScript. |
@@ -130,13 +130,13 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Uptime monitoring](catalog/uptime-monitoring.md) | 14 | Check that services answer, alert when they do not, and publish a status page. |
 | [Log pipelines](catalog/log-pipeline.md) | 9 | Collect, transform and ship logs and events. |
 | [Team chat](catalog/team-chat.md) | 18 | Self-hosted messaging for teams. |
-| [Terminal emulators](catalog/terminal-emulator.md) | 16 | Desktop terminal applications. |
+| [Terminal emulators](catalog/terminal-emulator.md) | 17 | Desktop terminal applications. |
 | [Code editors](catalog/text-editor.md) | 28 | Editors for writing code. |
 | [File listing](catalog/file-listing.md) | 5 | Replacements for ls with colours, icons and git status. |
 | [Git diff pagers](catalog/git-diff-pager.md) | 6 | Make git diff output readable in a terminal. |
 | [JSON processors](catalog/json-processor.md) | 9 | Query and transform JSON from the command line. |
 | [Load testing](catalog/load-testing.md) | 14 | Generate traffic to measure how a service holds up. |
-| [Browser automation and testing](catalog/browser-testing.md) | 9 | Drive real browsers for end-to-end tests. |
+| [Browser automation and testing](catalog/browser-testing.md) | 10 | Drive real browsers for end-to-end tests. |
 | [Python web frameworks](catalog/python-web-framework.md) | 11 | Build HTTP APIs and sites in Python. |
 | [Python HTTP clients](catalog/python-http-client.md) | 5 | Send HTTP requests from Python. |
 | [JavaScript date libraries](catalog/javascript-date-library.md) | 5 | Parse, format and compute dates in JavaScript. |
@@ -215,7 +215,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [ERP](catalog/erp.md) | 13 | Accounting, inventory, sales and operations in one system. |
 | [Budgeting and personal finance](catalog/personal-finance.md) | 17 | Track accounts, spending and budgets for a person or a household. |
 | [CRM](catalog/crm.md) | 12 | Track contacts, companies and deals. |
-| [Help desks](catalog/helpdesk.md) | 17 | Handle customer requests from email, chat and other channels as tickets. |
+| [Help desks](catalog/helpdesk.md) | 16 | Handle customer requests from email, chat and other channels as tickets. |
 | [E-commerce and point of sale](catalog/e-commerce.md) | 23 | Run an online store, from catalogue to checkout, or ring up in-store sales and print receipts. |
 | [URL shorteners](catalog/url-shortener.md) | 7 | Short links on your own domain, with click statistics. |
 | [Mail servers](catalog/mail-server.md) | 25 | Host email for your own domains, archive and search every message for retention, and collect the DMARC reports sent about your domains. |
@@ -308,7 +308,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Database proxies and connection poolers](catalog/database-proxy.md) | 4 | Pool, route and multiplex client connections in front of a database server. |
 | [Database backup](catalog/database-backup.md) | 3 | Physical backups, WAL archiving and point-in-time recovery for database servers. |
 | [Database high availability](catalog/database-high-availability.md) | 2 | Manage replication and automatic failover for a cluster of database servers. |
-| [LLM gateways](catalog/llm-gateway.md) | 4 | One OpenAI-compatible API in front of many model providers, with keys, budgets, fallbacks and usage logs. |
+| [LLM gateways](catalog/llm-gateway.md) | 5 | One OpenAI-compatible API in front of many model providers, with keys, budgets, fallbacks and usage logs. |
 | [LLM evaluation](catalog/llm-evaluation.md) | 7 | Test prompts, models and agents against datasets, assertions and red-team probes, locally or in CI. |
 | [LLM command-line tools](catalog/llm-cli.md) | 5 | Prompt language models from a terminal and pipe their answers into other commands. |
 | [LLM app builders](catalog/llm-app-builder.md) | 8 | Build chatbots, agents and RAG workflows in a visual editor and serve them behind an API. |
@@ -392,10 +392,10 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Digital painting](catalog/digital-painting.md) | 3 | Paint and sketch on a raster canvas with a pen tablet, alone or with others. |
 | [Pixel art editors](catalog/pixel-art.md) | 4 | Draw pixel art and animate sprites frame by frame. |
 | [2D animation](catalog/animation.md) | 4 | Draw, rig and tween 2D animation on a timeline and render it to video. |
-| [Ebook readers](catalog/ebook-reader.md) | 8 | Read EPUB, PDF and comic files on a desktop, phone or e-ink device. |
+| [Ebook readers](catalog/ebook-reader.md) | 9 | Read EPUB, PDF and comic files on a desktop, phone or e-ink device. |
 | [Font editors](catalog/font-editor.md) | 3 | Draw glyphs, set spacing and kerning, and export fonts. |
 | [3D printing](catalog/3d-printing.md) | 8 | Slice models into G-code and control 3D printers. |
-| [CAD and PCB design](catalog/cad.md) | 13 | Draft 2D drawings, model parametric 3D parts and lay out printed circuit boards for engineering and fabrication. |
+| [CAD and PCB design](catalog/cad.md) | 14 | Draft 2D drawings, model parametric 3D parts and lay out printed circuit boards for engineering and fabrication. |
 | [3D modelling](catalog/3d-modeling.md) | 10 | Model, process, texture and view 3D meshes and assets. |
 | [Game engines](catalog/game-engine.md) | 23 | Build 2D and 3D games with an engine, an editor or a framework, design their maps and levels, and export them to desktop, mobile and the web. |
 | [Continuous delivery](catalog/continuous-delivery.md) | 4 | Promote builds through environments with canary, blue-green and progressive rollouts, and roll back on failing metrics. |

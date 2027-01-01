@@ -224,6 +224,7 @@ mod tests {
                             "summary": "a hole",
                             "severity": "high",
                             "published_at": null,
+                            "url": "https://api.example.invalid/advisory",
                             "html_url": "https://example.invalid/advisory"
                         }]))
                     }
@@ -305,6 +306,10 @@ mod tests {
         let security = details.security("example/good").await.unwrap();
         assert_eq!(security.scorecard.map(|s| s.score), Some(7.5));
         assert_eq!(security.advisories.len(), 1);
+        assert_eq!(
+            security.advisories[0].url,
+            "https://example.invalid/advisory"
+        );
         assert_eq!(hits.security(), 2);
         assert_eq!(
             store.written(),
@@ -345,6 +350,10 @@ mod tests {
 
         let cold = Details::new(unreachable(), CACHE_BYTES, shared);
         let security = cold.security("example/good").await.unwrap();
+        assert_eq!(
+            security.advisories,
+            warm.security("example/good").await.unwrap().advisories
+        );
         assert_eq!(security.advisories.len(), 1);
         assert_eq!(hits.security(), 2);
     }
