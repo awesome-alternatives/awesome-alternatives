@@ -3,9 +3,8 @@ import type { Capability, DeployMethod, EnrichedTool, ReleaseFacts, Replacement,
 import { historyUrl } from "./freshness.ts";
 import { toolWebsite } from "./href.ts";
 import { markdownText as text, markdownUrl as url } from "./markdownText.ts";
+import { SITE } from "./site.ts";
 import { vitalityOf } from "./vitality.ts";
-
-const SITE = "https://awesome-alternatives.com";
 
 const TERMS: Record<Terms, string> = {
   open: "open source",

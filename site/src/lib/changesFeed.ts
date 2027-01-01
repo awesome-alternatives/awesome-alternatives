@@ -4,6 +4,7 @@ import type { CatalogEvent } from "../../../scripts/lib/types.ts";
 import { type Locale, messages, pathFor } from "../i18n/index.ts";
 import { toolBySlug } from "./catalog.ts";
 import { changeChannel } from "./changes.ts";
+import { SITE } from "./site.ts";
 
 export interface ChangesFeed {
   locale: Locale;
@@ -19,7 +20,7 @@ export function changesFeed({ locale, site, title, description, events, groupAdd
     changeChannel({
       title,
       description,
-      site: site?.href ?? "https://awesome-alternatives.com",
+      site: site?.href ?? SITE,
       events,
       groupAdditions,
       locale,
