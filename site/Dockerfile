@@ -19,8 +19,8 @@ ENV NODE_OPTIONS=--max-old-space-size=2048
 RUN pnpm build \
  && find dist -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.svg' \
       -o -name '*.json' -o -name '*.xml' -o -name '*.txt' -o -name '*.md' \
-      -o -name '*.webmanifest' \) \
-      -exec gzip -9 {} + \
+      -o -name '*.webmanifest' \) -print0 \
+    | xargs -0 -r -n 64 -P "$(nproc)" gzip -9 \
  && find dist -type f -name '*.gz' -exec sh -c 'for gz; do touch -r "$gz" "${gz%.gz}"; done' sh {} +
 RUN --mount=type=bind,from=previous,target=/previous \
     sh scripts/carry-assets.sh /previous/usr/share/nginx dist shipped-assets.txt
