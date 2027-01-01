@@ -8,6 +8,7 @@ import { defineConfig } from "astro/config";
 import { cspDirectives } from "./src/lib/csp.ts";
 import { repoLinks } from "./src/lib/repo.ts";
 import { SEARCHING_SCRIPT_HASH } from "./src/lib/searching.ts";
+import { SITE } from "./src/lib/site.ts";
 import { bannedPaths, lastmodByPath, unindexedPaths } from "./src/lib/sitemap.ts";
 
 const catalog = JSON.parse(readFileSync(new URL("../generated/catalog.json", import.meta.url), "utf8"));
@@ -15,7 +16,7 @@ const lastmods = lastmodByPath(catalog.tools);
 const unindexed = new Set([...unindexedPaths(catalog.tools), ...bannedPaths(catalog.banned ?? [])]);
 
 export default defineConfig({
-  site: "https://awesome-alternatives.com",
+  site: SITE,
   trailingSlash: "always",
   i18n: {
     defaultLocale: "en",
@@ -49,7 +50,7 @@ export default defineConfig({
       fs: { allow: [".."] },
       proxy: {
         "/api": {
-          target: process.env.API_PROXY_TARGET ?? "https://awesome-alternatives.com",
+          target: process.env.API_PROXY_TARGET ?? SITE,
           changeOrigin: true,
         },
       },
