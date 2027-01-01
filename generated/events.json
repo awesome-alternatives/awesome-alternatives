@@ -12898,5 +12898,6 @@
   {"type":"released","slug":"wallos","at":"2027-01-01T05:17:53.604Z","commit":null,"from":"v6.2.1","to":"v6.3.0"},
   {"type":"released","slug":"wekan","at":"2027-01-01T05:17:53.604Z","commit":null,"from":"v14.26","to":"v14.27"},
   {"type":"released","slug":"wikijs","at":"2027-01-01T05:17:53.604Z","commit":null,"from":"3.14.0","to":"3.15.0"},
-  {"type":"added","slug":"nibleaf","at":"2027-01-01T11:44:17.520Z","commit":null}
+  {"type":"added","slug":"nibleaf","at":"2027-01-01T11:44:17.520Z","commit":null},
+  {"type":"added","slug":"fumiha","at":"2027-01-01T11:44:56.395Z","commit":null}
 ]

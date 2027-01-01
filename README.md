@@ -392,7 +392,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Digital painting](catalog/digital-painting.md) | 3 | Paint and sketch on a raster canvas with a pen tablet, alone or with others. |
 | [Pixel art editors](catalog/pixel-art.md) | 4 | Draw pixel art and animate sprites frame by frame. |
 | [2D animation](catalog/animation.md) | 4 | Draw, rig and tween 2D animation on a timeline and render it to video. |
-| [Ebook readers](catalog/ebook-reader.md) | 8 | Read EPUB, PDF and comic files on a desktop, phone or e-ink device. |
+| [Ebook readers](catalog/ebook-reader.md) | 9 | Read EPUB, PDF and comic files on a desktop, phone or e-ink device. |
 | [Font editors](catalog/font-editor.md) | 3 | Draw glyphs, set spacing and kerning, and export fonts. |
 | [3D printing](catalog/3d-printing.md) | 8 | Slice models into G-code and control 3D printers. |
 | [CAD and PCB design](catalog/cad.md) | 14 | Draft 2D drawings, model parametric 3D parts and lay out printed circuit boards for engineering and fabrication. |

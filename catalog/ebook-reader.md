@@ -12,5 +12,6 @@ Read EPUB, PDF and comic files on a desktop, phone or e-ink device.
 | [Librera Reader](https://github.com/foobnix/LibreraReader) | C | Other | [10.3.10](https://github.com/foobnix/LibreraReader/releases/tag/10.3.10) | 5222 | Amazon Kindle (partial) |
 | [Thorium Reader](https://github.com/edrlab/thorium-reader) | TypeScript | BSD-3-Clause | [v3.5.1](https://github.com/edrlab/thorium-reader/releases/tag/v3.5.1) | 3011 | Adobe Digital Editions (partial) |
 | [YACReader](https://github.com/YACReader/yacreader) | C++ | GPL-3.0 | [10.6.0](https://github.com/YACReader/yacreader/releases/tag/10.6.0) | 1472 | none |
+| [Fumiha](https://github.com/Zaryob/Fumiha) | Kotlin | GPL-3.0 | [v1.4.9](https://github.com/Zaryob/Fumiha/releases/tag/v1.4.9) signed | 1 | BOOX NeoReader (partial) |
 
 [All categories](../README.md#catalog)

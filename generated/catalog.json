@@ -1,8 +1,8 @@
 {
   "stats": {
-    "tools": 2771,
+    "tools": 2772,
     "categories": 344,
-    "targets": 929,
+    "targets": 930,
     "verified": 6
   },
   "checkedAt": "2027-01-01T05:17:53.604Z",
@@ -19806,6 +19806,14 @@
       "bio": "I'm a simple guy I see problem I google it.",
       "website": "https://raedbahri.com",
       "url": "https://github.com/lord007tn"
+    },
+    "Zaryob": {
+      "login": "Zaryob",
+      "kind": "user",
+      "name": "Suleyman Poyraz",
+      "bio": "Nothing \r\nis \r\neverything.",
+      "website": "https://zaryob.github.io/hakkinda",
+      "url": "https://github.com/Zaryob"
     }
   },
   "tools": [
@@ -109383,6 +109391,111 @@
         "capped": true
       },
       "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
+    },
+    {
+      "slug": "fumiha",
+      "name": "Fumiha",
+      "repository": "https://github.com/Zaryob/Fumiha",
+      "category": "ebook-reader",
+      "replaces": [
+        {
+          "tool": "boox-neoreader",
+          "fit": "partial",
+          "note": "Offline reading and handwritten annotation for local EPUB and PDF files on BOOX tablets, with notebooks that link quotes back to the page."
+        }
+      ],
+      "affiliation": null,
+      "path": null,
+      "addedAt": "2027-01-01T11:43:42.000Z",
+      "editedAt": "2027-01-01T11:43:42.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "Zaryob/Fumiha",
+        "description": "Library, reader, and workbook for E-ink tablets",
+        "homepage": null,
+        "language": "Kotlin",
+        "license": "GPL-3.0",
+        "stars": 1,
+        "forks": 0,
+        "topics": [
+          "android",
+          "e-book",
+          "e-ink",
+          "kotlin"
+        ],
+        "databaseId": 1477147996,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-11-29T23:15:31Z",
+        "pushedAt": "2027-01-01T09:24:03Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2027-01-01",
+        "stars": [1]
+      },
+      "release": {
+        "tag": "v1.4.9",
+        "publishedAt": "2027-01-01T09:25:21Z",
+        "url": "https://github.com/Zaryob/Fumiha/releases/tag/v1.4.9",
+        "source": "release",
+        "signed": true
+      },
+      "releases": [
+        {
+          "tag": "v1.4.9",
+          "name": "Fumiha 1.4.9",
+          "publishedAt": "2027-01-01T09:25:21Z",
+          "url": "https://github.com/Zaryob/Fumiha/releases/tag/v1.4.9",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.4.8",
+          "name": "Fumiha 1.4.8",
+          "publishedAt": "2027-01-01T09:19:32Z",
+          "url": "https://github.com/Zaryob/Fumiha/releases/tag/v1.4.8",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.4.7",
+          "name": "Fumiha 1.4.7",
+          "publishedAt": "2026-12-30T18:42:52Z",
+          "url": "https://github.com/Zaryob/Fumiha/releases/tag/v1.4.7",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.4.6",
+          "name": "Fumiha 1.4.6",
+          "publishedAt": "2026-12-30T18:38:21Z",
+          "url": "https://github.com/Zaryob/Fumiha/releases/tag/v1.4.6",
+          "prerelease": false
+        },
+        {
+          "tag": "v1.4.5",
+          "name": "Fumiha 1.4.5",
+          "publishedAt": "2026-12-29T07:36:15Z",
+          "url": "https://github.com/Zaryob/Fumiha/releases/tag/v1.4.5",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 1,
+        "capped": true
+      },
+      "platforms": [
+        {
+          "os": "android",
+          "architectures": []
+        }
+      ],
       "maintainerVerified": false,
       "verifiedAt": null,
       "flags": [],
