@@ -173,6 +173,7 @@ mod tests {
                             "summary": "Path traversal",
                             "severity": "high",
                             "published_at": "2026-09-01T00:00:00Z",
+                            "url": "https://api.github.com/repos/example/good/security-advisories/GHSA-aaaa-bbbb-cccc",
                             "html_url": "https://github.com/example/good/security/advisories/GHSA-aaaa-bbbb-cccc"
                         }]))
                         .into_response(),
@@ -317,6 +318,10 @@ mod tests {
         assert!(body["scorecard"]["checks"][0]["score"].is_null());
         assert_eq!(body["advisories"][0]["ghsaId"], "GHSA-aaaa-bbbb-cccc");
         assert_eq!(body["advisories"][0]["severity"], "high");
+        assert_eq!(
+            body["advisories"][0]["url"],
+            "https://github.com/example/good/security/advisories/GHSA-aaaa-bbbb-cccc"
+        );
     }
 
     #[tokio::test]
