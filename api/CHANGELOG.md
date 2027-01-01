@@ -4,6 +4,12 @@ All notable changes to `api` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.2] - 2027-01-01
+
+### Bug Fixes
+
+- fix(api): read advisories that carry both url and html_url (#634)
+
 ## [0.28.2] - 2026-12-08
 
 ### Bug Fixes
