@@ -316,10 +316,6 @@ function carried(pulse: Pulse, before: EnrichedTool): MappedRepository {
   });
 }
 
-export function mapRepository(node: GqlRepository): MappedRepository {
-  return joined(mapPulse(node), mapDetail(node));
-}
-
 export function mapOwner(node: GqlOwner): OwnerFacts {
   const organization = node.__typename === "Organization";
   return {
@@ -441,18 +437,6 @@ export async function completeRepositories(
     }),
   );
   return { facts, windows: walked.windows };
-}
-
-export async function fetchRepositories(
-  gql: GraphQL,
-  gh: GitHub,
-  tools: readonly Tool[],
-  now: Date,
-  published: ReadonlyMap<string, ReleaseFacts | null> = new Map(),
-  shape = REPOSITORY_SHAPE,
-): Promise<Map<string, Read<RepositoryFacts>>> {
-  const mapped = await readRepositories(gql, tools, now, new Map(), shape);
-  return (await completeRepositories(gql, gh, tools, mapped, now, { releases: published })).facts;
 }
 
 export async function fetchOwnerFacts(gql: GraphQL, logins: readonly string[], shape = OWNER_SHAPE): Promise<Map<string, Read<OwnerFacts>>> {

@@ -135,7 +135,3 @@ export function pairsForTool<T extends PairTool>(pairs: readonly Pair<T>[], slug
     .toSorted((x, y) => y.edges.length - x.edges.length || partnerStars(y) - partnerStars(x))
     .slice(0, limit);
 }
-
-export function pairForTool<T extends PairTool>(pairs: readonly Pair<T>[], slug: string): Pair<T> | null {
-  return pairsForTool(pairs, slug, 1)[0] ?? null;
-}
