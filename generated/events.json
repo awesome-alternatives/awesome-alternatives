@@ -12269,7 +12269,6 @@
   {"type":"released","slug":"stashden","at":"2026-12-28T13:29:52.980Z","commit":"172fce9d4d23806a8f3daf5caaad32c9f2bb4e1f","from":"v0.64.1","to":"v0.64.2"},
   {"type":"released","slug":"stashden","at":"2026-12-28T14:58:37.546Z","commit":"10134bfdfb600b578e5fdcc4eaaabccd9f3f61e3","from":"v0.64.2","to":"v0.64.3"},
   {"type":"released","slug":"stashden","at":"2026-12-28T19:29:04.771Z","commit":"ecc2949b54dea616200ff037ae24b90a9abdbda9","from":"v0.64.3","to":"v0.64.4"},
-  {"type":"released","slug":"lfsx","at":"2026-12-28T21:32:49.368Z","commit":"24062737479e4dca78b9d50b629d35720da880e6","from":"site@2026.12.26","to":"site@2026.12.27"},
   {"type":"license-changed","slug":"agent-qa","at":"2026-12-29T05:17:48.001Z","commit":"e2394d37b98dfa3c7041765468c6688f4cc6da87","from":"Other","to":"Apache-2.0"},
   {"type":"released","slug":"arize-phoenix","at":"2026-12-29T05:17:48.001Z","commit":"e2394d37b98dfa3c7041765468c6688f4cc6da87","from":"arize-phoenix-v23.3.0","to":"arize-phoenix-otel-v0.17.5"},
   {"type":"released","slug":"astro","at":"2026-12-29T05:17:48.001Z","commit":"e2394d37b98dfa3c7041765468c6688f4cc6da87","from":"@astrojs/vercel@12.0.3","to":"@astrojs/node@11.2.3"},
@@ -12909,5 +12908,6 @@
   {"type":"released","slug":"sim","at":"2027-01-01T11:44:48.059Z","commit":null,"from":"v0.9.93","to":"v0.9.94"},
   {"type":"released","slug":"sveltia-cms","at":"2027-01-01T11:44:48.059Z","commit":null,"from":"v5.28.1","to":"v5.29.0"},
   {"type":"released","slug":"zigbee2mqtt","at":"2027-01-01T11:44:48.059Z","commit":null,"from":"2.14.4","to":"2.15.0"},
-  {"type":"released","slug":"zoraxy","at":"2027-01-01T11:44:48.059Z","commit":null,"from":"v3.3.6-rc1","to":"v3.3.6-rc2"}
+  {"type":"released","slug":"zoraxy","at":"2027-01-01T11:44:48.059Z","commit":null,"from":"v3.3.6-rc1","to":"v3.3.6-rc2"},
+  {"type":"released","slug":"lfsx","at":"2027-01-01T13:03:10.446Z","commit":null,"from":"site@2026.12.37","to":"site@2027.1.1"}
 ]
