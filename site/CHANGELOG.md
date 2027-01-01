@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.7] - 2027-01-01
+
+### Refactoring
+
+- refactor(site): one constant for the site and repository URLs (#639)
+
 ## [2027.1.6] - 2027-01-01
 
 ### Bug Fixes
