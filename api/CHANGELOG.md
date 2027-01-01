@@ -4,6 +4,12 @@ All notable changes to `api` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.4] - 2027-01-01
+
+### Bug Fixes
+
+- perf(api): compute the catalog vectors when the image is built (#638)
+
 ## [2027.1.3] - 2027-01-01
 
 ### Bug Fixes
