@@ -4,22 +4,22 @@ Agents that read a codebase, edit files and run commands from a prompt, and comp
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [OpenCode](https://github.com/anomalyco/opencode) | Rust | MIT | [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) | 238396 | Claude Code (full), GitHub Copilot (partial), Cursor (partial) |
-| [Codex CLI](https://github.com/openai/codex) | Rust | Apache-2.0 | [rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | 140895 | Claude Code (full), GitHub Copilot (partial) |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | TypeScript | Apache-2.0 | [v0.74.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) | 110497 | Claude Code (full), GitHub Copilot (partial) |
-| [OpenHands](https://github.com/OpenHands/OpenHands) | TypeScript | MIT | [v1.60.1](https://github.com/OpenHands/OpenHands/releases/tag/v1.60.1) signed | 96801 | Claude Code (full), GitHub Copilot (partial) |
-| [Cline](https://github.com/cline/cline) | TypeScript | Apache-2.0 | [v4.1.30](https://github.com/cline/cline/releases/tag/v4.1.30) | 72477 | Claude Code (partial), GitHub Copilot (partial), Cursor (partial) |
-| [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | Rust | Apache-2.0 | [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) | 69174 | Claude Code (partial) |
-| [goose](https://github.com/aaif-goose/goose) | Rust | Apache-2.0 | [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0) | 58436 | Claude Code (full), GitHub Copilot (partial) |
-| [Aider](https://github.com/Aider-AI/aider) | Python | Apache-2.0 | [v0.86.0](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) | 50668 | Claude Code (partial), GitHub Copilot (partial) |
-| [Continue](https://github.com/continuedev/continue) | TypeScript | Apache-2.0 | [v2.0.0-vscode](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 36766 | GitHub Copilot (full), Cursor (partial) |
+| [OpenCode](https://github.com/anomalyco/opencode) | Rust | MIT | [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) | 238466 | Claude Code (full), GitHub Copilot (partial), Cursor (partial) |
+| [Codex CLI](https://github.com/openai/codex) | Rust | Apache-2.0 | [rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | 140923 | Claude Code (full), GitHub Copilot (partial) |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | TypeScript | Apache-2.0 | [v0.74.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) | 110510 | Claude Code (full), GitHub Copilot (partial) |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | TypeScript | MIT | [v1.60.1](https://github.com/OpenHands/OpenHands/releases/tag/v1.60.1) signed | 96810 | Claude Code (full), GitHub Copilot (partial) |
+| [Cline](https://github.com/cline/cline) | TypeScript | Apache-2.0 | [v4.1.30](https://github.com/cline/cline/releases/tag/v4.1.30) | 72483 | Claude Code (partial), GitHub Copilot (partial), Cursor (partial) |
+| [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | Rust | Apache-2.0 | [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) | 69179 | Claude Code (partial) |
+| [goose](https://github.com/aaif-goose/goose) | Rust | Apache-2.0 | [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0) | 58440 | Claude Code (full), GitHub Copilot (partial) |
+| [Aider](https://github.com/Aider-AI/aider) | Python | Apache-2.0 | [v0.86.0](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) | 50672 | Claude Code (partial), GitHub Copilot (partial) |
+| [Continue](https://github.com/continuedev/continue) | TypeScript | Apache-2.0 | [v2.0.0-vscode](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) | 36767 | GitHub Copilot (full), Cursor (partial) |
 | [Tabby](https://github.com/TabbyML/tabby) archived | Rust | Other | [v0.32.0](https://github.com/TabbyML/tabby/releases/tag/v0.32.0) | 33902 | GitHub Copilot (full) |
-| [Qwen Code](https://github.com/QwenLM/qwen-code) | TypeScript | Apache-2.0 | [sdk-typescript-v0.1.66](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.66) | 31745 | Claude Code (full), GitHub Copilot (partial) |
-| [Crush](https://github.com/charmbracelet/crush) | Go | Other | [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1) signed | 29920 | Claude Code (full), GitHub Copilot (partial) |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | TypeScript | Apache-2.0 | [sdk-typescript-v0.1.67](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.67) | 31748 | Claude Code (full), GitHub Copilot (partial) |
+| [Crush](https://github.com/charmbracelet/crush) | Go | Other | [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1) signed | 29918 | Claude Code (full), GitHub Copilot (partial) |
 | [Kilo Code](https://github.com/Kilo-Org/kilocode) | TypeScript | MIT | [jetbrains/v7.2.1](https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains/v7.2.1) signed | 28459 | Claude Code (partial), Cursor (partial) |
-| [SWE-agent](https://github.com/SWE-agent/SWE-agent) | Python | MIT | [v1.1.0](https://github.com/SWE-agent/SWE-agent/releases/tag/v1.1.0) signed | 21061 | Claude Code (partial) |
-| [avante.nvim](https://github.com/avante-corp/avante.nvim) | Lua | Apache-2.0 | [v0.5.0](https://github.com/avante-corp/avante.nvim/releases/tag/v0.5.0) | 18227 | Cursor (partial), GitHub Copilot (partial) |
-| [mini-SWE-agent](https://github.com/SWE-agent/mini-swe-agent) | Python | MIT | [v3.1.0](https://github.com/SWE-agent/mini-swe-agent/releases/tag/v3.1.0) signed | 11061 | Claude Code (partial) |
+| [SWE-agent](https://github.com/SWE-agent/SWE-agent) | Python | MIT | [v1.1.0](https://github.com/SWE-agent/SWE-agent/releases/tag/v1.1.0) signed | 21063 | Claude Code (partial) |
+| [avante.nvim](https://github.com/avante-corp/avante.nvim) | Lua | Apache-2.0 | [v0.5.0](https://github.com/avante-corp/avante.nvim/releases/tag/v0.5.0) | 18226 | Cursor (partial), GitHub Copilot (partial) |
+| [mini-SWE-agent](https://github.com/SWE-agent/mini-swe-agent) | Python | MIT | [v3.1.0](https://github.com/SWE-agent/mini-swe-agent/releases/tag/v3.1.0) signed | 11069 | Claude Code (partial) |
 | [CodeCompanion.nvim](https://github.com/olimorris/codecompanion.nvim) | Lua | Apache-2.0 | [v20.7.0](https://github.com/olimorris/codecompanion.nvim/releases/tag/v20.7.0) signed | 7001 | GitHub Copilot (partial) |
 | [gptme](https://github.com/gptme/gptme) | Python | MIT | [v0.41.3](https://github.com/gptme/gptme/releases/tag/v0.41.3) | 4605 | Claude Code (partial) |
 | [twinny](https://github.com/twinnydotdev/twinny) | TypeScript | MIT | [v4.0.20](https://github.com/twinnydotdev/twinny/releases/tag/v4.0.20) | 3733 | GitHub Copilot (full) |

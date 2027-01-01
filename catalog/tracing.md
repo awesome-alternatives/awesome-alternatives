@@ -6,8 +6,8 @@ Collect and search traces of requests as they cross services, and CPU and memory
 |---|---|---|---|---:|---|
 | [SigNoz](https://github.com/SigNoz/signoz) | TypeScript | Other | [v0.158.0](https://github.com/SigNoz/signoz/releases/tag/v0.158.0) signed | 32926 | Datadog (full), New Relic (full), Honeycomb (full) |
 | [Apache SkyWalking](https://github.com/apache/skywalking) | Java | Apache-2.0 | [v11.1.0](https://github.com/apache/skywalking/releases/tag/v11.1.0) | 25059 | New Relic (partial) |
-| [Jaeger](https://github.com/jaegertracing/jaeger) | Go | Apache-2.0 | [v2.23.0](https://github.com/jaegertracing/jaeger/releases/tag/v2.23.0) signed | 23587 | Zipkin (full), Honeycomb (partial) |
-| [Zipkin](https://github.com/openzipkin/zipkin) | Java | Apache-2.0 | [3.6.1](https://github.com/openzipkin/zipkin/releases/tag/3.6.1) | 17480 | Datadog (partial), Honeycomb (partial) |
+| [Jaeger](https://github.com/jaegertracing/jaeger) | Go | Apache-2.0 | [v2.23.0](https://github.com/jaegertracing/jaeger/releases/tag/v2.23.0) signed | 23586 | Zipkin (full), Honeycomb (partial) |
+| [Zipkin](https://github.com/openzipkin/zipkin) | Java | Apache-2.0 | [3.6.1](https://github.com/openzipkin/zipkin/releases/tag/3.6.1) | 17479 | Datadog (partial), Honeycomb (partial) |
 | [Pinpoint](https://github.com/pinpoint-apm/pinpoint) | Java | Apache-2.0 | [v4.0.1](https://github.com/pinpoint-apm/pinpoint/releases/tag/v4.0.1) | 13882 | New Relic (partial) |
 | [Grafana Pyroscope](https://github.com/grafana/pyroscope) | Go | AGPL-3.0 | [v2.5.1](https://github.com/grafana/pyroscope/releases/tag/v2.5.1) signed | 11786 | Datadog (partial) |
 | [Coroot](https://github.com/coroot/coroot) | Go | Apache-2.0 | [v1.30.4](https://github.com/coroot/coroot/releases/tag/v1.30.4) signed | 8078 | Datadog (partial) |

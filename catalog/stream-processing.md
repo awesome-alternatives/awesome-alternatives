@@ -5,7 +5,7 @@ Run continuous queries, joins and aggregations over event streams.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Apache Flink](https://github.com/apache/flink) | Java | Apache-2.0 | [release-2.4.0](https://github.com/apache/flink/releases/tag/release-2.4.0) | 26551 | Amazon Managed Service for Apache Flink (full), Google Cloud Dataflow (partial) |
-| [RisingWave](https://github.com/risingwavelabs/risingwave) | Rust | Apache-2.0 | [v3.1.2](https://github.com/risingwavelabs/risingwave/releases/tag/v3.1.2) signed | 9487 | ksqlDB (partial), Amazon Managed Service for Apache Flink (partial) |
+| [RisingWave](https://github.com/risingwavelabs/risingwave) | Rust | Apache-2.0 | [v3.1.2](https://github.com/risingwavelabs/risingwave/releases/tag/v3.1.2) signed | 9486 | ksqlDB (partial), Amazon Managed Service for Apache Flink (partial) |
 | [Apache Storm](https://github.com/apache/storm) | Java | Apache-2.0 | [v3.2.0](https://github.com/apache/storm/releases/tag/v3.2.0) | 6707 | Google Cloud Dataflow (partial) |
 | [Hazelcast](https://github.com/hazelcast/hazelcast) | Java | Other | [v5.7.0](https://github.com/hazelcast/hazelcast/releases/tag/v5.7.0) | 6641 | Amazon Managed Service for Apache Flink (partial) |
 | [Materialize](https://github.com/MaterializeInc/materialize) | Rust | Other | [v26.56.0](https://github.com/MaterializeInc/materialize/releases/tag/v26.56.0) | 6426 | ksqlDB (partial) |

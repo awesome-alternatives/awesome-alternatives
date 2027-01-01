@@ -6,20 +6,20 @@ Stage, commit, branch, browse and rewrite history outside the bare git command, 
 |---|---|---|---|---:|---|
 | [lazygit](https://github.com/jesseduffield/lazygit) | Go | MIT | [v0.69.0](https://github.com/jesseduffield/lazygit/releases/tag/v0.69.0) | 84905 | GitKraken (partial), Sourcetree (partial), tig (full) |
 | [Jujutsu](https://github.com/jj-vcs/jj) | Rust | Apache-2.0 | [v0.48.0](https://github.com/jj-vcs/jj/releases/tag/v0.48.0) | 33079 | Git (partial) |
-| [GitUI](https://github.com/gitui-org/gitui) | Rust | MIT | [v0.28.1](https://github.com/gitui-org/gitui/releases/tag/v0.28.1) | 22775 | GitKraken (partial), tig (full) |
+| [GitUI](https://github.com/gitui-org/gitui) | Rust | MIT | [v0.28.1](https://github.com/gitui-org/gitui/releases/tag/v0.28.1) | 22776 | GitKraken (partial), tig (full) |
 | [GitHub Desktop](https://github.com/desktop/desktop) | TypeScript | MIT | [release-4.0.1](https://github.com/desktop/desktop/releases/tag/release-4.0.1) | 22326 | GitKraken (partial), Sourcetree (partial) |
-| [GitButler](https://github.com/gitbutlerapp/gitbutler) | Rust | Other | [release/0.23.8](https://github.com/gitbutlerapp/gitbutler/releases/tag/release/0.23.8) signed | 22174 | GitKraken (partial) |
-| [git-extras](https://github.com/tj/git-extras) | Shell | MIT | [7.5.0](https://github.com/tj/git-extras/releases/tag/7.5.0) signed | 18129 | none |
+| [GitButler](https://github.com/gitbutlerapp/gitbutler) | Rust | Other | [release/0.23.8](https://github.com/gitbutlerapp/gitbutler/releases/tag/release/0.23.8) signed | 22172 | GitKraken (partial) |
+| [git-extras](https://github.com/tj/git-extras) | Shell | MIT | [7.5.0](https://github.com/tj/git-extras/releases/tag/7.5.0) signed | 18130 | none |
 | [git filter-repo](https://github.com/newren/git-filter-repo) | Python | Other | [v2.47.0](https://github.com/newren/git-filter-repo/releases/tag/v2.47.0) | 13689 | Git (partial) |
 | [tig](https://github.com/jonas/tig) | C | GPL-2.0 | [tig-2.6.1](https://github.com/jonas/tig/releases/tag/tig-2.6.1) signed | 13405 | Sourcetree (partial), GitKraken (partial) |
 | [ungit](https://github.com/FredrikNoren/ungit) | JavaScript | MIT | [v1.5.30](https://github.com/FredrikNoren/ungit/releases/tag/v1.5.30) | 10621 | Sourcetree (partial) |
-| [Sapling](https://github.com/meta/sapling) | Rust | GPL-2.0 | [0.2.20261103-145137+6282ac56](https://github.com/meta/sapling/releases/tag/0.2.20261103-145137%2B6282ac56) | 7299 | Git (partial) |
+| [Sapling](https://github.com/meta/sapling) | Rust | GPL-2.0 | [0.2.20261103-145137+6282ac56](https://github.com/meta/sapling/releases/tag/0.2.20261103-145137%2B6282ac56) | 7297 | Git (partial) |
 | [Magit](https://github.com/magit/magit) | Emacs Lisp | GPL-3.0 | [v4.7.2](https://github.com/magit/magit/releases/tag/v4.7.2) signed | 7272 | GitKraken (partial), Sourcetree (partial) |
-| [SourceGit](https://github.com/sourcegit-org/sourcegit) | C# | MIT | [v2026.26](https://github.com/sourcegit-org/sourcegit/releases/tag/v2026.26) | 6965 | Sourcetree (full), GitKraken (partial) |
+| [SourceGit](https://github.com/sourcegit-org/sourcegit) | C# | MIT | [v2026.26](https://github.com/sourcegit-org/sourcegit/releases/tag/v2026.26) | 6970 | Sourcetree (full), GitKraken (partial) |
 | [gitu](https://github.com/altsem/gitu) | Rust | MIT | [v0.44.0](https://github.com/altsem/gitu/releases/tag/v0.44.0) | 3000 | Magit (partial) |
-| [Gitnuro](https://github.com/JetpackDuba/Gitnuro) | Kotlin | GPL-3.0 | [2.3.0](https://github.com/JetpackDuba/Gitnuro/releases/tag/2.3.0) | 2913 | GitKraken (partial) |
+| [Gitnuro](https://github.com/JetpackDuba/Gitnuro) | Kotlin | GPL-3.0 | [2.3.0](https://github.com/JetpackDuba/Gitnuro/releases/tag/2.3.0) | 2914 | GitKraken (partial) |
 | [Git Cola](https://github.com/git-cola/git-cola) | Python | GPL-2.0 | [v4.21.0](https://github.com/git-cola/git-cola/releases/tag/v4.21.0) signed | 2601 | Sourcetree (full) |
 | [Gittyup](https://github.com/Murmele/Gittyup) | C++ | MIT | [gittyup_v2.0.0](https://github.com/Murmele/Gittyup/releases/tag/gittyup_v2.0.0) signed | 2357 | Sourcetree (full) |
-| [jjui](https://github.com/idursun/jjui) | Go | MIT | [v0.10.14](https://github.com/idursun/jjui/releases/tag/v0.10.14) signed | 2268 | none |
+| [jjui](https://github.com/idursun/jjui) | Go | MIT | [v0.10.14](https://github.com/idursun/jjui/releases/tag/v0.10.14) signed | 2267 | none |
 
 [All categories](../README.md#catalog)

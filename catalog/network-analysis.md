@@ -4,9 +4,9 @@ Capture and inspect network traffic and scan hosts.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Python | MIT | [v12.3.2](https://github.com/mitmproxy/mitmproxy/releases/tag/v12.3.2) | 48246 | Burp Suite (partial) |
-| [Nmap](https://github.com/nmap/nmap) | C | Other | [v7.992](https://github.com/nmap/nmap/releases/tag/v7.992) | 14415 | none |
-| [Wireshark](https://github.com/wireshark/wireshark) | C | GPL-2.0 | [v5.0.1](https://github.com/wireshark/wireshark/releases/tag/v5.0.1) signed | 10763 | none |
-| [tcpdump](https://github.com/the-tcpdump-group/tcpdump) | C | Other | [tcpdump-4.99.7](https://github.com/the-tcpdump-group/tcpdump/releases/tag/tcpdump-4.99.7) | 3296 | none |
+| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Python | MIT | [v12.3.2](https://github.com/mitmproxy/mitmproxy/releases/tag/v12.3.2) | 48250 | Burp Suite (partial) |
+| [Nmap](https://github.com/nmap/nmap) | C | Other | [v7.992](https://github.com/nmap/nmap/releases/tag/v7.992) | 14414 | none |
+| [Wireshark](https://github.com/wireshark/wireshark) | C | GPL-2.0 | [v5.0.1](https://github.com/wireshark/wireshark/releases/tag/v5.0.1) signed | 10762 | none |
+| [tcpdump](https://github.com/the-tcpdump-group/tcpdump) | C | Other | [tcpdump-4.99.7](https://github.com/the-tcpdump-group/tcpdump/releases/tag/tcpdump-4.99.7) | 3295 | none |
 
 [All categories](../README.md#catalog)

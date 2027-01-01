@@ -5,10 +5,10 @@ Collect, transform and ship logs and events.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Vector](https://github.com/vectordotdev/vector) | Rust | MPL-2.0 | [v0.64.0](https://github.com/vectordotdev/vector/releases/tag/v0.64.0) signed | 23243 | Logstash (full), Fluentd (full) |
-| [Logstash](https://github.com/elastic/logstash) | Java | Other | [v9.6.0](https://github.com/elastic/logstash/releases/tag/v9.6.0) signed | 14993 | none |
-| [Fluentd](https://github.com/fluent/fluentd) | Ruby | Apache-2.0 | [v1.20.1](https://github.com/fluent/fluentd/releases/tag/v1.20.1) | 13658 | Logstash (full) |
-| [Beats](https://github.com/elastic/beats) | Go | Other | [v9.6.0](https://github.com/elastic/beats/releases/tag/v9.6.0) signed | 12658 | Logstash (partial) |
-| [Fluent Bit](https://github.com/fluent/fluent-bit) | C | Apache-2.0 | [v5.2.3](https://github.com/fluent/fluent-bit/releases/tag/v5.2.3) | 8286 | Logstash (full), Fluentd (full) |
+| [Logstash](https://github.com/elastic/logstash) | Java | Other | [v9.6.0](https://github.com/elastic/logstash/releases/tag/v9.6.0) signed | 14995 | none |
+| [Fluentd](https://github.com/fluent/fluentd) | Ruby | Apache-2.0 | [v1.20.1](https://github.com/fluent/fluentd/releases/tag/v1.20.1) | 13659 | Logstash (full) |
+| [Beats](https://github.com/elastic/beats) | Go | Other | [v9.6.0](https://github.com/elastic/beats/releases/tag/v9.6.0) signed | 12657 | Logstash (partial) |
+| [Fluent Bit](https://github.com/fluent/fluent-bit) | C | Apache-2.0 | [v5.2.3](https://github.com/fluent/fluent-bit/releases/tag/v5.2.3) | 8287 | Logstash (full), Fluentd (full) |
 | [OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector) | Go | Apache-2.0 | [v0.167.0](https://github.com/open-telemetry/opentelemetry-collector/releases/tag/v0.167.0) signed | 7938 | Logstash (partial), Fluentd (partial) |
 | [Grafana Alloy](https://github.com/grafana/alloy) | Go | Apache-2.0 | [v1.23.0](https://github.com/grafana/alloy/releases/tag/v1.23.0) signed | 3819 | OpenTelemetry Collector (full) |
 | [syslog-ng](https://github.com/syslog-ng/syslog-ng) | C | Other | [syslog-ng-4.13.1](https://github.com/syslog-ng/syslog-ng/releases/tag/syslog-ng-4.13.1) signed | 2387 | rsyslog (full) |

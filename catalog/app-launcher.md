@@ -4,10 +4,10 @@ Open apps and files and run commands from the keyboard.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [PowerToys](https://github.com/microsoft/PowerToys) | C | MIT | [v0.103.3622](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622) | 143365 | Raycast (partial), Alfred (partial) |
-| [Wox](https://github.com/Wox-launcher/Wox) | Go | GPL-3.0 | [v2.5.4](https://github.com/Wox-launcher/Wox/releases/tag/v2.5.4) | 27890 | Raycast (full), Alfred (full) |
-| [rofi](https://github.com/davatorium/rofi) | C | Other | [2.1.2](https://github.com/davatorium/rofi/releases/tag/2.1.2) | 16629 | Alfred (partial) |
-| [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | C# | MIT | [v2.1.4](https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.4) signed | 16528 | Raycast (full), Alfred (full) |
+| [PowerToys](https://github.com/microsoft/PowerToys) | C | MIT | [v0.103.3622](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622) | 143386 | Raycast (partial), Alfred (partial) |
+| [Wox](https://github.com/Wox-launcher/Wox) | Go | GPL-3.0 | [v2.5.4](https://github.com/Wox-launcher/Wox/releases/tag/v2.5.4) | 27891 | Raycast (full), Alfred (full) |
+| [rofi](https://github.com/davatorium/rofi) | C | Other | [2.1.2](https://github.com/davatorium/rofi/releases/tag/2.1.2) | 16628 | Alfred (partial) |
+| [Flow Launcher](https://github.com/Flow-Launcher/Flow.Launcher) | C# | MIT | [v2.1.4](https://github.com/Flow-Launcher/Flow.Launcher/releases/tag/v2.1.4) signed | 16527 | Raycast (full), Alfred (full) |
 | [Vicinae](https://github.com/vicinaehq/vicinae) | C++ | GPL-3.0 | [v0.31.3](https://github.com/vicinaehq/vicinae/releases/tag/v0.31.3) | 11094 | Raycast (partial) |
 | [Cerebro](https://github.com/cerebroapp/cerebro) | JavaScript | MIT | [v0.11.0](https://github.com/cerebroapp/cerebro/releases/tag/v0.11.0) | 8575 | Alfred (partial) |
 | [Albert](https://github.com/albertlauncher/albert) | C++ | Other | [v35.2.0](https://github.com/albertlauncher/albert/releases/tag/v35.2.0) | 8022 | Raycast (full), Alfred (full) |

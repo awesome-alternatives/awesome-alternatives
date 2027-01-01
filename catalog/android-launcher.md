@@ -4,10 +4,10 @@ Replace the Android home screen and app drawer.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) | Java | Other | [1.2.0.1884](https://github.com/LawnchairLauncher/lawnchair/releases/tag/1.2.0.1884) signed | 14396 | Nova Launcher (partial) |
+| [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) | Java | Other | [1.2.0.1884](https://github.com/LawnchairLauncher/lawnchair/releases/tag/1.2.0.1884) signed | 14401 | Nova Launcher (partial) |
 | [Kvaesitso](https://github.com/MM2-0/Kvaesitso) | Kotlin | GPL-3.0 | [v1.42.2](https://github.com/MM2-0/Kvaesitso/releases/tag/v1.42.2) signed | 5590 | Niagara Launcher (partial), Nova Launcher (partial) |
-| [Olauncher](https://github.com/tanujnotes/Olauncher) | Kotlin | GPL-3.0 | [v6.9.17](https://github.com/tanujnotes/Olauncher/releases/tag/v6.9.17) | 4106 | Niagara Launcher (partial) |
-| [KISS Launcher](https://github.com/Neamar/KISS) | Java | GPL-3.0 | [v3.30.4](https://github.com/Neamar/KISS/releases/tag/v3.30.4) signed | 3617 | Niagara Launcher (partial) |
+| [Olauncher](https://github.com/tanujnotes/Olauncher) | Kotlin | GPL-3.0 | [v6.9.17](https://github.com/tanujnotes/Olauncher/releases/tag/v6.9.17) | 4107 | Niagara Launcher (partial) |
+| [KISS Launcher](https://github.com/Neamar/KISS) | Java | GPL-3.0 | [v3.30.4](https://github.com/Neamar/KISS/releases/tag/v3.30.4) signed | 3618 | Niagara Launcher (partial) |
 | [Neo Launcher](https://github.com/NeoApplications/Neo-Launcher) | Java | GPL-3.0 | [1.1.1](https://github.com/NeoApplications/Neo-Launcher/releases/tag/1.1.1) | 2203 | Nova Launcher (partial) |
 
 [All categories](../README.md#catalog)
