@@ -18,6 +18,7 @@ const unindexed = new Set([...unindexedPaths(catalog.tools), ...bannedPaths(cata
 export default defineConfig({
   site: SITE,
   trailingSlash: "always",
+  build: { concurrency: 4 },
   i18n: {
     defaultLocale: "en",
     locales: ["en", "fr", "es", "de", "pt", "ja", "id"],
