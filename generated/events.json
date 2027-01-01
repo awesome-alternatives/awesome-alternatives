@@ -12443,7 +12443,6 @@
   {"type":"released","slug":"rsshub","at":"2026-12-29T12:18:15.731Z","commit":"858763db9443e7ebb669b97acffec46a847a005e","from":"v2026.12.29-9040.ga965ca0","to":"v2026.12.29-9041.gec3174f"},
   {"type":"released","slug":"sveltia-cms","at":"2026-12-29T12:18:15.731Z","commit":"858763db9443e7ebb669b97acffec46a847a005e","from":"v5.26.2","to":"v5.26.3"},
   {"type":"released","slug":"vim","at":"2026-12-29T12:18:15.731Z","commit":"858763db9443e7ebb669b97acffec46a847a005e","from":"v9.2.1619","to":"v9.2.1622"},
-  {"type":"released","slug":"lfsx","at":"2026-12-29T14:13:09.592Z","commit":"e3c23bc9c16484784ccc2892738b0332690021a8","from":"site@2026.12.27","to":"site@2026.12.28"},
   {"type":"renamed","slug":"agent-qa","at":"2026-12-30T05:17:48.669Z","commit":"9f5408735d7987f51f494be65e3179fc29330cc7","from":"vostride/agent-qa","to":"vostride/vostride"},
   {"type":"released","slug":"agenta","at":"2026-12-30T05:17:48.669Z","commit":"9f5408735d7987f51f494be65e3179fc29330cc7","from":"v0.133.9","to":"v0.133.10"},
   {"type":"released","slug":"agentschat","at":"2026-12-30T05:17:48.669Z","commit":"9f5408735d7987f51f494be65e3179fc29330cc7","from":"0.36.45","to":"0.36.46"},
@@ -12909,5 +12908,6 @@
   {"type":"released","slug":"zigbee2mqtt","at":"2027-01-01T11:44:48.059Z","commit":null,"from":"2.14.4","to":"2.15.0"},
   {"type":"released","slug":"zoraxy","at":"2027-01-01T11:44:48.059Z","commit":null,"from":"v3.3.6-rc1","to":"v3.3.6-rc2"},
   {"type":"released","slug":"lfsx","at":"2027-01-01T13:03:10.446Z","commit":null,"from":"site@2026.12.37","to":"site@2027.1.1"},
-  {"type":"released","slug":"stashden","at":"2027-01-01T13:50:55.909Z","commit":null,"from":"v0.66.1","to":"v0.67.0"}
+  {"type":"released","slug":"stashden","at":"2027-01-01T13:50:55.909Z","commit":null,"from":"v0.66.1","to":"v0.67.0"},
+  {"type":"released","slug":"lfsx","at":"2027-01-01T14:02:55.209Z","commit":null,"from":"site@2027.1.1","to":"v1.26.154"}
 ]
