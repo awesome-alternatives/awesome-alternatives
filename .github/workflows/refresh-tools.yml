@@ -106,8 +106,7 @@ jobs:
     if: ${{ !cancelled() && needs.plan.result == 'success' && needs.plan.outputs.slugs != '[]' }}
     runs-on: ubuntu-latest
     permissions:
-      contents: write
-      actions: write
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -123,9 +122,14 @@ jobs:
           pattern: entry-*
           merge-multiple: true
           path: ${{ runner.temp }}/entries
+      - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+        id: write
+        with:
+          client-id: ${{ vars.WRITE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.WRITE_APP_PRIVATE_KEY }}
       - name: Commit the refreshed entries
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.write.outputs.token }}
           SLUGS: ${{ join(fromJSON(needs.plan.outputs.slugs), ' ') }}
         run: |
           scripts/ci/push-catalog.sh "chore(catalog): refresh $SLUGS" node scripts/refresh-merge.ts "$RUNNER_TEMP/entries"
