@@ -90,7 +90,13 @@ export function nameOf(slug: string): string {
   return toolBySlug(slug)?.name ?? productBySlug(slug)?.name ?? slug;
 }
 
-export function targets(): Target[] {
+let rankedTargets: readonly Target[] | undefined;
+
+export function targets(): readonly Target[] {
+  return (rankedTargets ??= rankTargets());
+}
+
+function rankTargets(): Target[] {
   const slugs = new Set(tools.flatMap((t) => t.replaces.map((r) => r.tool)));
   return [...slugs]
     .map((slug) => {
