@@ -1,9 +1,20 @@
+FROM rust:1-slim-trixie@sha256:f47a8de237dcbb0b0ce1099901e60a89728e3d51f24e664b40e947171538ade7 AS manifests
+WORKDIR /src
+COPY Cargo.toml Cargo.lock ./
+RUN sed -i '/^\[package\]/,/^$/ s/^version = .*/version = "0.0.0"/' Cargo.toml \
+ && sed -i '/^name = "awesome-alternatives-api"$/{n;s/^version = .*/version = "0.0.0"/}' Cargo.lock
+
 FROM rust:1-slim-trixie@sha256:f47a8de237dcbb0b0ce1099901e60a89728e3d51f24e664b40e947171538ade7 AS build
 RUN apt-get update && apt-get install -y --no-install-recommends g++ && rm -rf /var/lib/apt/lists/*
 WORKDIR /src
+COPY --from=manifests /src/Cargo.toml /src/Cargo.lock ./
+RUN mkdir src \
+ && echo 'fn main() {}' > src/main.rs \
+ && cargo build --release --locked \
+ && rm -rf src
 COPY Cargo.toml Cargo.lock ./
 COPY src ./src
-RUN cargo build --release --locked
+RUN touch src/main.rs && cargo build --release --locked
 ENV FASTEMBED_CACHE_DIR=/models
 RUN ./target/release/awesome-alternatives-api fetch-model
 
