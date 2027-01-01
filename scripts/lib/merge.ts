@@ -46,17 +46,21 @@ export function onlyListed(snapshot: Snapshot, { tools: listed }: ListedCatalog)
   return { ...snapshot, owners, tools };
 }
 
-export function rebaseSnapshot(base: Snapshot, refreshed: Snapshot, current: Snapshot): Snapshot {
-  const before = new Map(base.tools.map((t) => [t.slug, t]));
-  const ours = new Map(refreshed.tools.map((t) => [t.slug, t]));
-  const theirs = new Map(current.tools.map((t) => [t.slug, t]));
-  const tools = [...new Set([...ours.keys(), ...theirs.keys()])].flatMap((slug) => {
-    const changedSinceBase = !isDeepStrictEqual(before.get(slug), theirs.get(slug));
-    return (changedSinceBase ? theirs : ours).get(slug) ?? [];
+function threeWay<T>(base: ReadonlyMap<string, T>, ours: ReadonlyMap<string, T>, theirs: ReadonlyMap<string, T>): [string, T][] {
+  return [...new Set([...ours.keys(), ...theirs.keys()])].flatMap((key): [string, T][] => {
+    const changedSinceBase = !isDeepStrictEqual(base.get(key), theirs.get(key));
+    const value = (changedSinceBase ? theirs : ours).get(key);
+    return value === undefined ? [] : [[key, value]];
   });
+}
+
+export function rebaseSnapshot(base: Snapshot, refreshed: Snapshot, current: Snapshot): Snapshot {
+  const bySlug = ({ tools }: Snapshot) => new Map(tools.map((t) => [t.slug, t]));
+  const byLogin = ({ owners }: Snapshot) => new Map(Object.entries(owners));
+  const tools = threeWay(bySlug(base), bySlug(refreshed), bySlug(current)).map(([, tool]) => tool);
   return {
-    checkedAt: refreshed.checkedAt,
-    owners: { ...current.owners, ...refreshed.owners },
+    checkedAt: current.checkedAt > refreshed.checkedAt ? current.checkedAt : refreshed.checkedAt,
+    owners: Object.fromEntries(threeWay(byLogin(base), byLogin(refreshed), byLogin(current))),
     tools: tools.sort((a, b) => a.slug.localeCompare(b.slug)),
   };
 }
