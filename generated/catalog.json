@@ -284831,27 +284831,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2027-01-01T13:49:54Z",
+        "pushedAt": "2027-01-01T15:52:40Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-12-02T13:50:31.141Z"
+        "since": "2026-12-02T15:53:22.747Z"
       },
       "starHistory": {
         "from": "2026-12-01",
         "stars": [2,2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2]
       },
       "release": {
-        "tag": "v0.67.0",
-        "publishedAt": "2027-01-01T13:49:55Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.67.0",
+        "tag": "v0.67.1",
+        "publishedAt": "2027-01-01T15:52:42Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.67.1",
         "source": "release",
         "signed": false,
-        "tagOid": "bceab62cb5759256a48ce800ce4c44a5bb567335"
+        "tagOid": "9346596fcd95a25847398b34ae07e5bf3e3311eb"
       },
       "releases": [
+        {
+          "tag": "v0.67.1",
+          "name": "fix(site): keep the document when switching language (#723)",
+          "publishedAt": "2027-01-01T15:52:42Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.67.1",
+          "prerelease": false
+        },
         {
           "tag": "v0.67.0",
           "name": "feat(site): use the ui-ng language picker (#721)",
@@ -284878,13 +284885,6 @@
           "name": "feat(site): rebuild the homepage around real product screenshots (#700)",
           "publishedAt": "2026-12-31T09:26:46Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.65.0",
-          "prerelease": false
-        },
-        {
-          "tag": "v0.64.7",
-          "name": "refactor(web): declare english message keys by namespace (#702)",
-          "publishedAt": "2026-12-30T21:09:15Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.64.7",
           "prerelease": false
         }
       ],
