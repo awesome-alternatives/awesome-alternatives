@@ -80,11 +80,17 @@ a short real query like "todo list". A reading without a target is kept only whe
 0.50 or more, or when a word of the query starts a word of the catalog's tool texts. Otherwise it
 keeps no result and the site shows its no-result state.
 
-At startup the whole catalog is embedded, in batches of 16 texts. The ONNX session pads each batch
-to its longest text and holds the raw output of every batch until the call returns, so one call
-over the whole catalog made the startup peak grow steeply with the number of tools. Batching
-flattens most of that slope, though not all of it: ONNX Runtime's arena does not shrink between
-runs. The stored vectors are 384 floats, about 1.5 KB per tool, and are not affected.
+The image carries the catalog's vectors: its build runs `embed-catalog`, which embeds the published
+catalog and writes the vectors to `EMBEDDINGS_PATH`, keyed by the SHA-256 of each text. Startup reads
+them and embeds only the texts the file lacks, those changed since the image was built. Without the
+file, or with one that cannot be read or comes from another model, startup logs a warning and embeds
+the whole catalog.
+
+Texts go through the model in batches of 16. The ONNX session pads each batch to its longest text
+and holds the raw output of every batch until the call returns, so one call over the whole catalog
+made the peak grow steeply with the number of tools. Batching flattens most of that slope, though not
+all of it: ONNX Runtime's arena does not shrink between runs. The stored vectors are 384 floats,
+about 1.5 KB per tool, and are not affected.
 
 The catalog is fetched again every `CATALOG_REFRESH_SECS`. When its revision, the digest of the
 document, is the one already loaded, nothing is rebuilt and the search cache is kept. When it
@@ -388,8 +394,8 @@ are turned away at once and barely count, and a search waiting for the model is 
 request instead of running later. The one embedding already running when its request times out
 still finishes, but nothing counts it, so it never holds a rollout back.
 
-The startup embedding pass runs before the listener is bound, so nothing answers on the port until
-the process is ready. That is what a `startupProbe` on `/quiesce` is for; a `readinessProbe` can
+The startup indexing runs before the listener is bound, so nothing answers on the port until the
+process is ready. That is what a `startupProbe` on `/quiesce` is for; a `readinessProbe` can
 use it too, as long as it reads `ready` rather than the status code, which also goes to `409` while
 requests are in flight.
 
@@ -400,6 +406,7 @@ requests are in flight.
 | `BIND` | `0.0.0.0:3000` | |
 | `CATALOG_SOURCE` | the catalog on `main`, from raw.githubusercontent.com | An `https://` URL or a file path. |
 | `CATALOG_REFRESH_SECS` | `3600` | A failed refresh keeps the previous catalog, and an unchanged one keeps the index and the search cache. |
+| `EMBEDDINGS_PATH` | unset, `/embeddings.json` in the image | Vectors computed ahead by `embed-catalog`, which writes them here from `CATALOG_SOURCE`. Read once at startup. |
 | `SEARCHES_PER_MINUTE` | `20` | Per client IP, per /64 for IPv6. |
 | `MCP_SEARCHES_PER_MINUTE` | `20` | The MCP `search` tool's own limit, per client IP and per /64 for IPv6, counted apart from `SEARCHES_PER_MINUTE`. The other MCP tools have none. |
 | `DETAILS_PER_MINUTE` | `30` | Per client IP (per /64 for IPv6), shared by `/v1/tools/{slug}/readme`, `/security` and `/history`. |

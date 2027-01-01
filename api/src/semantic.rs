@@ -115,6 +115,10 @@ fn entries(described: Vec<(String, String)>, vectors: &Vectors) -> Result<Vec<En
         .collect()
 }
 
+pub fn texts(tools: &[Tool], products: &[Product], vocabulary: &Vocabulary) -> Vec<String> {
+    Texts::of(tools, products, vocabulary).missing(&Vectors::new())
+}
+
 impl Index {
     pub async fn build(
         model: &Model,
@@ -124,8 +128,16 @@ impl Index {
         previous: Option<&Index>,
     ) -> Result<Self, EmbedError> {
         let texts = Texts::of(tools, products, vocabulary);
-        let known = previous.map(Index::vectors).unwrap_or_default();
-        let missing = texts.missing(&known);
+        let mut known = previous.map(Index::vectors).unwrap_or_default();
+        let (recalled, missing): (Vec<_>, Vec<_>) = texts
+            .missing(&known)
+            .into_iter()
+            .partition(|text| model.precomputed(text).is_some());
+        known.extend(
+            recalled
+                .iter()
+                .filter_map(|text| Some((text.as_str(), model.precomputed(text)?))),
+        );
         let embedded = model.embed(&missing).await?;
         let index = texts.index(model.thresholds(), known, &missing, &embedded)?;
         tracing::info!(
