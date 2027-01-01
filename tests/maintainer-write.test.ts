@@ -133,6 +133,12 @@ describe("the edit date of an entry", () => {
     }
   });
 
+  it("knows the identity the refresh commits are pushed with", async () => {
+    const script = await readFile(new URL("../scripts/ci/push-catalog.sh", import.meta.url), "utf8");
+    const pushed = /git config user\.email "([^"]+)"/.exec(script)?.[1];
+    assert.ok(REFRESH_COMMITTERS.includes(pushed ?? ""));
+  });
+
   it("counts a commit by anyone else as an edit, even when it carries the same trailer", async () => {
     const { git } = await repository();
     git(["commit", "--quiet", "-am", message], "2026-09-20T00:00:00Z", "someone@example.com");
