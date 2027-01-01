@@ -1,0 +1,5 @@
+name: Mintlify
+homepage: https://www.mintlify.com
+vendor: Mintlify
+category: documentation-site
+description: Hosted documentation platform that builds a site from MDX files in a Git repository, with a web editor and an API playground.
