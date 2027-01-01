@@ -20,5 +20,6 @@ Turn Markdown into a searchable documentation site.
 | [dumi](https://github.com/umijs/dumi) | JavaScript | MIT | [v2.4.59](https://github.com/umijs/dumi/releases/tag/v2.4.59) | 3800 | Docusaurus (partial) |
 | [VuePress](https://github.com/vuepress/core) | TypeScript | MIT | [v2.0.0-rc.33](https://github.com/vuepress/core/releases/tag/v2.0.0-rc.33) | 2835 | Docusaurus (full) |
 | [Rspress](https://github.com/web-infra-dev/rspress) | TypeScript | MIT | [v2.2.1](https://github.com/web-infra-dev/rspress/releases/tag/v2.2.1) signed | 2386 | Docusaurus (full) |
+| [Nibleaf](https://github.com/lord007tn/nibleaf) | TypeScript | AGPL-3.0 | [v0.3.0](https://github.com/lord007tn/nibleaf/releases/tag/v0.3.0) | 11 | GitBook (full), Mintlify (partial), ReadMe (partial) |
 
 [All categories](../README.md#catalog)

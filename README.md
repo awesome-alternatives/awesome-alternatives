@@ -117,7 +117,7 @@ in Rust"), is on [awesome-alternatives.com](https://awesome-alternatives.com).
 | [Graph databases](catalog/graph-database.md) | 13 | Databases storing nodes and the relationships between them, queried by traversing the graph. |
 | [Event streaming](catalog/message-streaming.md) | 15 | Durable, partitioned logs for events and messages. |
 | [Web servers and reverse proxies](catalog/reverse-proxy.md) | 31 | Serve sites, terminate TLS and route traffic to services. |
-| [Documentation site generators](catalog/documentation-site.md) | 16 | Turn Markdown into a searchable documentation site. |
+| [Documentation site generators](catalog/documentation-site.md) | 17 | Turn Markdown into a searchable documentation site. |
 | [Static site generators](catalog/static-site-generator.md) | 15 | Build websites from templates and content files. |
 | [Python type checkers](catalog/python-type-checker.md) | 5 | Check Python type annotations before the code runs. |
 | [Node.js web frameworks](catalog/node-web-framework.md) | 8 | Routing and middleware for HTTP servers in JavaScript and TypeScript. |

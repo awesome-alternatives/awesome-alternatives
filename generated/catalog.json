@@ -1,8 +1,8 @@
 {
   "stats": {
-    "tools": 2770,
+    "tools": 2771,
     "categories": 344,
-    "targets": 928,
+    "targets": 929,
     "verified": 6
   },
   "checkedAt": "2027-01-01T05:17:53.604Z",
@@ -19798,6 +19798,14 @@
       "bio": "A Musical Software Synthesizer",
       "website": "http://zynaddsubfx.sf.net",
       "url": "https://github.com/zynaddsubfx"
+    },
+    "lord007tn": {
+      "login": "lord007tn",
+      "kind": "user",
+      "name": "Raed Bahri",
+      "bio": "I'm a simple guy I see problem I google it.",
+      "website": "https://raedbahri.com",
+      "url": "https://github.com/lord007tn"
     }
   },
   "tools": [
@@ -201110,6 +201118,131 @@
       ]
     },
     {
+      "slug": "nibleaf",
+      "name": "Nibleaf",
+      "repository": "https://github.com/lord007tn/nibleaf",
+      "category": "documentation-site",
+      "replaces": [
+        {
+          "tool": "gitbook",
+          "fit": "full",
+          "note": "Browser editor over Markdown with Git sync, published as a hosted or self-hosted documentation site; imports a GitBook space from its Git Sync repository."
+        },
+        {
+          "tool": "mintlify",
+          "fit": "partial",
+          "note": "Documentation site with a browser editor, Git sync, search and OpenAPI reference pages; pages cannot use custom React components."
+        },
+        {
+          "tool": "readme",
+          "fit": "partial",
+          "note": "Guides with OpenAPI 3 reference pages and try-it; no API usage metrics or developer dashboard."
+        }
+      ],
+      "affiliation": null,
+      "website": "https://nibleaf.com",
+      "path": null,
+      "addedAt": "2027-01-01T11:43:15.000Z",
+      "editedAt": "2027-01-01T11:43:15.000Z",
+      "factsChangedAt": null,
+      "repo": {
+        "fullName": "lord007tn/nibleaf",
+        "description": "Open-source documentation platform with a visual Markdown editor, Arabic/RTL support, search, and self-hosting.",
+        "homepage": "https://nibleaf.com",
+        "language": "TypeScript",
+        "license": "AGPL-3.0",
+        "stars": 11,
+        "forks": 4,
+        "topics": [
+          "arabic",
+          "docker",
+          "documentation",
+          "documentation-platform",
+          "documentation-site",
+          "documentation-tool",
+          "gitbook-alternative",
+          "help-center",
+          "knowledge-base",
+          "markdown",
+          "mcp-server",
+          "mdx",
+          "open-source",
+          "rtl",
+          "self-hosted",
+          "technical-writing",
+          "typescript"
+        ],
+        "databaseId": 1285590792,
+        "archived": false,
+        "fork": false,
+        "private": false,
+        "createdAt": "2026-07-01T00:53:27Z",
+        "pushedAt": "2027-01-01T11:40:56Z",
+        "defaultBranch": "main"
+      },
+      "trend": null,
+      "starHistory": {
+        "from": "2027-01-01",
+        "stars": [11]
+      },
+      "release": {
+        "tag": "v0.3.0",
+        "publishedAt": "2027-01-01T00:33:04Z",
+        "url": "https://github.com/lord007tn/nibleaf/releases/tag/v0.3.0",
+        "source": "release",
+        "signed": false,
+        "tagOid": "27fe4ae954d1a1da35da79b268675159b281f386"
+      },
+      "releases": [
+        {
+          "tag": "v0.3.0",
+          "name": "Nibleaf v0.3.0",
+          "publishedAt": "2027-01-01T00:33:04Z",
+          "url": "https://github.com/lord007tn/nibleaf/releases/tag/v0.3.0",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.2.1",
+          "name": "Nibleaf v0.2.1",
+          "publishedAt": "2026-11-08T17:49:03Z",
+          "url": "https://github.com/lord007tn/nibleaf/releases/tag/v0.2.1",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.1.2",
+          "name": "Integrate Nibleaf platform features and stateful setup UX &nbsp;-&nbsp; by @lord007tn in <samp>(697c9)</samp>",
+          "publishedAt": "2026-08-22T20:25:25Z",
+          "url": "https://github.com/lord007tn/nibleaf/releases/tag/v0.1.2",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.1.1",
+          "name": "Harden cloud deployment and admin onboarding &nbsp;-&nbsp; by @lord007tn <samp>(cd7de)</samp>",
+          "publishedAt": "2026-08-15T18:16:15Z",
+          "url": "https://github.com/lord007tn/nibleaf/releases/tag/v0.1.1",
+          "prerelease": false
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "DB-backed branches (git-style) — schema, server, editor switcher &nbsp;-&nbsp; by @lord007tn and Claude Opus 4.8 <samp>…",
+          "publishedAt": "2026-07-09T01:38:24Z",
+          "url": "https://github.com/lord007tn/nibleaf/releases/tag/v0.1.0",
+          "prerelease": false
+        }
+      ],
+      "contributors": {
+        "count": 1,
+        "capped": true
+      },
+      "platforms": [],
+      "maintainerVerified": false,
+      "verifiedAt": null,
+      "flags": [],
+      "terms": "open",
+      "capabilities": {},
+      "deploy": []
+    },
+    {
       "slug": "nifi",
       "name": "Apache NiFi",
       "repository": "https://github.com/apache/nifi",
@@ -339530,6 +339663,14 @@
       "slug": "bolt-new"
     },
     {
+      "name": "BOOX NeoReader",
+      "homepage": "https://help.boox.com/653d4/609a8/e1e9a",
+      "vendor": "BOOX",
+      "category": "ebook-reader",
+      "description": "The built-in reader on BOOX e-ink devices for reading and annotating ebooks and PDFs.",
+      "slug": "boox-neoreader"
+    },
+    {
       "name": "Box",
       "homepage": "https://www.box.com",
       "vendor": "Box",
@@ -341088,6 +341229,14 @@
       "category": "personal-finance",
       "description": "Intuit's budgeting and expense tracking app, discontinued in 2024 with its users moved to Credit Karma.",
       "slug": "mint"
+    },
+    {
+      "name": "Mintlify",
+      "homepage": "https://www.mintlify.com",
+      "vendor": "Mintlify",
+      "category": "documentation-site",
+      "description": "Hosted documentation platform that builds a site from MDX files in a Git repository, with a web editor and an API playground.",
+      "slug": "mintlify"
     },
     {
       "name": "Miro",
