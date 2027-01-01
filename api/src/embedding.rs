@@ -4,9 +4,12 @@ use std::sync::{Arc, Mutex};
 use fastembed::{EmbeddingModel, TextEmbedding, TextInitOptions};
 use tokio::task::JoinError;
 
+use crate::precomputed::Precomputed;
+
 pub type Vector = Vec<f32>;
 
 pub const BATCH: NonZeroUsize = NonZeroUsize::new(16).expect("16 is not zero");
+const LOCAL: EmbeddingModel = EmbeddingModel::ParaphraseMLMiniLML12V2Q;
 
 #[derive(Debug, thiserror::Error)]
 pub enum EmbedError {
@@ -34,9 +37,12 @@ pub trait Embedder: Send + Sync {
 pub struct LocalModel(Mutex<TextEmbedding>);
 
 impl LocalModel {
+    pub fn id() -> String {
+        format!("{LOCAL:?}")
+    }
+
     pub fn load() -> Result<Self, EmbedError> {
-        let options = TextInitOptions::new(EmbeddingModel::ParaphraseMLMiniLML12V2Q)
-            .with_show_download_progress(false);
+        let options = TextInitOptions::new(LOCAL).with_show_download_progress(false);
         TextEmbedding::try_new(options)
             .map(|model| Self(Mutex::new(model)))
             .map_err(|e| EmbedError::Model(e.to_string()))
@@ -65,6 +71,7 @@ impl Embedder for LocalModel {
 pub struct Model {
     embedder: Arc<dyn Embedder>,
     turn: Arc<tokio::sync::Mutex<()>>,
+    precomputed: Precomputed,
 }
 
 impl Model {
@@ -72,7 +79,19 @@ impl Model {
         Self {
             embedder,
             turn: Arc::default(),
+            precomputed: Precomputed::default(),
         }
+    }
+
+    pub fn with_precomputed(self, precomputed: Precomputed) -> Self {
+        Self {
+            precomputed,
+            ..self
+        }
+    }
+
+    pub fn precomputed(&self, text: &str) -> Option<&[f32]> {
+        self.precomputed.get(text)
     }
 
     pub fn thresholds(&self) -> Thresholds {

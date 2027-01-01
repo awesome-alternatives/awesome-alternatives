@@ -18,6 +18,7 @@ mod limits;
 mod mcp;
 mod memory;
 mod peer;
+mod precomputed;
 mod qualifiers;
 mod readme;
 mod refresh;
@@ -31,6 +32,7 @@ mod vocabulary;
 mod window;
 
 use std::net::SocketAddr;
+use std::path::Path;
 use std::sync::Arc;
 use std::time::Duration;
 
@@ -40,15 +42,17 @@ use tracing_subscriber::EnvFilter;
 
 use crate::config::Config;
 use crate::details::Details;
-use crate::embedding::{Embedder, LocalModel};
+use crate::embedding::{Embedder, LocalModel, Model};
 use crate::github_app::App;
 use crate::history::{History, Postgres};
 use crate::jev::JevClient;
 use crate::jev_budget::MeteredJev;
+use crate::precomputed::Precomputed;
 use crate::refresh::Refresh;
 use crate::search::Search;
 use crate::state::{AppState, Loaded, Reload};
 use crate::upstream::{Auth, Upstream};
+use crate::vocabulary::Vocabulary;
 
 const LIMITER_SWEEP: Duration = Duration::from_secs(60);
 const CONNECT_TIMEOUT: Duration = Duration::from_secs(5);
@@ -78,6 +82,9 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         .connect_timeout(CONNECT_TIMEOUT)
         .timeout(OUTBOUND_TIMEOUT)
         .build()?;
+    if std::env::args().nth(1).as_deref() == Some("embed-catalog") {
+        return embed_catalog(&config, &http).await;
+    }
     let catalog = catalog::load(&config.catalog_source, &http).await?;
     tracing::info!(tools = catalog.tools.len(), source = %config.catalog_source, "catalog loaded");
 
@@ -131,7 +138,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         embedder,
         config.search_cache_bytes,
         Arc::clone(&shared),
-    );
+    )
+    .with_precomputed(load_precomputed(config.embeddings_path.as_deref()));
     let loaded = Loaded::build(catalog, search.model(), None).await;
     let state = AppState::new(
         loaded,
@@ -187,6 +195,45 @@ async fn wait_quiescent(port: u16) -> Result<(), Box<dyn std::error::Error>> {
                 tracing::info!(%error, "the API no longer answers, nothing left to drain");
                 return Ok(());
             }
+        }
+    }
+}
+
+async fn embed_catalog(
+    config: &Config,
+    http: &reqwest::Client,
+) -> Result<(), Box<dyn std::error::Error>> {
+    let path = config
+        .embeddings_path
+        .as_deref()
+        .ok_or("EMBEDDINGS_PATH is not set")?;
+    let catalog = catalog::load(&config.catalog_source, http).await?;
+    let vocabulary = Vocabulary::of(&catalog.tools, &catalog.products, &catalog.categories);
+    let texts = semantic::texts(&catalog.tools, &catalog.products, &vocabulary);
+    let model = Model::new(Arc::new(LocalModel::load()?));
+    Precomputed::embed(&LocalModel::id(), &model, &texts)
+        .await?
+        .write(path)?;
+    tracing::info!(texts = texts.len(), path = %path.display(), "catalog embedded");
+    Ok(())
+}
+
+fn load_precomputed(path: Option<&Path>) -> Precomputed {
+    let Some(path) = path else {
+        return Precomputed::default();
+    };
+    match Precomputed::read(path, &LocalModel::id()) {
+        Ok(precomputed) => {
+            tracing::info!(vectors = precomputed.len(), "precomputed embeddings loaded");
+            precomputed
+        }
+        Err(error) => {
+            tracing::warn!(
+                %error,
+                path = %path.display(),
+                "precomputed embeddings unusable, embedding the whole catalog"
+            );
+            Precomputed::default()
         }
     }
 }

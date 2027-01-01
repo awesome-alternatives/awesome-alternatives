@@ -50,5 +50,8 @@ jobs:
           for _ in $(seq 1 180); do curl -sf localhost:3000/healthz && break; sleep 1; done
           docker logs api 2>&1 | tee api.log
           grep -q "local embedding model loaded" api.log
+          grep -q "precomputed embeddings loaded" api.log
+          embedded=$(sed 's/\x1b\[[0-9;]*m//g' api.log | sed -n 's/.*semantic index built embedded=\([0-9]*\).*/\1/p')
+          test "$embedded" -le 50
           curl -sf -X POST localhost:3000/v1/search -H 'content-type: application/json' -d '{"q":"generate a changelog from git history"}' | tee search.json
           grep -q '"interpretedBy":"local"' search.json
