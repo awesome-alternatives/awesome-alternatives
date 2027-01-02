@@ -12610,7 +12610,6 @@
   {"type":"released","slug":"stashden","at":"2026-12-30T20:38:04.863Z","commit":"2e267eb42fd1f7e0aa9fbebebfc79b04ce966eb1","from":"v0.64.4","to":"v0.64.5"},
   {"type":"released","slug":"stashden","at":"2026-12-30T20:48:58.607Z","commit":"4b1b61b39abc8779e686d64e1d8862dbda0f0452","from":"v0.64.5","to":"v0.64.6"},
   {"type":"released","slug":"stashden","at":"2026-12-30T21:10:45.033Z","commit":"76c3a6505c4b4d72a73c4972fe277be00ecc54c3","from":"v0.64.6","to":"v0.64.7"},
-  {"type":"released","slug":"lfsx","at":"2026-12-30T22:32:25.988Z","commit":"9c201e4d3cfaeafc7f4a11d77caa7079d0a51c1d","from":"site@2026.12.33","to":"site@2026.12.34"},
   {"type":"released","slug":"adonisjs","at":"2026-12-31T05:17:54.715Z","commit":"9872757805cbc43f5c014b09202bf8638f04a50a","from":"v7.7.2","to":"v7.7.3"},
   {"type":"released","slug":"agentschat","at":"2026-12-31T05:17:54.715Z","commit":"9872757805cbc43f5c014b09202bf8638f04a50a","from":"0.36.48","to":"0.36.49"},
   {"type":"released","slug":"apprise","at":"2026-12-31T05:17:54.715Z","commit":"9872757805cbc43f5c014b09202bf8638f04a50a","from":"v2.4.0","to":"v2.5.0"},
@@ -12952,5 +12951,6 @@
   {"type":"released","slug":"stashden","at":"2027-01-02T09:56:24.794Z","commit":null,"from":"v0.67.2","to":"v0.67.3"},
   {"type":"released","slug":"ferrflow","at":"2027-01-02T10:47:37.891Z","commit":null,"from":"v7.37.11","to":"v7.37.12"},
   {"type":"released","slug":"lfsx","at":"2027-01-02T10:48:36.159Z","commit":null,"from":"site@2027.1.3","to":"site@2027.1.4"},
-  {"type":"released","slug":"lfsx","at":"2027-01-02T10:58:39.415Z","commit":null,"from":"site@2027.1.4","to":"site@2027.1.5"}
+  {"type":"released","slug":"lfsx","at":"2027-01-02T10:58:39.415Z","commit":null,"from":"site@2027.1.4","to":"site@2027.1.5"},
+  {"type":"released","slug":"lfsx","at":"2027-01-02T11:35:26.538Z","commit":null,"from":"site@2027.1.5","to":"site@2027.1.6"}
 ]
