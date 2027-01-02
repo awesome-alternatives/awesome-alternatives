@@ -4,6 +4,12 @@ All notable changes to `api` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.5] - 2027-01-02
+
+### Refactoring
+
+- refactor: resolve two SonarQube new-code issues (#644)
+
 ## [2027.1.4] - 2027-01-01
 
 ### Bug Fixes

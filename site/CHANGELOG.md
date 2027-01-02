@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.13] - 2027-01-02
+
+### Refactoring
+
+- refactor: resolve two SonarQube new-code issues (#644)
+
 ## [2027.1.12] - 2027-01-02
 
 ### Bug Fixes
