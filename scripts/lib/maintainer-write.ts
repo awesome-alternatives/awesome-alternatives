@@ -11,6 +11,7 @@ export const APPLIED_TRAILER = "Maintainer-file";
 export const REFRESH_COMMITTERS: readonly string[] = [
   "41898282+github-actions[bot]@users.noreply.github.com",
   "333291533+awesome-alternatives[bot]@users.noreply.github.com",
+  "333291533+awesome-alternatives-refresh[bot]@users.noreply.github.com",
 ];
 
 const COMMIT = /^[0-9a-f]{40}$/;

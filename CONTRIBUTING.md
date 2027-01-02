@@ -443,11 +443,15 @@ tools:
   values: only a change to these fields in your file opens a new one.
 - Deleting the file proposes nothing and reverts nothing.
 
-The pull requests are opened by the [Refresh](.github/workflows/refresh.yml) workflow in GitHub
-Actions, as `awesome-alternatives-refresh[bot]`: a token of the write app (`WRITE_APP_CLIENT_ID`,
+The pull requests are opened by the [Refresh](.github/workflows/refresh.yml) and
+[Refresh tools](.github/workflows/refresh-tools.yml) workflows in GitHub Actions, as
+`awesome-alternatives-refresh[bot]`: a token of the write app (`WRITE_APP_CLIENT_ID`,
 `WRITE_APP_PRIVATE_KEY`), which needs Contents and Pull requests: write on this repository and
-nothing on yours. The pull request then runs the checks like any other. Refresh runs after every change to `data/` on main and can be started by hand; the
-nightly run in the cluster applies the fields above but does not open pull requests.
+nothing on yours. The pull request then runs the checks like any other. Refresh tools covers the
+tools it refreshes; Refresh covers every tool and runs after a change to the rest of `data/` on main
+or by hand. So a maintainer file edited without a release of its tool waits for one of those: no
+pull request is opened for it before then. The nightly run in the cluster applies the fields above
+but does not open pull requests.
 
 ### Refreshing your entry after a release
 
@@ -547,11 +551,13 @@ GITHUB_TOKEN=$(gh auth token) pnpm validate release-plz
 `pnpm validate --all` checks every entry, `pnpm refresh` rebuilds `generated/catalog.json`, the
 category index in the README and the pages under `catalog/`.
 
-A pull request that adds or edits tools gets their GitHub facts within minutes of merging: every
-push to `main` that adds or changes files in `data/tools/` runs the
-[Refresh tools](.github/workflows/refresh-tools.yml) workflow for those slugs, up to 20 (a larger
-batch waits for the nightly refresh). The same workflow can be started by hand with a list of slugs,
-for example after a release. It does, one job per slug:
+A pull request that adds, edits or removes tools reaches the catalog within minutes of merging: a
+push to `main` that changes `data/tools/` and nothing else under `data/` runs only the
+[Refresh tools](.github/workflows/refresh-tools.yml) workflow for those slugs. It starts
+[Refresh](.github/workflows/refresh.yml) instead when more than 20 tools changed, or when a full
+refresh is already running and would overwrite them. A push that also changes other `data/` paths is
+left to Refresh. Refresh tools can be started by hand with a list of up to 20 slugs, for example
+after a release. It does, one job per slug:
 
 ```bash
 GITHUB_TOKEN=$(gh auth token) node scripts/refresh-tool.ts release-plz entries
@@ -559,7 +565,8 @@ node scripts/refresh-merge.ts entries
 ```
 
 The first writes the entry to `entries/release-plz.json`, the second splices every file in
-`entries/` into the published catalog and leaves the other tools as they were.
+`entries/` into the published catalog, drops the tools that are no longer listed, writes the values
+taken from maintainer files to `data/tools/` and leaves the other tools as they were.
 
 ### What changed: `generated/events.json`
 

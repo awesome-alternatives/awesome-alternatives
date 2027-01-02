@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { mergeEntries } from "../scripts/lib/merge.ts";
+import { mergeEntries, rebaseSnapshot } from "../scripts/lib/merge.ts";
 import type { EnrichedTool, OwnerFacts, StarHistory } from "../scripts/lib/types.ts";
 
 function tool(slug: string, stars: number, starHistory?: StarHistory): EnrichedTool {
@@ -74,5 +74,20 @@ describe("mergeEntries", () => {
     const refreshed = tool("aardvark", 5, { from: "2026-09-23", stars: [5] });
     const merged = mergeEntries(previous, [{ slug: "aardvark", tool: refreshed, owner: null }]);
     assert.deepEqual(merged.tools[0]?.starHistory, { from: "2026-09-23", stars: [5] });
+  });
+});
+
+describe("rebaseSnapshot", () => {
+  const later = "2026-09-26T00:00:00.000Z";
+
+  it("keeps whichever check is the later one", () => {
+    assert.equal(rebaseSnapshot(previous, previous, { ...previous, checkedAt: later }).checkedAt, later);
+    assert.equal(rebaseSnapshot(previous, { ...previous, checkedAt: later }, previous).checkedAt, later);
+  });
+
+  it("merges each owner against the base, like the tools", () => {
+    const refreshed = { ...previous, owners: { acme: owner("acme", "Refreshed"), zed: owner("zed", "Refreshed"), new: owner("new", "New") } };
+    const current = { ...previous, owners: { acme: owner("acme", "Current") } };
+    assert.deepEqual(rebaseSnapshot(previous, refreshed, current).owners, { acme: owner("acme", "Current"), new: owner("new", "New") });
   });
 });
