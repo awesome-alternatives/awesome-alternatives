@@ -1,7 +1,8 @@
 import { execFileSync } from "node:child_process";
-import { mkdir, mkdtemp, writeFile } from "node:fs/promises";
+import { cp, mkdir, mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import type { ListedCatalog } from "../scripts/lib/listed.ts";
 import { CATALOG_PATH, type Snapshot } from "../scripts/lib/publish.ts";
 import { END, START } from "../scripts/lib/render.ts";
@@ -67,6 +68,18 @@ export async function checkout(snapshot: Snapshot): Promise<string> {
   git("add", ".");
   git("commit", "--quiet", "-m", "catalog");
   return root;
+}
+
+const SCHEMA = fileURLToPath(new URL("../schema", import.meta.url));
+
+export async function withSchema(root: string): Promise<void> {
+  await cp(SCHEMA, join(root, "schema"), { recursive: true });
+  await writeFile(join(root, "data", "categories.yaml"), "c:\n  name: C\n  group: g\n  description: D\n");
+  await writeFile(join(root, "data", "groups.yaml"), "g:\n  name: G\n  description: D\n  display: table\n");
+}
+
+export function toolYaml(slug: string, repository: string, extra = ""): string {
+  return `name: ${slug}\nrepository: https://github.com/${repository}\ncategory: c\n${extra}`;
 }
 
 export function catalogOf(...tools: Tool[]): ListedCatalog {

@@ -35,6 +35,10 @@ export function git(root: string, args: readonly string[]): string {
   return execFileSync("git", args, { cwd: root, encoding: "utf8", maxBuffer: 256 * 1024 * 1024, stdio: ["ignore", "pipe", "pipe"] });
 }
 
+export function blobOf(root: string, path: string): string {
+  return git(root, ["hash-object", "--", path]).trim();
+}
+
 export function logRevisions(root: string, logArgs: readonly string[]): Revision[] {
   return parseRevisions(git(root, logArgs));
 }

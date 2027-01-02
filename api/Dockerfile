@@ -1,10 +1,12 @@
-FROM rust:1-slim-trixie@sha256:f47a8de237dcbb0b0ce1099901e60a89728e3d51f24e664b40e947171538ade7 AS manifests
+FROM rust@sha256:f47a8de237dcbb0b0ce1099901e60a89728e3d51f24e664b40e947171538ade7 AS rust-1-slim-trixie
+
+FROM rust-1-slim-trixie AS manifests
 WORKDIR /src
 COPY Cargo.toml Cargo.lock ./
 RUN sed -i '/^\[package\]/,/^$/ s/^version = .*/version = "0.0.0"/' Cargo.toml \
  && sed -i '/^name = "awesome-alternatives-api"$/{n;s/^version = .*/version = "0.0.0"/}' Cargo.lock
 
-FROM rust:1-slim-trixie@sha256:f47a8de237dcbb0b0ce1099901e60a89728e3d51f24e664b40e947171538ade7 AS build
+FROM rust-1-slim-trixie AS build
 RUN apt-get update && apt-get install -y --no-install-recommends g++ && rm -rf /var/lib/apt/lists/*
 WORKDIR /src
 COPY --from=manifests /src/Cargo.toml /src/Cargo.lock ./

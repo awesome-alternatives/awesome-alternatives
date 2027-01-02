@@ -4,6 +4,44 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.17] - 2027-01-02
+
+### Breaking Changes
+
+- feat(catalog)!: rename banned to delisted (#645)
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+
+## [2027.1.16] - 2027-01-02
+
+### Bug Fixes
+
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh lfsx
+- chore(catalog): refresh lfsx
+
+## [2027.1.15] - 2027-01-02
+
+### Bug Fixes
+
+- chore(catalog): refresh ferrflow
+
+## [2027.1.14] - 2027-01-02
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+- perf(ci): run one refresh workflow for a tool-only push (#641)
+- chore(catalog): refresh lfsx
+
+## [2027.1.13] - 2027-01-02
+
+### Refactoring
+
+- refactor: resolve two SonarQube new-code issues (#644)
+
 ## [2027.1.12] - 2027-01-02
 
 ### Bug Fixes

@@ -11,6 +11,7 @@ on:
     branches: [main]
     paths:
       - data/**
+      - '!data/tools/**'
 
 permissions:
   contents: read
@@ -78,8 +79,9 @@ jobs:
           GH_TOKEN: ${{ steps.write.outputs.token }}
           COMMIT_MESSAGE_FILE: ${{ runner.temp }}/commit-message
         run: |
+          base=$(git rev-parse HEAD)
           scripts/ci/push-catalog.sh "chore(catalog): refresh from GitHub" \
-            bash scripts/ci/restore-refreshed.sh "$RUNNER_TEMP/refreshed" "$RUNNER_TEMP/maintainer-values.patch" "$RUNNER_TEMP/drafted-message"
+            bash scripts/ci/restore-refreshed.sh "$RUNNER_TEMP/refreshed" "$RUNNER_TEMP/maintainer-values.patch" "$RUNNER_TEMP/drafted-message" "$base"
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
         with:
           name: maintainer-proposals
@@ -89,27 +91,6 @@ jobs:
   propose:
     name: Propose maintainers' editorial changes
     needs: refresh
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-        with:
-          ref: main
-          persist-credentials: false
-      - uses: pnpm/action-setup@0977fd99725f1db4007ccb2928dbb4e90d06cc86 # v6
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
-        with:
-          node-version: '24'
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile
-      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
-        with:
-          name: maintainer-proposals
-          path: ${{ runner.temp }}/proposals
-      - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
-        id: app
-        with:
-          client-id: ${{ vars.WRITE_APP_CLIENT_ID }}
-          private-key: ${{ secrets.WRITE_APP_PRIVATE_KEY }}
-      - run: node scripts/propose.ts "$RUNNER_TEMP/proposals/proposals.json"
-        env:
-          GH_TOKEN: ${{ steps.app.outputs.token }}
+    uses: ./.github/workflows/propose.yml
+    secrets:
+      WRITE_APP_PRIVATE_KEY: ${{ secrets.WRITE_APP_PRIVATE_KEY }}

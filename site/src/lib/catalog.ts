@@ -93,7 +93,8 @@ export function nameOf(slug: string): string {
 let rankedTargets: readonly Target[] | undefined;
 
 export function targets(): readonly Target[] {
-  return (rankedTargets ??= rankTargets());
+  rankedTargets ??= rankTargets();
+  return rankedTargets;
 }
 
 function rankTargets(): Target[] {

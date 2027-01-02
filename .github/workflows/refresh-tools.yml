@@ -18,15 +18,25 @@ run-name: Refresh ${{ inputs.slugs || 'the tools changed on main' }}
 
 jobs:
   plan:
-    name: Check the slugs
+    name: Plan the refresh
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: write
     outputs:
-      slugs: ${{ steps.plan.outputs.slugs }}
+      changed: ${{ steps.plan.outputs.changed }}
+      refresh: ${{ steps.plan.outputs.refresh }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-          sparse-checkout: data/tools
+          sparse-checkout: |
+            data/tools
+            scripts/ci
+            scripts/lib
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
+        with:
+          node-version: '24'
       - id: plan
         shell: bash
         env:
@@ -38,40 +48,31 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [[ $EVENT == push ]]; then
-            SLUGS=$(
-              gh api "repos/$REPOSITORY/compare/$BEFORE...$AFTER" \
-                --jq '.files[] | select(.status != "removed") | .filename' |
-                sed -n 's#^data/tools/\([^/]*\)\.yaml$#\1#p'
+            export CHANGED_FILES="$RUNNER_TEMP/changed-files.json"
+            gh api "repos/$REPOSITORY/compare/$BEFORE...$AFTER" --jq .files > "$CHANGED_FILES"
+            FULL_REFRESH_PENDING=$(
+              gh run list -R "$REPOSITORY" --workflow refresh.yml --json status \
+                --jq '[.[] | select(.status != "completed")] | length'
             )
+            export FULL_REFRESH_PENDING
           fi
-          slugs=$(
-            for slug in $SLUGS; do
-              if [[ ! $slug =~ ^[a-z0-9]+(-[a-z0-9]+)*$ || ! -f data/tools/$slug.yaml ]]; then
-                echo "::error::$slug is not a tool in data/tools" >&2
-                exit 1
-              fi
-              echo "$slug"
-            done | sort -u | jq -Rnc '[inputs]'
-          )
-          count=$(jq length <<<"$slugs")
-          if [[ $EVENT == push ]] && (( count == 0 || count > 20 )); then
-            echo "::notice::$count tools changed, left to the nightly refresh"
-            slugs='[]'
-          elif (( count == 0 || count > 20 )); then
-            echo "::error::expected between 1 and 20 slugs, got $count" >&2
-            exit 1
-          fi
-          echo "slugs=$slugs" >> "$GITHUB_OUTPUT"
+          node scripts/ci/plan-refresh.ts
+      - name: Hand over to the full refresh
+        if: steps.plan.outputs.full == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        run: gh workflow run refresh.yml -R "$REPOSITORY" --ref main
 
   refresh:
     name: Refresh ${{ matrix.slug }}
     needs: plan
-    if: ${{ needs.plan.outputs.slugs != '[]' }}
+    if: ${{ needs.plan.outputs.refresh != '[]' }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
       matrix:
-        slug: ${{ fromJSON(needs.plan.outputs.slugs) }}
+        slug: ${{ fromJSON(needs.plan.outputs.refresh) }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -103,7 +104,7 @@ jobs:
   merge:
     name: Merge into the catalog
     needs: [plan, refresh]
-    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.plan.outputs.slugs != '[]' }}
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.plan.outputs.changed != '' }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -122,6 +123,7 @@ jobs:
           pattern: entry-*
           merge-multiple: true
           path: ${{ runner.temp }}/entries
+      - run: mkdir -p "$RUNNER_TEMP/entries"
       - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
         id: write
         with:
@@ -130,6 +132,22 @@ jobs:
       - name: Commit the refreshed entries
         env:
           GH_TOKEN: ${{ steps.write.outputs.token }}
-          SLUGS: ${{ join(fromJSON(needs.plan.outputs.slugs), ' ') }}
+          SLUGS: ${{ needs.plan.outputs.changed }}
+          COMMIT_MESSAGE_FILE: ${{ runner.temp }}/commit-message
+          REFRESH_PROPOSALS: ${{ runner.temp }}/proposals.json
         run: |
-          scripts/ci/push-catalog.sh "chore(catalog): refresh $SLUGS" node scripts/refresh-merge.ts "$RUNNER_TEMP/entries"
+          subject="chore(catalog): refresh $SLUGS"
+          scripts/ci/push-catalog.sh "$subject" node scripts/refresh-merge.ts "$RUNNER_TEMP/entries" "$subject"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        with:
+          name: maintainer-proposals
+          path: ${{ runner.temp }}/proposals.json
+          retention-days: 1
+
+  propose:
+    name: Propose maintainers' editorial changes
+    needs: merge
+    if: ${{ !cancelled() && needs.merge.result == 'success' }}
+    uses: ./.github/workflows/propose.yml
+    secrets:
+      WRITE_APP_PRIVATE_KEY: ${{ secrets.WRITE_APP_PRIVATE_KEY }}
