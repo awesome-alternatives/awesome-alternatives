@@ -165041,27 +165041,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2027-01-02T10:47:19Z",
+        "pushedAt": "2027-01-02T10:57:33Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-12-03T10:48:14.832Z"
+        "since": "2026-12-03T10:58:18.610Z"
       },
       "starHistory": {
         "from": "2026-12-02",
         "stars": [8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,10,10,10,10,10,10,10]
       },
       "release": {
-        "tag": "site@2027.1.4",
-        "publishedAt": "2027-01-02T10:47:28Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402027.1.4",
+        "tag": "site@2027.1.5",
+        "publishedAt": "2027-01-02T10:57:41Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402027.1.5",
         "source": "release",
         "signed": true,
-        "tagOid": "1264170027f52a753bf304b4cd3ea68bbe182b3c"
+        "tagOid": "1b2e9ec3c1977fa311b2a4d47cc8104313e78b2a"
       },
       "releases": [
+        {
+          "tag": "site@2027.1.5",
+          "name": null,
+          "publishedAt": "2027-01-02T10:57:41Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402027.1.5",
+          "prerelease": false
+        },
         {
           "tag": "site@2027.1.4",
           "name": "feat: purge named objects now, ignoring the grace period (#1052)",
@@ -165088,13 +165095,6 @@
           "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.10.1 (#1049)",
           "publishedAt": "2027-01-02T04:42:07Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402027.1.2",
-          "prerelease": false
-        },
-        {
-          "tag": "v1.26.154",
-          "name": "fix(build): bump cargo-zigbuild so arm64 links with Rust 1.101 (#1046)",
-          "publishedAt": "2027-01-01T14:01:52Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.154",
           "prerelease": false
         }
       ],

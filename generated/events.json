@@ -12607,7 +12607,6 @@
   {"type":"released","slug":"wekan","at":"2026-12-30T18:43:37.954Z","commit":"23555028e46a8a2e420de2e0f681d973e91c816f","from":"v14.16","to":"v14.18"},
   {"type":"released","slug":"xinference","at":"2026-12-30T18:43:37.954Z","commit":"23555028e46a8a2e420de2e0f681d973e91c816f","from":"v5.1.0","to":"v5.2.0"},
   {"type":"released","slug":"zoo-modeling-app","at":"2026-12-30T18:43:37.954Z","commit":"23555028e46a8a2e420de2e0f681d973e91c816f","from":"v2.0.0","to":"v2.0.1"},
-  {"type":"released","slug":"lfsx","at":"2026-12-30T20:27:00.506Z","commit":"fe68a6e0d2aacf4eff7e9373dc860e567d9ec148","from":"site@2026.12.31","to":"site@2026.12.33"},
   {"type":"released","slug":"stashden","at":"2026-12-30T20:38:04.863Z","commit":"2e267eb42fd1f7e0aa9fbebebfc79b04ce966eb1","from":"v0.64.4","to":"v0.64.5"},
   {"type":"released","slug":"stashden","at":"2026-12-30T20:48:58.607Z","commit":"4b1b61b39abc8779e686d64e1d8862dbda0f0452","from":"v0.64.5","to":"v0.64.6"},
   {"type":"released","slug":"stashden","at":"2026-12-30T21:10:45.033Z","commit":"76c3a6505c4b4d72a73c4972fe277be00ecc54c3","from":"v0.64.6","to":"v0.64.7"},
@@ -12952,5 +12951,6 @@
   {"type":"released","slug":"lfsx","at":"2027-01-02T09:46:41.327Z","commit":null,"from":"site@2027.1.2","to":"site@2027.1.3"},
   {"type":"released","slug":"stashden","at":"2027-01-02T09:56:24.794Z","commit":null,"from":"v0.67.2","to":"v0.67.3"},
   {"type":"released","slug":"ferrflow","at":"2027-01-02T10:47:37.891Z","commit":null,"from":"v7.37.11","to":"v7.37.12"},
-  {"type":"released","slug":"lfsx","at":"2027-01-02T10:48:36.159Z","commit":null,"from":"site@2027.1.3","to":"site@2027.1.4"}
+  {"type":"released","slug":"lfsx","at":"2027-01-02T10:48:36.159Z","commit":null,"from":"site@2027.1.3","to":"site@2027.1.4"},
+  {"type":"released","slug":"lfsx","at":"2027-01-02T10:58:39.415Z","commit":null,"from":"site@2027.1.4","to":"site@2027.1.5"}
 ]
