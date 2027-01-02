@@ -12213,7 +12213,6 @@
   {"type":"released","slug":"manawg","at":"2026-12-28T12:22:13.427Z","commit":"5da74d4bc459b743e2059cac52a8684bf2825b80","from":"v0.6.0","to":"v0.7.0"},
   {"type":"added","slug":"myxterm","at":"2026-12-28T12:22:13.427Z","commit":"5da74d4bc459b743e2059cac52a8684bf2825b80"},
   {"type":"released","slug":"poetry","at":"2026-12-28T12:22:13.427Z","commit":"5da74d4bc459b743e2059cac52a8684bf2825b80","from":"2.5.3","to":"2.5.4"},
-  {"type":"released","slug":"stashden","at":"2026-12-28T14:58:37.546Z","commit":"10134bfdfb600b578e5fdcc4eaaabccd9f3f61e3","from":"v0.64.2","to":"v0.64.3"},
   {"type":"released","slug":"stashden","at":"2026-12-28T19:29:04.771Z","commit":"ecc2949b54dea616200ff037ae24b90a9abdbda9","from":"v0.64.3","to":"v0.64.4"},
   {"type":"license-changed","slug":"agent-qa","at":"2026-12-29T05:17:48.001Z","commit":"e2394d37b98dfa3c7041765468c6688f4cc6da87","from":"Other","to":"Apache-2.0"},
   {"type":"released","slug":"arize-phoenix","at":"2026-12-29T05:17:48.001Z","commit":"e2394d37b98dfa3c7041765468c6688f4cc6da87","from":"arize-phoenix-v23.3.0","to":"arize-phoenix-otel-v0.17.5"},
@@ -12952,5 +12951,6 @@
   {"type":"released","slug":"xpipe","at":"2027-01-02T05:17:59.093Z","commit":null,"from":"25.5","to":"25.6"},
   {"type":"released","slug":"zensical","at":"2027-01-02T05:17:59.093Z","commit":null,"from":"v0.1.8","to":"v0.1.9"},
   {"type":"released","slug":"zotero","at":"2027-01-02T05:17:59.093Z","commit":null,"from":"11.0.0","to":"11.0.1"},
-  {"type":"released","slug":"lfsx","at":"2027-01-02T09:46:41.327Z","commit":null,"from":"site@2027.1.2","to":"site@2027.1.3"}
+  {"type":"released","slug":"lfsx","at":"2027-01-02T09:46:41.327Z","commit":null,"from":"site@2027.1.2","to":"site@2027.1.3"},
+  {"type":"released","slug":"stashden","at":"2027-01-02T09:56:24.794Z","commit":null,"from":"v0.67.2","to":"v0.67.3"}
 ]

@@ -284878,27 +284878,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-09-03T06:35:14Z",
-        "pushedAt": "2027-01-02T04:47:32Z",
+        "pushedAt": "2027-01-02T09:55:17Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 0,
         "exact": true,
-        "since": "2026-12-03T05:17:59.093Z"
+        "since": "2026-12-03T09:55:59.494Z"
       },
       "starHistory": {
         "from": "2026-12-02",
         "stars": [2,2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,2,2,2,2,2,2,2,2,2,2,2]
       },
       "release": {
-        "tag": "v0.67.2",
-        "publishedAt": "2027-01-01T16:39:43Z",
-        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.67.2",
+        "tag": "v0.67.3",
+        "publishedAt": "2027-01-02T09:55:19Z",
+        "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.67.3",
         "source": "release",
         "signed": false,
-        "tagOid": "bc5291aae5f54c476d91dcade9f5fff79a82aee5"
+        "tagOid": "3d84222608dcc4a3dc296a3ed20d273470c1cf74"
       },
       "releases": [
+        {
+          "tag": "v0.67.3",
+          "name": "fix(site): clear the new SonarQube findings (#728)",
+          "publishedAt": "2027-01-02T09:55:19Z",
+          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.67.3",
+          "prerelease": false
+        },
         {
           "tag": "v0.67.2",
           "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.10.1 (#724)",
@@ -284926,33 +284933,13 @@
           "publishedAt": "2026-12-31T16:32:52Z",
           "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.66.1",
           "prerelease": false
-        },
-        {
-          "tag": "v0.66.0",
-          "name": "feat(site): add user documentation at /docs (#712)",
-          "publishedAt": "2026-12-31T11:48:29Z",
-          "url": "https://github.com/FerrLabs/Stashden/releases/tag/v0.66.0",
-          "prerelease": false
         }
       ],
       "contributors": {
         "count": 1,
         "capped": false
       },
-      "platforms": [
-        {
-          "os": "linux",
-          "architectures": [
-            "x86_64"
-          ]
-        },
-        {
-          "os": "windows",
-          "architectures": [
-            "x86_64"
-          ]
-        }
-      ],
+      "platforms": [],
       "maintainerVerified": true,
       "verifiedAt": "2026-10-06T12:14:51.000Z",
       "flags": [],
