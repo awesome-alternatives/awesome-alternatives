@@ -164994,27 +164994,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2027-01-01T14:01:44Z",
+        "pushedAt": "2027-01-02T04:41:57Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-12-02T14:02:35.565Z"
+        "since": "2026-12-03T04:42:50.563Z"
       },
       "starHistory": {
-        "from": "2026-12-01",
-        "stars": [8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,10,10,10,10,10,10]
+        "from": "2026-12-02",
+        "stars": [8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,9,9,9,9,9,9,9,9,9,10,10,10,10,10,10,10]
       },
       "release": {
-        "tag": "v1.26.154",
-        "publishedAt": "2027-01-01T14:01:52Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/v1.26.154",
+        "tag": "site@2027.1.2",
+        "publishedAt": "2027-01-02T04:42:07Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402027.1.2",
         "source": "release",
         "signed": true,
-        "tagOid": "c808508ea8945149fc9992dc584013587deb371c"
+        "tagOid": "709140f768e95fa2564b5c900dd6e6b86b858cbd"
       },
       "releases": [
+        {
+          "tag": "site@2027.1.2",
+          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.10.1 (#1049)",
+          "publishedAt": "2027-01-02T04:42:07Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402027.1.2",
+          "prerelease": false
+        },
         {
           "tag": "v1.26.154",
           "name": "fix(build): bump cargo-zigbuild so arm64 links with Rust 1.101 (#1046)",
@@ -165041,13 +165048,6 @@
           "name": null,
           "publishedAt": "2026-12-31T13:27:28Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.36",
-          "prerelease": false
-        },
-        {
-          "tag": "site@2026.12.35",
-          "name": "feat(site): rebuild the homepage around the dashboard and setup steps (#1026)",
-          "publishedAt": "2026-12-31T09:26:30Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.35",
           "prerelease": false
         }
       ],

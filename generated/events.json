@@ -12553,7 +12553,6 @@
   {"type":"released","slug":"wikijs","at":"2026-12-30T05:17:48.669Z","commit":"9f5408735d7987f51f494be65e3179fc29330cc7","from":"3.13.0","to":"3.14.0"},
   {"type":"released","slug":"windmill","at":"2026-12-30T05:17:48.669Z","commit":"9f5408735d7987f51f494be65e3179fc29330cc7","from":"v1.922.1","to":"v1.923.0"},
   {"type":"released","slug":"woocommerce","at":"2026-12-30T05:17:48.669Z","commit":"9f5408735d7987f51f494be65e3179fc29330cc7","from":"11.4.1","to":"11.4.2"},
-  {"type":"released","slug":"lfsx","at":"2026-12-30T10:38:42.948Z","commit":"9a6e1909323db0c3cef1fb771687e14b369cc301","from":"site@2026.12.28","to":"site@2026.12.29"},
   {"type":"released","slug":"7zip","at":"2026-12-30T12:13:26.592Z","commit":"cf641a34e3e70995c4373d5a70ab024d48addab9","from":"26.06","to":"26.07"},
   {"type":"released","slug":"atuin","at":"2026-12-30T12:13:26.592Z","commit":"cf641a34e3e70995c4373d5a70ab024d48addab9","from":"v18.29.0","to":"v18.30.0"},
   {"type":"released","slug":"autogpt","at":"2026-12-30T12:13:26.592Z","commit":"cf641a34e3e70995c4373d5a70ab024d48addab9","from":"autogpt-platform-beta-v0.12.28","to":"autogpt-platform-beta-v0.12.29"},
@@ -12909,5 +12908,6 @@
   {"type":"released","slug":"stashden","at":"2027-01-01T13:50:55.909Z","commit":null,"from":"v0.66.1","to":"v0.67.0"},
   {"type":"released","slug":"lfsx","at":"2027-01-01T14:02:55.209Z","commit":null,"from":"site@2027.1.1","to":"v1.26.154"},
   {"type":"released","slug":"stashden","at":"2027-01-01T15:53:45.749Z","commit":null,"from":"v0.67.0","to":"v0.67.1"},
-  {"type":"released","slug":"stashden","at":"2027-01-01T16:41:16.279Z","commit":null,"from":"v0.67.1","to":"v0.67.2"}
+  {"type":"released","slug":"stashden","at":"2027-01-01T16:41:16.279Z","commit":null,"from":"v0.67.1","to":"v0.67.2"},
+  {"type":"released","slug":"lfsx","at":"2027-01-02T04:43:11.654Z","commit":null,"from":"v1.26.154","to":"site@2027.1.2"}
 ]
