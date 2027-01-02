@@ -323,7 +323,7 @@ export const es: Messages = {
     didYouMean: "Quizá querías decir",
   },
 
-  banned: {
+  delisted: {
     title: "{name} ya no figura en la lista",
     description: "{name} se ha retirado del catálogo de awesome-alternatives.",
     heading: "{name} ya no figura en la lista",

@@ -486,23 +486,23 @@ describe("the generated catalog", () => {
   });
 });
 
-describe("banned", () => {
-  const entry = (banned: string) => `name: Bad\nrepository: https://github.com/acme/bad\ncategory: release-automation\nbanned: ${JSON.stringify(banned)}\n`;
+describe("delisted", () => {
+  const entry = (delisted: string) => `name: Bad\nrepository: https://github.com/acme/bad\ncategory: release-automation\ndelisted: ${JSON.stringify(delisted)}\n`;
 
-  async function findingsFor(banned: string) {
+  async function findingsFor(delisted: string) {
     const root = await mkdtemp(join(tmpdir(), "aa-"));
     await cp(join(import.meta.dirname, "../schema"), join(root, "schema"), { recursive: true });
     await cp(join(import.meta.dirname, "../data/categories.yaml"), join(root, "data/categories.yaml"));
     await cp(join(import.meta.dirname, "../data/groups.yaml"), join(root, "data/groups.yaml"));
     await mkdir(join(root, "data/tools"), { recursive: true });
-    await writeFile(join(root, "data/tools/bad.yaml"), entry(banned));
+    await writeFile(join(root, "data/tools/bad.yaml"), entry(delisted));
     return loadCatalog(root);
   }
 
-  it("loads a banned entry with its reason", async () => {
+  it("loads a delisted entry with its reason", async () => {
     const { catalog, findings } = await findingsFor("Hosts malware.");
     assert.deepEqual(findings, []);
-    assert.equal(catalog.tools[0]?.banned, "Hosts malware.");
+    assert.equal(catalog.tools[0]?.delisted, "Hosts malware.");
   });
 
   it("rejects an empty reason and one past 300 characters", async () => {
@@ -517,8 +517,8 @@ describe("banned", () => {
       JSON.parse(await readFile(join(import.meta.dirname, "../schema/catalog.schema.json"), "utf8")),
     );
     const catalog = JSON.parse(await readFile(join(import.meta.dirname, "../generated/catalog.json"), "utf8"));
-    const banned = { slug: "bad", name: "Bad", repository: "https://github.com/acme/bad", category: "c", reason: "No." };
-    assert.ok(validate({ ...catalog, banned: [banned] }), JSON.stringify(validate.errors));
-    assert.ok(!validate({ ...catalog, banned: [{ ...banned, reason: "" }] }));
+    const delisted = { slug: "bad", name: "Bad", repository: "https://github.com/acme/bad", category: "c", reason: "No." };
+    assert.ok(validate({ ...catalog, delisted: [delisted] }), JSON.stringify(validate.errors));
+    assert.ok(!validate({ ...catalog, delisted: [{ ...delisted, reason: "" }] }));
   });
 });

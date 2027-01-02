@@ -257,8 +257,8 @@ mod tests {
     }
 
     #[test]
-    fn ignores_the_banned_list_it_does_not_serve() {
-        let raw = r#"{"tools":[],"banned":[{"slug":"gone","name":"Gone","repository":"https://github.com/acme/gone","category":"c","reason":"No."}]}"#;
+    fn ignores_the_delisted_list_it_does_not_serve() {
+        let raw = r#"{"tools":[],"delisted":[{"slug":"gone","name":"Gone","repository":"https://github.com/acme/gone","category":"c","reason":"No."}]}"#;
         assert!(Catalog::parse(raw).unwrap().tools.is_empty());
     }
 

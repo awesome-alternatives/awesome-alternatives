@@ -86,7 +86,7 @@ replaces:
   such as `helm-charts` or `docker`, and warns about any it cannot find. An artefact published
   elsewhere, like a vendor's own apt repository, is fine: say where in the pull request.
 
-- `banned` is optional and set by maintainers, see [Banning an entry](#banning-an-entry).
+- `delisted` is optional and set by maintainers, see [Delisting an entry](#delisting-an-entry).
 
 Do not add stars, versions, licences or descriptions. The schema rejects them: those come from
 GitHub, so they cannot drift or be inflated.
@@ -115,20 +115,20 @@ to commit, and CI reports the entry as removable. While the entry is active the 
 used again: CI fails an entry with that slug and says to wait, delete the entry, or pick another
 slug. [`schema/tool-redirects.schema.json`](schema/tool-redirects.schema.json) lists the fields.
 
-## Banning an entry
+## Delisting an entry
 
 A maintainer can take an entry off the site without deleting it, for a tool that is harmful or
-that the catalog can no longer accept. Add `banned` with the reason, in plain English, up to 300
+that the catalog can no longer accept. Add `delisted` with the reason, in plain English, up to 300
 characters, stating facts a reader can check:
 
 ```yaml
 name: Example
 repository: https://github.com/acme/example
 category: release-automation
-banned: The maintainers removed the licence file and the repository now ships a closed binary.
+delisted: The maintainers removed the licence file and the repository now ships a closed binary.
 ```
 
-A banned entry:
+A delisted entry:
 
 - disappears from the catalog, the README, the category pages, the counts, search, the
   alternatives and comparison pages, the feeds and the API, and the refresh stops reading its
@@ -139,11 +139,11 @@ A banned entry:
 - keeps its page at `/tools/<slug>/`, in every language, with the name, a notice that it is no
   longer listed, the reason and a link back to the catalog. The page is `noindex,nofollow` and
   left out of the sitemap.
-- skips the GitHub checks in CI, so a banned tool whose repository vanished does not fail the
+- skips the GitHub checks in CI, so a delisted tool whose repository vanished does not fail the
   build. The schema and structure checks still apply.
 
-Published banned entries are listed under `banned` in `generated/catalog.json`. To lift a ban,
-delete the `banned` line: the tool is listed again at the next refresh.
+Published delisted entries are listed under `delisted` in `generated/catalog.json`. To relist an
+entry, delete the `delisted` line: the tool is listed again at the next refresh.
 
 ## Replacing a closed product
 

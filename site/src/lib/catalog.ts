@@ -7,7 +7,7 @@ import type { Locale } from "../i18n/index.ts";
 import { pathFor } from "../i18n/index.ts";
 
 import type {
-  BannedTool,
+  DelistedTool,
   CatalogEvent,
   Category,
   EnrichedTool,
@@ -44,7 +44,7 @@ const catalog: {
   owners: Record<string, OwnerFacts>;
   tools: (Omit<EnrichedTool, "deploy"> & Partial<Deploy>)[];
   products: ListedProduct[];
-  banned?: BannedTool[];
+  delisted?: DelistedTool[];
 } = JSON.parse(
   readFileSync(resolve(ROOT, "generated/catalog.json"), "utf8"),
 );
@@ -68,7 +68,7 @@ export const checkedAt: string | null = catalog.checkedAt ?? null;
 
 export const products: ListedProduct[] = catalog.products.map((product) => inCurrentCategory(product, categoryRedirects));
 
-export const banned: BannedTool[] = (catalog.banned ?? []).map((entry) => inCurrentCategory(entry, categoryRedirects));
+export const delisted: DelistedTool[] = (catalog.delisted ?? []).map((entry) => inCurrentCategory(entry, categoryRedirects));
 
 export const categories: Record<string, Category> = parse(
   readFileSync(resolve(ROOT, "data/categories.yaml"), "utf8"),

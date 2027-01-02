@@ -83,5 +83,5 @@ export function toolYaml(slug: string, repository: string, extra = ""): string {
 }
 
 export function catalogOf(...tools: Tool[]): ListedCatalog {
-  return { tools, products: [], banned: [], categories: new Map([["c", { name: "C", group: "g", description: "D" }], ["relational-database", { name: "R", group: "g", description: "D" }]]) };
+  return { tools, products: [], delisted: [], categories: new Map([["c", { name: "C", group: "g", description: "D" }], ["relational-database", { name: "R", group: "g", description: "D" }]]) };
 }

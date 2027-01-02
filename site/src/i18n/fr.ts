@@ -320,7 +320,7 @@ export const fr: Messages = {
     didYouMean: "Vouliez-vous dire",
   },
 
-  banned: {
+  delisted: {
     title: "{name} n'est plus listé",
     description: "{name} a été retiré du catalogue awesome-alternatives.",
     heading: "{name} n'est plus listé",

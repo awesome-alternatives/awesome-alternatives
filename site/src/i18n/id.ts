@@ -320,7 +320,7 @@ export const id: Messages = {
     didYouMean: "Maksud Anda",
   },
 
-  banned: {
+  delisted: {
     title: "{name} tidak lagi terdaftar",
     description: "{name} telah dihapus dari katalog awesome-alternatives.",
     heading: "{name} tidak lagi terdaftar",

@@ -320,7 +320,7 @@ export const ja: Messages = {
     didYouMean: "もしかして",
   },
 
-  banned: {
+  delisted: {
     title: "{name} は掲載されていません",
     description: "{name} は awesome-alternatives のカタログから削除されました。",
     heading: "{name} は掲載されていません",

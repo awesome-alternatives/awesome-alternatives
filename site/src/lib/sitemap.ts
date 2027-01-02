@@ -46,8 +46,8 @@ export function unindexedPaths(tools: CatalogEntry[]): string[] {
   return LOCALES.flatMap((locale) => [...replaced, ...thin].map((path) => pathFor(locale, path)));
 }
 
-export function bannedPaths(banned: readonly { slug: string }[]): string[] {
-  return LOCALES.flatMap((locale) => banned.map((b) => pathFor(locale, `/tools/${b.slug}/`)));
+export function delistedPaths(delisted: readonly { slug: string }[]): string[] {
+  return LOCALES.flatMap((locale) => delisted.map((b) => pathFor(locale, `/tools/${b.slug}/`)));
 }
 
 export function expectedPaths(tools: CatalogEntry[]): string[] {
@@ -57,11 +57,11 @@ export function expectedPaths(tools: CatalogEntry[]): string[] {
   );
 }
 
-export function unwantedPaths(tools: CatalogEntry[], banned: readonly { slug: string }[] = []): string[] {
+export function unwantedPaths(tools: CatalogEntry[], delisted: readonly { slug: string }[] = []): string[] {
   return [
     ...LOCALES.flatMap((locale) => UNWANTED.map((path) => pathFor(locale, path))),
     ...unindexedPaths(tools),
-    ...bannedPaths(banned),
+    ...delistedPaths(delisted),
   ];
 }
 
@@ -78,7 +78,7 @@ export function auditSitemap(
   site: string,
   tools: CatalogEntry[],
   listed: string[],
-  banned: readonly { slug: string }[] = [],
+  delisted: readonly { slug: string }[] = [],
 ): SitemapAudit {
   const urls = new Set(listed);
   const url = (path: string) => new URL(path, site).href;
@@ -86,7 +86,7 @@ export function auditSitemap(
     missing: expectedPaths(tools)
       .map(url)
       .filter((u) => !urls.has(u)),
-    unwanted: unwantedPaths(tools, banned)
+    unwanted: unwantedPaths(tools, delisted)
       .map(url)
       .filter((u) => urls.has(u)),
   };

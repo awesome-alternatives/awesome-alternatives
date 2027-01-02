@@ -87,14 +87,14 @@ async function published(tools: string[]): Promise<string> {
 }
 
 function catalogOf(...names: string[]): ListedCatalog {
-  return { tools: names.map(declared), products: [], banned: [], categories: new Map([["c", { name: "C", group: "g", description: "D" }]]) };
+  return { tools: names.map(declared), products: [], delisted: [], categories: new Map([["c", { name: "C", group: "g", description: "D" }]]) };
 }
 
 const snapshot = (...names: string[]) => ({ checkedAt: "2026-09-24T03:17:00.000Z", owners: {}, tools: names.map(enriched) });
 
-describe("lostTools and a ban", () => {
-  it("does not raise for a published tool that became banned, since the listed catalog no longer declares it", () => {
-    const listed = listedCatalog({ ...catalogOf("a", "b"), tools: [declared("a"), { ...declared("b"), banned: "reason" }] });
+describe("lostTools and a delisting", () => {
+  it("does not raise for a published tool that became delisted, since the listed catalog no longer declares it", () => {
+    const listed = listedCatalog({ ...catalogOf("a", "b"), tools: [declared("a"), { ...declared("b"), delisted: "reason" }] });
     assert.deepEqual(lostTools(slugs("a", "b"), listed.tools, slugs("a")), []);
   });
 });
@@ -125,12 +125,12 @@ describe("publish", () => {
     assert.match(await readFile(join(root, "README.md"), "utf8"), /\[C\]\(catalog\/c\.md\) \| 1 \|/);
   });
 
-  it("writes the banned entries at the top level and keeps the banned tool out of the tools and pages", async () => {
+  it("writes the delisted entries at the top level and keeps the delisted tool out of the tools and pages", async () => {
     const root = await published(["a", "b"]);
-    const listed = listedCatalog({ ...catalogOf("a", "b"), tools: [declared("a"), { ...declared("b"), banned: "no longer acceptable" }] });
+    const listed = listedCatalog({ ...catalogOf("a", "b"), tools: [declared("a"), { ...declared("b"), delisted: "no longer acceptable" }] });
     await publish(root, listed, snapshot("a"));
     const written = JSON.parse(await readFile(join(root, CATALOG_PATH), "utf8"));
-    assert.deepEqual(written.banned, [
+    assert.deepEqual(written.delisted, [
       { slug: "b", name: "b", repository: "https://github.com/acme/b", category: "c", reason: "no longer acceptable" },
     ]);
     assert.deepEqual(written.tools.map((t: { slug: string }) => t.slug), ["a"]);
