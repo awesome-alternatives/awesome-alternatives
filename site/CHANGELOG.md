@@ -4,6 +4,12 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.18] - 2027-01-02
+
+### Features
+
+- feat(catalog): delist gone and taken-over repositories instead of removing them (#643)
+
 ## [2027.1.17] - 2027-01-02
 
 ### Breaking Changes
