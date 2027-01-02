@@ -1,0 +1,22 @@
+---
+import type { DelistedTool } from "../../../scripts/lib/types.ts";
+import type { Locale } from "../i18n/index.ts";
+import { format, messages, pathFor } from "../i18n/index.ts";
+import Base from "../layouts/Base.astro";
+
+interface Props {
+  locale: Locale;
+  entry: DelistedTool;
+}
+
+const { locale, entry } = Astro.props;
+const { delisted } = messages(locale);
+const title = format(delisted.title, { name: entry.name });
+---
+
+<Base title={title} description={format(delisted.description, { name: entry.name })} noindex nofollow>
+  <h1>{format(delisted.heading, { name: entry.name })}</h1>
+  <p class="lede">{delisted.notice}</p>
+  <p><strong>{delisted.reason}:</strong> {entry.reason}</p>
+  <p><a href={pathFor(locale, "/tools/")}>{delisted.back}</a></p>
+</Base>

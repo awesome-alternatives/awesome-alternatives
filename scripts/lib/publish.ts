@@ -91,13 +91,13 @@ export async function publish(
     .map(({ file: _, ...product }) => product)
     .sort((a, b) => a.slug.localeCompare(b.slug));
   const categories = Object.fromEntries(catalog.categories);
-  const banned = catalog.banned;
+  const delisted = catalog.delisted;
   const categoryRedirects = await loadCategoryRedirects(root);
   const { index, pages } = renderCatalog(tools, products, catalog.categories);
   const readme = spliceReadme(await readFile(join(root, "README.md"), "utf8"), index);
 
   await writeTogether(root, [
-    [CATALOG_PATH, catalogJson({ stats: statsOf(tools), checkedAt, owners, tools, products, banned, categories, categoryRedirects })],
+    [CATALOG_PATH, catalogJson({ stats: statsOf(tools), checkedAt, owners, tools, products, delisted, categories, categoryRedirects })],
     [EVENTS_PATH, eventsJson(events)],
     ["README.md", readme],
     ...pages,

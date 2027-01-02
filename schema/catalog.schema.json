@@ -30,9 +30,9 @@
       "type": "array",
       "items": { "$ref": "#/$defs/product" }
     },
-    "banned": {
+    "delisted": {
       "type": "array",
-      "items": { "$ref": "#/$defs/banned" }
+      "items": { "$ref": "#/$defs/delisted" }
     },
     "categories": {
       "type": "object",
@@ -46,7 +46,7 @@
     }
   },
   "$defs": {
-    "banned": {
+    "delisted": {
       "type": "object",
       "additionalProperties": false,
       "required": ["slug", "name", "repository", "category", "reason"],

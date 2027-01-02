@@ -1,17 +1,17 @@
 ---
 import type { GetStaticPaths } from "astro";
 
-import type { BannedTool, EnrichedTool } from "../../../../../scripts/lib/types.ts";
-import BannedToolPage from "../../../components/BannedToolPage.astro";
+import type { DelistedTool, EnrichedTool } from "../../../../../scripts/lib/types.ts";
+import DelistedToolPage from "../../../components/DelistedToolPage.astro";
 import ToolPage from "../../../components/ToolPage.astro";
 import type { Locale } from "../../../i18n/index.ts";
 import { localePathsFor } from "../../../i18n/paths.ts";
-import { banned, tools } from "../../../lib/catalog.ts";
+import { delisted, tools } from "../../../lib/catalog.ts";
 
 interface Props {
   locale: Locale;
   tool: EnrichedTool | null;
-  entry: BannedTool | null;
+  entry: DelistedTool | null;
 }
 
 type Page = { params: { slug: string }; props: Omit<Props, "locale"> };
@@ -19,10 +19,10 @@ type Page = { params: { slug: string }; props: Omit<Props, "locale"> };
 export const getStaticPaths = (() =>
   localePathsFor<Omit<Props, "locale">>([
     ...tools.map((tool): Page => ({ params: { slug: tool.slug }, props: { tool, entry: null } })),
-    ...banned.map((entry): Page => ({ params: { slug: entry.slug }, props: { tool: null, entry } })),
+    ...delisted.map((entry): Page => ({ params: { slug: entry.slug }, props: { tool: null, entry } })),
   ])) satisfies GetStaticPaths;
 
 const { locale, tool, entry } = Astro.props;
 ---
 
-{entry ? <BannedToolPage locale={locale} entry={entry} /> : tool && <ToolPage locale={locale} tool={tool} />}
+{entry ? <DelistedToolPage locale={locale} entry={entry} /> : tool && <ToolPage locale={locale} tool={tool} />}

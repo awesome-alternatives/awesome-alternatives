@@ -27,7 +27,7 @@ export interface ToolEntry {
   terms?: DeclaredTerms;
   capabilities?: Record<string, Capability>;
   deploy?: DeployMethod[];
-  banned?: string;
+  delisted?: string;
 }
 
 export interface Tool extends ToolEntry {
@@ -50,7 +50,7 @@ export interface Product extends ProductEntry {
 
 export type ListedProduct = Omit<Product, "file">;
 
-export interface BannedTool {
+export interface DelistedTool {
   slug: string;
   name: string;
   repository: string;

@@ -141,12 +141,12 @@ test("auditSitemap treats a URL without its trailing slash as missing", () => {
   assert.equal(auditSitemap(SITE, catalog, listed).missing.length, expectedPaths(catalog).length);
 });
 
-test("auditSitemap flags a banned tool page the sitemap lists, in every locale", () => {
-  const banned = [{ slug: "gone" }];
+test("auditSitemap flags a delisted tool page the sitemap lists, in every locale", () => {
+  const delisted = [{ slug: "gone" }];
   const listed = [...expectedPaths(catalog), "/tools/gone/", "/fr/tools/gone/"].map((path) => new URL(path, SITE).href);
-  assert.deepEqual(auditSitemap(SITE, catalog, listed, banned).unwanted, [
+  assert.deepEqual(auditSitemap(SITE, catalog, listed, delisted).unwanted, [
     new URL("/tools/gone/", SITE).href,
     new URL("/fr/tools/gone/", SITE).href,
   ]);
-  assert.deepEqual(auditSitemap(SITE, catalog, expectedPaths(catalog).map((path) => new URL(path, SITE).href), banned).unwanted, []);
+  assert.deepEqual(auditSitemap(SITE, catalog, expectedPaths(catalog).map((path) => new URL(path, SITE).href), delisted).unwanted, []);
 });

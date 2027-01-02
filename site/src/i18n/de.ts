@@ -321,7 +321,7 @@ export const de: Messages = {
     didYouMean: "Meintest du",
   },
 
-  banned: {
+  delisted: {
     title: "{name} ist nicht mehr gelistet",
     description: "{name} wurde aus dem awesome-alternatives-Katalog entfernt.",
     heading: "{name} ist nicht mehr gelistet",

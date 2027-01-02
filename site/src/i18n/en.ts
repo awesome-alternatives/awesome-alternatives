@@ -319,7 +319,7 @@ export const en = {
     didYouMean: "Did you mean",
   },
 
-  banned: {
+  delisted: {
     title: "{name} is no longer listed",
     description: "{name} has been removed from the awesome-alternatives catalog.",
     heading: "{name} is no longer listed",
