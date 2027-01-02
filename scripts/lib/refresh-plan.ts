@@ -22,7 +22,7 @@ function validSlug(slug: string): string {
 }
 
 function sortedUnique(slugs: readonly string[]): string[] {
-  return [...new Set(slugs)].sort();
+  return [...new Set(slugs)].sort((a, b) => a.localeCompare(b));
 }
 
 function changedSlugs(files: readonly ChangedFile[]): string[] {
