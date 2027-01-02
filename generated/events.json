@@ -12549,7 +12549,6 @@
   {"type":"released","slug":"truedraft-cad","at":"2026-12-30T12:13:26.592Z","commit":"cf641a34e3e70995c4373d5a70ab024d48addab9","from":"v1.5.1","to":"v1.6.0"},
   {"type":"released","slug":"tududi","at":"2026-12-30T12:13:26.592Z","commit":"cf641a34e3e70995c4373d5a70ab024d48addab9","from":"v2.2.0","to":"v2.2.1"},
   {"type":"released","slug":"workout-tracker","at":"2026-12-30T12:13:26.592Z","commit":"cf641a34e3e70995c4373d5a70ab024d48addab9","from":"v3.1.0","to":"v3.1.1"},
-  {"type":"released","slug":"lfsx","at":"2026-12-30T12:42:47.958Z","commit":"ae7525c90412136c1b42d49b69fae67fc558b30a","from":"site@2026.12.29","to":"site@2026.12.30"},
   {"type":"released","slug":"erpnext","at":"2026-12-30T12:55:48.349Z","commit":"4281b092951d9ef094eaa947a83ece3c4fcee310","from":"v15.129.5","to":"v16.64.2"},
   {"type":"released","slug":"fastapi","at":"2026-12-30T12:55:48.349Z","commit":"4281b092951d9ef094eaa947a83ece3c4fcee310","from":"0.170.5","to":"0.170.6"},
   {"type":"released","slug":"mineru","at":"2026-12-30T12:55:48.349Z","commit":"4281b092951d9ef094eaa947a83ece3c4fcee310","from":"mineru-4.5.7-released","to":"mineru-4.5.8-released"},
@@ -12952,5 +12951,6 @@
   {"type":"released","slug":"windmill","at":"2027-01-02T05:17:59.093Z","commit":null,"from":"v1.924.2","to":"v1.924.3"},
   {"type":"released","slug":"xpipe","at":"2027-01-02T05:17:59.093Z","commit":null,"from":"25.5","to":"25.6"},
   {"type":"released","slug":"zensical","at":"2027-01-02T05:17:59.093Z","commit":null,"from":"v0.1.8","to":"v0.1.9"},
-  {"type":"released","slug":"zotero","at":"2027-01-02T05:17:59.093Z","commit":null,"from":"11.0.0","to":"11.0.1"}
+  {"type":"released","slug":"zotero","at":"2027-01-02T05:17:59.093Z","commit":null,"from":"11.0.0","to":"11.0.1"},
+  {"type":"released","slug":"lfsx","at":"2027-01-02T09:46:41.327Z","commit":null,"from":"site@2027.1.2","to":"site@2027.1.3"}
 ]
