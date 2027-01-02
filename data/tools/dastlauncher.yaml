@@ -1,0 +1,8 @@
+name: DastLauncher
+repository: https://github.com/danielsebesta/DastLauncher
+category: android-launcher
+website: https://dastlauncher.app/
+replaces:
+  - tool: niagara-launcher
+    fit: partial
+    note: One-handed list navigation, an alphabet rail, offline search, and notification previews.
