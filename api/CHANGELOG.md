@@ -4,6 +4,12 @@ All notable changes to `api` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.6] - 2027-01-02
+
+### Breaking Changes
+
+- feat(catalog)!: rename banned to delisted (#645)
+
 ## [2027.1.5] - 2027-01-02
 
 ### Refactoring
