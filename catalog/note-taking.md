@@ -4,28 +4,28 @@ Personal notes on desktop and mobile, with sync.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [MarkText](https://github.com/marktext/marktext) | TypeScript | MIT | [v0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0) | 65517 | Typora (full) |
-| [Memos](https://github.com/usememos/memos) | Go | MIT | [26.11.3](https://github.com/usememos/memos/releases/tag/26.11.3) | 65412 | Google Keep (full) |
-| [Joplin](https://github.com/laurent22/joplin) | TypeScript | Other | [v3.7.27](https://github.com/laurent22/joplin/releases/tag/v3.7.27) signed | 57908 | Evernote (full), Obsidian (partial), OneNote (full) |
-| [SiYuan](https://github.com/siyuan-note/siyuan) | TypeScript | AGPL-3.0 | [v3.9.1](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1) signed | 47937 | Obsidian (full), Notion (partial), Typora (partial) |
-| [Logseq](https://github.com/logseq/logseq) | Clojure | AGPL-3.0 | [2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) | 46121 | Obsidian (full) |
-| [Trilium Notes](https://github.com/TriliumNext/Trilium) | TypeScript | AGPL-3.0 | [v0.109.1](https://github.com/TriliumNext/Trilium/releases/tag/v0.109.1) signed | 39788 | Evernote (full), OneNote (partial) |
-| [Foam](https://github.com/foambubble/foam) | TypeScript | Other | [vscode@0.53.0](https://github.com/foambubble/foam/releases/tag/vscode%400.53.0) | 17569 | Obsidian (partial) |
-| [Xournal++](https://github.com/xournalpp/xournalpp) | C++ | GPL-2.0 | [v1.3.8](https://github.com/xournalpp/xournalpp/releases/tag/v1.3.8) | 15910 | OneNote (partial), GoodNotes (partial) |
-| [Notesnook](https://github.com/streetwriters/notesnook) | TypeScript | GPL-3.0 | [v3.4.15](https://github.com/streetwriters/notesnook/releases/tag/v3.4.15) | 15138 | Evernote (full), Google Keep (full) |
+| [MarkText](https://github.com/marktext/marktext) | TypeScript | MIT | [v0.24.0](https://github.com/marktext/marktext/releases/tag/v0.24.0) | 65526 | Typora (full) |
+| [Memos](https://github.com/usememos/memos) | Go | MIT | [26.11.3](https://github.com/usememos/memos/releases/tag/26.11.3) | 65423 | Google Keep (full) |
+| [Joplin](https://github.com/laurent22/joplin) | TypeScript | Other | [v3.7.28](https://github.com/laurent22/joplin/releases/tag/v3.7.28) signed | 57915 | Evernote (full), Obsidian (partial), OneNote (full) |
+| [SiYuan](https://github.com/siyuan-note/siyuan) | TypeScript | AGPL-3.0 | [v3.9.1](https://github.com/siyuan-note/siyuan/releases/tag/v3.9.1) signed | 47939 | Obsidian (full), Notion (partial), Typora (partial) |
+| [Logseq](https://github.com/logseq/logseq) | Clojure | AGPL-3.0 | [2.0.4](https://github.com/logseq/logseq/releases/tag/2.0.4) | 46127 | Obsidian (full) |
+| [Trilium Notes](https://github.com/TriliumNext/Trilium) | TypeScript | AGPL-3.0 | [v0.109.1](https://github.com/TriliumNext/Trilium/releases/tag/v0.109.1) signed | 39803 | Evernote (full), OneNote (partial) |
+| [Foam](https://github.com/foambubble/foam) | TypeScript | Other | [vscode@0.53.0](https://github.com/foambubble/foam/releases/tag/vscode%400.53.0) | 17573 | Obsidian (partial) |
+| [Xournal++](https://github.com/xournalpp/xournalpp) | C++ | GPL-2.0 | [v1.3.8](https://github.com/xournalpp/xournalpp/releases/tag/v1.3.8) | 15916 | OneNote (partial), GoodNotes (partial) |
+| [Notesnook](https://github.com/streetwriters/notesnook) | TypeScript | GPL-3.0 | [v3.4.15](https://github.com/streetwriters/notesnook/releases/tag/v3.4.15) | 15142 | Evernote (full), Google Keep (full) |
 | [Zettlr](https://github.com/Zettlr/Zettlr) | TypeScript | GPL-3.0 | [v4.11.1](https://github.com/Zettlr/Zettlr/releases/tag/v4.11.1) signed | 14091 | Obsidian (partial), Typora (partial) |
-| [Rnote](https://github.com/flxzt/rnote) | Rust | GPL-3.0 | [v0.14.2](https://github.com/flxzt/rnote/releases/tag/v0.14.2) signed | 12052 | GoodNotes (partial), OneNote (partial) |
-| [Blinko](https://github.com/blinkospace/blinko) | TypeScript | GPL-3.0 | [1.8.9](https://github.com/blinkospace/blinko/releases/tag/1.8.9) signed | 11409 | Google Keep (full) |
-| [Anytype](https://github.com/anyproto/anytype-ts) | TypeScript | Other | [v0.58.0](https://github.com/anyproto/anytype-ts/releases/tag/v0.58.0) signed | 9255 | Notion (full) |
+| [Rnote](https://github.com/flxzt/rnote) | Rust | GPL-3.0 | [v0.14.2](https://github.com/flxzt/rnote/releases/tag/v0.14.2) signed | 12056 | GoodNotes (partial), OneNote (partial) |
+| [Blinko](https://github.com/blinkospace/blinko) | TypeScript | GPL-3.0 | [1.8.9](https://github.com/blinkospace/blinko/releases/tag/1.8.9) signed | 11435 | Google Keep (full) |
+| [Anytype](https://github.com/anyproto/anytype-ts) | TypeScript | Other | [v0.58.0](https://github.com/anyproto/anytype-ts/releases/tag/v0.58.0) signed | 9256 | Notion (full) |
 | [Standard Notes](https://github.com/standardnotes/app) | TypeScript | AGPL-3.0 | [@standardnotes/desktop@3.203.0](https://github.com/standardnotes/app/releases/tag/%40standardnotes/desktop%403.203.0) signed | 6795 | Evernote (partial), Google Keep (partial) |
 | [QOwnNotes](https://github.com/pbek/QOwnNotes) | C++ | GPL-2.0 | [v27.1.0](https://github.com/pbek/QOwnNotes/releases/tag/v27.1.0) signed | 6022 | Evernote (partial), Obsidian (partial) |
-| [Simplenote](https://github.com/Automattic/simplenote-electron) | TypeScript | GPL-2.0 | [v2.27.3](https://github.com/Automattic/simplenote-electron/releases/tag/v2.27.3) | 5313 | Google Keep (partial) |
-| [Saber](https://github.com/saber-notes/saber) | Dart | GPL-3.0 | [v1.38.0](https://github.com/saber-notes/saber/releases/tag/v1.38.0) signed | 5249 | GoodNotes (full) |
-| [CherryTree](https://github.com/giuspen/cherrytree) | C++ | Other | [v1.7.4](https://github.com/giuspen/cherrytree/releases/tag/v1.7.4) | 4026 | OneNote (partial) |
-| [flatnotes](https://github.com/dullage/flatnotes) | Vue | MIT | [v5.5.5](https://github.com/dullage/flatnotes/releases/tag/v5.5.5) | 3312 | Google Keep (partial) |
+| [Simplenote](https://github.com/Automattic/simplenote-electron) | TypeScript | GPL-2.0 | [v2.27.3](https://github.com/Automattic/simplenote-electron/releases/tag/v2.27.3) | 5314 | Google Keep (partial) |
+| [Saber](https://github.com/saber-notes/saber) | Dart | GPL-3.0 | [v1.38.0](https://github.com/saber-notes/saber/releases/tag/v1.38.0) signed | 5251 | GoodNotes (full) |
+| [CherryTree](https://github.com/giuspen/cherrytree) | C++ | Other | [v1.7.4](https://github.com/giuspen/cherrytree/releases/tag/v1.7.4) | 4027 | OneNote (partial) |
+| [flatnotes](https://github.com/dullage/flatnotes) | Vue | MIT | [v5.5.5](https://github.com/dullage/flatnotes/releases/tag/v5.5.5) | 3313 | Google Keep (partial) |
 | [Zim](https://github.com/zim-desktop-wiki/zim-desktop-wiki) | Python | GPL-2.0 | [0.77.2](https://github.com/zim-desktop-wiki/zim-desktop-wiki/releases/tag/0.77.2) | 2209 | OneNote (partial) |
 | [Nextcloud Notes](https://github.com/nextcloud/notes) | JavaScript | AGPL-3.0 | [v6.1.2](https://github.com/nextcloud/notes/releases/tag/v6.1.2) signed | 749 | Google Keep (partial), Evernote (partial) |
-| [Knovum](https://github.com/madebyzan/knovum) | Rust | MIT | [v0.6.2](https://github.com/madebyzan/knovum/releases/tag/v0.6.2) | 274 | NotebookLM (partial), Obsidian (partial), Evernote (partial) |
-| [Koru](https://github.com/koruworks/mono) | Rust | MPL-2.0 | [v0.1.18](https://github.com/koruworks/mono/releases/tag/v0.1.18) | 91 | Evernote (partial), Notion (partial), OneNote (partial) |
+| [Knovum](https://github.com/madebyzan/knovum) | Rust | MIT | [v0.6.2](https://github.com/madebyzan/knovum/releases/tag/v0.6.2) | 276 | NotebookLM (partial), Obsidian (partial), Evernote (partial) |
+| [Koru](https://github.com/koruworks/mono) | Rust | MPL-2.0 | [v0.1.18](https://github.com/koruworks/mono/releases/tag/v0.1.18) | 94 | Evernote (partial), Notion (partial), OneNote (partial) |
 
 [All categories](../README.md#catalog)

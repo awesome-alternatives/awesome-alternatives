@@ -4,10 +4,10 @@ Show files in the terminal with syntax highlighting or rendering, and read, high
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [bat](https://github.com/sharkdp/bat) | Rust | Apache-2.0 | [v0.27.0](https://github.com/sharkdp/bat/releases/tag/v0.27.0) signed | 62056 | none |
-| [Glow](https://github.com/charmbracelet/glow) | Go | MIT | [v3.1.1](https://github.com/charmbracelet/glow/releases/tag/v3.1.1) signed | 28571 | none |
-| [lnav](https://github.com/tstack/lnav) | C++ | BSD-2-Clause | [v0.14.1](https://github.com/tstack/lnav/releases/tag/v0.14.1) | 10874 | Splunk (partial) |
+| [bat](https://github.com/sharkdp/bat) | Rust | Apache-2.0 | [v0.27.0](https://github.com/sharkdp/bat/releases/tag/v0.27.0) signed | 62061 | none |
+| [Glow](https://github.com/charmbracelet/glow) | Go | MIT | [v3.1.1](https://github.com/charmbracelet/glow/releases/tag/v3.1.1) signed | 28577 | none |
+| [lnav](https://github.com/tstack/lnav) | C++ | BSD-2-Clause | [v0.14.1](https://github.com/tstack/lnav/releases/tag/v0.14.1) | 10878 | Splunk (partial) |
 | [tailspin](https://github.com/bensadeh/tailspin) | Rust | MIT | [7.0.0](https://github.com/bensadeh/tailspin/releases/tag/7.0.0) | 8137 | lnav (partial) |
-| [hl](https://github.com/pamburus/hl) | Rust | MIT | [v0.36.8](https://github.com/pamburus/hl/releases/tag/v0.36.8) | 3387 | lnav (partial) |
+| [hl](https://github.com/pamburus/hl) | Rust | MIT | [v0.36.8](https://github.com/pamburus/hl/releases/tag/v0.36.8) | 3388 | lnav (partial) |
 
 [All categories](../README.md#catalog)

@@ -4,14 +4,14 @@ Ask questions about your own documents and sources through retrieval-augmented g
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [RAGFlow](https://github.com/infiniflow/ragflow) | Go | Apache-2.0 | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) signed | 97502 | NotebookLM (partial) |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | Go | Apache-2.0 | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) signed | 97541 | NotebookLM (partial) |
 | [PrivateGPT](https://github.com/zylon-ai/private-gpt) | Python | Apache-2.0 | [v1.0.1](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.1) signed | 57708 | NotebookLM (partial) |
-| [Open Notebook](https://github.com/lfnovo/open-notebook) | TypeScript | MIT | [v1.16.0](https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0) signed | 43490 | NotebookLM (full) |
-| [LightRAG](https://github.com/HKUDS/LightRAG) | Python | MIT | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) | 41411 | NotebookLM (partial) |
-| [Onyx](https://github.com/onyx-dot-app/onyx) | Python | Other | [v6.0.4](https://github.com/onyx-dot-app/onyx/releases/tag/v6.0.4) | 33977 | Glean (full) |
+| [Open Notebook](https://github.com/lfnovo/open-notebook) | TypeScript | MIT | [v1.16.0](https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0) signed | 43513 | NotebookLM (full) |
+| [LightRAG](https://github.com/HKUDS/LightRAG) | Python | MIT | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) | 41422 | NotebookLM (partial) |
+| [Onyx](https://github.com/onyx-dot-app/onyx) | Python | Other | [v6.0.4](https://github.com/onyx-dot-app/onyx/releases/tag/v6.0.4) | 33981 | Glean (full) |
 | [kotaemon](https://github.com/Cinnamon/kotaemon) | Python | Apache-2.0 | [v0.12.0](https://github.com/Cinnamon/kotaemon/releases/tag/v0.12.0) | 25974 | NotebookLM (partial) |
-| [DocsGPT](https://github.com/arc53/DocsGPT) | Python | MIT | [1.3.0](https://github.com/arc53/DocsGPT/releases/tag/1.3.0) signed | 18449 | Glean (partial) |
-| [SurfSense](https://github.com/MODSetter/SurfSense) | Python | Apache-2.0 | [v2.4.0](https://github.com/MODSetter/SurfSense/releases/tag/v2.4.0) signed | 17793 | NotebookLM (full), Glean (partial) |
+| [DocsGPT](https://github.com/arc53/DocsGPT) | Python | MIT | [1.3.0](https://github.com/arc53/DocsGPT/releases/tag/1.3.0) signed | 18450 | Glean (partial) |
+| [SurfSense](https://github.com/MODSetter/SurfSense) | Python | Apache-2.0 | [v2.4.0](https://github.com/MODSetter/SurfSense/releases/tag/v2.4.0) signed | 17834 | NotebookLM (full), Glean (partial) |
 | [Morphik](https://github.com/morphik-org/morphik-core) | Python | Other | none | 3727 | none |
 
 [All categories](../README.md#catalog)

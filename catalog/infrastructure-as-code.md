@@ -4,15 +4,15 @@ Declare cloud infrastructure in files and apply the difference.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Terraform](https://github.com/hashicorp/terraform) | Go | Other | [v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) signed | 50721 | none |
-| [OpenTofu](https://github.com/opentofu/opentofu) | Go | MPL-2.0 | [v1.13.14](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) | 31393 | Terraform (drop-in), AWS CloudFormation (full) |
-| [SST](https://github.com/anomalyco/sst) | TypeScript | MIT | [v4.17.2](https://github.com/anomalyco/sst/releases/tag/v4.17.2) signed | 26535 | Vercel (partial), AWS CDK (partial) |
-| [Pulumi](https://github.com/pulumi/pulumi) | Go | Apache-2.0 | [v3.284.0](https://github.com/pulumi/pulumi/releases/tag/v3.284.0) signed | 26052 | Terraform (full), AWS CloudFormation (full) |
-| [Packer](https://github.com/hashicorp/packer) | Go | Other | [v1.16.3](https://github.com/hashicorp/packer/releases/tag/v1.16.3) signed | 15861 | none |
+| [Terraform](https://github.com/hashicorp/terraform) | Go | Other | [v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) signed | 50738 | none |
+| [OpenTofu](https://github.com/opentofu/opentofu) | Go | MPL-2.0 | [v1.13.14](https://github.com/opentofu/opentofu/releases/tag/v1.13.14) | 31400 | Terraform (drop-in), AWS CloudFormation (full) |
+| [SST](https://github.com/anomalyco/sst) | TypeScript | MIT | [v4.17.2](https://github.com/anomalyco/sst/releases/tag/v4.17.2) signed | 26536 | Vercel (partial), AWS CDK (partial) |
+| [Pulumi](https://github.com/pulumi/pulumi) | Go | Apache-2.0 | [v3.284.0](https://github.com/pulumi/pulumi/releases/tag/v3.284.0) signed | 26055 | Terraform (full), AWS CloudFormation (full) |
+| [Packer](https://github.com/hashicorp/packer) | Go | Other | [v1.16.3](https://github.com/hashicorp/packer/releases/tag/v1.16.3) signed | 15860 | none |
 | [AWS CDK](https://github.com/aws/aws-cdk) | TypeScript | Apache-2.0 | [v2.280.1](https://github.com/aws/aws-cdk/releases/tag/v2.280.1) signed | 13029 | AWS CloudFormation (partial), Terraform (partial) |
 | [Crossplane](https://github.com/crossplane/crossplane) | Go | Apache-2.0 | [v2.5.0](https://github.com/crossplane/crossplane/releases/tag/v2.5.0) | 12339 | Terraform (partial), AWS CloudFormation (partial) |
-| [Terragrunt](https://github.com/gruntwork-io/terragrunt) | Go | MIT | [v1.2.4](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4) signed | 9970 | none |
-| [Atlantis](https://github.com/runatlantis/atlantis) | Go | Apache-2.0 | [v0.50.0](https://github.com/runatlantis/atlantis/releases/tag/v0.50.0) signed | 9417 | HCP Terraform (partial) |
+| [Terragrunt](https://github.com/gruntwork-io/terragrunt) | Go | MIT | [v1.2.4](https://github.com/gruntwork-io/terragrunt/releases/tag/v1.2.4) signed | 9972 | none |
+| [Atlantis](https://github.com/runatlantis/atlantis) | Go | Apache-2.0 | [v0.50.0](https://github.com/runatlantis/atlantis/releases/tag/v0.50.0) signed | 9419 | HCP Terraform (partial) |
 | [Digger](https://github.com/diggerhq/digger) | Go | MIT | [backend-ee/v0.1.7.37](https://github.com/diggerhq/digger/releases/tag/backend-ee/v0.1.7.37) | 5130 | HCP Terraform (partial) |
 | [DNSControl](https://github.com/DNSControl/dnscontrol) | Go | MIT | [v5.13.0](https://github.com/DNSControl/dnscontrol/releases/tag/v5.13.0) | 4048 | octoDNS (full) |
 | [octoDNS](https://github.com/octodns/octodns) | Python | MIT | [v1.23.0](https://github.com/octodns/octodns/releases/tag/v1.23.0) signed | 3802 | DNSControl (full), Amazon Route 53 (partial) |

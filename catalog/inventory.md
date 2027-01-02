@@ -4,9 +4,9 @@ Track stock, parts, equipment and household belongings, and who has them where.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Snipe-IT](https://github.com/grokability/snipe-it) | PHP | AGPL-3.0 | [v8.8.8](https://github.com/grokability/snipe-it/releases/tag/v8.8.8) | 15448 | Sortly (partial) |
-| [InvenTree](https://github.com/inventree/InvenTree) | Python | MIT | [1.8.1](https://github.com/inventree/InvenTree/releases/tag/1.8.1) signed | 8298 | Sortly (partial) |
-| [HomeBox](https://github.com/sysadminsmedia/homebox) | Go | AGPL-3.0 | [v0.27.1](https://github.com/sysadminsmedia/homebox/releases/tag/v0.27.1) signed | 8291 | Sortly (partial) |
+| [Snipe-IT](https://github.com/grokability/snipe-it) | PHP | AGPL-3.0 | [v8.8.8](https://github.com/grokability/snipe-it/releases/tag/v8.8.8) | 15452 | Sortly (partial) |
+| [InvenTree](https://github.com/inventree/InvenTree) | Python | MIT | [1.8.1](https://github.com/inventree/InvenTree/releases/tag/1.8.1) signed | 8301 | Sortly (partial) |
+| [HomeBox](https://github.com/sysadminsmedia/homebox) | Go | AGPL-3.0 | [v0.27.1](https://github.com/sysadminsmedia/homebox/releases/tag/v0.27.1) signed | 8300 | Sortly (partial) |
 | [Shelf](https://github.com/Shelf-nu/shelf.nu) | TypeScript | Other | [shelf@2.6.1](https://github.com/Shelf-nu/shelf.nu/releases/tag/shelf%402.6.1) signed | 3084 | Sortly (partial) |
 | [Part-DB](https://github.com/Part-DB/Part-DB-server) | PHP | AGPL-3.0 | [v2.22.5](https://github.com/Part-DB/Part-DB-server/releases/tag/v2.22.5) | 1907 | Sortly (partial) |
 | [Koillection](https://github.com/benjaminjonard/koillection) | PHP | MIT | [1.9.1](https://github.com/benjaminjonard/koillection/releases/tag/1.9.1) | 1372 | HomeBox (partial) |

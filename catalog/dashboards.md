@@ -4,7 +4,7 @@ Build dashboards and explore metrics, logs and traces from a web UI.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Grafana](https://github.com/grafana/grafana) | Go | AGPL-3.0 | [v13.4.1](https://github.com/grafana/grafana/releases/tag/v13.4.1) | 78708 | Kibana (partial), Datadog (partial), Splunk (partial) |
+| [Grafana](https://github.com/grafana/grafana) | Go | AGPL-3.0 | [v13.4.1](https://github.com/grafana/grafana/releases/tag/v13.4.1) | 78724 | Kibana (partial), Datadog (partial), Splunk (partial) |
 | [Kibana](https://github.com/elastic/kibana) | TypeScript | Other | [v9.6.0](https://github.com/elastic/kibana/releases/tag/v9.6.0) signed | 21485 | Splunk (partial), Datadog (partial), Grafana (partial) |
 | [HyperDX](https://github.com/ClickHouse/ClickStack) | TypeScript | MIT | [cli-v0.9.3](https://github.com/ClickHouse/ClickStack/releases/tag/cli-v0.9.3) signed | 10201 | Datadog (partial) |
 | [Perses](https://github.com/perses/perses) | Go | Apache-2.0 | [v0.55.2](https://github.com/perses/perses/releases/tag/v0.55.2) signed | 2616 | Grafana (partial) |

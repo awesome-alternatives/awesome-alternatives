@@ -4,11 +4,11 @@ Mailing lists, campaigns and subscriber management.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Ghost](https://github.com/TryGhost/Ghost) | TypeScript | MIT | [v6.85.2](https://github.com/TryGhost/Ghost/releases/tag/v6.85.2) | 56124 | Substack (full), Mailchimp (partial), Squarespace (partial), Wix (partial) |
-| [listmonk](https://github.com/knadh/listmonk) | Go | AGPL-3.0 | [v7.0.0-beta.3](https://github.com/knadh/listmonk/releases/tag/v7.0.0-beta.3) | 24932 | Mailchimp (partial) |
-| [BillionMail](https://github.com/Billionmail/BillionMail) | Go | AGPL-3.0 | [v4.9](https://github.com/Billionmail/BillionMail/releases/tag/v4.9) | 16588 | Mailchimp (partial) |
-| [Mautic](https://github.com/mautic/mautic) | PHP | Other | [7.3.0](https://github.com/mautic/mautic/releases/tag/7.3.0) signed | 11316 | Mailchimp (full) |
-| [Plunk](https://github.com/useplunk/plunk) | TypeScript | AGPL-3.0 | [v0.21.0](https://github.com/useplunk/plunk/releases/tag/v0.21.0) signed | 5696 | Mailchimp (partial), SendGrid (partial) |
+| [Ghost](https://github.com/TryGhost/Ghost) | TypeScript | MIT | [v6.85.2](https://github.com/TryGhost/Ghost/releases/tag/v6.85.2) | 56123 | Substack (full), Mailchimp (partial), Squarespace (partial), Wix (partial) |
+| [listmonk](https://github.com/knadh/listmonk) | Go | AGPL-3.0 | [v7.0.0-beta.3](https://github.com/knadh/listmonk/releases/tag/v7.0.0-beta.3) | 24942 | Mailchimp (partial) |
+| [BillionMail](https://github.com/Billionmail/BillionMail) | Go | AGPL-3.0 | [v4.9](https://github.com/Billionmail/BillionMail/releases/tag/v4.9) | 16593 | Mailchimp (partial) |
+| [Mautic](https://github.com/mautic/mautic) | PHP | Other | [7.3.0](https://github.com/mautic/mautic/releases/tag/7.3.0) signed | 11315 | Mailchimp (full) |
+| [Plunk](https://github.com/useplunk/plunk) | TypeScript | AGPL-3.0 | [v0.21.0](https://github.com/useplunk/plunk/releases/tag/v0.21.0) signed | 5697 | Mailchimp (partial), SendGrid (partial) |
 | [WriteFreely](https://github.com/writefreely/writefreely) | Go | AGPL-3.0 | [v0.17.3](https://github.com/writefreely/writefreely/releases/tag/v0.17.3) | 5322 | Substack (partial) |
 | [useSend](https://github.com/usesend/useSend) | TypeScript | AGPL-3.0 | [v1.11.1](https://github.com/usesend/useSend/releases/tag/v1.11.1) signed | 4927 | SendGrid (full) |
 | [Notifuse](https://github.com/Notifuse/notifuse) | Go | Other | [v46.1](https://github.com/Notifuse/notifuse/releases/tag/v46.1) | 2351 | Mailchimp (partial) |
