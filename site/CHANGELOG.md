@@ -4,6 +4,14 @@ All notable changes to `site` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [2027.1.14] - 2027-01-02
+
+### Bug Fixes
+
+- chore(catalog): refresh stashden
+- perf(ci): run one refresh workflow for a tool-only push (#641)
+- chore(catalog): refresh lfsx
+
 ## [2027.1.13] - 2027-01-02
 
 ### Refactoring
