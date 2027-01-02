@@ -143,7 +143,9 @@ A delisted entry:
   build. The schema and structure checks still apply.
 
 Published delisted entries are listed under `delisted` in `generated/catalog.json`. To relist an
-entry, delete the `delisted` line: the tool is listed again at the next refresh.
+entry, delete the `delisted` line: the tool is listed again at the next refresh. If it was delisted
+because its repository name now belongs to another repository, point `repository:` at the project
+first.
 
 ## Replacing a closed product
 
@@ -246,7 +248,7 @@ passes these checks, and its page shows the stars, releases and activity so read
 Reviewed by a maintainer before merge, without blocking:
 
 - an entry of `data/tool-redirects.yaml` whose `until` has passed, which can be deleted
-- the repository was renamed or moved, which the [Repository moves](#gone-and-renamed-repositories)
+- the repository was renamed or moved, which the [Repository moves](#gone-renamed-and-taken-over-repositories)
   workflow also proposes on its own
 - GitHub detects no licence
 - there is no release and no tag
@@ -689,8 +691,8 @@ repository's stars, language, license and releases, until the entry names anothe
 
 All three need a person, so the [Repository moves](.github/workflows/repo-moves.yml) workflow asks every
 day which repositories in `data/tools` are gone, renamed or taken over, and opens a pull request for each on a
-`repository/<slug>` branch: one that removes the entry of a gone or taken-over repository, one that points
-`repository:` at the new name. Merge it, or close it and fix the entry by hand: a closed pull
+`repository/<slug>` branch: one that [delists](#delisting-an-entry) the entry of a gone or taken-over
+repository, one that points `repository:` at the new name. Merge it, or close it and fix the entry by hand: a closed pull
 request is not opened again for the same finding, only when the repository moves again. It opens at
 most five a run and leaves the rest to the next one. To run it now, start it from Actions.
 
