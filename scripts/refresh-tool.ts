@@ -21,7 +21,7 @@ if (!slug || !outDir) {
 const root = process.cwd();
 const catalog = await loadListedCatalog(root);
 const tool = catalog.tools.find((t) => t.slug === slug);
-if (!tool && !catalog.banned.some((t) => t.slug === slug)) {
+if (!tool && !catalog.delisted.some((t) => t.slug === slug)) {
   console.error(`${slug}: no such tool in data/tools`);
   process.exit(1);
 }

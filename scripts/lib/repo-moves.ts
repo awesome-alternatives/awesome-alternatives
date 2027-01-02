@@ -110,9 +110,9 @@ export function moveBranch({ slug }: Move): string {
 export function moveTitle(move: Move): string {
   switch (move.kind) {
     case "gone":
-      return `fix(catalog): remove ${move.slug}, its repository is gone`;
+      return `fix(catalog): delist ${move.slug}, its repository is gone`;
     case "taken":
-      return `fix(catalog): remove ${move.slug}, its repository name is now another repository`;
+      return `fix(catalog): delist ${move.slug}, its repository name is now another repository`;
     case "renamed":
       return `fix(catalog): follow ${move.slug} to ${move.to}`;
   }
@@ -140,13 +140,13 @@ function moveLines(move: Move): string[] {
       return [
         `${move.repository} no longer answers on GitHub: it was deleted or made private.`,
         "",
-        `Until this entry leaves \`data/tools\`, the refresh keeps \`${move.slug}\` with its last published facts. Merge to remove it, or close this and fix the entry if the project lives on somewhere else.`,
+        `Until this entry is delisted, the refresh keeps \`${move.slug}\` with its last published facts. Merge to delist it, or close this and fix the entry if the project lives on somewhere else.`,
       ];
     case "taken":
       return [
         `${move.repository} now answers as a different repository: its GitHub id is ${move.now}, it was ${move.was} when the entry was last published.`,
         "",
-        `The name was probably reused after the project moved or was deleted. Until this entry names the project's repository, the refresh keeps \`${move.slug}\` with its last published facts instead of taking the stars, language, license and releases of the new repository. Merge to remove it, or close this and point \`repository:\` at where the project lives now.`,
+        `The name was probably reused after the project moved or was deleted. Until this entry names the project's repository, the refresh keeps \`${move.slug}\` with its last published facts instead of taking the stars, language, license and releases of the new repository. Merge to delist it, or close this and point \`repository:\` at where the project lives now.`,
       ];
     case "renamed":
       return [
@@ -161,13 +161,29 @@ export function moveBody(move: Move): string {
   return [...moveLines(move), "", "A closed pull request is not opened again for the same finding.", "", `<!-- ${moveMarker(move)} -->`].join("\n");
 }
 
-export function movedYaml(text: string, move: Move): string | null {
-  if (move.kind !== "renamed") return null;
+function delistReason(move: Exclude<Move, { kind: "renamed" }>): string {
+  switch (move.kind) {
+    case "gone":
+      return "The repository of this project no longer answers on GitHub. It was deleted or made private.";
+    case "taken":
+      return `The repository name of this project now belongs to a different GitHub repository (id ${move.now}, it was ${move.was}).`;
+  }
+}
+
+function delistedYaml(text: string, reason: string): string {
+  return `${text.trimEnd()}\ndelisted: ${reason}\n`;
+}
+
+function renamedYaml(text: string, { file, repository, to }: Extract<Move, { kind: "renamed" }>): string {
   const lines = text.split("\n");
-  const at = lines.indexOf(`repository: ${move.repository}`);
-  if (at === -1) throw new Error(`${move.file} has no line \`repository: ${move.repository}\``);
-  lines[at] = `repository: https://github.com/${move.to}`;
+  const at = lines.indexOf(`repository: ${repository}`);
+  if (at === -1) throw new Error(`${file} has no line \`repository: ${repository}\``);
+  lines[at] = `repository: https://github.com/${to}`;
   return lines.join("\n");
+}
+
+export function movedYaml(text: string, move: Move): string {
+  return move.kind === "renamed" ? renamedYaml(text, move) : delistedYaml(text, delistReason(move));
 }
 
 async function proposeMove(move: Move, { base, read, host }: MoveContext): Promise<MoveOutcome> {

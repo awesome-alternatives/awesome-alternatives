@@ -2,7 +2,7 @@ import { GitHubError } from "./github.ts";
 import type { ProposalHost } from "./maintainer-propose.ts";
 import type { PullSummary } from "./maintainer-pull.ts";
 
-type Method = "GET" | "POST" | "PATCH" | "PUT" | "DELETE";
+type Method = "GET" | "POST" | "PATCH" | "PUT";
 
 export function createProposalHost(repository: string, token: string, fetchImpl: typeof fetch = fetch): ProposalHost {
   const [owner] = repository.split("/");
@@ -43,8 +43,7 @@ export function createProposalHost(repository: string, token: string, fetchImpl:
     async push(branch, sha, file, text, message) {
       await resetBranch(branch, sha);
       const { sha: blob } = await call<{ sha: string }>("GET", `${base}/contents/${file}?ref=${sha}`);
-      if (text === null) await call("DELETE", `${base}/contents/${file}`, { message, sha: blob, branch });
-      else await call("PUT", `${base}/contents/${file}`, { message, content: Buffer.from(text).toString("base64"), sha: blob, branch });
+      await call("PUT", `${base}/contents/${file}`, { message, content: Buffer.from(text).toString("base64"), sha: blob, branch });
     },
     async open(branch, title, body) {
       const { number } = await call<{ number: number }>("POST", `${base}/pulls`, { title, body, head: branch, base: "main" });

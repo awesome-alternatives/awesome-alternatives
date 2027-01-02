@@ -43,21 +43,21 @@ async function monorepo(declaredFields: string) {
 }
 
 describe("refresh-merge.ts", () => {
-  it("drops removed and banned tools, writes the maintainers' values and hands over their proposals", async () => {
+  it("drops removed and delisted tools, writes the maintainers' values and hands over their proposals", async () => {
     const kept = published(declared("kept", "acme"), 10, false);
     const removed = published(declared("removed", "lonely"), 5, false);
-    const banned = published(declared("banned", "acme"), 5, false);
+    const delisted = published(declared("delisted", "acme"), 5, false);
     const owners = { acme: { login: "acme" }, lonely: { login: "lonely" } } as unknown as Snapshot["owners"];
-    const replacesBanned = { ...kept, replaces: [{ tool: "banned", fit: "full" as const }] };
-    const root = await checkout({ checkedAt: "2026-09-25T00:00:00.000Z", owners, tools: [replacesBanned, removed, banned] });
+    const replacesDelisted = { ...kept, replaces: [{ tool: "delisted", fit: "full" as const }] };
+    const root = await checkout({ checkedAt: "2026-09-25T00:00:00.000Z", owners, tools: [replacesDelisted, removed, delisted] });
     await withSchema(root);
-    await writeFile(join(root, "data", "tools", "kept.yaml"), tool("kept", "acme", "replaces:\n  - tool: banned\n    fit: full\n"));
-    await writeFile(join(root, "data", "tools", "banned.yaml"), tool("banned", "acme", "banned: malware\n"));
+    await writeFile(join(root, "data", "tools", "kept.yaml"), tool("kept", "acme", "replaces:\n  - tool: delisted\n    fit: full\n"));
+    await writeFile(join(root, "data", "tools", "delisted.yaml"), tool("delisted", "acme", "delisted: malware\n"));
     await rm(join(root, "data", "tools", "removed.yaml"));
 
     const entry = {
       slug: "kept",
-      tool: replacesBanned,
+      tool: replacesDelisted,
       owner: null,
       applied: [{ slug: "kept", file: "data/tools/kept.yaml", source, changes: [{ field: "path" as const, value: "cli" }] }],
       proposed: [{ slug: "kept", source, editorial: { affiliation: "Ours." } }],
@@ -72,14 +72,14 @@ describe("refresh-merge.ts", () => {
     assert.deepEqual(await readdir(join(root, "catalog")), ["c.md"]);
   });
 
-  it("lists again a replacement whose tool is no longer banned", async () => {
-    const tools = ["kept", "unbanned"].map((slug) => published(declared(slug, "acme"), 10, false));
+  it("lists again a replacement whose tool is no longer delisted", async () => {
+    const tools = ["kept", "relisted"].map((slug) => published(declared(slug, "acme"), 10, false));
     const root = await checkout({ checkedAt: "2026-09-25T00:00:00.000Z", owners: {}, tools });
     await withSchema(root);
-    await writeFile(join(root, "data", "tools", "kept.yaml"), tool("kept", "acme", "replaces:\n  - tool: unbanned\n    fit: full\n"));
-    await writeFile(join(root, "data", "tools", "unbanned.yaml"), tool("unbanned", "acme"));
+    await writeFile(join(root, "data", "tools", "kept.yaml"), tool("kept", "acme", "replaces:\n  - tool: relisted\n    fit: full\n"));
+    await writeFile(join(root, "data", "tools", "relisted.yaml"), tool("relisted", "acme"));
     const { catalog } = await merge(root, []);
-    assert.deepEqual(catalog.tools[0]?.replaces, [{ tool: "unbanned", fit: "full" }]);
+    assert.deepEqual(catalog.tools[0]?.replaces, [{ tool: "relisted", fit: "full" }]);
   });
 
   it("skips the facts, values and proposals of an entry read from an older file", async () => {

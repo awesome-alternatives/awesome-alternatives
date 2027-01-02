@@ -1,5 +1,8 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import { describe, it } from "node:test";
+import { Ajv2020 } from "ajv/dist/2020.js";
+import { parse } from "yaml";
 import type { GraphQL, GraphQLErrorEntry, GraphQLResponse } from "../scripts/lib/graphql.ts";
 import { createProposalHost } from "../scripts/lib/maintainer-host.ts";
 import type { ProposalHost } from "../scripts/lib/maintainer-propose.ts";
@@ -126,12 +129,28 @@ describe("movedYaml", () => {
     assert.equal(movedYaml(ENTRY, renamed("b", "other/b")), "name: b\nrepository: https://github.com/other/b\npath: packages/b\ncategory: search\n");
   });
 
-  it("deletes the entry of a gone repository", () => {
-    assert.equal(movedYaml(ENTRY, gone("b")), null);
+  it("delists the entry of a gone repository and keeps every other line", () => {
+    assert.equal(movedYaml(ENTRY, gone("b")), `${ENTRY}delisted: The repository of this project no longer answers on GitHub. It was deleted or made private.\n`);
   });
 
-  it("leaves the entry of a taken-over repository to the pull request that deletes it", () => {
-    assert.equal(movedYaml(ENTRY, taken("b", 1, 2)), null);
+  it("delists the entry of a taken-over repository with both ids", () => {
+    assert.equal(
+      movedYaml(ENTRY, taken("b", 1, 2)),
+      `${ENTRY}delisted: The repository name of this project now belongs to a different GitHub repository (id 2, it was 1).\n`,
+    );
+  });
+
+  it("puts the delisting on its own line when the file does not end with a newline", () => {
+    assert.equal(parse(movedYaml(ENTRY.trimEnd(), gone("b"))).category, "search");
+  });
+
+  it("writes reasons that parse as one string the schema accepts", async () => {
+    const schema = JSON.parse(await readFile(new URL("../schema/tool.schema.json", import.meta.url), "utf8"));
+    const validate = new Ajv2020().compile(schema);
+    for (const move of [gone("b"), taken("b", Number.MAX_SAFE_INTEGER, Number.MAX_SAFE_INTEGER - 1)]) {
+      const delisted: unknown = parse(movedYaml(ENTRY, move));
+      assert.ok(validate(delisted), JSON.stringify(validate.errors));
+    }
   });
 
   it("refuses an entry that does not spell the repository the catalog read", () => {
@@ -141,7 +160,7 @@ describe("movedYaml", () => {
 
 describe("proposeMoves", () => {
   interface Recorded {
-    pushed: [string, string, string | null][];
+    pushed: [string, string, string][];
     opened: [string, string][];
     updated: number[];
   }
@@ -169,7 +188,7 @@ describe("proposeMoves", () => {
 
   const context = (fake: ProposalHost) => ({ base: COMMIT, read: async () => "repository: https://github.com/acme/b\n", host: fake });
 
-  it("opens a pull request that deletes a gone entry and one that renames a moved one", async () => {
+  it("opens a pull request that delists a gone entry and one that renames a moved one", async () => {
     const fake = host();
     const outcomes = await proposeMoves([gone("a"), renamed("b", "other/b")], context(fake));
     assert.deepEqual(outcomes, [
@@ -177,20 +196,20 @@ describe("proposeMoves", () => {
       { slug: "b", result: "opened", number: 7 },
     ]);
     assert.deepEqual(fake.recorded.pushed, [
-      ["repository/a", "data/tools/a.yaml", null],
+      ["repository/a", "data/tools/a.yaml", movedYaml("repository: https://github.com/acme/b\n", gone("a"))],
       ["repository/b", "data/tools/b.yaml", "repository: https://github.com/other/b\n"],
     ]);
     assert.deepEqual(fake.recorded.opened, [
-      ["repository/a", "fix(catalog): remove a, its repository is gone"],
+      ["repository/a", "fix(catalog): delist a, its repository is gone"],
       ["repository/b", "fix(catalog): follow b to other/b"],
     ]);
   });
 
-  it("opens a pull request that removes the entry of a taken-over repository and says why", async () => {
+  it("opens a pull request that delists the entry of a taken-over repository and says why", async () => {
     const fake = host();
     assert.deepEqual(await proposeMoves([taken("a", 1, 2)], context(fake)), [{ slug: "a", result: "opened", number: 7 }]);
-    assert.deepEqual(fake.recorded.pushed, [["repository/a", "data/tools/a.yaml", null]]);
-    assert.deepEqual(fake.recorded.opened, [["repository/a", "fix(catalog): remove a, its repository name is now another repository"]]);
+    assert.deepEqual(fake.recorded.pushed, [["repository/a", "data/tools/a.yaml", movedYaml("repository: https://github.com/acme/b\n", taken("a", 1, 2))]]);
+    assert.deepEqual(fake.recorded.opened, [["repository/a", "fix(catalog): delist a, its repository name is now another repository"]]);
     assert.match(moveBody(taken("a", 1, 2)), /id is 2, it was 1/);
   });
 
@@ -226,18 +245,18 @@ describe("proposeMoves", () => {
 });
 
 describe("the proposal host", () => {
-  it("deletes the file on the branch when the proposal has no text", async () => {
+  it("writes the new text over the file on the branch", async () => {
     const calls: [string, string, unknown][] = [];
     const fetchImpl = (async (url: string, init: RequestInit) => {
       calls.push([init.method ?? "GET", url.replace("https://api.github.com", ""), init.body ? JSON.parse(String(init.body)) : undefined]);
       const body = init.method === "GET" ? { sha: "blob" } : {};
       return new Response(JSON.stringify(body), { status: 200 });
     }) as typeof fetch;
-    await createProposalHost("org/repo", "token", fetchImpl).push("repository/a", COMMIT, "data/tools/a.yaml", null, "remove a");
+    await createProposalHost("org/repo", "token", fetchImpl).push("repository/a", COMMIT, "data/tools/a.yaml", "name: a\n", "delist a");
     assert.deepEqual(calls.at(-1), [
-      "DELETE",
+      "PUT",
       "/repos/org/repo/contents/data/tools/a.yaml",
-      { message: "remove a", sha: "blob", branch: "repository/a" },
+      { message: "delist a", content: Buffer.from("name: a\n").toString("base64"), sha: "blob", branch: "repository/a" },
     ]);
   });
 });

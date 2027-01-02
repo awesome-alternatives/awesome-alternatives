@@ -20,7 +20,7 @@ export class LostTools extends Error {
 
   constructor(slugs: string[]) {
     super(
-      `${slugs.join(", ")}: in the published catalog and still in data/tools, but this run got nothing for ${slugs.length === 1 ? "it" : "them"} from GitHub, so nothing was written. If a repository is gone for good, remove its entry in a pull request.`,
+      `${slugs.join(", ")}: in the published catalog and still in data/tools, but this run got nothing for ${slugs.length === 1 ? "it" : "them"} from GitHub, so nothing was written. If a repository is gone for good, add a \`delisted\` line to its entry in a pull request.`,
     );
     this.slugs = slugs;
   }
