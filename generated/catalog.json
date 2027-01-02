@@ -99068,27 +99068,48 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-03-24T12:17:15Z",
-        "pushedAt": "2027-01-02T04:16:47Z",
+        "pushedAt": "2027-01-02T10:33:49Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 2,
         "exact": true,
-        "since": "2026-12-03T05:17:59.093Z"
+        "since": "2026-12-03T10:47:10.188Z"
       },
       "starHistory": {
         "from": "2026-12-02",
         "stars": [6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8]
       },
       "release": {
-        "tag": "v7.37.11",
-        "publishedAt": "2026-12-28T11:03:59Z",
-        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.11",
+        "tag": "v7.37.12",
+        "publishedAt": "2027-01-02T10:46:14Z",
+        "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.12",
         "source": "release",
         "signed": true,
-        "tagOid": "4e2b16f351c5c7d804bc4b211641c6a36f81607c"
+        "tagOid": "375c9f37fe276e33c4cbd784283bc767323b4683"
       },
       "releases": [
+        {
+          "tag": "v7.37.12",
+          "name": "fix(deps): update rust crate mimalloc to v3 (#1640)",
+          "publishedAt": "2027-01-02T10:46:14Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/v7.37.12",
+          "prerelease": false
+        },
+        {
+          "tag": "site@v2027.1.6",
+          "name": null,
+          "publishedAt": "2027-01-02T10:36:31Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2027.1.6",
+          "prerelease": false
+        },
+        {
+          "tag": "site@v2027.1.5",
+          "name": "fix(site): load OG card fonts without awaiting a reduce chain (#1695)",
+          "publishedAt": "2027-01-02T09:50:23Z",
+          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2027.1.5",
+          "prerelease": false
+        },
         {
           "tag": "site@v2027.1.4",
           "name": null,
@@ -99101,27 +99122,6 @@
           "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.10.1 (#1693)",
           "publishedAt": "2027-01-02T03:34:37Z",
           "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2027.1.3",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2027.1.2",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.10.0 (#1692)",
-          "publishedAt": "2027-01-01T16:19:53Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2027.1.2",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2027.1.1",
-          "name": null,
-          "publishedAt": "2027-01-01T12:18:42Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2027.1.1",
-          "prerelease": false
-        },
-        {
-          "tag": "site@v2026.12.70",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.8.4 (#1686)",
-          "publishedAt": "2026-12-31T16:13:35Z",
-          "url": "https://github.com/FerrLabs/FerrFlow/releases/tag/site%40v2026.12.70",
           "prerelease": false
         }
       ],
